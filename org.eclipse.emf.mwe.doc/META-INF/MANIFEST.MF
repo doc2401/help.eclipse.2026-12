@@ -1,0 +1,94 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Java-Version: 21
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %pluginName
+Bundle-SymbolicName: org.eclipse.emf.mwe.doc;singleton:=true
+Bundle-Version: 1.22.0.v20261126-0645
+Bundle-Vendor: %providerName
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.help
+Bundle-ActivationPolicy: lazy
+Bundle-License: Eclipse Public License - v 2.0;link="http://www.eclipse.
+ org/legal/epl-2.0"
+
+Name: about.properties
+SHA-256-Digest: p6slWTA/4N8kb0ODJXicGpsH3Fhn4U6IoJuFN9WXaXA=
+
+Name: plugin.xml
+SHA-256-Digest: 6pHmmV69RMH49dtQ6UrvvCccvZT8QcJ72cXgwNm+308=
+
+Name: help/workflow_reference_workflow_components.html
+SHA-256-Digest: wLtjtkIOHkcYtgGHF7lKxTa87Y2HeLIlihFDUZBjBEU=
+
+Name: META-INF/maven/org.eclipse.emf/org.eclipse.emf.mwe.doc/pom.propert
+ ies
+SHA-256-Digest: v72KabY5QE35qwaJ3b6zHhqGaIIiSbG6Z8OtnBYdhR8=
+
+Name: about.mappings
+SHA-256-Digest: qpxYMK5Tyf7Kj1k5MFQORn9dOj+jhDGlhr0AB3VIpjk=
+
+Name: eclipse48.png
+SHA-256-Digest: OsbdBhlvqggbcWGA/u3yBdYb68jWoMXC0N4ATAKWhbI=
+
+Name: about.ini
+SHA-256-Digest: eHHHTqN7Y2eiBZGYdFDZeacrMj29Mm7niUh+P3i42Ao=
+
+Name: eclipse_lg.gif
+SHA-256-Digest: TA/bwrjzRFXQJqVgiaZBaGWVYygSUbVQuZHrO6iGvSE=
+
+Name: help/workflow_reference_workflow_configuration.html
+SHA-256-Digest: 3VPyplNF5dgFYj7QRXIP4LlxMzSPtipTETmjkyFVm0Y=
+
+Name: plugin.properties
+SHA-256-Digest: 3NgVDfiqp2t04pNoBmA+0LN6lHc/RowpcRM9Dg244iI=
+
+Name: help/images/java_object_graph.GIF
+SHA-256-Digest: 2M167X2FOSAZBh4lxyTvciRPALU8a2kp2tkTgnRY0KY=
+
+Name: modeling32.png
+SHA-256-Digest: saSrfvJ79Uzl2BFpCbuVBho1UTuf14LrjD+wGJG44Ok=
+
+Name: about.html
+SHA-256-Digest: 7mbS+ztMDS7S5/aYvJ7U49bPd/pcr0CtAylhJdsaxfA=
+
+Name: images/java_object_graph.GIF
+SHA-256-Digest: 2M167X2FOSAZBh4lxyTvciRPALU8a2kp2tkTgnRY0KY=
+
+Name: eclipse.gif
+SHA-256-Digest: iHqoJguT+OfRAz8zdiEMyN8RNwRS8xv9xMf6RrAnbzA=
+
+Name: help/book.css
+SHA-256-Digest: /cqEIURp+kdAhVYXafD0wM9EsxbRrOasElqPld7fE0U=
+
+Name: help/index.html
+SHA-256-Digest: VOSuqLnROSi2HqeI/aQc7WwFQjLziRXtVEg7ZXyQ37o=
+
+Name: eclipse32.png
+SHA-256-Digest: OSRlXgvZ3i3wfVilJGmf0LCWkDaCVPWx7HaW9scdnSY=
+
+Name: META-INF/maven/org.eclipse.emf/org.eclipse.emf.mwe.doc/pom.xml
+SHA-256-Digest: j50Ne93rCqSQ7OOhps+RDT3vHq9mr6nGWCFs1rCwcIc=
+
+Name: help/workflow_reference_included_workflow_components.html
+SHA-256-Digest: YZkwrkjvqvO2anPTh86JxG6dHFtffRi0Jf1Fzzlv8LY=
+
+Name: eclipse24.gif
+SHA-256-Digest: GjIljbuiNXTcf4Tu0bJXiEdecTnnrs9pYzPukG/jRwE=
+
+Name: eclipse48.gif
+SHA-256-Digest: lo7+WtzXLpyjb5zAwbAIdhr7h4/790aTs94XZF9YIvA=
+
+Name: eclipse32.gif
+SHA-256-Digest: 7H0pxpfmq0eziY1AhBceTVoxhRktMBDYmEUb+EfpSvs=
+
+Name: toc.xml
+SHA-256-Digest: zVvQ0w/wuP8CLriCZIPFxJ9wM2iQMieQE3H8pokgEys=
+
+Name: help/index.xml
+SHA-256-Digest: iU5qK60kIfG1B/WPgDb7r54ivSg2oykF52t+Bi50Jf4=
+
+Name: eclipse.png
+SHA-256-Digest: kb5aI0TsKxxp/I7MQyZzPYV2G/wsjdDE7l/wEd/xrhE=
+

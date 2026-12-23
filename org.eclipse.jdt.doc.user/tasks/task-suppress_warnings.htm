@@ -1,0 +1,382 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+<meta name="copyright" content=
+"Copyright (c) IBM Corporation and others 2000, 2017. This page is made available under license. For full details see the LEGAL in the documentation book that contains this page." />
+<meta charset="utf-8">
+<link rel="STYLESHEET" href="../book.css" type="text/css" />
+<title>Excluding warnings using @SuppressWarnings</title>
+<link rel="stylesheet" type="text/css" href="../book.css" />
+</head>
+<body>
+<a id="t_suppress_warnings"></a>
+<h1>Excluding Warnings Using @SuppressWarnings</h1>
+<p>Since Java 5.0, you can disable compilation warnings relative to a subset of a compilation unit using the <code>java.lang.SuppressWarning</code> annotation.</p>
+
+<pre>
+ @SuppressWarning("unused") public void foo() {
+  String s;
+ }
+</pre>
+<p>Without the annotation, the compiler would complain that the local variable <code>s</code> is never used. With the annotation, the compiler silently ignores this warning locally to the
+<code>foo</code> method. This enables to keep the warnings in other locations of the same compilation unit or the same project.</p>
+<p>The list of tokens that can be used inside a <code>SuppressWarnings</code> annotation is:</p>
+
+<table class="border">
+	<caption>SuppressWarnings tokens</caption>
+	<tr>
+		<th>
+		<p>Token</p>
+		</th>
+		<th>
+		<p>Description</p>
+		</th>
+		<th>
+		<p>Suppressed compiler option(s)</p>
+		</th>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">all</span></p>
+		</td>
+		<td>
+		<p>to suppress all warnings</p>
+		</td>
+		<td>
+		<p>All compiler options</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">boxing</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to boxing/unboxing operations</p>
+		</td>
+		<td>
+		<p>Boxing and unboxing conversions</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">cast</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to cast operations</p>
+		</td>
+		<td>
+		<p>Unnecessary cast or 'instanceof' operation</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">dep-ann</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to deprecated annotation</p>
+		</td>
+		<td>
+		<p>Missing '@Deprecated' annotation</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">deprecation</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to deprecation</p>
+		</td>
+		<td>
+		<p>Usage of deprecated API</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">exports</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to module API leaks</p>
+		</td>
+		<td>
+		<p>Public API exposes a type that is not exported<br/>
+		Public API exposes a non-public type<br/>
+		Public API exposes a type from another module that is not transitively required
+		</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">fallthrough</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to missing breaks in switch statements</p>
+		</td>
+		<td>
+		<p>'switch' case fall-through</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">finally</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to finally block that don't return</p>
+		</td>
+		<td>
+		<p>'finally' does not complete normally</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">hiding</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to locals that hide variable</p>
+		</td>
+		<td>
+		<p>Local variable declaration hides another field or variable</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">incomplete-switch</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to missing entries in a switch statement (enum case)</p>
+		</td>
+		<td>
+		<p>Incomplete 'switch' cases on enum</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">javadoc</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to javadoc warnings</p>
+		</td>
+		<td>
+		<p>All options in <a href="../reference/preferences/java/compiler/ref-preferences-javadoc.htm">Java Compiler Javadoc Preferences</a></p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">module</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to modules</p>
+		</td>
+		<td>
+		<p>An automatic module has an unstable name</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">nls</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to non-nls string literals</p>
+		</td>
+		<td>
+		<p>Non-externalized strings</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">null</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to null analysis</p>
+		</td>
+		<td>
+		<p>All options in <a href="../reference/preferences/java/compiler/ref-preferences-errors-warnings.htm#null_analysis">Java Compile Errors/Warnings Preferences for Null Analysis</a></p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">preview</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to preview features</p>
+		</td>
+		<td>
+		<p>Use of a preview language feature</p>
+		<p>Use of a preview API</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">rawtypes</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to usage of raw types</p>
+		</td>
+		<td>
+		<p>Usage of a raw type</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">removal</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to usage of terminally deprecated API</p>
+		</td>
+		<td>
+		<p>Usage of terminally deprecated API</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">resource</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to usage of resources of type Closeable</p>
+		</td>
+		<td>
+		<p>Resource leak<br/>
+		Potential resource leak<br/>
+		Resource not managed via try-with-resource<br/>
+		Specification using '@Owning'/'@NotOwning' is insufficient</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">restriction</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to usage of discouraged or forbidden references</p>
+		</td>
+		<td>
+		<p>Forbidden reference (access rules)<br/>
+		Discouraged reference (access rules)</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">serial</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to missing serialVersionUID field for a serializable class</p>
+		</td>
+		<td>
+		<p>Serializable class without serialVersionUID</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">static-access</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to incorrect static access</p>
+		</td>
+		<td>
+		<p>Non-static access to a static member<br/>
+		Indirect access to a static member</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">static-method</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to methods that could be declared as static</p>
+		</td>
+		<td>
+		<p>Method can be static<br/>
+		Method can potentially be static</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">super</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to overriding a method without super invocations</p>
+		</td>
+		<td>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">synthetic-access</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to unoptimized access from inner classes</p>
+		</td>
+		<td>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">sync-override</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings because of missing synchronize when overriding a synchronized method</p>
+		</td>
+		<td>
+		<p>Missing synchronized modifier on inherited method</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">unchecked</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to unchecked operations</p>
+		</td>
+		<td>
+		<p>Unchecked generic type operation</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">unlikely-arg-type</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to unlikely argument types</p>
+		</td>
+		<td>
+		<p>Collection method with 'Object' parameter is called with an argument that may never match</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">unqualified-field-access</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to field access unqualified</p>
+		</td>
+		<td>
+		<p>Unqualified access to instance field</p>
+		</td>
+	</tr>
+	<tr>
+		<td>
+		<p><span class="token">unused</span></p>
+		</td>
+		<td>
+		<p>to suppress warnings relative to unused code and dead code</p>
+		</td>
+		<td>
+		<p>Dead code<br/>
+		Unused object allocation<br/>
+		Value of local variable is not used<br/>
+		Value of method parameter is not used<br/>
+		Value of exception parameter is not used<br/>
+		Unused type parameter<br/>
+		Unused import<br/>
+		Unused private member<br/>
+		Unused 'break' or 'continue' label<br/>
+		Redundant super interface specification<br/>
+		Unnecessary specification of type arguments<br/>
+		Method declares 'throws' but exception is not thrown<br/>
+		</p>
+		</td>
+	</tr>
+</table>
+
+    <h3 class="related">Related References</h3>
+      <a href="../reference/preferences/java/compiler/ref-preferences-errors-warnings.htm#annotations">Java Compile Errors/Warnings Preferences</a>
+</body>
+</html>

@@ -1,0 +1,227 @@
+h1. Writing Queries and Interpreted Expressions
+
+{toc:style=disc|minLevel=2|maxLevel=3}
+
+h2(#introduction). Introduction
+
+Many parts of a _VSM_ require you to provide _interpreted expressions_, which will be evaluated at runtime to provide a behavior specific to your domain and representations. Some of these expressions return model elements (in which case we call them _queries_), while others simply produce text (for example the expressions used for labels), but the principles stay the same.
+
+Sirius does not force the use of a specific language to write these queries. Currently, three different languages are provided by default, and if you have specific needs, you can extend the system and  "provide your own":#custom. You can use several different languages inside the same VSM (but only one in each expression).
+
+Whatever the language(s) you use, because they are all optional from Sirius's point of view, make sure the Viewpoint Specification Project which contains your VSMs explicitly depends on the Sirius plug-in which provides supports for these languages. Otherwise when you modelers are deployed to end-users you can not be sure the proper support will be available. The _Viewpoint Specification Projects_ which are created using the standard wizard are pre-configured to use AQL (_Acceleo Query Language_), which is the recommended language as of Sirius 3.1. See the sections below for each of the standard languages for the name of the Sirius support plug-ins to depend on if you use the language.
+
+h2(#general). General Rules
+
+Some general rules are independent of the language details.
+
+*Auto-completion.* First, in the _VSM_ editor, any field in the property view which has a yellow background is an interpreted expression.  In these fields, auto-completion can be triggered by hitting _Ctrl+Space_. 
+
+!images/emptyFieldAutoCompletion.jpg!
+
+The completion will correspond to the empty expression for the installed query language (e.g. **aql:** for AQL). It will also place the cursor at the expected place where it is ready to start typing the expression.
+
+!images/emptyExpressionCursor.jpg!
+
+When hitting auto-completion on an empty expression, the first completion proposal will correspond to the variables which are available in the expression's context, and the rest correspond to all the features, services, etc. which are available on the current element.
+
+!images/emptyExpressionAutoCompletion.jpg!
+
+Sometimes Sirius is not able to statically determine the precise type of the model elements on which an expression will be evaluated. In that case, it assumes a plain _EObject_. This means you will not get completion proposals specific to your custom types, and that if you use features or services which are not available on _EObject_, the VSM's validation will fail. To prevent this, if you know the precise type of the elements and the language supports it, add a cast operation to tell Sirius the actual type (e.g. <code>aql:filter(packageName::ExpectedType).theRestOfTheExpression</code> if using AQL for example.
+
+*The Interpreter view.* The _Interpreter_ view can be used to develop complex expressions interactively. The view can work in either the native _Acceleo_ mode (corresponding to Acceleo 3/MTL) or in the _Sirius_ mode. In the _Sirius_ mode, you can use any of the languages supported by Sirius, but you lose the benefits of syntax coloring.
+
+To use the _Interpreter_ view, simply open a Sirius representation, select and element in it (for example a shape on a diagram), and type some expression in the view's upper text field. The result of the expression (a set of model elements or a string) will appear in the lower part of the view. If you select a different element, the result will automatically be re-evaluated in the context of the new element.
+
+!images/viewpoint_interpreter.png!
+
+_Warning:_ When using the _Interpreter_ view from an element selected in a Sirius representation, the context of the expression is *not* the _semantic_ element, but the _view_ model element used internally by Sirius. To access the semantic element you must use the view's @target@ reference. More concretely, imagine you have a Sirius diagram representing UML classes with nodes. If you select a class and enter <code>aql:self</code> in the interpreter view, the result will not be a UML @Class@ element, but a @DNode@ (the type used internally by Sirius to represent graphical nodes). To get the UML class, you must enter <code>aql:self.target</code> (or the equivalent in other languages). Keep this in mind when using the _Interpreter_ view to develop expressions you want to use inside a VSM: most expressions defined in the VSM will be evaluated in the context of a semantic element, so you will need to add/remove @target@ references when switching between the two.
+
+*Determinism.* In general, you should try to ensure that your queries are deterministic, i.e. from the same input model they should always return the same result, and in the same order (if returning collections of elements). Otherwise, each time a representation is refreshed it might become dirty (as Sirius will see the order difference as a change) or even visually unstable (i.e. elements shown in a different order). There are several things to be aware of in order to ensure determinism in your queries:
+* At the meta-model level, if you control it, make sure any derived feature always return its values in the same order. If you do not control the meta-model and it has unordered references which can cause problems (UML is an example), you can impose your own ordering by sorting the elements whenever they are used in a Sirius query.
+* At the Sirius query level, make sure you call only operations which are deterministic in the query language(s) you use. Unfortunately, this information is not often documented in the query languages semantics, so some trial and error experimentation is required for now. 
+* At the service level, if you create your own "Java services":#service_methods, make sure to use data structures which ensure a fixed iteration order, like @LinkedHashSet@ instead of @HashSet@ for example.
+
+h2(#specialized). Using the Specialized interpreters
+
+Sirius provides several specialized interpreters to handle more efficiently some forms of simple expressions which can occur very often in a typical VSM. Each interpreter focuses on a very limited case, and none supports complex expressions. This allows them to be very fast, but it requires that you use them explicitly when possible. All these interpreters are available by default in Sirius, you do not need to declare additional dependencies in your VSM project to be able to use them.
+
+* *@var:@* This interpreter can only do direct access to the value of a named variable. For example, instead of <code>aql:containerView</code> (using AQL), the equivalent using the specialized interpreter would be @var:containerView@. As a special case, the pseudo-variable @self@ is available to access the current element (the evaluation context): @var:self@ is equivalent to <code>aql:self</code> in AQL.
+* *@feature:@* This interpreter can only do direct access to a named feature of the current element. For example, instead of <code>aql:self.name</code>, the equivalent using this interpreter would be @feature:name@. Note that if your metamodel generated code was generated with feature delegation set to Reflective, the feature interpreter will return the raw value of the attribute (as seen by @eGet@), bypassing any custom getter implementation you provided. This interpreter also supports the following pseudo-features:
+** @feature:eContainer@ returns the container of the current element (or @null@ if there is none). This is equivalent to <code>aql:self.eContainer()</code>.
+** @feature:eContents@ returns the direct contents of the current element (or an empty collection if there is none). This is equivalent to <code>aql:self.eContents()</code>.
+** @feature:eAllContents@ returns all the elements directly and indirectly contained inside the current element (or an empty collection if there is none). This is equivalent to <code>aql:self.eAllContents()</code>.
+** @feature:eCrossReferences@ returns all the model elements which are directly referenced by the current element (or an empty collection if there is none). This is equivalent to <code>aql:self.eCrossReferences() using AQL</code>.
+* *@service:@* This interpreter can be used to directly invoke a service method (i.e. a Java method that follows conventions for "service methods":#service_methods ) on the current element. For example, assuming the service class "@EcoreServices@":#ecore_services has been correctly registered in the VSM, the expression @service:getEClasses@ (note the absence of parenthesis) will invoke the @getEClasses@ on the current element if it is an instance of @EPackage@.
+** The service interpreter supports parameters, but only variables can be used as parameter (no literals or complex expressions), for example: @service:serviceName(view, diagram)@.
+** You can use the service interpreter not only on the current context by using a variable name before calling the service, for example: @service:myVariableName.serviceName@.
+** For efficiency reasons, if multiple services match the expression, the first one found is used. There is no real polymorphism management.
+
+h2(#aql). Using AQL
+
+Starting from Sirius 3.1, _AQL_ (Acceleo Query Language, first introduced in Sirius 3.0) is the recommended language to write queries/interpreted expressions. AQL has replaced Acceleo 3/MTL, it is similar but simpler and provides much better performance in the Sirius context. AQL expressions start with the @aql:@ prefix and have a syntax similar to Acceleo (without the enclosing @[../]@ brackets). The main differences between the two languages are:
+* Feature access must *always* explicitly specify the target object, even if the target is @self@. This means an Acceleo expression like <code>[name/]</code> which accesses the @name@ attribute of the current element translates in AQL as @aql:self.name@. The expression @aql:name@ with no explicit receiver will always be interpreted as an access to the @name@ variable, and may result in an error if the variable in question is not defined. 
+* "Lambda" expressions must always declare their parameters and use them explicitly. Again, there is no implicit @self@ in such a context. For example: <code>[self.eContents()&#45;>select(name.startsWith(&apos;A&apos;))/]</code> becomes <code>aql:self.eContents()&#45;>select(i | i.name.startsWith(&apos;A&apos;))</code> with an explicit declaration and usage of @i@ in AQL.
+* AQL is more permissive in terms of missing/empty intermediate results in complex expressions: @aql:self.anEmptyReference.somethingElse@ will not result in an error as the equivalent Acceleo expression would, but simply return an empty result.
+* AQL provides different services/methods by default compared to Acceleo. In general the set of default services in AQL is better suited to the typically use cases encountered in Sirius.
+
+See <a href="https://www.eclipse.org/acceleo/documentation/aql.html" target="_blank">the AQL documentation</a> for more details about the language itself, the full list of standard services, and the differences with Acceleo/MTL.
+
+_Note:_ Viewpoint Specification Projects created with the default wizard will be already setup to use it. Otherwise you need to add a dependency to the @org.eclipse.sirius.common.acceleo.aql@ plug-in to ensure AQL support will be available wherever your modelers are used. When *developing* new VSMs which use AQL, it is recommended to have the  @org.eclipse.sirius.common.acceleo.aql.ide@ plug-in installed as it provides specification-time features like expression completion. However, @org.eclipse.sirius.common.acceleo.aql.ide@ is not needed at runtime for the resulting modelers to function.
+
+_Note:_ Several services like olcIsKindOf() or filter() use type literals and will require to explicitly reference the known meta-models as dependencies to work. It is recommended to add the corresponding meta-models plug-ins to the dependencies of the Viewpoint Specific Project.
+
+h2(#acceleo). Using Acceleo
+
+
+_Note_: Starting from version 7.5.0, Sirius no longer supports MTL as an expression language.
+
+h2(#ocl). Using Raw OCL
+
+_Note_: Starting from version 7.5.0, Sirius no longer supports OCL as an expression language.
+
+h2(#custom). Providing a Custom Language
+
+Sirius allows you to provide your own language implementations, if you have very specific needs or want to reuse an existing custom language. Note that Sirius must be able to syntactically and unambiguously determine from an expression which language it is written in (to send it to the appropriate interpreter). The simplest way to achieve this is to define a prefix (like @ocl:@ for OCL) so that expressions written in your language can be distinguished from expressions written in any of the others.
+
+To provide your custom language, you must _at least_ implement the @org.eclipse.sirius.common.expressionInterpreter@ extension point, and provide an implementation of the @org.eclipse.sirius.common.tools.api.interpreter.IInterpreter@ interface. The example below shows how the AQL interpreter is registered. The @AcceleoAQLInterpreterProvider@ is the one which implements the @IInterpreter@ interface.
+
+bc. 
+   <extension
+         id="org.eclipse.sirius.common.acceleo.aql.AcceleoAQLInterpreter"
+         point="org.eclipse.sirius.common.expressionInterpreter">
+      <expressionInterpreterProvider
+            interpreterProviderClass="org.eclipse.sirius.common.acceleo.aql.business.internal.AcceleoAQLInterpreterProvider">
+      </expressionInterpreterProvider>
+   </extension>
+
+You can also optionally provide support for auto-completion for your language by implementing the @org.eclipse.sirius.common.proposalProvider@ extension point and providing an implementation of @org.eclipse.sirius.common.tools.api.contentassist.IProposalProvider@ interface. For example, here is how the completion support for AQL is registered (@AQLProposalProvider@ is the class which implements the @IProposalProvider@ interface):
+
+bc. 
+   <extension point="org.eclipse.sirius.common.proposalProvider">
+      <proposalProvider
+            class="org.eclipse.sirius.common.acceleo.aql.ide.proposal.AQLProposalProvider"
+            interpreter="org.eclipse.sirius.common.acceleo.aql.AcceleoAQLInterpreter">
+      </proposalProvider>
+   </extension>
+
+h2(#service_methods). Writing Java Services
+
+Query languages may support the notion of _Java services_, which are methods written in Java that can be transparently invoked from interpreted expressions in Sirius. AQL includes this support. All you need to do is to create a Java class whose methods follow some conventions (described below) in your Viewpoint Specification Project, and declare the class (using its fully qualified Java name) in the VSM. You can then use the services defined in that class in any of you interpreted expressions written in either AQL or another language which supports services (refer to the query language's documentation for details).
+
+A service is simply a public Java methods which follows some conventions:
+* The class containing the method must be public and have a default constructor which takes no argument.
+* The class can contain many public methods (static or not), each of which will be visible as a service if they follow the right conventions.
+* A service method must take at least one parameter, which should be an EMF type (i.e. @EObject@ or a sub-type of @EObject@).
+* A service method may take more parameters, which can be:
+** strings
+** numbers
+** EMF types (i.e. @EObject@ or a sub-type)
+** Java collections of EMF types (note that array types are *not* supported).
+* A service method may return a value, which can have the same kinds of types as parameters.
+*WARNING:* AQL only supports Sequences and Set as collection types. As a result, to get the full benefit from the AQL validation, it is recommended to write services that return a List or a Set as collection type.
+
+Here is an example of a Java service:
+
+bc(#ecore_services). 
+public class EObjectServices {
+    public List<EClass> getEClasses(EPackage ePackage) {
+        List<EClass> eClasses = new ArrayList<EClass>();
+        // The service code. 
+        return eClasses;
+    }
+}
+
+After defining a service, you have to register it in your VSM with a Java extension:
+
+!images/serviceVsmRegistration.png!
+
+
+Then you can invoke it in the expressions of languages which support it  like this: <code>aql:aFamily.getFamiliesContainingParents()</code>. (using AQL syntax) The invocation looks as if the service was a normal feature of the @Family@ type. When the service is invoked, the model element on which it is invoked is used as the first argument to the Java method. If arguments are passed in the expression, they are mapped to the second, third, etc. parameters of the Java method, assuming the types are compatible. The result of evaluating a service invocation is the result of the Java method.
+
+
+
+_Warning:_ Java service methods should be stateless. There is no guarantee that two successive invocations of the same service method on two model elements (or even on the same one) will use the same instance of the service class.
+
+h2(#service_navigation). Accessing Java service implementations from interpreted expression or Java extension
+
+If you want to see the service implementation(s) used in an interpreted expression in the Java editor, you just have to put your cursor on the service and press the *F3* keyboard key. Three scenarios can occur after hitting F3:
+* Nothing happens if your service does not exist in any services class defined in the VSM or if the expression is not complete (missing parenthesis and parameters).
+* If only one implementation matches your service, it is open directly in Java editor.
+* If many implementations match your service call, a wizard is opened and allows you to choose the Java class containing the service implementation you wish to see:
+!images/serviceNavigation.png!
+
+You also can open the service class specified in a Java extension by a double click on it in the VSM. It will open a Java editor if the qualified name corresponds to an existing implementation. 
+
+h2(#standard_services). Standard Services
+
+Sirius provides some standard services that can be used from any VSM simply by adding the appropriate reference (as a _Java Extension_) to the implementation class's fully qualified name. When using such a service class, make sure your _Viewpoint Specification Project_ has a dependency towards the Sirius plug-in which provides said class.
+
+h3(#editing_domain_services). Editing Domain Services and EMF Edit Integration
+
+Starting from Sirius 4.0, the @org.eclipse.sirius.ext.emf.edit@ plug-in provides the @org.eclipse.sirius.ext.emf.edit.EditingDomainServices@ service class which can be referenced from any VSM (once properly declared). This class provides a large set of methods which give access to many useful features of the _EMF Edit_ framework, in particular all kinds of _Item Providers_, in a way that is directly accessible as service invocations from interpreted expressions.
+
+h4. General EditingDomain-related Services
+
+The following general services are made available:
+* @getEditingDomain(EObject)@
+* @isStale(EObject)@
+* @isControlled(EObject)@
+* @getAdapterFactory(EObject)@
+* @getAdapter(EObject, Class)@
+
+h4. Item Providers Services
+
+Most public methods of the following interfaces are available as services on any @EObject@ (typically from a Sirius session):
+* @org.eclipse.emf.edit.provider.IItemLabelProvider@
+* @org.eclipse.emf.edit.provider.IItemColorProvider@
+* @org.eclipse.emf.edit.provider.IItemFontProvider@
+* @org.eclipse.emf.edit.provider.IStructuredItemContentProvider@
+* @org.eclipse.emf.edit.provider.ITreeItemContentProvider@
+* @org.eclipse.emf.edit.provider.ITableItemLabelProvider@
+* @org.eclipse.emf.edit.provider.ITableItemColorProvider@
+* @org.eclipse.emf.edit.provider.ITableItemFontProvider@
+
+In all cases, a @getXXXProvider()@ service method is also made available (for example @getLabelProvider(EObject)@, which returns the item provider itself (or @null@). The item provider is located using the @ItemProviderAdapter@ returned by the @AdapterFactory@ associated to the element's editing domain. This assumes said domain is an @AdapterFactoryEditingDomain@ (which is true in practice in Sirius, which uses a @TransactionalEditingDomain@ that inherits from this).
+
+All service methods return an explicit @null@ value (or @false@ for services that return a boolean) if the corresponding item provider could not be found. Note that this is indistinguishable from an item provider method which actually returns @null@ or @false@.
+
+h4. Item Property-Related Services
+
+The @IItemPropertySource@ associated with an element and its @IItemPropertyDescriptors@ can be obtained using the following services:
+* @getItemPropertySource(EObject)@
+* @getPropertyDescriptors(EObject)@ to obtain *all* the @IItemPropertyDescriptor@ of the element.
+* @getPropertyDescriptorForFeature(EObject, String)@ to obtain the @IItemPropertyDescriptor@ of an element's specific feature
+
+The following services, which all take a feature name as a second argument (the first explicit one when invoked as a service) give access to the corresponding methods in the @IItemPropertyDescriptor@ associated to the corresponding element's feature:
+* @getPropertyDescriptorPropertyValue()@
+* @isPropertyDescriptorPropertySet()@
+* @canSetPropertyDescriptorProperty()@
+* @resetPropertyDescriptorPropertyValue()@
+* @setPropertyDescriptorPropertyValue()@
+* @getPropertyDescriptorCategory()@
+* @getPropertyDescriptorDescription()@
+* @getPropertyDescriptorDisplayName()@
+* @getPropertyDescriptorFilterFlags()@
+* @getPropertyDescriptorHelpContextIds()@
+* @getPropertyDescriptorId()@
+* @getPropertyDescriptorLabelProvider()@
+* @getPropertyDescriptorFeature()@
+* @isPropertyDescriptorMany()@
+* @getPropertyDescriptorChoiceOfValues()@
+* @isPropertyDescriptorMultiLine()@
+* @isPropertyDescriptorSortChoices()@
+
+h4. Command-related Services
+
+A series of service methods can be used to invoke the standard EMF Commands available from @ItemProviderAdapter@ 's various @createXXXCommand()@ methods. Note that contrary to the @createXXXCommand()@ methods which simply returns a @Command@ instance, the service methods exposed in this class will directly *execute* the command on the editing domains @CommandStack@.
+Their names follow the @perfomXXXCommand()@ pattern to reflect this. They all return the @self@ element (the @EObject@ on which the service was invoked.
+
+The command-related services available are:
+* @performSetCommand()@
+* @performUnsetCommand()@
+* @performAddCommand()@
+* @performRemoveCommand()@
+* @performReplaceCommand()@
+* @performMoveCommand()@
+
+The implementation of these services delegate to the @ItemProviderAdapter.createCommand()@ method, so any customization made in the @ItemProviderAdapter@ 's implementation will be taken into account.

@@ -1,0 +1,994 @@
+Signature-Version: 1.0
+Created-By: 11.0.31 (Eclipse Adoptium)
+SHA-256-Digest-Manifest: HIlTcAQ3XXSWRUkO/1SQ+0hTJilE/dJP4RQef+NdjYU=
+SHA-256-Digest-Manifest-Main-Attributes: fNmgt1DiRQAnpPEpnzwPAXbG+orrV4Y
+ 73VUbNJ0Kd4o=
+
+Name: tutorials/xcore/images/XcoreNewlyCreatedLibraryProject.png
+SHA-256-Digest: KBuAvc6XyIucIHdFv1C7POE/own8izZZGxgtI1S+5ak=
+
+Name: tutorials/clibmod/images/img104.gif
+SHA-256-Digest: U6ft6DoHW/FfL/xMk0L4xwdkfUmV0KTpZ5QA/rXryGw=
+
+Name: plugin.xml
+SHA-256-Digest: CRPWOVLzcsyIg2KcQJ4IL8oOh4ESip2gABietGTw4Wo=
+
+Name: tutorials/xlibmod/images/img106.gif
+SHA-256-Digest: 4FAgiyFTf61lVkLCLCr0Kn8t7l0V8rOSAnjQBcqvuXM=
+
+Name: tutorials/xcore/images/XcoreAnnotationDefinition.png
+SHA-256-Digest: YKBBTtaSnX1UIqYPdQaffN64/104s8D2ZGnmHcACzyE=
+
+Name: tutorials/clibmod/images/img201.gif
+SHA-256-Digest: 8I1yL6XPkJXvuNaUQ9HVL77sJOEz6+9wM6n3mXBicXo=
+
+Name: tutorials/clibmod/images/img414.gif
+SHA-256-Digest: IXvVBb98WoWofxAc8w4m4pOV6dA233gR9XObfOenZBQ=
+
+Name: tutorials/jet/images/EditorWithIncludedJETInclude.png
+SHA-256-Digest: j33nq85sVQGUpyeM3qti1FfD5OQefq5f+Sjjqx+DOj4=
+
+Name: tutorials/xcore/images/XcoreBookSetCopyright.png
+SHA-256-Digest: AiZIXpKzAmSnH5jSoN7lzVgZVma/cqGsoAuTd2xAOas=
+
+Name: tutorials/slibmod/images/img122.gif
+SHA-256-Digest: +hfiySqDrlor0JdHzIVMGXKO4Je53eBa4S0rbZ/it5k=
+
+Name: tutorials/xcore/images/XcoreCreateDynamicInstanceMenu.png
+SHA-256-Digest: LJoPU0RLn1Y9VM91G2y4wqD3ruGXfEYbMLvAbqFkKng=
+
+Name: tutorials/xlibmod/images/img203.gif
+SHA-256-Digest: chN9RTlg4lQ1qssbBkgLWAIlk7TOj9fMYOAy+q4DhNQ=
+
+Name: references/overview/images/EMF.Edit/image004.gif
+SHA-256-Digest: 5Eq2j/nZh38WAVU3mincBqVp/47for7HUCbRwNQ7X5M=
+
+Name: tutorials/slibmod/images/img106.gif
+SHA-256-Digest: KyIqaobeVJoEJmrHA8Gbxrqo+Z78nPQPr3j/cuEDm3I=
+
+Name: tutorials/xcore/images/XcoreCrossReferenceOppositeCompletion.png
+SHA-256-Digest: BWbnMPVlm1VM1Ldo1nDK319gsjKQZoGhca8xyy1HRIk=
+
+Name: tutorials/xcore/images/XcoreExportWizardExporterPage.png
+SHA-256-Digest: t5mbFH36NVUBpHCSvXrRzyDWXu3WzMZDMSBJaqLHjtM=
+
+Name: tutorials/slibmod/images/img203.gif
+SHA-256-Digest: FaiMERCX8P+Oy1brtSEUjUZ4HYWsiSN8+qKVK8iMKjw=
+
+Name: tutorials/jet/images/ContentAssistForEmptyTemplate.png
+SHA-256-Digest: QNuLtG/MQZPGpmw3mtLPhxz5etbygvtH9KYFDdep5aw=
+
+Name: tutorials/rosepkg/images/rp02.gif
+SHA-256-Digest: YO9CRZD1g9m2M8LWyxraB1DqcbSuOd4V/WNRdQj54OA=
+
+Name: references/overview/images/EMF.Validation/image003.gif
+SHA-256-Digest: GdjDQsHgTR2apzAIqysz+VUOGJVRKN262L62R8OLn8o=
+
+Name: references/overview/images/EMF/image005.gif
+SHA-256-Digest: 3oDI5Zg/x8jFWshtUYVUVHRz96b7tVe+iMMXYoaj71Q=
+
+Name: about.ini
+SHA-256-Digest: iKQzL98AJf1c8iyc1ac+clIi4OtMFAeKwvSIxPhDOWI=
+
+Name: tutorials/clibmod/Book.java
+SHA-256-Digest: afHNg/Q5BaD9xMIHbGkxToO1TpAYpcHbZB4aXb9poOs=
+
+Name: tutorials/clibmod/java5/BookCategory.java
+SHA-256-Digest: mk1dn6Sbgz/q56TDHEl4wtS6v5Mv/ba6U7LbW71HveY=
+
+Name: tutorials/slibmod/schoollibrary.mdl
+SHA-256-Digest: O+FCC1C8o7B6Ct7ILLuvn23ZiA5EhXhV88WJAvgsrLE=
+
+Name: tutorials/xcore/images/XcoreLibraryWithThreeFeatures.png
+SHA-256-Digest: xVPQL2ZeXnPkduUToND0oyeTez0FdgdBLQtItf1ovsk=
+
+Name: references/overview/images/EMF/image001.gif
+SHA-256-Digest: kkoFJlHeHS4DT9F6YK811+5eDTUThw2T1uoB28onMi4=
+
+Name: tutorials/xcore/images/XcoreCompiledOperation.png
+SHA-256-Digest: FqBICUyNgwJ5nqhKNOVBJ2lz2XMTWmg0CsRslsGzvRU=
+
+Name: tutorials/slibmod/images/img102.gif
+SHA-256-Digest: Cy/WsM0lFtDtUuUlds7kZeRiluFzn+i77iv+O+aTPes=
+
+Name: tutorials/slibmod/images/img129.gif
+SHA-256-Digest: IX7eswHUkLCWAJs4KquLzqYHAmJX1+dC3hKyxhkGOJ4=
+
+Name: tutorials/rosepkg/rosepkg.html
+SHA-256-Digest: XGqWisXrrLqqxwJhFlmwOYQaiItxaFfmScmh0JEtzuE=
+
+Name: tutorials/clibmod/BookCategory.java
+SHA-256-Digest: WMTpQjwmrn3aSdG+Kjapv50qSoXPwVr/ZKUXu5fA3dA=
+
+Name: tutorials/jet/images/Convert.png
+SHA-256-Digest: AWIP7ZVnR7iDwC6darI/8p2ZK13Vr9tWVexxoYxbnZI=
+
+Name: tutorials/slibmod/images/img404.gif
+SHA-256-Digest: f6S+qkOtc3oOnlclON1XzNEYWrJszgsYkbb0zcncyOY=
+
+Name: tutorials/jet/images/EditorWithStringBuilder.png
+SHA-256-Digest: ywboN2E9Qt+UjRNLzHaoLeaYXVOnpQ8RAQWGFo+rUkU=
+
+Name: tutorials/xcore/images/XcoreConvertedSchemaLibraryModel.png
+SHA-256-Digest: Ml23oP9Zi6cf2cJuHpgAkQEmZbalYSsHJgJcUylKkGI=
+
+Name: references/overview/images/EMF.Edit/image008.gif
+SHA-256-Digest: 00pvQTa6kalGBgnPCwE5kLMbCW+TdvRdwfzmOoHCMIQ=
+
+Name: tutorials/xcore/images/XcoreDataTypeCreateMethodCompletionProposal
+ .png
+SHA-256-Digest: VYqL0sUqKc+6KbEyU5vv111+wNE16XYYYjFa16z166M=
+
+Name: tutorials/xcore/images/XcoreGenModelImportWizardImporterSelectionP
+ age.png
+SHA-256-Digest: +7LXqjiRg5fNyxDzNCmxqxJW7/YaU8/a+YUxTQD48hI=
+
+Name: tutorials/jet/images/ContentAssistForScriptlet.png
+SHA-256-Digest: WPnQR1E/9EmnHq/lXYHUYYNgoZEXUbmj8t4aNI0rnAs=
+
+Name: tutorials/slibmod/images/img501.gif
+SHA-256-Digest: tFBhUTDY4UC4ePxwRoeKJxUT95+peqD+rrVJr8lDmP0=
+
+Name: tutorials/jet/images/WorkbenchWithArtificialClass.png
+SHA-256-Digest: f1ZlFo97g3HnFHtkGnrhvzN9S6qeuhSHTCIMDpSUtjE=
+
+Name: tutorials/clibmod/images/img135.gif
+SHA-256-Digest: g+/y0atiJcsjGfM0v8uBcV/phbVJAL/WAZfDk+P+LZs=
+
+Name: tutorials/clibmod/images/img410.gif
+SHA-256-Digest: xNzicpOhhhJgEwuAQUK0g2ueYEQJq4TjUSZOuwDkKxk=
+
+Name: tutorials/jet1/images/tryit.gif
+SHA-256-Digest: r7QeYOGFM2OozHX9wotkXvMi82v/kFd2/xbiUsy/7n4=
+
+Name: tutorials/jet1/images/img004.gif
+SHA-256-Digest: 6Uhgki9HwvH3Nhv80ShS7kDKlDHWF+kxCuRO0Boswv8=
+
+Name: tutorials/slibmod/images/img307.gif
+SHA-256-Digest: IAu+li4D7y9jRxMzgbgoGGwRqezkwJ5jF6vOMe68J5U=
+
+Name: tutorials/clibmod/Writer.java
+SHA-256-Digest: cRhlji16gPVGMEnMEwk3UHoqeAoquuHzHV06/oY6wQU=
+
+Name: tutorials/jet/images/EditorWithReformattedParagraphSupport.png
+SHA-256-Digest: 9rAtVReXztyBsHZm1bpCovLmtHOhmSPdChTpLjWXfP4=
+
+Name: tutorials/clibmod/images/img406.gif
+SHA-256-Digest: AMLzpWCEUmPR5KwkeJxzG+Z1kU0dCV7muhfF3LDCRno=
+
+Name: tutorials/jet2/images/new_creation_wizard.gif
+SHA-256-Digest: 6MNydLbKKmAIfPAhtXvyev3TO35HGS0oAFZt9qCmXt8=
+
+Name: tutorials/jet/images/CreateIndexHTML.png
+SHA-256-Digest: 2CL3iBu2TNTV6SE3I15bbu0VOBmDVYJt3QLG1WscUHQ=
+
+Name: tutorials/slibmod/images/img304.gif
+SHA-256-Digest: OQZITtXSfhXjXlY+Dwg7y77OWq6NYKJ4OU2hd1K+PG4=
+
+Name: tutorials/xcore/images/XcoreBookWithCopyrightAttribute.png
+SHA-256-Digest: gziO1eMR4Q6KBsrDkq2ZkhiCjy6QdUPPje9vUIctWlI=
+
+Name: references/overview/EMF.html
+SHA-256-Digest: msVcanfzvUSR73BxOJRndcjQ4+wHsscDfsYCeyYyswM=
+
+Name: references/overview/images/EMF/image008.gif
+SHA-256-Digest: 0eWoOerWb8Qq71omS/qpSvZ4y1FOFNP5UbSvXg65aLg=
+
+Name: tutorials/jet/images/ColorPreferences.png
+SHA-256-Digest: duHUWum8BL/rRqcRqMS9TZUMCU74RN2HbtypyKGOp58=
+
+Name: tutorials/jet1/jet_tutorial1.html
+SHA-256-Digest: 622GuLCzLQUfei3OECO9IiJSu1WDwa/sylNV7ZFXee4=
+
+Name: tutorials/rosepkg/images/rp06.gif
+SHA-256-Digest: b+EeAxf/Xbm7xaEyYXkaryEBT32Q90w6w3UGJw0WbTQ=
+
+Name: tutorials/clibmod/images/img409.gif
+SHA-256-Digest: gAb3tI85LeNvRbabHcF67I5R73zfPUp49cVE6AMXDKI=
+
+Name: about.mappings
+SHA-256-Digest: ypWIBx0XthErkozrSdwIrRAlL9OZfDVPgGYzkCuGkfY=
+
+Name: tutorials/clibmod/images/img302.gif
+SHA-256-Digest: r99dovM0YxLfkwC2PwMXhWxyWGYBNOqi54MvPYk5bYg=
+
+Name: tutorials/jet/images/CreateTemplate.png
+SHA-256-Digest: Nzeugt3hbkeeSAqna22zFhSw1+aZuO4chtj1LQHTJl4=
+
+Name: tutorials/clibmod/images/img417.gif
+SHA-256-Digest: m9YrUujwo4Ju0HexKP9Zfa487jMAM4pePwq9XKc2s40=
+
+Name: tutorials/clibmod/images/img108.gif
+SHA-256-Digest: otKKPU2tqtcbH0uidcSV9f6hbjobjziJSDmzbppcHkU=
+
+Name: tutorials/jet/images/EmptyTemplate.png
+SHA-256-Digest: sFQENpLrdNY58DasYeooegF+ylInB30amhNAqng7RHA=
+
+Name: tutorials/jet1/images/img011.gif
+SHA-256-Digest: 5I57jLmuSVo575eNTUpsFp+X+2AMVc86TtY88v/JZmw=
+
+Name: references/overview/images/EMF.Edit/image007.gif
+SHA-256-Digest: E0UkT95RlqnkhW//j9Xu8UVUpnQJaBrOpwp1+r2WMRQ=
+
+Name: tutorials/jet1/images/img007.gif
+SHA-256-Digest: D7y4BzKFejyACkdVTRjn3a6EcfFSIAJbkuIqjXY7qhA=
+
+Name: tutorials/slibmod/images/img001.gif
+SHA-256-Digest: 200Kco90c323wJzbeOAGLR+/DSp4xkfidMrSDbYNwcg=
+
+Name: tutorials/xcore/images/XcoreGenModelImportWizardGenModelNamePage.p
+ ng
+SHA-256-Digest: 8CV3W7D0McEu7rh5hpbl7xT1rWSj4b49H2Y4wg55wF4=
+
+Name: images/cvs.gif
+SHA-256-Digest: aRQZ2o7i9Sl/MN92foTKhs+mS3TzZ5YVrHSDxTjJrrE=
+
+Name: references/overview/images/EMF/image010.gif
+SHA-256-Digest: CDJtqtWWDFkKv3enFabtV/8GybhsAf+gdElgUu+QqMY=
+
+Name: tutorials/xcore/images/XcoreEnumeration.png
+SHA-256-Digest: EI+23eAG+asQIIIP8g/gB9IqHwOr9iNbgZZFzZcWfG0=
+
+Name: tutorials/xcore/images/XcoreLang.png
+SHA-256-Digest: XUkxo8Dta1kDAQ/x37SYdr+XLjE4HD7Yf9MuUD2homQ=
+
+Name: tutorials/jet/images/EditorWithBrackMatching.png
+SHA-256-Digest: loTZWekLkRMzZoGhF40kOwhGIzIAhdlhxQ1lfZWx7nA=
+
+Name: tutorials/slibmod/images/img125.gif
+SHA-256-Digest: DcoM51LFFcmqZMnsqePQyJIroQENxiFnRDivecuv72A=
+
+Name: tutorials/xcore/images/XcoreAttributeDefinition.png
+SHA-256-Digest: 8KTYpaQn0ewXj5s9+1Al8TPWB80CNoX4ItRH3iv6sR8=
+
+Name: references/overview/EMF.Validation.html
+SHA-256-Digest: zbnfMQECeyBH7WwDk9oak4R8OWkbeJv+i9AqsDAn+j4=
+
+Name: tutorials/clibmod/images/img003.gif
+SHA-256-Digest: 5b5CRqlY5F2zGwUc8TdLPPbNrDvNNhgsTLvaP6He8I8=
+
+Name: tutorials/xcore/images/XcoreCreateBookInstance.png
+SHA-256-Digest: KPLZDnN/YvmGRwfoQKp7bl9SIKTuy62K7MLWVlGZZT0=
+
+Name: tutorials/clibmod/images/img402.gif
+SHA-256-Digest: K2Rc07328/xV1FO1dtVyvP/FA4zDdhXgKTFdoytjOZg=
+
+Name: tutorials/clibmod/images/img131.gif
+SHA-256-Digest: K19+eSi+VWsVg/Sv2h+UcY0KObgKUNdRdSju53wXdp8=
+
+Name: tutorials/xcore/images/XcoreAttributeWithClassTypeError.png
+SHA-256-Digest: AKeXWVOoi086fgMtZMrPjk8jadIfApSziyoqTDuJKR8=
+
+Name: tutorials/clibmod/images/img127.gif
+SHA-256-Digest: PQs6FP5jJOLVBT+eeiPIM0VNsrTJZqF79OyO4aRt8KE=
+
+Name: tutorials/clibmod/images/img101.gif
+SHA-256-Digest: WzUoO1r1T/bQaz5N1gY39q1flTdNGVKlKGNgiG8n8DI=
+
+Name: tutorials/clibmod/images/img405.gif
+SHA-256-Digest: yccNw5QFgMvOIC4wnrFV7AbCoSqk3FLyjZEyvasoCBs=
+
+Name: tutorials/slibmod/images/img202.gif
+SHA-256-Digest: 7JQkybr6J4lz2sh0Msi+5IlHao9iVnrDcx0ptZ6rklM=
+
+Name: tutorials/jet/images/ContentAssistForJETDirective.png
+SHA-256-Digest: fB8Ztqkl34E23wPf9hRcGz9M9v1zX/4Ivpn03HH1Zz4=
+
+Name: tutorials/rosepkg/images/rp01.gif
+SHA-256-Digest: hjC7ZIW6X/xhlwcJmfywhXLW3GUqMxiGm1ulNZu77vs=
+
+Name: images/news.gif
+SHA-256-Digest: SIWmHK+xUKffWPIXFi/ipi+xIpZcnboZJojqBSO0y3A=
+
+Name: references/overview/images/EMF.Validation/image002.gif
+SHA-256-Digest: zEc+Ppb/BLI/kHka7tkL0xKFRyHPPX3b3so6/wfbDh0=
+
+Name: tutorials/clibmod/images/img121.gif
+SHA-256-Digest: jO7AwLSXyd5XHbYZ3czA3cF6zmSwqMsfB8DZ0NFVfEo=
+
+Name: tutorials/xcore/images/XcoreAnnotationUse.png
+SHA-256-Digest: nKTzr5+Pq3YC2GTQhBXKAvpetpnb3vwGnBRZtx1V8SU=
+
+Name: tutorials/jet2/org.eclipse.emf.examples.jet.article2_2.3.0.zip
+SHA-256-Digest: 29LvX/RuxijpFRtCbg15UMjppwGsvXnRNLKfFsZWa7A=
+
+Name: tutorials/slibmod/images/img123b.gif
+SHA-256-Digest: v6DnoXcVS6wieHXn//FOR0eADfxP5nlagCwC2eRpYhw=
+
+Name: tutorials/slibmod/slibmod.html
+SHA-256-Digest: PA5ZUguZKXrlWzp850qRr7h29mcBkuywXQOwVp2xcfI=
+
+Name: tutorials/slibmod/images/img308.gif
+SHA-256-Digest: +c2fTIyCDZXXdoV4mDUblwx/Cs7IpsgRtGzBq35kmEo=
+
+Name: tutorials/slibmod/schoollibrary.zip
+SHA-256-Digest: LdVVfcghfKYNC7o6qgEEGpUnWvgAFUb6mhDayV/iieA=
+
+Name: tutorials/slibmod/images/img131.gif
+SHA-256-Digest: VPO1h7zJe9vUzyI1qRxQOfh78XqfhG9Z2Hg/MwOml00=
+
+Name: tutorials/jet/images/EditorWithIncludeDirective.png
+SHA-256-Digest: CR0z/OQi2Jl5jqesT/kSTXQj6cfvvFuWIIDMP0utHZQ=
+
+Name: tutorials/slibmod/images/img123.gif
+SHA-256-Digest: Lz1G5aaTM+fZYkGGHWAUfKedN3At0RiTNH0EPtstZK0=
+
+Name: tutorials/slibmod/images/img407.gif
+SHA-256-Digest: kcT6K7FXGLezP+tYbOEknE+YOrWyiG9Ekz/VOW+iY4s=
+
+Name: tutorials/xlibmod/xlibmod.html
+SHA-256-Digest: S9fXkdfoWSrqKt7/rRN70akBnvFXTDCWpsDkSMJnCKg=
+
+Name: references/overview/images/EMF/image004.gif
+SHA-256-Digest: x45uC8TOXoX8TFpDM1oau4YPaP2TO8uOCZ1bfJzzoLY=
+
+Name: tutorials/clibmod/images/img306.gif
+SHA-256-Digest: F9FezQKZEcTuPfc9aSWE//xYyoiAgKowyYivmD2Aha8=
+
+Name: tutorials/jet2/images/win_only.gif
+SHA-256-Digest: VKocFIp5Y02ItGI4MtPozl/ipvXgJjjLPOBFvsOpcBc=
+
+Name: tutorials/xlibmod/images/img001.gif
+SHA-256-Digest: KJT5REMZN4ahWbULDrM0R1AOp+VzXFoam7M3YZnrbvM=
+
+Name: tutorials/jet2/jet_tutorial2.html
+SHA-256-Digest: bfUuJO8evZSgQ2Zmb93QCm4SvMF+d6KpqlzADOAhvho=
+
+Name: tutorials/clibmod/images/img411.gif
+SHA-256-Digest: PvspQyNTnboIMj8IzSSVVTWFTmhpSJoMTdupi5xY8Gw=
+
+Name: tutorials/jet2/images/tag_2.gif
+SHA-256-Digest: uW9nNsiVN1Ort24lb1NdOADT6NUFqmP+uRZo6aIss7I=
+
+Name: tutorials/clibmod/images/img136.gif
+SHA-256-Digest: SQjDH70UjIjaVP3K3MAqfnCA7D7SO2OSjBMS0uW+BGk=
+
+Name: tutorials/jet/images/EditorEditingIncludedTemplate.png
+SHA-256-Digest: DG5WeIG5zl7ep9DbEyAWUyWrlmaaoqEvRB/TiMrBswQ=
+
+Name: tutorials/slibmod/images/img403.gif
+SHA-256-Digest: rL3rxwDWuULiRmVfztncxbG3jhMoakQRNr2xgegAIRM=
+
+Name: tutorials/xcore/images/XcoreGeneratedEditProject.png
+SHA-256-Digest: UVAhY1tgi1QNnv1AhuyCc8L8qGrSrvQp22HU7R66Wwk=
+
+Name: tutorials/clibmod/images/img204.gif
+SHA-256-Digest: SrRofI8MjbRZ2t/JaYFM+F0QvUb+h69i5jCu6s8Xub0=
+
+Name: tutorials/xcore/images/XcorePropertiesView.png
+SHA-256-Digest: VXeDElrMivDTHCNEgUgeOD1SvljUlc/o5z2rTD9mBU8=
+
+Name: tutorials/slibmod/images/img103.gif
+SHA-256-Digest: ChLOE1eRIw8h7dXqvuMx/GNwkdDswe3vThmxPH//CIM=
+
+Name: tutorials/clibmod/images/img301.gif
+SHA-256-Digest: KV5JNZbsE5NlQFApcXE2gOx+cUm4Vcfmr+Z2LlTZ2uE=
+
+Name: tutorials/jet/jet.html
+SHA-256-Digest: 7vRMN9o1RuiGbCTLCi3HuR+IatxfunJk51BpdxjFaqY=
+
+Name: tutorials/xcore/images/XcoreWriterSetName.png
+SHA-256-Digest: oCWi3GFy+XprXHVH9dygl1SQ3qCqJSgL2HVpow3m8Cg=
+
+Name: tutorials/xcore/images/XcoreGenModelImportContextMenu.png
+SHA-256-Digest: hVdtDYsgpnRONvViNRtoFSHLnUos/Hgf4HNF4ZwM+9E=
+
+Name: references/overview/images/EMF.Edit/image001.gif
+SHA-256-Digest: bIksSRn+GRz6Aoa32SLQZv3mCdGAK3MiulGsTXFf3QQ=
+
+Name: tutorials/clibmod/images/img105.gif
+SHA-256-Digest: 2aATBUzVQzvjE4IhciGcVB5HzLXw19/cEx4kdWhIoVM=
+
+Name: tutorials/jet2/images/enum_gui_page1.gif
+SHA-256-Digest: EaKzZhbBkyheRb9dYxM38GTCUh0iDPsw/qnlby2QkSQ=
+
+Name: images/download.gif
+SHA-256-Digest: ZMyYHkwKac00UL+WseCXVYTt9Ex5y8YatkP5cNRIFA4=
+
+Name: tutorials/jet2/images/jetemitter.gif
+SHA-256-Digest: Lw7Lh00KFyKmqK1O0fodxeuhLkL2e0c64RuRGZdd3NA=
+
+Name: tutorials/jet2/JETCTask.java
+SHA-256-Digest: 2QUaoFBkS8n9iawXwy1B3m2l+b/vBX3R0aj8JeBmtJ4=
+
+Name: tutorials/rosepkg/library.mdl
+SHA-256-Digest: zO1pmt0NTQRudULFCUW0UbzbRTuQRP87tdO+WbVXkJw=
+
+Name: tutorials/clibmod/images/img401.gif
+SHA-256-Digest: rxpWyeSWubFTWJfN1uVE9dECIhdP1zUPLpUwH5W3wkA=
+
+Name: tutorials/jet/images/ContentAssistImportIndexModel.png
+SHA-256-Digest: PBZKjxc+anhIr4LANZGpGKhHfe9RNo9cR0VTXVwJJrU=
+
+Name: tutorials/jet/images/ConvertWizardPage1.png
+SHA-256-Digest: Hrik5181PIBK0KXySYFiNc1HKHCPoIbZMVKRNO/s628=
+
+Name: tutorials/clibmod/images/img126.gif
+SHA-256-Digest: PDzV7b0LBxIDVyUyRKOunbcRgJKy1plvcxVHL3JoZoI=
+
+Name: tutorials/clibmod/images/img100.gif
+SHA-256-Digest: ilOreKa8zkanztv3dhz5zRoWlC4/kHrySMGuO+OrOkM=
+
+Name: tutorials/slibmod/images/img410.gif
+SHA-256-Digest: Py39AfijIhG5KF45P0ycfWD52sY/5NI/2f21V66Ti0E=
+
+Name: tutorials/jet1/images/img006.gif
+SHA-256-Digest: Jcw0w3g7urQApBM/rI+RgX2pUprkVy9ksBJIPrubNdc=
+
+Name: tutorials/jet1/images/img012.gif
+SHA-256-Digest: VlcZ+e+plfUZgeIkpPEeu4oLbspTrVE9c3wz21SgRo8=
+
+Name: tutorials/clibmod/images/img205.gif
+SHA-256-Digest: aC27TMdNMewdzulYmh1ys10Ub5ed9V+oijVNZHLabxo=
+
+Name: tutorials/xcore/images/XcoreLogo.png
+SHA-256-Digest: ic8EfKANDtEbIy0DX+2LFUUVi13WCsiw3vlb9TOez1E=
+
+Name: references/overview/images/EMF/image009.gif
+SHA-256-Digest: CFQ63/46HFk1bEXabGVylH6HJRPaN44CUxk4+rb0wjQ=
+
+Name: tutorials/slibmod/images/img128.gif
+SHA-256-Digest: p6VB/UuUhEAiSNO+BanuQb+of6/Pq33ZLP4ZZSutz0k=
+
+Name: tutorials/xlibmod/images/img102.gif
+SHA-256-Digest: VCb/mbaY3AJN+tCDYsF5lSFJZ1Tl/hJDIjN9jC+1NJE=
+
+Name: tutorials/jet2/images/tag_1.gif
+SHA-256-Digest: aoSk0aDxd0LtAuCL/qrKmjeud/2LdfpWdY3nM2mQpKQ=
+
+Name: tutorials/jet/images/EditorWithCopyright.png
+SHA-256-Digest: k6phlNfKWo1yqyFam6VCWSEQFVdEWT6RVISvpfCTUsk=
+
+Name: tutorials/clibmod/library.mdl
+SHA-256-Digest: qzHYjSAJArXv1GnyzGLef6Vp9c9nwDhEoEM/3oFXBFU=
+
+Name: tutorials/jet/images/QuickAssistForEachLoop.png
+SHA-256-Digest: PcgnBYKzF5d+S6+sqMoIsry4oY/I8tn+FgrikFnpfMo=
+
+Name: tutorials/xlibmod/images/img303.gif
+SHA-256-Digest: qB6dB8qwC77FhrmwY1j4K3AzpdIffWijYFqZRsXZ9gE=
+
+Name: tutorials/clibmod/images/img416.gif
+SHA-256-Digest: lacBpklYYaUrQ46BbWkOxBqQ0a6p2pc8UI8MqeXKz8k=
+
+Name: tutorials/slibmod/images/img124.gif
+SHA-256-Digest: zqWjYSzXCdW7NJdfBXaiYlJsm5tw/lKaxr/x51tltmU=
+
+Name: META-INF/maven/org.eclipse.emf/org.eclipse.emf.doc/pom.xml
+SHA-256-Digest: IW2kXxdgp4LgaGh7i7P8kNUItzeHzcTip+6esIfCAls=
+
+Name: tutorials/slibmod/images/img408.gif
+SHA-256-Digest: 6rjoc3gH5Hhylyg3nRx0UYXquhMNjzR4ZZjjm2+v9Sw=
+
+Name: tutorials/clibmod/images/img305.gif
+SHA-256-Digest: cR0VFaRTCHpmgL05em93r7Gb+VPZR2B5L/5CaunKRqg=
+
+Name: css/emf-book.css
+SHA-256-Digest: qfUkQDdO5MM6FwLqnJQDV20gO6l95yWOKNRhZQ/hRKw=
+
+Name: META-INF/eclipse.inf
+SHA-256-Digest: wu3eyuEn/bL/rfXBG/kSJy/iyFa1Z40jaTafTHEMDWg=
+
+Name: tutorials/clibmod/images/model.gif
+SHA-256-Digest: qvpcmOJEiaWVHEOLwbm8zpE+9oqOp5ppJLth+xVIDW4=
+
+Name: images/reference.gif
+SHA-256-Digest: XHebEsAYXSaga8Wl5xWBH28grQtJDUe6Vpn1OQAfU5g=
+
+Name: references/overview/images/EMF.Edit/image006.gif
+SHA-256-Digest: go9Fp9cl9tHg/ShL99OU59YBg0TFlJmbY7i4apLk/iU=
+
+Name: tutorials/jet1/images/tip.gif
+SHA-256-Digest: NzUgxZWVJKr/hQEot+CxHzMH4BjAY6fCV8B0CIzZOoo=
+
+Name: tutorials/jet1/images/img001.gif
+SHA-256-Digest: 1Cy6Q4hk2QvwjeZlUo7BgVh+ZQvu7E0V2v+4FMPERzw=
+
+Name: tutorials/xcore/images/XcoreAttributeWithClassTypeErrorQuickFix.pn
+ g
+SHA-256-Digest: LulA/DUHrUtjO9zlRf9tZeHAL1KMsPbpSQtiLbS9HGI=
+
+Name: references/overview/The Eclipse Modeling Framework Overview_040301
+ .doc
+SHA-256-Digest: LUtMV1FS7kBrx+QsQ73Qw8Lb8jXiDDBP4MmqhC13FxA=
+
+Name: tutorials/xcore/images/XcoreGenModelImportWizardSourceXcorePage.pn
+ g
+SHA-256-Digest: Gk6BQvEogSgWqqwcPn8SptpMY+JTwwpmeMjq0Swn5U4=
+
+Name: references/overview/images/EMF/image011.gif
+SHA-256-Digest: DmCgRaieLhRcHIN/ulRUBmENT5a4EZcp2NPz5V4zKZY=
+
+Name: tutorials/rosepkg/images/rp05.gif
+SHA-256-Digest: E/hteYeKSs4YGMCCLo9E1RJwEp60sqnKNSNPoKOXgzU=
+
+Name: tutorials/slibmod/images/model.gif
+SHA-256-Digest: i6MKYOqEc+I3iMC9SDguGmjdteMez8+iSevw79MV18s=
+
+Name: tutorials/slibmod/SchoolBook.java
+SHA-256-Digest: azSyhSRDlVWTvyQyX9j8sU29FT7kSpeZWNgqyZSz0YY=
+
+Name: tutorials/slibmod/images/img130.gif
+SHA-256-Digest: wRMRKJdYFMa+9I2WXZUxhLbSKsNWtsasu4I4CrS3X04=
+
+Name: tutorials/slibmod/images/img303.gif
+SHA-256-Digest: E3pRKNXt5iMPNMF7nY5aVmiLF1U0TCApLFEDIKMFiOk=
+
+Name: tutorials/slibmod/images/img406.gif
+SHA-256-Digest: NJbMhapMdvypbXsEeSme2P9yKN0BnqebLAFlf8EZGr0=
+
+Name: references/faq.html
+SHA-256-Digest: L/yJ8gwRxCVE4DfdgzdkajMSnEcTajexfwyrm+okkMY=
+
+Name: tutorials/jet/images/ContentAssistForExpression.png
+SHA-256-Digest: d7xv93qlOZuQodEGRkFelxVDwHebiwyVosAP39Td5Yc=
+
+Name: tutorials/slibmod/images/img309.gif
+SHA-256-Digest: PVxp0SvJQA9ah8YRi/J/vLpg4hvZRWkywh9rd+SD94M=
+
+Name: references/overview/images/EMF/image003.gif
+SHA-256-Digest: Ha6uBj7mKF7LaaZzj8w4x0SeidY6w7X9dRx4o4jBQXE=
+
+Name: tutorials/jet2/images/new_toolbar.gif
+SHA-256-Digest: j6JJXCic2MHvYJiRASy8Te09mH66eH5u9IIuEcMzNOw=
+
+Name: tutorials/slibmod/images/img503.gif
+SHA-256-Digest: wqIVuJSCbIZ1oLpE6rDhfgrG6bjhHG3AanjJxWsVCWw=
+
+Name: tutorials/clibmod/images/img130.gif
+SHA-256-Digest: KJBOZD0oiTUWAJNUZX4Q3JSifmP1vXNrerxMw9+zc5E=
+
+Name: tutorials/clibmod/images/img404.gif
+SHA-256-Digest: 6iGBsOOJVDbOhIujaHFcbcgj/qRIwbLTdzyFkFrBkks=
+
+Name: tutorials/clibmod/images/img412.gif
+SHA-256-Digest: GXfMzU51skwU/JglDxk9gQZ8aL9lL5NEXJr/n0UgCnM=
+
+Name: tutorials/clibmod/images/img307.gif
+SHA-256-Digest: vZHalKfgSapPCxYBvZLSWpbppAkSDSK1ZCRSEeUdM3Q=
+
+Name: tutorials/xlibmod/images/img302.gif
+SHA-256-Digest: Ops40NZcK2AML1DftIoyaxmL8MJyEZ+XUdJAY6fBAIc=
+
+Name: tutorials/clibmod/java5/Writer.java
+SHA-256-Digest: m2HztL9liB5q9rNYE6RczMzT5T/oFkNv3ApCqH+v2nQ=
+
+Name: tutorials/xcore/images/XcoreCreateDynamicInstanceWizard.png
+SHA-256-Digest: NwqijKHvT4zdPti2bUS0Yx+zEj6w6MhlXPsENZlimwc=
+
+Name: tutorials/clibmod/images/img129.gif
+SHA-256-Digest: X0LY9NsuQqHXjm0PtxEiMkAlr427wZJIRVtwc1TEfhU=
+
+Name: tutorials/slibmod/images/img132.gif
+SHA-256-Digest: kV4yYZlem0z+4ve/AC4p0a1NGvwv1mdKB0jCYZz8tQg=
+
+Name: tutorials/jet/images/EditorWithParagraphSupport.png
+SHA-256-Digest: Q8BMu/fmKUgTqsfFwO8JOvvW/Vl+8Au9Jntk3orA55o=
+
+Name: tutorials/jet2/images/enum_gui_page2.gif
+SHA-256-Digest: PXRVzVT/17kedMRCQhvS+XNk3nvqwGkDmVDHu56x844=
+
+Name: tutorials/xlibmod/images/img201.gif
+SHA-256-Digest: +PZNOLn25HqVFlFiaWv6laJD2SxQ16WQkdtGzQGaPx0=
+
+Name: tutorials/jet2/images/default_style.css
+SHA-256-Digest: h30X6cIpPXx5KVlQx01XK9KNoHmjAK7Rev8nxM08DVg=
+
+Name: tutorials/slibmod/images/img310.gif
+SHA-256-Digest: 71RTCWsHjJs6RY0nVZJNRWXCkG2NfWbCiqsp/bh5TwM=
+
+Name: tutorials/xlibmod/images/img104.gif
+SHA-256-Digest: cJ5ZaiwNFDgigKsuskD/1HA73HBZiXFs/ubsrNB9Oaw=
+
+Name: tutorials/clibmod/images/img106.gif
+SHA-256-Digest: YdkzlkYn10iDIhHzNBNZBpLNM64q9h/0WaMI8igPfbs=
+
+Name: tutorials/xcore/images/XcoreNewPropertiesAndXMLFilesCreatedOnSave.
+ png
+SHA-256-Digest: gfMEOnJnCpNdcyXPxoAh9UAdvt7Ij2YkHBnqFgrw4XU=
+
+Name: tutorials/jet/images/EditorWithOutlineWithTag.png
+SHA-256-Digest: dMvLmcn3t4kQmoKeMX6uoYNu91wYmkqo0w1xa36m4lU=
+
+Name: references/overview/images/EMF.Edit/image002.gif
+SHA-256-Digest: b989bfV3z9Sjlsp/EOZm2yxb4daI1b81I8LaNZ8ezcg=
+
+Name: tutorials/jet1/images/img010.gif
+SHA-256-Digest: YJ3OG3FOtBqK+EhJ+sxVxcRGCtpQuN69Gx5CdgUefk4=
+
+Name: tutorials/jet2/images/tag_3.gif
+SHA-256-Digest: En4FoUMjZ8XhbWEuOx0fU2ckpHodAqrMypgtPPnG5yI=
+
+Name: tutorials/xcore/images/XcoreEmptyLibraryClass.png
+SHA-256-Digest: Z5L1RSnEApevRzIcDCK7GFvxmbxXAIQIto7s5aGw6qQ=
+
+Name: references/overview/images/EMF.Validation/image001.gif
+SHA-256-Digest: WvGgaj+ZTvgm47jh4+2IjErIbrokRbtG20nzKPQ835w=
+
+Name: tutorials/clibmod/clibmod.html
+SHA-256-Digest: 7oZQYggeuA/9RX87I7j21xRgWrrtSmx1t0vRnNZhBOs=
+
+Name: tutorials/clibmod/images/img122.gif
+SHA-256-Digest: 0L8SrXHwW4wThoYyJSPzSLe1EHrsPOooPokRNHK3DS8=
+
+Name: toc.xml
+SHA-256-Digest: T3FxXx6/qS0f0uvjqZSsNPj2VGVbR73HteacbSLQXEA=
+
+Name: tutorials/jet2/jetc-task.jar
+SHA-256-Digest: e/x19vigECcwswirooN/43vx5pRYfKHcdgcaqQGIVno=
+
+Name: tutorials/slibmod/library.zip
+SHA-256-Digest: +wZNTaAGretEbUjthAFiz8JBp0u1b9CkXZlr9S4mPvQ=
+
+Name: tutorials/clibmod/images/img203.gif
+SHA-256-Digest: m3IRdiCcaH2AD5c+TjOrRleAlQbrjhGrs/GJvPXKo3Q=
+
+Name: tutorials/slibmod/images/img104.gif
+SHA-256-Digest: MhRJe7/D6Z4glpAo6IX+t4h40fngAqamArG6F7lGEqo=
+
+Name: tutorials/slibmod/images/img201.gif
+SHA-256-Digest: LtpKUeJocRYek7jh3JOdZHX9WxSuslJRFqmYAYehyhw=
+
+Name: tutorials/xcore/images/XcoreExportWizardFinalPage.png
+SHA-256-Digest: 1d/jvoRiQORWX7tUNsREflnx9h8PPzaFFjIzh6KK+aI=
+
+Name: tutorials/jet/images/EditorWithCompleteJETDirective.png
+SHA-256-Digest: of8Ms61s44MgIeBi/vPSoiUcsCB1qH/39p0RVNZcksU=
+
+Name: tutorials/jet1/images/img013.gif
+SHA-256-Digest: mZPu25CGejCWEZzPb+n27hEvBStPv7USPb6WuyEnTGo=
+
+Name: tutorials/jet1/images/img005.gif
+SHA-256-Digest: 4tsXb1AwmLysebnFl6OnY+FTQg1egmCYKOM6Io+W4mw=
+
+Name: tutorials/xcore/images/XcoreExportWizardDestinationPage.png
+SHA-256-Digest: 1ODs/D+Sh6mEgL/msO5HhjEpTvwKWlDasWqHEPZRSes=
+
+Name: tutorials/xlibmod/images/img101.gif
+SHA-256-Digest: qGwj9AmvL/NXr/xwqnmRXu+PZfH42xdRaCs0zJ/KpLc=
+
+Name: tutorials/slibmod/images/img101.gif
+SHA-256-Digest: FeoiSDGkDjxJPbjd3Nh8E4x+aGRV3Sx1Nm/wQOCknxY=
+
+Name: tutorials/clibmod/images/img001.gif
+SHA-256-Digest: HX9Cw+Z8gy+ff9RC4P+hCx9bWayLqmvhvJ/MahATIPI=
+
+Name: tutorials/clibmod/images/img133.gif
+SHA-256-Digest: aOWyQ0XI/n8SbSoBONGIEKVlsepgsc4UJKw4CkibpCE=
+
+Name: tutorials/slibmod/images/img402.gif
+SHA-256-Digest: oRpI4IwVDrauNvf7ONxVEQ/+3WSAg5Zpb3aOV9NAJqg=
+
+Name: tutorials/slibmod/images/img127.gif
+SHA-256-Digest: 25zojxniAr9Um0iFKEY/LjNTpx4NytNphI+IyijloQg=
+
+Name: images/bugzilla.gif
+SHA-256-Digest: lZb1xhQLkK+bVa5QCq1/XO9LWOgxcNBbDddpUsEcyc4=
+
+Name: tutorials/clibmod/images/img125.gif
+SHA-256-Digest: DdP/qt8gNhu8SlaeMTRW+JlFidcsXIieCjuR0QwqiiM=
+
+Name: tutorials/jet/images/ConvertWizardPage2.png
+SHA-256-Digest: 11F8d9omBDCy5FlGKqVaHR2FNpIBEYPCig+GTExSxSQ=
+
+Name: tutorials/slibmod/images/img411.gif
+SHA-256-Digest: yQBZtVkDIPNdlZC24bvqQg5ibE+HMXl4feekwYZkCP8=
+
+Name: tutorials/xcore/images/XcoreOperationBodyForLoopCompletion.png
+SHA-256-Digest: GlkDRlSXo9tyCePa2NfCgVBmTvpf63U8vT2Esm8t5Kc=
+
+Name: modeling32.png
+SHA-256-Digest: CgS/5RX+HpcveJj25BP7XwIrPI3o7AtCMO2apmBLMZ0=
+
+Name: css/book.css
+SHA-256-Digest: t9kf7i5UzIcGrSJdSk05dPfp+2/RV1TtZawVty85mVk=
+
+Name: images/mail.gif
+SHA-256-Digest: b3uyLWisTcUi8o0W3C7VNTFLJ2qyuZ1GOr+w1hxb4Uo=
+
+Name: tutorials/xcore/images/XcoreDataTypeCreateMethodConstructorComplet
+ ion.png
+SHA-256-Digest: I7EOjJkeOMXidS5eMPrbTrY1osLuA+FkTeYcRwxt0dU=
+
+Name: tutorials/jet1/images/tag_1.gif
+SHA-256-Digest: Ahip1Qeoue0R3iiQElc++Xls574a9WHZvRFYz0UJrzM=
+
+Name: references/overview/images/EMF.Validation/image004.gif
+SHA-256-Digest: CwAmb59GlOI/oZggGDhfX/yu+EPFavUhxypzoz5hyX4=
+
+Name: tutorials/jet1/images/img002.gif
+SHA-256-Digest: lwvMihpiGJfvRHUQ+ox5U6GcJDgtbJdoTtUL7EcRkwU=
+
+Name: tutorials/rosepkg/ecore.pty
+SHA-256-Digest: r8qsAOTYRvdfKI8uvUNMo3ROiI4vMFrNv/97ilDE+uw=
+
+Name: references/overview/images/EMF/image006.gif
+SHA-256-Digest: p7DSr7fVKVp9SIF2o/3gks03q0JHT5zZqs5w/gec2xA=
+
+Name: tutorials/slibmod/images/img302.gif
+SHA-256-Digest: CLvL4HkyvUE7xpimGaFQVroZwCSwrvRIITp/hjIrc+8=
+
+Name: tutorials/slibmod/SchoolLibrary.java
+SHA-256-Digest: I8iigvvV+kjkvpgyqZ0lV3OcaGjQ+L7oFq553ZXrd48=
+
+Name: tutorials/xcore/images/XcoreMuliValuedReference.png
+SHA-256-Digest: WzBCi03lZEx9/jz4u049ulMrUrqKdm32rkT0MdTUQ8o=
+
+Name: tutorials/rosepkg/images/rp04.gif
+SHA-256-Digest: ldMVPzN5D1U+njCISl3NR2BefLkFyMvDUEWiO+9Ynuk=
+
+Name: tutorials/clibmod/images/img415.gif
+SHA-256-Digest: NlaymOwRrOVCUFWc6uyT8bAmGmM+/r67UC5uhAJV9nk=
+
+Name: tutorials/jet/images/ContentAssistForTagcomment.png
+SHA-256-Digest: IhqwjFA5QmsuBEJoM6MuBdbgkdGUcJBRhsMBF/NXHFg=
+
+Name: tutorials/xcore/images/XcoreCrossReferenceCompletedOpposites.png
+SHA-256-Digest: 37bRf0aZulShSDN2toKjRWmzxSzED0jVloLUrZS6Wq4=
+
+Name: tutorials/jet1/images/img009.gif
+SHA-256-Digest: 51/fuH4Og0g+LDDtBzz6F1aURp55ypHP/6saGYFRS7c=
+
+Name: tutorials/xcore/images/XcoreTopLevelSyntaxCompletion.png
+SHA-256-Digest: UHlcBM+6foRJ+ge/QngPkAj4c9YAeeFxEEN5yFClm+I=
+
+Name: tutorials/clibmod/images/img304.gif
+SHA-256-Digest: 35LNGQ3qeFAQeF/lk1J8a4uw6gU0/HHvO1d9sKYH2UI=
+
+Name: tutorials/slibmod/images/img409.gif
+SHA-256-Digest: 0Oj0AiZif2Q0Th60P8gryL6K4yJ8AhjYxQWglkZqeSA=
+
+Name: references/overview/images/EMF.Edit/image005.gif
+SHA-256-Digest: 4XwcIM2ZfWENBKnSrIjSBKR7ba3S4Y/N7p3iokHqNvs=
+
+Name: tutorials/jet/images/EditorWithSkeleton.png
+SHA-256-Digest: rYFqYzEyhMweX6pxdcVily/JnZ5ojaKar7YPi/UlxQ8=
+
+Name: about.properties
+SHA-256-Digest: qlxBowD6YVyOCJh3WnEAkOUuF+HylyVcXAPez9bJTGc=
+
+Name: tutorials/jet1/images/tag_3.gif
+SHA-256-Digest: bvLyBtg/M9N3B2RnZXxSYhYRMjJabtxmXIbGt1uJOeM=
+
+Name: tutorials/jet2/images/tag_4.gif
+SHA-256-Digest: hl+KjiV2nk/C0qgRM6h/bY1hJZ43VSmzcg9WD8kgkOY=
+
+Name: tutorials/xlibmod/images/img301.gif
+SHA-256-Digest: SCGR5Grs0gdvuW3NOq3L8vE0rF0bU+E0/iYeKsbVXaY=
+
+Name: tutorials/xcore/images/XcoreGenModelImportWizardSelectionPage.png
+SHA-256-Digest: qwgKisJk8M9ZKB9ymzcZqoCPsnLnttBoYa7JWPSh3H4=
+
+Name: tutorials/clibmod/images/img413.gif
+SHA-256-Digest: XxXKBmieOyeMSxh7HYlmacMkNO4bIaZZAjypnX/3ZAw=
+
+Name: tutorials/jet/images/EditorWithJETInclude.png
+SHA-256-Digest: NpprR20UfwTelVQ7/FwYbDuqLfuiA9CMPxh8QxRT3Mo=
+
+Name: tutorials/slibmod/images/img105.gif
+SHA-256-Digest: hplGaurtr9S651KcisWVjXcr/qsiIBvikPeuU5vAXTU=
+
+Name: tutorials/jet2/images/Idea.jpe
+SHA-256-Digest: +608tMFrmd0ZlnhZMYNehCUJwHUhDgLUvwmekCLhOuM=
+
+Name: tutorials/jet2/images/enum_gui_page3.gif
+SHA-256-Digest: UAnh3P3HQHFclssmNzP+XRxgHDRhUzeiuxuTGPRi9O8=
+
+Name: tutorials/jet/images/ScriptletWithWarning.png
+SHA-256-Digest: eXFEqH0W2Fd3TDn/WkxeZboLzgLC9leNYdhEk6Euz2U=
+
+Name: tutorials/xcore/images/XcoreOperationComplete.png
+SHA-256-Digest: QcH7n0jIuMj8kiyAy4Gj/eY70aWZ47/BO7+sOhdoiQU=
+
+Name: tutorials/xlibmod/images/img204.gif
+SHA-256-Digest: aUj9xWvIwmD3EaBixxw+0y++/z+yUnryh3DsXZ598J4=
+
+Name: plugin.properties
+SHA-256-Digest: PDsxRQYirKTQFNvg0j0dMMYlJilTpLHaN9DF1PH5Vic=
+
+Name: tutorials/slibmod/images/img301.gif
+SHA-256-Digest: GK1R90cRlBkAo+0fkMgKhpKOvf0Paxh8fGdinTRKc7E=
+
+Name: tutorials/clibmod/images/img103.gif
+SHA-256-Digest: 3pSGobznjPbl6TTck3+/IYIHQuIXj7Li2viTgoGtleo=
+
+Name: tutorials/xcore/images/XcoreClassLevelSyntaxCompletion.png
+SHA-256-Digest: LNEHSWxnqBL+QJpyjb89Li9VtqDDHogWLdWSJ3byB1w=
+
+Name: references/overview/images/EMF.Edit/image003.gif
+SHA-256-Digest: aP9cUVWDmja1YJ3ySabrDrlGonhc/YFGDb4v0SLCIuY=
+
+Name: tutorials/jet/images/WorkbenchWithCompleteJETEdirective.png
+SHA-256-Digest: UTB+ud01pBHU6QM61lhm1gbNVShDayr72U4W+KwzO4E=
+
+Name: tutorials/clibmod/java5/Library.java
+SHA-256-Digest: GoBWSZRjJl3UKZakBYP72wzCcjwTNhK58lVuReh7ZF8=
+
+Name: tutorials/jet/images/Properties.png
+SHA-256-Digest: xjjme9FtvPf/f14Rpq0gdmVeiDXMwLo7L6KJvQg9RME=
+
+Name: tutorials/clibmod/images/img407.gif
+SHA-256-Digest: 2vwTppZlEVlpgdFc2yEHtkZd51o6jOIwNNH0VPkXsMk=
+
+Name: tutorials/jet1/images/img003.gif
+SHA-256-Digest: 5PuSsi5Vh4AJyR7eoxXyBfB4iNHqTkjXvcOaq3Dg7co=
+
+Name: tutorials/slibmod/images/img306.gif
+SHA-256-Digest: KMb10t2jCxf/8N+5KK+HLC2x5kSMWsFdEbRRhrAEc4I=
+
+Name: tutorials/xcore/images/XcoreDataTypeCompletion.png
+SHA-256-Digest: aArKTzln9ubArd/2EmfQFwYt3EC0ySWqkYmwShlWs5U=
+
+Name: tutorials/slibmod/images/img502.gif
+SHA-256-Digest: O+rFW3QbeNFF4XQNFfmVic9/MYCJ4gMaa5U+HhvUZOs=
+
+Name: references/overview/images/EMF/image002.gif
+SHA-256-Digest: fKEy1DIn9Q+w4dEFvVSmpU/HUc0iSPDKTPSokKrX9lg=
+
+Name: tutorials/clibmod/images/img202.gif
+SHA-256-Digest: pV2GJkKmZTdHRYJAnhY7xCkdgMP96tmh/SHhu1Evr8c=
+
+Name: tutorials/xcore/images/XcoreDynamicLibraryInstance.png
+SHA-256-Digest: U57zOB0muie/woQlVmFwBkOulAE41LnoysnC3hHpbKE=
+
+Name: tutorials/xcore/images/XcoreExportGenModelToXcore.png
+SHA-256-Digest: u17YCxnW2JXj6HODi2vjxs/a252edFY5DqU97DxhOAQ=
+
+Name: tutorials/slibmod/images/img311.gif
+SHA-256-Digest: 2CMvsIAIVQ5Ffoo+h3WSPT1BRVLXxsvvsA7268bXM88=
+
+Name: tutorials/slibmod/images/img405.gif
+SHA-256-Digest: 41FxlsUE65OdQwpTQE3i/uCTBSCUvWVfkxtoEiRn8TM=
+
+Name: tutorials/xlibmod/images/img105.gif
+SHA-256-Digest: ZTm77BXlMwDOoEOdbLGaGsDtiWjTXNRSB0Q9FXoMG2o=
+
+Name: references/overview/images/EMF.Edit/image009.gif
+SHA-256-Digest: 11XmKSP+22oPNaW72gka6jc/cp2nn/IadJMNIrlQj/Y=
+
+Name: tutorials/xcore/images/XcoreGenerateClassWithSpecifiedRootExtendsC
+ lass.png
+SHA-256-Digest: mBHeeIQVz/HuswIVYvMlQ5giXl6plF6mis+3VL6rr8o=
+
+Name: tutorials/slibmod/images/img121.gif
+SHA-256-Digest: bI7/U/5pYMs8FAisQoHkEgy39wJ0AyjI2N4bYdRDGss=
+
+Name: tutorials/xcore/images/XcoreGenModelImportWizardPackageSelectionPa
+ ge.png
+SHA-256-Digest: UgT4fPxLLGQySwPPnRJO4y2Ps1X9NtLYeQK1u3bEIF8=
+
+Name: tutorials/xcore/images/XcoreLibraryOperationInvocation.png
+SHA-256-Digest: W1yaOaU5JnyUjHBVxe2eoL3wEAf4mWhu1ytDHSARXs0=
+
+Name: tutorials/slibmod/Asset.java
+SHA-256-Digest: Ul30PMI9NDqwyvyD7Fj2f4OijZiCPCC+zFHtxB6LgkE=
+
+Name: tutorials/clibmod/images/img303.gif
+SHA-256-Digest: TQXUQuTPm7w7iWHdDWBlsVHDWPLALuJwNUkSwT3ZWJ4=
+
+Name: tutorials/slibmod/images/img401.gif
+SHA-256-Digest: 00l5KGwFU2wy/ZrqmD7fgq3/HbJzO3TosyUudECldTU=
+
+Name: tutorials/xlibmod/library.xsd
+SHA-256-Digest: MdVHxDvOXY/Nthp5HyVfCd7HL86x1zfiZXi3qEA5ZJ8=
+
+Name: tutorials/slibmod/images/img126.gif
+SHA-256-Digest: Lpvyrc0i7edFzzIB+nkuryesYPdm/OoaaF8h3cNY29c=
+
+Name: tutorials/slibmod/images/img312.gif
+SHA-256-Digest: hp1uiN5PhB8LE3tmVRAfsNEUxrJCvNU1TRssXfjYYo4=
+
+Name: references/overview/The EMF Edit Framework Overview_040301.doc
+SHA-256-Digest: pQrFg3eYmdr8YvdJyOTJ7oVJiSMFmV4KX6wP4zpqOxc=
+
+Name: tutorials/clibmod/images/img134.gif
+SHA-256-Digest: 5XwYFWbXYzoOnMTXGiOKpeN8dink6wbu/9Mt3HefMiA=
+
+Name: tutorials/clibmod/images/img002.gif
+SHA-256-Digest: B6qfVrdnxpDdMbUuWYA41O5yLRRf44yCahQQCIN5w2A=
+
+Name: tutorials/jet/images/TemplateWithTrailingWhitespace.png
+SHA-256-Digest: yKI/mEHq7koh/Z3Cc5woxkmszbP4YRgTFC/MbwEDKCQ=
+
+Name: tutorials/xcore/images/XcoreDataTypeWithCompletedImport.png
+SHA-256-Digest: PjkWXFHQM0hJSH2H6V3XvDv1aNT4N2RoBsXSQf6sePQ=
+
+Name: tutorials/jet1/images/img014.gif
+SHA-256-Digest: OwXeHZuWmiSh136cLSC8RANle8ta7wwOjZmL6CoTs7k=
+
+Name: tutorials/jet/images/EditorWithReformattedTemplate.png
+SHA-256-Digest: xN19tgqnHcjU7OATMAmmIFNnYtb+2WWfHtiPEcSVfbc=
+
+Name: tutorials/jet/images/TemplateWithOnlyJETDirective.png
+SHA-256-Digest: KdyvCrDhctngp2pSAOEigGAX3cqK1ncwc9xNIHM8MOU=
+
+Name: references/overview/EMF.Edit.html
+SHA-256-Digest: xkVZjz+jz7iPycg9kGSdr6a+hSyT7rvxqGtvJsvxZhc=
+
+Name: tutorials/jet/images/EditorWithOutline.png
+SHA-256-Digest: 34svagHnLUJW2DUZlfvR5ooXHR7eINj8D9nM5DMxRM0=
+
+Name: tutorials/xcore/images/XcoreContainerReferenceWithCompletion.png
+SHA-256-Digest: b8vhTPuXQfHG0Kw3QniiSJdCvvA9orGRfUBX2wpborA=
+
+Name: tutorials/jet/images/EditorUsingTemplateUtil.png
+SHA-256-Digest: yKB0ItDswETH699j2/hdD3szYvi1Z62gSpZht4i+6B4=
+
+Name: tutorials/clibmod/images/img124.gif
+SHA-256-Digest: ecvw7BNWNhkWr+mI8xuzTP4x/YAPtM8wIYjekPc4sPo=
+
+Name: tutorials/jet/images/EditorWithNewForEachLoop.png
+SHA-256-Digest: R6UMHANmPVNg0YepAnt4doycLXNVsJDxB4n2rGALQSQ=
+
+Name: tutorials/clibmod/images/img107.gif
+SHA-256-Digest: rETRoWe9efFFsKovSDGnW4CThRHMlmQA74ZR8faabf0=
+
+Name: tutorials/xcore/images/XcoreDerivedAttribute.png
+SHA-256-Digest: kOL6zJnEqbj//v1twsoaKSmeA/2MyOuKx8zsHa52z48=
+
+Name: tutorials/rosepkg/images/rp07.gif
+SHA-256-Digest: MLFckIMxC8iM7gTQHZnzyzero79fLHGDOufv6orNPnE=
+
+Name: tutorials/clibmod/images/img408.gif
+SHA-256-Digest: HC/gm4IDEKwM0HRSg0MXnbmqfTwxA0B7PxnuKqa4ZV0=
+
+Name: tutorials/slibmod/images/img305.gif
+SHA-256-Digest: y3JF7/b+xdDgKb3BUP9hd4lwYoTKVsVPywU19OS5Yog=
+
+Name: tutorials/xcore/images/XcorePairedOppositeReferences.png
+SHA-256-Digest: Je/SOyRiNLzO3h23d28r4tvKe/bRuxvGBjSR1tUC0Ac=
+
+Name: tutorials/rosepkg/images/rp03.gif
+SHA-256-Digest: qM+k7x5SD+DSs7Cp4ngxFKo0lVy6KZCaAlpBnDPAyaE=
+
+Name: images/faq.gif
+SHA-256-Digest: JXY1WqDFE0DpGPSruOEvda7BrN/KZICmn5CCmeQMvIU=
+
+Name: tutorials/clibmod/images/img128.gif
+SHA-256-Digest: NMSEdS7XEvGbCmvchP+k9fVsjEKHSrdKrhFo7TZTifo=
+
+Name: about.html
+SHA-256-Digest: Xr7Gf0K+0j6fQpsZ2VTuEbk0KEBYHTpkpDgjrp+oa10=
+
+Name: tutorials/clibmod/images/img403.gif
+SHA-256-Digest: U8Db32u2VsU2KLDF9fln2Na3rJtZofhvVF3EsBwIGvI=
+
+Name: tutorials/jet/images/ContentAssistForCopyright.png
+SHA-256-Digest: RMqvwqdSsD9B4jZSbJ6WMHuO2EREnL+MIGK1tyNIBEM=
+
+Name: tutorials/jet1/images/img008.gif
+SHA-256-Digest: x4VD9heMoA0G6/ZZVEpf1HZFstPJvqV/JIJCQV8ktW0=
+
+Name: tutorials/clibmod/Library.java
+SHA-256-Digest: SW0tKuKndmOzaemHJHuG75/pysnbxEiTg1oDjigP+Cs=
+
+Name: tutorials/jet/images/JETDirectiveContentAssist.png
+SHA-256-Digest: UwotbGqq/uF5cU64fZsv7vKMHiyX9+S/TOC0RFHf0sU=
+
+Name: tutorials/clibmod/images/img102.gif
+SHA-256-Digest: WDRQ6XyQt3BZFc97fQY0W/iT5S2mNoZM87jVN2nwmOk=
+
+Name: tutorials/jet/images/Install.png
+SHA-256-Digest: hkpamejQMW8khe3RCioUdN3EWCy/2N/rvM+SQfWuyjY=
+
+Name: tutorials/xlibmod/images/img205.gif
+SHA-256-Digest: tX/08/3H3PGvgKzyC0BdqDmvb8FGDDFG+T86ETJHHpM=
+
+Name: references/overview/images/EMF/image007.gif
+SHA-256-Digest: jUlczZetkJGigE4U0A2Xf49TXbAJkkO98bq4WDuSokE=
+
+Name: tutorials/jet1/images/tag_2.gif
+SHA-256-Digest: +FpA0nKd2VodD8UVV7zlVGeYYR6cqo3eTHgTWLXVvjo=
+
+Name: tutorials/xcore/images/XcorePropertiesViewSettingEditDirectory.png
+SHA-256-Digest: gt+x00o9IXdVCujn4nxUNTY9EPUmwUaG8JMcf59Kgb4=
+
+Name: META-INF/maven/org.eclipse.emf/org.eclipse.emf.doc/pom.properties
+SHA-256-Digest: rRTxjhlQNnHqkt7mQwaa++PMMIKa+lFyofpIE+/VQHQ=
+
+Name: tutorials/xcore/images/XcorePartiallyCompleteLibraryModel.png
+SHA-256-Digest: DkZ1sgwwx/1XKAw0DBz3APvbCP+CSdtdwFzB+II/7oM=
+
+Name: tutorials/xcore/xcore.html
+SHA-256-Digest: e7gEKXH/vbTD77dWfAc3h2IP0+z/ZgHsCahCOJuRYfU=
+

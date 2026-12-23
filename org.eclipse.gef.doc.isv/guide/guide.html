@@ -1,0 +1,1634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Asciidoctor 2.0.23">
+<title>GEF Developer&#8217;s Guide</title>
+<style>
+@import "../PRODUCT_PLUGIN/book.css";pre {	color: #4444CC}.custom table {	border-collapse: collapse;}.custom th {	background-color: #800000;	color: #FFFFFF;	font-weight:BOLD;	text-align: left;}.custom td {	background-color:#FFFFD0;	vertical-align:top;}.disabled {	filter:alpha(opacity=40); 	-moz-opacity:0.4;	opacity: 0.4;}
+</style>
+</head>
+<body class="book">
+<div id="header">
+<h1>GEF Developer&#8217;s Guide</h1>
+</div>
+<div id="content">
+<div class="sect1">
+<h2 id="_gef_programmers_guide">GEF Programmer&#8217;s Guide</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p><a href="#overview">Overview</a> - Description of the "big picture"</p>
+</li>
+<li>
+<p><a href="#when-can-i-use-gef">When to Use</a> - How can GEF and the Eclipse Platform
+be used</p>
+</li>
+<li>
+<p><a href="#an-introduction-to-editparts">EditParts</a> - An introduction to primary
+building block of GEF</p>
+</li>
+<li>
+<p><a href="#creating-a-graphical-view-of-a-model">Graphical View</a> - How to create a
+Graphical View of your Model</p>
+</li>
+<li>
+<p><a href="#editing-and-editpolicies">Editing and Edit Policies</a> - Adding editing
+support to your Graphical View</p>
+</li>
+<li>
+<p><a href="#the-editpart-lifecycle">Editpart Lifecycle</a> - Interesting events to know
+about</p>
+</li>
+<li>
+<p><a href="#tools-and-the-palette">Tools and Palette</a></p>
+</li>
+<li>
+<p><a href="#types-of-interactions-in-gef">Interactions</a> - the GEF interactions and
+the players involved</p>
+</li>
+<li>
+<p><a href="#highdpi-support">HighDPI Support</a></p>
+</li>
+</ul>
+</div>
+<div class="sect2">
+<h3 id="_overview"><span id="overview">Overview</span></h3>
+<div class="paragraph">
+<p>Draw2d focuses on efficient painting and layout of figures. The GEF
+plug-in adds editing on top of Draw2d. The purpose of this framework is
+to:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Facilitate the display of any model graphically using draw2d figures</p>
+</li>
+<li>
+<p>Support interactions from mouse, keyboard, or the Workbench</p>
+</li>
+<li>
+<p>Provide common components related to the above</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p>The diagram below shows a high-level view of GEF.  GEF can be loosely
+defined as the region in the middle. The framework provides the link
+between an application&#8217;s model and view. It also provides input
+handlers, such as tools and actions, that turn events into requests.
+Requests and Commands are used to encapsulate interactions and their
+effects on the model.</p>
+</div>
+<div class="paragraph">
+<p><span class="image"><img src="images/gefmvc.gif" alt="image"></span></p>
+</div>
+<div class="paragraph">
+<p>In MVC (model-view-controller) design, the controller is often the only
+connection between the view and the model. The controller is responsible
+for maintaining the view, and for interpreting UI events and turning
+them into operations on the model. These roles as they apply to GEF are
+described below:</p>
+</div>
+<div class="paragraph">
+<p><strong>Model</strong></p>
+</div>
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p>The model is any data that gets persisted. Any model can be used with
+GEF. The model must have some sort of notification mechanism. Although
+not technically the model, commands are closely related. A command is
+how the model is modified in a way that can be undone and redone by the
+user. In general, commands should work only on the model itself.</p>
+</div>
+</blockquote>
+</div>
+<div class="paragraph">
+<p><strong>View (Figures/TreeItems)</strong></p>
+</div>
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p>The view is anything visible to the user. Both Figures and TreeItems can
+be used as view elements.</p>
+</div>
+</blockquote>
+</div>
+<div class="paragraph">
+<p><strong>Controller (EditPart)</strong></p>
+</div>
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p>There is usually one controller per visualized model object. The
+controller is called an <code>EditPart</code>. Editparts are the link between the
+model and the view. They are also responsible for editing. Editparts
+contain helpers called <em>EditPolicies</em>, which handle the much of the
+editing task.</p>
+</div>
+</blockquote>
+</div>
+<div class="paragraph">
+<p><strong>Viewers</strong></p>
+</div>
+<div class="quoteblock">
+<blockquote>
+<div class="paragraph">
+<p>An <code>EditPartViewer</code> is where editparts display their view. There are two
+types of viewers provided in GEF. A graphical viewer hosts figures while
+a tree viewer displays native treeitems. GEF viewers are similar to
+JFace viewers in that they manage an SWT Control. Viewers are also a
+selection provider, and the unit of selection is the EditPart.</p>
+</div>
+</blockquote>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_when_can_i_use_gef"><span id="when-can-i-use-gef">When can I use GEF?</span></h3>
+<div class="paragraph">
+<p>GEF can be used anywhere that you can use an SWT Control inside a
+Workbench. It could be an editor, a view, a wizard page, etc. Most
+commonly it is used inside an EditorPart and sometimes in that editor&#8217;s
+outline page.</p>
+</div>
+<div class="paragraph">
+<p>GEF requires the Eclipse Rich Client Platform (RCP) and the "views"
+plug-in (<code>org.eclipse.ui.views</code>), which provides property sheet support.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_an_introduction_to_editparts"><span id="an-introduction-to-editparts">An Introduction to EditParts</span></h3>
+<div class="paragraph">
+<p>Editparts associate their view and model, but they also form their own
+structure. An editpart maintains children. Usually this corresponds to a
+similar containment found in the model. For example, the model may
+consist of a diagram containing nodes. There would then be a
+corresponding diagram editpart which contains multiple node editpart
+children.</p>
+</div>
+<div class="paragraph">
+<p>The parent-child relationship of editparts carries over into their
+figures. The parent&#8217;s figure will contain the children&#8217;s figures. Or, in
+some cases the parent part&#8217;s view is a compound view composed of several
+figures, one of which is designated as the <em>content pane</em>. The figure of
+each child is added to the content pane. The end result is that you have
+three separate hierarchical data structures which are approximately
+parallel to each other.</p>
+</div>
+<div class="paragraph">
+<p><span class="image"><img src="images/mvctree.gif" alt="image"></span></p>
+</div>
+<div class="paragraph">
+<p>Connections are the exception to this simple tree structure. Connections
+represent a link or association between two objects. A Draw2d connection
+figure is used as the view. Connections may be stored in any way in the
+model, but the editparts are managed by the source and target editpart
+at each end. A connection editpart&#8217;s figure containment is also handled
+specially. The connection figure is added to a special layer in the
+diagram so that it paints above the primary layer containing
+non-connection parts.</p>
+</div>
+<div class="paragraph">
+<p>There are two types of editpart implementations provided with GEF.
+Graphical editparts use figures as their view. Graphical editparts also
+add the ability to support connections, which themselves are graphical
+editparts. The other type is a tree editpart. Tree editparts use SWT
+treeitems as their view.</p>
+</div>
+<div class="paragraph">
+<p>The responsibilities of each editpart include:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Create and maintain a view (whether figure or treeitem)</p>
+</li>
+<li>
+<p>Create and maintain children editparts</p>
+</li>
+<li>
+<p>Create and maintain connections editparts</p>
+</li>
+<li>
+<p>Support editing of the model</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Note that maintaining the view and other editparts implies that the
+editpart will be notified of changes in the model. Usually, the editpart
+hooks a listener directly to the model object(s) with which it is
+associated. When it receives notification, it updates its view or
+structure depending on the change.</p>
+</div>
+<div class="paragraph">
+<p>As the name implies, editparts must support editing the model. But first
+we will focus on the initial steps of building an application, which is
+to display the initial model.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_creating_a_graphical_view_of_a_model"><span id="creating-a-graphical-view-of-a-model">Creating a Graphical View of a Model</span></h3>
+<div class="paragraph">
+<p>Once you have a model and some figures with which to view it, the next
+step is to put the pieces together. This means creating the editparts
+that are going to work with each model and figure combination. GEF&#8217;s
+implementations are abstract and must be extended for your application.
+But first, we need to set up the foundation.</p>
+</div>
+<div class="paragraph">
+<p>GEF includes the class <code>ScrollingGraphicalViewer</code>. This is a viewer
+implementation which uses a Draw2d <code>FigureCanvas</code>. <strong>Most applications
+use this viewer</strong> unless, for some reason, scrollbars are not needed. The
+next step is to decide which <em>root</em> editpart to use. Each editpart
+viewer requires a special editpart called the root. This editpart does
+not correspond to anything in the model. Its function is to setup the
+viewer and provide a uniform context for all of the application&#8217;s "real"
+editparts. There are two implementations to consider using:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><code><strong>ScalableRootEditPart</strong></code> - provides the standard set of layers and
+supports zoom should the application decide to expose this to the user.</p>
+</li>
+<li>
+<p><code><strong>ScalableFreeformRootEditPart</strong></code> - similar to above, but all of the
+layers conform to the <em>freeform</em> interface, which allows the diagram to
+additionally extend into negative coordinates (to the left and up). This
+is the most flexible and <strong>commonly used</strong> root editpart.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Now we have a viewer and its root editpart, so next we&#8217;ll actually set
+some contents into the viewer. <em>Contents</em> refers to the base model
+object that seeds the viewer with the graphical diagram being displayed.
+The viewer&#8217;s <code><strong>EditPartFactory</strong></code> is then responsible for taking the
+contents and constructing the appropriate editpart, which is then set on
+the root editpart. Its figure gets added to the root&#8217;s. At that point
+the contents editpart will construct its children editparts, reusing the
+viewer&#8217;s factory, which in turn then create their children and/or
+connections, etc., until all of the editparts and their views have been
+created.</p>
+</div>
+<div class="paragraph">
+<p><span class="image"><img src="images/factory.gif" alt="image"></span></p>
+</div>
+<div class="sect3">
+<h4 id="_implementing_the_contents_editpart">Implementing the Contents EditPart</h4>
+<div class="paragraph">
+<p>So the first implementation you will need to write is the contents
+editpart. You&#8217;ll also need to implement a factory which recognizes the
+contents model object and constructs this editpart. This part&#8217;s figure
+provides the backdrop for the rest of the diagram. Usually it doesn&#8217;t
+even need to paint, but you still need to choose the layout manager and
+the figure type based on the root editpart. To control which figure gets
+created, override <code><strong>createFigure()</strong></code>. When using a freeform root, the
+contents figure must implement the freeform API. The <code><strong>FreeformLayer</strong></code>
+figure will suffice. The layout manager is often the <code><strong>XYLayout</strong></code> or the
+<code><strong>FreeformLayout</strong></code>, again depending on whether the root is freeform or
+not.</p>
+</div>
+<div class="paragraph">
+<p>During initialization, the contents editpart will construct its children
+based on the list returned when calling <code><strong>getModelChildren()</strong></code> on itself.
+Editparts should override this method to return the list of objects in
+the model for which child editparts should be created. By default,
+editparts go back to the viewer&#8217;s factory to create each child.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_implementing_the_children_editparts">Implementing the Children EditParts</h4>
+<div class="paragraph">
+<p>The children of the diagram, sometimes called <em>nodes</em>, usually display
+some information to the user. Their figures may be one of the default
+provided figures, a custom figure, or a composition of multiple figures.
+During the population of the viewer, each editpart will have its
+<code><strong>refreshVisuals()</strong></code> method called. This method is responsible for
+reflecting the model&#8217;s properties in the view. Editparts must override
+this method based on the model and figure they work with. In complex
+cases this method can be factored out into several smaller helper
+methods. Later, when we start listening to model changes, this method or
+its helpers may be invoked again.</p>
+</div>
+<div class="paragraph">
+<p>If a child of the diagram is also a parent with its own children, it
+needs to override <code><strong>getModelChildren()</strong></code> in the same manner that the
+diagram editpart did.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_adding_connection_editparts">Adding Connection EditParts</h4>
+<div class="paragraph">
+<p>Connections are special editparts that connect any two editparts in a
+diagram. An editpart is called a <em>node</em> if it can be the source or
+target of a connection. The connections are created and managed in a
+shared way by both of its <em>source</em> and <em>target</em> nodes. Each node in the
+diagram must override <code><strong>getModelSourceConnections()</strong></code> and
+<code><strong>getModelTargetConnections()</strong></code> to return the model objects representing
+the connections. GEF then checks to see if the connection editpart has
+already been created (by the other node at the other end), and if not it
+asks the factory to create the connection editpart. The source node is
+responsible for activating and adding the connection figure to the
+diagram.</p>
+</div>
+<div class="paragraph">
+<p>A connection editpart&#8217;s figure must be a Draw2d <code><strong>Connection</strong></code>. The
+connection editpart attempts to set its figure&#8217;s anchors by casting the
+source and target nodes to a <code><strong>NodeEditPart</strong></code>. The source and target must
+return the appropriate anchors or default anchors with bogus fixed
+locations will be used instead.</p>
+</div>
+<div class="paragraph">
+<p>In many ways connections are just like other editparts. They typically
+have properties in their model that must be visualized. They may even
+themselves have children or be nodes to other connections.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_summary">Summary</h4>
+<div class="paragraph">
+<p>So far we have focused on just displaying a model graphically. This
+requires that you extend <code><strong>AbstractGraphicalEditPart</strong></code> and override
+behavior based on each part&#8217;s model. Here is a summary of the methods
+discussed:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><code><strong>createFigure()</strong></code> - this method creates the editpart&#8217;s view, or figure.
+This method does <strong>not</strong> reflect the model&#8217;s state in the figure. That is
+done in refreshVisuals()</p>
+</li>
+<li>
+<p><code><strong>refreshVisuals()</strong></code> - this method reflects model attributes in the
+view. Complex editparts may further decompose this method into several
+helper methods.</p>
+</li>
+<li>
+<p><code><strong>getModelChildren()</strong></code> - this method is called to determine if there are
+model elements for which children editparts should be created.</p>
+</li>
+<li>
+<p><code><strong>getModelSource/TargetConnections()</strong></code> - similar to children, but model
+elements returned here indicate connections for which the editpart is
+the source or target.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_editing_and_editpolicies"><span id="editing-and-editpolicies">Editing and EditPolicies</span></h3>
+<div class="paragraph">
+<p>Once you have some editparts displayed it&#8217;s time to start editing.
+Editing is usually the most complex task an editpart performs. Editing
+includes not only making changes to the model, but also showing
+graphical feedback during interactions with the view. To abstract away
+the source of interaction, GEF uses a request. Tools or other UI
+interpreters will create requests and then call the various API on
+EditPart based on the interaction. A subset of the EditPart API is shown
+below.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 1%;">
+<col style="width: 99%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/editing1.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>Methods on <code>EditPart</code> which take a <strong>Request</strong>:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p><code><strong>EditPart getTargetEditPart(Request)</strong></code><br>
+<code><strong>boolean understandsRequest(Request)</strong></code></p>
+</li>
+<li>
+<p><code><strong>void showSourceFeedback(Request)</strong></code><br>
+<code><strong>void eraseSourceFeedback(Request)</strong></code><br>
+<code><strong>void showTargetFeedback(Request)</strong></code><br>
+<code><strong>void eraseTargetFeedback(Request)</strong></code></p>
+</li>
+<li>
+<p><code><strong>Command getCommand(Request)</strong></code></p>
+</li>
+<li>
+<p><code><strong>void performRequest(Request)</strong></code></p>
+</li>
+</ol>
+</div></div></td>
+</tr>
+</tbody>
+</table>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 1%;">
+<col style="width: 99%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p><strong>1</strong></p>
+</div></div></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The first step of editing is to decide which editparts are
+involved. Usually, it is some combination of the viewer&#8217;s current
+selection and an editpart calculated using the current mouse location.
+The selection can be trimmed by asking if each selected part understands
+a request. The part under the mouse, called the <em>target</em>, is found with
+the viewer&#8217;s help and the <code><strong>getTargetEditPart(Request)</strong></code> method. Not all
+interactions have targets.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>2</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">During interactions, especially mouse interactions and dragging,
+editparts are asked to show feedback based on their role in the
+interaction. An editpart is considered the <em>source</em> if it is the part
+being acted on. A <em>target</em> editpart is the part underneath the mouse.
+For example, when dragging a node around a diagram, the node is the
+source, and the diagram is the target. The node is asked to show source
+feedback, which might be a rectangle or some other modified
+representation of the node. The diagram is asked to show target
+feedback. When reattaching the end of a connection, a node might be
+showing target feedback instead. Some interactions only operate on a
+source.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>3</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The command is what eventually changes the model. Editparts are
+asked for a command for a given request. Commands also help determine if
+the interaction is possible. If there is no command, or it is not
+executable, the UI will indicate that the interaction is not allowed. If
+an editpart contributes NULL as its command, it does not prevent the
+interaction from occurring, unless of course no commands are provided by
+any of the editparts. To indicate something is not allowed, the editpart
+must return a command that is not executable.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>4</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Finally, there is a generic API telling an editpart to just "do
+something". This is generally something that does not immediately result
+in a model change. For example, opening a dialog or activating the
+"direct-edit" mode.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="sect3">
+<h4 id="_editpolicies">EditPolicies</h4>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 95%;">
+<col style="width: 5%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Editparts don&#8217;t handle editing directly.
+Instead, they use EditPolicies. Each editpolicy is then able to focus on
+a single editing task or group of related tasks. This also allows
+editing behavior to be selectively reused across different editpart
+implementations. Also, behavior can change dynamically, such as when the
+layouts or routing methods change.</p>
+<p class="tableblock">When any of the above editing methods are called (except
+<code><strong>performRequest()</strong></code>), the editpart delegates to its policies to satisfy
+the request. Depending on the method, the editpart may stop at the first
+policy that handles a request, or it may allow each policy a chance to
+contribute. Refer to each method&#8217;s javadoc for more details.</p>
+<p class="tableblock">During the editpart&#8217;s creation, <code><strong>createEditPolicies()</strong></code> is called and the
+editpart should install the appropriate policies. EditPolicies are
+installed using <em>roles</em>, which are nothing more than identifiers that
+serve as keys. GEF provides several identifiers for commonly used roles.
+Roles become important when an editpart needs to have its policies
+removed or swapped out. The rest of the time it is just a good habit.
+GEF also provides several policies for use with these roles. Many of
+these policies must be extended to fill in the missing pieces that work
+with the application&#8217;s model. EditPolicies are discussed in more detail
+in the section on <a href="#types-of-interactions-in-gef">interactions</a>.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/editing2.gif" alt="image"></span></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sect3">
+<h4 id="_commands">Commands</h4>
+<div class="paragraph">
+<p>Commands are passed around throughout editing. They are used to
+encapsulate and combine changes to the application&#8217;s model.</p>
+</div>
+<div class="paragraph">
+<p>An application has a single command stack. Commands must be executed
+using the command stack rather than directly calling execute.</p>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_the_editpart_lifecycle"><span id="the-editpart-lifecycle">The EditPart Lifecycle</span></h3>
+<div class="paragraph">
+<p>With respect to lifecycle, editpart implementations typically only have
+to worry about extending activation and deactivation, which is when the
+editpart should add and remove its model listeners. Still, an
+understanding of the entire lifecycle is important.</p>
+</div>
+<div class="sect3">
+<h4 id="_1_creation">1) Creation</h4>
+<div class="paragraph">
+<p>The first thing that happens is creation. Most editparts will be created
+by the viewer&#8217;s factory, which is invoked by either the viewer or the
+managing editpart which is typically the parent. Immediately after being
+created, the following methods are called:</p>
+</div>
+<div class="paragraph">
+<p><code><strong>setModel()</strong></code> - If the constructor does not take the model as an
+argument, it should be set immediately. Other events that follow may be
+based on the part&#8217;s model.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_2_getting_added_to_the_diagram">2) Getting Added to the Diagram</h4>
+<div class="paragraph">
+<p><code><strong>setParent(&#8230;&#8203;)</strong></code> - The very first step is to tell the part its parent.
+This gives the part a path back to its viewer, which it might need for
+things like accessing the editpart registry.</p>
+</div>
+<div class="paragraph">
+<p><code><strong>createFigure()</strong></code> - Although this is a protected method, the timing of
+when it gets called is somewhat interesting. Both the parent and the
+model are known at the time the figure needs to be created.</p>
+</div>
+<div class="paragraph">
+<p><code><strong>addNotify()</strong></code> - Signals the completion of the child being added to the
+parent. At this point, the child will do the following:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Register itself with the viewer using both its view and its model.</p>
+</li>
+<li>
+<p>Create any editpolicies that it needs.</p>
+</li>
+<li>
+<p>Refresh, meaning update first its own view, and then construct any
+structural elements of its own such as children or connections.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><code><strong>activate()</strong></code> - Indicates that the editpart should become active for
+editing, meaning that the model might change. The parent only activates
+its child if it is also active. The root is only active if the viewer
+has created its Control. An editpart should do the following on
+activation:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Start listening to the model. Subclasses should <strong>extend</strong> this method
+to add any necessary listeners.</p>
+</li>
+<li>
+<p>Activate all of the editpolicies.</p>
+</li>
+<li>
+<p>Activate all children and outgoing connection editparts.</p>
+</li>
+</ol>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_3_normal_use">3) Normal Use</h4>
+<div class="paragraph">
+<p>At this point the editpart is in its normal editing state. It gets
+selected, shows feedback, and returns commands, etc., until it is no
+longer needed, meaning it is either removed from the diagram or the
+viewer is being disposed.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_4_becoming_garbage">4) Becoming Garbage</h4>
+<div class="paragraph">
+<p><code><strong>deactivate()</strong></code> - The opposite of activate. Once again, subclasses should
+<strong>extend</strong> this method to remove the listeners added during activation.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 1.0416%;">
+<col style="width: 98.9584%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/important.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">The remaining steps <strong>only</strong> occur when
+the editpart gets removed, meaning its model was removed from the
+diagram. If the viewer is being disposed, then deactivation is the only
+thing that is guaranteed to occur. For this reason, activate and
+deactivate are the commonly extended methods while the remaining methods
+can usually be ignored.</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p><code><strong>removeNotify()</strong></code> - Signals that the editpart is about to incur removal.
+The following must happen while the editpart still has access to its
+surroundings:</p>
+</div>
+<div class="olist arabic">
+<ol class="arabic">
+<li>
+<p>Make sure the editpart is no longer selected or has focus.</p>
+</li>
+<li>
+<p>Call removeNotify on children so that they can do the same.</p>
+</li>
+<li>
+<p>Un-register the editpart from the viewer&#8217;s registries.</p>
+</li>
+<li>
+<p>Remove self as source or target of any connections. Connections don&#8217;t
+go away unless both source and target get set to null.</p>
+</li>
+</ol>
+</div>
+<div class="paragraph">
+<p><code><strong>setParent(null)</strong></code> - The last step of removal. The parent and viewer are
+no longer reachable at this point.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 1.0416%;">
+<col style="width: 98.9584%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/important.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Editparts do not come back from the
+grave. When a change in the model is undone, a <strong>new</strong> editpart is
+created. For this reason, commands should not reference editparts, and
+editparts should not contain any important state that must be restored
+on undo.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_tools_and_the_palette"><span id="tools-and-the-palette">Tools and the Palette</span></h3>
+<div class="paragraph">
+<p>A tool handles most events from a viewer. The <code>EditDomain</code> keeps track
+of the currently active tool. Applications may use the palette
+(PaletteViewer) to display multiple tools, allowing the user to change
+between modes such as selection, creation, etc.</p>
+</div>
+<div class="sect3">
+<h4 id="_how_tools_work">How Tools Work</h4>
+<div class="paragraph">
+<p>Tools are implemented like state machines. SWT events provide the input
+to the state machine. Based on the event and current state, a tool will
+perform certain actions. These actions could include:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Asking editparts to show or hide feedback.</p>
+</li>
+<li>
+<p>Obtaining commands from editparts.</p>
+</li>
+<li>
+<p>Executing a command on the command stack.</p>
+</li>
+<li>
+<p>Updating the mouse cursor.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>A tool is activated by setting it on the EditDomain. There is only one
+active tool for all viewers in the domain. If a palette is being used,
+selecting a tool in the palette will activate that tool.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_the_selection_tool"><span id="the-selection-tool">The Selection Tool</span></h4>
+<div class="paragraph">
+<p>The Selection Tool is the primary tool used in GEF and is often the
+default for an application. The selection tool is unique in its ability
+to delegate. It obtains a helper called a <code>DragTracker</code> from an editpart
+or handle below the mouse when a drag occurs. A drag is defined as a
+mouse button being pressed, its being released, and any events that
+occur in between. Events are forwarded to the delegate so that the drag
+can be handled differently based on where and how the drag originated.
+For example, clicking on a handle may result in resizing a shape, or
+moving the end of a connection. Clicking on an editpart typically drags
+that part to a new location or parent.</p>
+</div>
+<div class="paragraph">
+<p><span class="image"><img src="images/selectsequence.gif" alt="image"></span></p>
+</div>
+<div class="paragraph">
+<p>Ironically, the Selection Tool doesn&#8217;t select editparts. All mouse
+clicks are handled as drags. When the Selection Tool receives a mouse
+down event over a selectable editpart, it asks for a drag tracker. The
+editpart returns a tracker derived from SelectEditPartTracker. The
+tracker also receives the mouse down event, as well as any other events,
+until the mouse button is released. When the tracker interprets a
+selection gesture, it modifies the viewer&#8217;s selection. Trackers even
+handle events like double-click.</p>
+</div>
+<div class="paragraph">
+<p>For more on the selection tool and trackers, see the section on
+<a href="#selection">Selection Interaction</a>.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_palette">Palette</h4>
+<div class="paragraph">
+<p>GEF&#8217;s <code><strong>PaletteViewer</strong></code> provides an SWT Control allowing the user to
+select which Tool is active. It can also be a drag source for dragging
+objects from the palette directly into the diagram. Use of the palette
+is optional, but common.</p>
+</div>
+<div class="paragraph">
+<p>The palette can be placed anywhere, including inside the editor. GEF
+provides a Workbench View for hosting the Palette. Also, a custom
+Composite, the <code><strong>FlyoutPaletteComposite</strong></code>, will manage the placement of
+the PaletteViewer beside a primary Control. This composite is used as
+the editor&#8217;s primary control in the Logic Example, shown below:</p>
+</div>
+<div class="paragraph">
+<p><span class="image"><img src="images/logiceditor.gif" alt="image"></span></p>
+</div>
+<div class="paragraph">
+<p>The PaletteViewer displays a Palette model, which starts with the
+<code><strong>PaletteRoot</strong></code>. The root organizes the contents using either drawers,
+which open and close, or groups, which do not. Each grouping element
+then contains Palette Entries. An Entry defines either a tool or
+template for the User. Templates are described below in
+<a href="#creation">Creation</a>.</p>
+</div>
+<div class="paragraph">
+<p>The Palette provides several display modes, such as icon-only. You can
+also provide a customizer to allow the user to modify or create palette
+content.</p>
+</div>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_types_of_interactions_in_gef"><span id="types-of-interactions-in-gef">Types of Interactions in GEF</span></h3>
+<div class="paragraph">
+<p>This section discusses the various types of interactions that are
+included in the framework, and which parts of the framework are involved
+in supporting the interaction. An interaction can be anything that
+affects the model or the UI state. Many interactions are graphical but
+some are not. An interaction may include:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Invoking some Action (usually displayed on the toolbar, menubar, or
+popup).</p>
+</li>
+<li>
+<p>Clicking on something.</p>
+</li>
+<li>
+<p>Clicking and dragging something.</p>
+</li>
+<li>
+<p>Hovering over something (pausing the mouse for a certain time).</p>
+</li>
+<li>
+<p>Dropping something dragged from another source (native Drag-N-Drop).</p>
+</li>
+<li>
+<p>Pressing certain keys.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>This section discusses the participants involved in each interaction and
+what they do. This can include:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>Tools which process input.</p>
+</li>
+<li>
+<p>Actions which are invoked.</p>
+</li>
+<li>
+<p>The IDs and instances of Requests that are sent to editparts by tools
+or actions. ID&#8217;s are defined on the <code>RequestConstants</code> class.</p>
+</li>
+<li>
+<p>The EditPolicy roles designated to handle specific types of requests.
+These are just constants defined on the EditPolicy interface.</p>
+</li>
+<li>
+<p>Any EditPolicy implementations provided in GEF for use with the
+interaction.</p>
+</li>
+</ul>
+</div>
+<div class="sect3">
+<h4 id="_selection"><span id="selection">Selection</span></h4>
+<table class="tableblock frame-all grid-all stretch custom">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Tools</th>
+<th class="tableblock halign-left valign-top">Requests</th>
+<th class="tableblock halign-left valign-top">Edit Policies and Roles</th>
+<th class="tableblock halign-left valign-top">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">SelectionTool<br>
+MarqueeTool<br>
+SelectEditPartTracker<br>
+<br>
+*GraphicalViewerKeyHandler</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">SelectionRequest<br>
+DirectEditRequest<br>
+REQ_SELECTION_HOVER<br>
+REQ_OPEN<br>
+REQ_DIRECT_EDIT</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">SelectionEditPolicy<br>
+DirectEditPolicy<br>
+SELECTION_FEEDBACK_ROLE</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">SelectAllAction</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>No interaction is more basic or universal than selecting items in a
+viewer. Most of the interactions discussed here operate on what is
+currently selected. Yet, selection is a complex topic and there are
+several steps involved. The Selection Tool was
+<a href="#the-selection-tool">briefly discussed</a> in the above section on tools.</p>
+</div>
+<div class="paragraph">
+<p>Let&#8217;s first define selection. Selection is a List of EditParts
+maintained by an EditPartViewer. Changes to the selection are made by
+invoking methods on the viewer, and not by modifying the list directly.
+The selection is never empty. If the selection is cleared, the viewer&#8217;s
+<em>contents</em> editpart becomes the selection. The last editpart in the list
+is considered the <em>primary</em> selection.</p>
+</div>
+<div class="paragraph">
+<p>Closely related to selection is <em>focus</em>. Focus is a single editpart
+maintained by the EditPartViewer. Focus is used when manipulating
+selection via keyboard. By moving focus, the user can navigate from one
+editpart to another without changing the current selection. The user can
+add/remove the focused editpart from the selection. If focus is not
+explicitly set, it is the same as the primary selected part.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 1%;">
+<col style="width: 99%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/selectionhandles.gif" alt="image"></span><br>
+<em>Selection Handles</em></p></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>The editpart is responsible for showing its selected and focused state
+to the user. The viewer tells editparts when they are selected, focused,
+or have primary selection. Typically, selection is shown by one or more
+EditPolicies adding selection handles. The handles shown here on the LED
+and circuit parts were added by <code><strong>ResizableEditPolicy</strong></code>. The black handles
+indicate primary selection.</p>
+</div>
+<div class="paragraph">
+<p>Because selection handles are related to how a part can be dragged or
+sized, which in turn is related to the containing figure&#8217;s layout
+manager, it is usually the parent part&#8217;s editpolicy that installs a
+policy on the children for displaying the appropriate handles. For
+example, an XYLayoutEditPolicy would install a ResizableEditPolicy on
+each child of its host editpart.</p>
+</div>
+<div class="paragraph">
+<p>Connections may (<code><strong>WireEditPart</strong></code> in the Logic Example) also change its
+figure&#8217;s line width to help indicate selection. Handles for connections
+are contributed by both <code><strong>EndpointEditPolicy</strong></code> and <code><strong>BendpointEditPolicy</strong></code>.</p>
+</div></div></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p><strong>Selection Targeting and Feedback</strong></p>
+</div>
+<div class="paragraph">
+<p>For selection to occur, the Selection Tool must first target an editpart
+using a <code><strong>SelectionRequest</strong></code>. In rare cases, an editpart is not selectable
+and targeting "falls through", hitting the editpart below. During this
+continuous mouse targeting, the Selection Tool invokes showFeedback() on
+the current target editpart by passing it a <code><strong>SelectionRequest</strong></code> of type
+REQ_SELECTION. It is recommended that most applications ignore this
+request since showing and hiding feedback as the mouse moves across a
+diagram can be very distracting to the user. For this reason, there is
+an additional feedback request sent with the type REQ_SELECTION_HOVER
+whenever the user pauses the mouse over an editpart. Often an editpart
+will display a popup shell similar to a tooltip displaying additional
+information about the part. The SELECTION_FEEDBACK_ROLE identifier can
+be used when installing policies which show such feedback.</p>
+</div>
+<div class="paragraph">
+<p>A benefit to using these feedback requests is that the Selection Tool is
+smart about asking parts to erase feedback. For example, if the user
+starts dragging, you would not want a popup message to stay around.
+Also, selection feedback will not occur when other tools are active.</p>
+</div>
+<div class="paragraph">
+<p><strong>Selection via a DragTracker</strong></p>
+</div>
+<div class="paragraph">
+<p>Once the user actually presses down on the mouse, the selection target
+will be asked for a <code><strong>DragTracker</strong></code>. To allow selection, return a
+<code><strong>SelectEditPartTracker</strong></code> or its subclass <code><strong>DragEditPartsTracker</strong></code>,
+depending on whether dragging is permitted. These trackers will modify
+selection at the appropriate time, taking into consideration the SHIFT
+and CTRL modifier keys.</p>
+</div>
+<div class="paragraph">
+<p>The contents editpart should <strong>never</strong> be selected by a tracker. The
+reason being that it should never be part of a multiple selection.
+Therefore, it should return either a <code><strong>DeselectAllTracker</strong></code>, or the
+<code><strong>MarqueeDragTracker</strong></code>. Remember, the selection is never empty so the
+contents part will be the selection when all other parts are not
+selected.</p>
+</div>
+<div class="paragraph">
+<p><strong>Other Selection Requests</strong></p>
+</div>
+<div class="paragraph">
+<p>Editparts may be asked to perform two additional Requests that are
+related to selection. These requests are related to selection in that
+they are interactions associated with clicking the primary mouse button.
+The first is a double-click, which is called an <em>open</em> (REQ_OPEN). This
+interaction can be used for editparts that can be opened, expanded, or
+may display a dialog. The other interaction is called a <em>direct edit</em>
+(REQ_DIRECT_EDIT). An example of direct editing is when the user wishes
+to modify the text of a label. The user must first select the part, and
+then click on it again after it is selected. After a brief delay (used
+to rule out a double-click), the request is sent.</p>
+</div>
+<div class="paragraph">
+<p><strong>Selection Actions</strong></p>
+</div>
+<div class="paragraph">
+<p>GEF provides a <code><strong>SelectAllAction</strong></code>. Given a viewer, this action selects
+all of the contents part&#8217;s children when invoked.</p>
+</div>
+<div class="paragraph">
+<p><strong>Selection using the Keyboard</strong></p>
+</div>
+<div class="paragraph">
+<p>Keyboard selection is supported in graphical viewers by installing a
+<code><strong>GraphicalViewerKeyHandler</strong></code>. The key handler only receives key events
+sent to it by the current tool. The Selection Tool forwards key forwards
+the events necessary for selection.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 1%;">
+<col style="width: 99%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/important.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Drag trackers are not needed inside
+GEF&#8217;s TreeViewer. The native tree handles selection already, and
+dragging of treeitems is processed internally using native DND.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sect3">
+<h4 id="_basic_model_operations_delete">Basic Model Operations (Delete)</h4>
+<table class="tableblock frame-all grid-all stretch custom">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Tools</th>
+<th class="tableblock halign-left valign-top">Requests</th>
+<th class="tableblock halign-left valign-top">Edit Policies and Roles</th>
+<th class="tableblock halign-left valign-top">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">REQ_DELETE</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">COMPONENT_ROLE<br>
+CONNECTION_ROLE<br>
+RootComponentEditPolicy</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">DeleteAction</p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p><span class="image"><img src="images/interactdelete.gif" alt="image"></span></p>
+</div>
+<div class="paragraph">
+<p>The only universal interaction that all GEF applications should support
+is delete. The workbench places a global delete action on the edit menu.
+All applications should register a handler such as the included
+DeleteAction.</p>
+</div>
+<div class="paragraph">
+<p>The DeleteAction sends a <code><strong>GroupRequest</strong></code> of type REQ_DELETE to the
+viewer&#8217;s current selection. All editparts should have an editpolicy
+which either supports or prevents delete from occurring.</p>
+</div>
+<div class="paragraph">
+<p>Every editpart is either a component or a connection. A component is a
+basic editpart that is the child of a parent. A connection is slightly
+different because it is owned by its source and target.</p>
+</div>
+<div class="paragraph">
+<p>The COMPONENT_ROLE key is used when installing an editpolicy on a
+component editpart. Applications can extend the provided
+<code><strong>ComponentEditPolicy</strong></code> to fill in the commands for deletion. The
+<code><strong>RootComponentEditPolicy</strong></code> should be used on the contents editpart. This
+policy prevents the diagram itself from being deleted. Here, "root"
+refers to the model root and is not related to the viewer&#8217;s root
+editpart.</p>
+</div>
+<div class="paragraph">
+<p>The CONNECTION_ROLE key is used when installing a policy on a connection
+editpart. Applications can extend the provided <code><strong>ConnectionEditPolicy</strong></code> to
+fill in the command for deletion.</p>
+</div>
+<div class="paragraph">
+<p>These editpolicies should handle the tasks most closely associated with
+the model. In the logic example, this role is responsible for the LED&#8217;s
+increment and decrement behavior, which adds or subtracts one from the
+LED&#8217;s value.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 1%;">
+<col style="width: 99%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/important.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Implementing the command that performs
+delete can be difficult, especially when connections are involved. The
+command must consider whether the object being deleted has connections,
+or if children of the object being deleted have connections, and delete
+the connections as well. But, you don&#8217;t want to delete the same
+connection twice in cases where both source and target nodes are being
+deleted as part of multiple selection. The logic example&#8217;s delete
+command addresses all of these concerns.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sect3">
+<h4 id="_creation"><span id="creation">Creation</span></h4>
+<table class="tableblock frame-all grid-all stretch custom">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Tools</th>
+<th class="tableblock halign-left valign-top">Requests</th>
+<th class="tableblock halign-left valign-top">Edit Policies and Roles</th>
+<th class="tableblock halign-left valign-top">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">CreationTool<br>
+ </p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">REQ_CREATE<br>
+Create</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">CONTAINER_ROLE<br>
+LAYOUT_ROLE<br>
+TREE_CONTAINER_ROLE<br>
+ContainerEditPolicy<br>
+LayoutEditPolicy</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">CopyTemplateAction<br>
+PasteTemplateAction</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">TemplateTransferDropTargetListener<br>
+TemplateTransferDragSourceListener</p></td>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p><span class="image"><img src="images/interactcreate.gif" alt="image"></span></p>
+</div>
+<div class="paragraph">
+<p>A <code><strong>CreateRequest</strong></code> is used to ask an editpart to create a new child. The
+request is identified by the ID REQ_CREATE. Creation can occur through
+three different methods: clicking, dragging, or pasting. The request
+provides the location, object, and object type being created. The object
+and its type are provided by a <code><strong>CreationFactory</strong></code>. The request hides the
+factory and provides access to the created object directly, caching it
+in case multiple editpolicies all need access to the created object. In
+some cases, the request will contain a size attribute.</p>
+</div>
+<div class="paragraph">
+<p><strong>Producing CreateRequests</strong></p>
+</div>
+<div class="paragraph">
+<p>The creation tool provides a "loaded cursor" mode which will attempt to
+create an object at the mouse location when clicking. If the mouse is
+pressed and dragged, the tool will track the size of the rectangle
+defined by the user. The creation tool can be placed on the palette
+using a <code><strong>CreationToolEntry</strong></code>. When the mouse is released, the tool will
+either repeat the process or switch back to the default tool.</p>
+</div>
+<div class="paragraph">
+<p>Creation can also be performed using native Drag-and-Drop. The drag
+source can be anything, but it is typically the PaletteViewer. A palette
+entry taking a <em>template</em> is added to the palette. The
+<code><strong>TemplateTransfer</strong></code> is used to transfer the template, which is just an
+Object, from the drag source to the drop target. A
+TemplateTransferDragSourceListener must be added to the PaletteViewer.
+Similarly, the viewer must have a TemplateTransferDropTargetListener.
+Since a template is model-specific, the application must extend the drop
+target listener to convert the template into a CreationFactory for the
+request.</p>
+</div>
+<div class="paragraph">
+<p>A special palette entry called the <code><strong>CombinedTemplateCreationEntry</strong></code>
+supports both the creation tool and drag-and-drop style of creation.</p>
+</div>
+<div class="paragraph">
+<p><strong>Consuming CreateRequests</strong></p>
+</div>
+<div class="paragraph">
+<p>The target editpart is responsible for showing feedback and returning
+the command for creation. GEF provides two types of policies for
+handling creation. One type of policy is specific for the view in which
+creation occurs, either graphical or tree-based. This edit policy
+corresponds to either the LAYOUT_ROLE or the TREE_CONTAINER_ROLE.</p>
+</div>
+<div class="paragraph">
+<p>The other type of edit policy is specific to only the model, should
+applications wish to separate out the portion that is shared between
+graphical and non-graphical creation. In most cases, any kind of shared
+logic is in the command implementations, making this type of policy
+unnecessary.</p>
+</div>
+<div class="paragraph">
+<p>A <code><strong>LayoutEditPolicy</strong></code> handles the process of creation based on the
+container&#8217;s layout manager. For example, if the XYLayout is being used,
+then the resulting Command will need to associate an (x, y, w ,h)
+constraint with the created child. Layouts that don&#8217;t use constraints
+would require that the index of the drop location be determined. GEF
+provides abstract policies for the basic layout types.</p>
+</div>
+<div class="paragraph">
+<p>The <code><strong>TreeContainerEditPolicy</strong></code> is used for supporting creation in a
+tree-based viewer. The policy is responsible for determining the index
+of creation and showing feedback.</p>
+</div>
+<div class="paragraph">
+<p>The <code><strong>PasteTemplateAction</strong></code> can be used to create objects without the
+mouse. This is important for accessibility. The <code><strong>CopyTemplateAction</strong></code> is
+added to the Palette. When the user invokes this action, an internal
+mechanism copies the transfer so that it can be pasted in a viewer. When
+paste occurs, the PasteTemplateAction retrieves the template object,
+constructs a CreateRequest, and sends it to the selected editpart. Mouse
+location is not available in this interaction. Paste is only enabled
+when the selection is exactly one editpart.</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 1%;">
+<col style="width: 99%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/important.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">When a creation command is redone, it
+must restore the original child that was created the first time it was
+executed. If it creates a new object, then subsequent commands will fail
+on redo when they try to modify the originally created child.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="sect3">
+<h4 id="_moving_and_resizing">Moving and Resizing</h4>
+<table class="tableblock frame-all grid-all stretch custom">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Tools</th>
+<th class="tableblock halign-left valign-top">Requests</th>
+<th class="tableblock halign-left valign-top">Edit Policies and Roles</th>
+<th class="tableblock halign-left valign-top">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">DragEditPartsTracker<br>
+ResizeTracker</p></td>
+<td class="tableblock halign-left valign-top"><div class="content"><div class="paragraph">
+<p>ChangeBoundsRequest<br>
+AlignmentRequest</p>
+</div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 34%;">
+<col style="width: 33%;">
+<col style="width: 33%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">REQ_MOVE<br>
+REQ_ADD<br>
+REQ_ORPHAN</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"> </p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">REQ_CLONE<br>
+REQ_ALIGN<br>
+REQ_RESIZE</p></td>
+</tr>
+</tbody>
+</table></div></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">LayoutEditPolicy<br>
+ResizableEditPolicy<br>
+ContainerEditPolicy</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">AlignmentAction<br>
+MatchSizeAction</p></td>
+</tr>
+</tbody>
+</table>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 50%;">
+<col style="width: 50%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="image"><img src="images/interactmove.gif" alt="image"></span><br>
+<strong><em>move interaction</em></strong></p></td>
+<td class="tableblock halign-right valign-top"><p class="tableblock"><span class="image"><img src="images/interactresize.gif" alt="image"></span><br>
+<strong><em>resize interaction</em></strong></p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p>The DragEditPartsTracker extends basic selection behavior to allow the
+selected parts to be dragged within their graphical viewer. Dragging the
+selected parts can result in three potential interactions: move,
+reparent, and clone. All three use the <code><strong>ChangeBoundsRequest</strong></code>, which
+extends GroupRequest to include a size delta, move delta, and mouse
+location.</p>
+</div>
+<div class="paragraph">
+<p>While dragging the selection, if the tracker targets the part&#8217;s original
+parent, the request is typed as <code><strong>REQ_MOVE</strong></code>. If the target changes, the
+interaction becomes a reparent. For a reparent, a request of type
+<code><strong>REQ_ORPHAN</strong></code> is sent to the old parent, while the new target is sent a
+request of type <code><strong>REQ_ADD</strong></code>. When the CTRL key is pressed (ALT on the
+Mac), the operation is always a <code><strong>REQ_CLONE</strong></code>, which is only sent to the
+target part.</p>
+</div>
+<div class="paragraph">
+<p>All of these requests are related in that they require the target to
+process a rectangle and a mouse location. The LayoutEditPolicy is
+responsible for handling each of these request types. For layouts which
+use constraints, each part&#8217;s original bounds is taken and modified by
+the size and move deltas to determine a new bounds, for which a
+corresponding constraint is found. For index-based layouts, the mouse
+location is used to establish the new index.</p>
+</div>
+<div class="paragraph">
+<p>A <code><strong>ContainerEditPolicy</strong></code> can optionally be used to contribute additional
+commands (not related to the layout) during ADD, ORPHAN, and CLONE
+requests.</p>
+</div>
+<div class="paragraph">
+<p><strong>Resizing</strong></p>
+</div>
+<div class="paragraph">
+<p>Resizing falls under the same category as changing bounds. Note that
+when resizing either the top or left sides, the location of the part is
+also changed. Resizing only makes sense for layouts with constraints,
+such as XYLayout. The <code><strong>ResizableEditPolicy</strong></code> adds up to eight resize
+handles to its host. When the Selection Tool is clicked on one of these
+resize handles, a <code><strong>ResizeTracker</strong></code> performs a resize on the selected
+parts understanding "resize". SHIFT and CTRL key modifiers can be used
+to constrain the resize operation.</p>
+</div>
+<div class="paragraph">
+<p>The types of handles available on an editpart depend on the layout
+manager in which its figure is placed. For example, parts inside a table
+might have handles for adjusting insets, padding, column span, or other
+attributes. Some layouts don&#8217;t need any handles, but four corner handles
+should be added just to indicate selection. Dragging these handles would
+be the same as dragging the part itself.</p>
+</div>
+<div class="paragraph">
+<p>Because of the relationship between handles and layouts, it is
+recommended that the <code><strong>PRIMARY_DRAG_ROLE</strong></code> editpolicy be installed by the
+parent&#8217;s <code>LayoutEditPolicy</code>, which defines abstract methods for this
+purpose. If a container changes layout managers during editing,
+typically the layout policy gets swapped with one for the new layout
+manager. The new policy then replaces the stale <code><strong>PRIMARY_DRAG_ROLE</strong></code>
+policies on each child.</p>
+</div>
+<div class="paragraph">
+<p>The <code><strong>MatchSizeAction</strong></code> matches the size of the selected parts to that of
+the primary selected part&#8217;s size. This action is implemented in a way
+similar to manually resizing the individual parts, and it uses the same
+request and type.</p>
+</div>
+<div class="paragraph">
+<p>The <code><strong>AlignmentAction</strong></code> uses an <code><strong>AlignmentRequest</strong></code>, which extends
+ChangeBoundsRequest. When using a ChangeBoundsRequest, the part&#8217;s
+current placement in the Control (in absolute coordinates) is passed to
+the request, which then returns a modified version. Using this pattern,
+alignment is able to adjust each part&#8217;s rectangle by different amounts.
+In most cases, alignment can be treated no differently than a move. This
+action aligns all selected parts with one of the edges of the primary
+selected part.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_connection_creation">Connection Creation</h4>
+<table class="tableblock frame-all grid-all stretch custom">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Tools</th>
+<th class="tableblock halign-left valign-top">Requests</th>
+<th class="tableblock halign-left valign-top">Edit Policies and Roles</th>
+<th class="tableblock halign-left valign-top">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">ConnectionCreationTool<br>
+ConnectionDragCreationTool</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">CreateConnectionRequest<br>
+REQ_CONNECTION_START<br>
+REQ_CONNECTION_END</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">GraphicalNodeEditPolicy<br>
+NODE_ROLE</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"> </p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p><span class="image"><img src="images/interactconnect.gif" alt="image"></span></p>
+</div>
+<div class="paragraph">
+<p>The <code><strong>ConnectionCreationTool</strong></code> is used to create a new connection between
+nodes. This interaction requires the user to activate the tool
+(typically using the palette), and then click on two editparts
+supporting connections. The creation can be aborted by pressing the ESC
+key. The <code><strong>ConnectionDragCreationTool</strong></code> is similar, but the interaction is
+a single mouse drag. This tool can be returned as the drag tracker from
+a handle or even an editpart in some cases.</p>
+</div>
+<div class="paragraph">
+<p>The process is separated into two parts. The first part is defining the
+<em>source</em> of the connection. The source is a node, but it may also
+include a specific "port" on that node. The tool uses a
+<code><strong>CreateConnectionRequest</strong></code> identified by REQ_CONNECTION_START to
+determine the target editpart and ask it for a command. However, this is
+only the first half of creating the connection, so the command is not
+complete yet. The tool will not attempt to execute this command or even
+ask if it is executable. This command is only used to pass information
+to the target editpart.</p>
+</div>
+<div class="paragraph">
+<p>The second part is to define the target node for the connection. The
+tool uses the same request but retypes it as REQ_CONNECTION_END. The
+command returned by the source node is now stored on the request and
+passed during the second part of the interaction. The target is asked
+for the final command that performs the entire creation of the
+connection. Any command can be returned at this point, including the
+command provided on the request, updated with the target node
+information. At this point, enablement will be determined by asking the
+command if it can be executed. Creation ends by executing the command.</p>
+</div>
+<div class="paragraph">
+<p>During the first and second steps, the editpart being targeted as the
+source or target node is asked to show <strong>target</strong> feedback. The editpart
+might visually highlight various attachment points or simply indicate
+that it is the target.</p>
+</div>
+<div class="paragraph">
+<p>The source node editpart is also asked to show <strong>source</strong> feedback during
+creation. The provided <code><strong>GraphicalNodeEditPolicy</strong></code> can be used to display
+creation feedback. This policy will create a connection feedback figure,
+and set its anchors using the <code><strong>NodeEditPart</strong></code> interface. This mix-in
+interface for <code><strong>GraphicalEditPart</strong></code> is used both during creation feedback,
+and when the connection&#8217;s editpart is created, to provide anchor points.</p>
+</div>
+<div class="paragraph">
+<p>The "source" and "target" nodes should not be confused with "source" and
+"target" feedback. For feedback, "source" simply means show the feedback
+for the connection, while "target" means highlight the mouse target.</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_editing_connections">Editing Connections</h4>
+<table class="tableblock frame-all grid-all stretch custom">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Tools</th>
+<th class="tableblock halign-left valign-top">Requests</th>
+<th class="tableblock halign-left valign-top">Edit Policies and Roles</th>
+<th class="tableblock halign-left valign-top">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">ConnectionEndpointTracker</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">ReconnectRequest<br>
+REQ_RECONNECT_SOURCE<br>
+REQ_RECONNECT_TARGET</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">ConnectionEndpointEditPolicy<br>
+ENDPOINT_ROLE<br>
+GraphicalNodeEditPolicy<br>
+NODE_ROLE</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"> </p></td>
+</tr>
+</tbody>
+</table>
+<div class="paragraph">
+<p><span class="image"><img src="images/interactreconnect.gif" alt="image"></span></p>
+</div>
+<div class="paragraph">
+<p>By dragging the endpoints of an existing connection, its source or
+target can be changed. This includes changing "ports" on the same node
+editpart. This interaction is called reconnecting.</p>
+</div>
+<div class="paragraph">
+<p>A connection adds handles at its endpoints by installing a
+<code><strong>ConnectionEndpointEditPolicy</strong></code> with the ENDPOINT_ROLE. Each of these
+handles returns a tracker for reconnecting the corresponding end of the
+connection. This policy is also responsible for showing the connections
+feedback during the interaction. This policy does not return commands
+and therefore is not abstract. The reconnect command comes from the new
+target node.</p>
+</div>
+<div class="paragraph">
+<p>As the source or target endpoint is dragged, the tracker sends source
+feedback requests to the connection, and target feedback requests to the
+current target if there is one. The tracker uses a <code><strong>ReconnectRequest</strong></code>
+typed as either a source or target reconnect.</p>
+</div>
+<div class="paragraph">
+<p>The target node&#8217;s GraphicalNodeEditPolicy is responsible for showing
+target feedback and returning the actual command to perform the
+reconnect. As with creation, the target editpart should implement the
+<code><strong>NodeEditPart</strong></code> interface, which allows the ConnectionEndpointEditPolicy
+to snap the feedback to the nodes anchor(s).</p>
+</div>
+</div>
+<div class="sect3">
+<h4 id="_bending_connections">Bending Connections</h4>
+<table class="tableblock frame-all grid-all stretch custom">
+<colgroup>
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+<col style="width: 25%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-left valign-top">Tools</th>
+<th class="tableblock halign-left valign-top">Requests</th>
+<th class="tableblock halign-left valign-top">Edit Policies and Roles</th>
+<th class="tableblock halign-left valign-top">Actions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">ConnectionBendpointTracker</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">BendpointRequest<br>
+REQ_MOVE_BENDPOINT<br>
+REQ_CREATE_BENDPOINT</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">BendpointEditPolicy<br>
+CONNECTION_BENDPOINTS_ROLE</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"> </p></td>
+</tr>
+</tbody>
+</table>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 99%;">
+<col style="width: 1%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Certain connection routers accept
+routing constraints (typically a list of <code><strong>BendPoints</strong></code>). Install a
+<code><strong>BendpointEditPolicy</strong></code> using the <code><strong>CONNECTION_BENDPOINTS_ROLE</strong></code> for editing
+the connections routing constraints. This editpolicy requires a router
+that takes a List of BendPoints. During selection, the policy will add
+normal handles to existing bendpoints on the connection. It adds smaller
+handles where the user can create new bendpoints.<br>
+Each handle provides a <code><strong>ConnectionBendpointTracker</strong></code>. This tool sends a
+<code><strong>BendpointRequest</strong></code> back to the connection editpart for showing feedback
+and obtaining the command to perform the bend. For existing bendpoints,
+the request is typed as <code><strong>REQ_MOVE_BENDPOINT</strong></code>, otherwise it is
+<code><strong>REQ_CREATE_BENDPOINT</strong></code>. It is up to the editpolicy to determine when
+moving a bendpoint back to its natural placement should result in its
+removal.</p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/interactbend.gif" alt="image"></span></p></td>
+</tr>
+</tbody>
+</table>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 1%;">
+<col style="width: 99%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/interactbendindex.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">This picture shows a selected
+connection in the Logic Example with a single Bendpoint. The
+<code><strong>ShortestPathConnectionRouter</strong></code> has inserted additional bends in the
+connection to avoid figures. The handles for creating and moving
+bendpoints are labeled with the index that the BendpointRequest will
+contain. The index is the same as the current (or eventual) index of the
+bendpoint in the routing constraint&#8217;s List.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div class="sect2">
+<h3 id="_highdpi_support"><span id="highdpi-support">HighDPI Support</span></h3>
+<div class="paragraph">
+<p>The <code><strong>Figures</strong></code> used for visualization of the <code><strong>EditParts</strong></code> are painted using absolute coordinates. When used in
+combination with fractional scaling, the resulting rounding errors may cause glitches and other visual artifacts in the
+editor. GEF provides an experimental mode, where the scaling is not done by SWT, but rather by Draw2D.</p>
+</div>
+<div class="paragraph">
+<p>By setting the <code><strong>draw2d.enableAutoscale</strong></code> system property, the native auto-scaling functionality of the <code><strong>Canvas</strong></code>,
+which is normally provided by SWT, is replaced by a Draw2D-based scaling. A <code><strong>ZoomChanged</strong></code> is hooked to the
+<code><strong>EditPartViewer</strong></code>, listening to changes to the <code><strong>monitorScale</strong></code> of the underlying <code><strong>Control</strong></code> and setting the current
+zoom as property of the viewer. The <code><strong>RootEditPart</strong></code> listens to changes of this property and updates the scale of its
+<code><strong>ScalableFigure</strong></code>.</p>
+</div>
+<div class="paragraph">
+<p><span class="image"><img src="images/highdpi.svg" alt="Relation between the FigureCanvas" width="EditPartViewer and RootEditPart with respect to the device zoom"></span></p>
+</div>
+<div class="paragraph">
+<p><span class="image"><img src="images/important.gif" alt="image"></span> Fractional scaling is currently only supported for Windows, where this system property
+is enabled by default. On Linux and MacOS, this system property is ignored.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

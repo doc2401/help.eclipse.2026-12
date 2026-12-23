@@ -1,0 +1,150 @@
+Signature-Version: 1.0
+Created-By: 11.0.32.1 (Eclipse Adoptium)
+SHA-256-Digest-Manifest: JBcAdKCq3XzV79gnYaz/c3ejXlYBsFNcj1vA80uAy6M=
+SHA-256-Digest-Manifest-Main-Attributes: kVZVpCxnw6wff52FYll1pt9zJ0OWlgV
+ 5Ywp3s5DuJqk=
+
+Name: doc/images/QuickFixes.png
+SHA-256-Digest: E0fEz9HUwFBZ5skgL+cfGf0N1Y+TQN8ExR93qEydEeM=
+
+Name: plugin.xml
+SHA-256-Digest: EG7UZHu5svdKwCSznImEXIRJRkzqLKa8oTm8/7VXD54=
+
+Name: doc/images/DebugSession.png
+SHA-256-Digest: OvL3/W/4kC5km9w7ef7dEMjy5OsUGicxnfZPif0HXG0=
+
+Name: doc/images/InstallFeaturesAndPlugins.png
+SHA-256-Digest: UaYycLVS+N8cT+sqZCsYxOk7yjNVo6NuhkSSyIv3JGY=
+
+Name: doc/images/RefactorWrapInFor.png
+SHA-256-Digest: kyJay5bo4upLDk6ERzB4WyApNbf462x0gSiWvEq5ZW0=
+
+Name: doc/images/RunAs.png
+SHA-256-Digest: 9XmuWK3e0I5JAydLPmCDWnOkzpluLnppkgAFOzddNmQ=
+
+Name: doc/images/UnactivBreakpoint.png
+SHA-256-Digest: kHktuqoLjxmuSc4ssxKwb+ISWdsWP+NFdZ8iR1hBLhA=
+
+Name: doc/images/MigrationMenu.png
+SHA-256-Digest: 9tsvMJhxGex8VKAE17+MnITCUI7K0KAKGxlTmtM7fxk=
+
+Name: doc/images/OpenDeclaration.png
+SHA-256-Digest: 3owncevEGwEE9j7Kk5aGwdKv60mW+CXflAfyxOUjSz4=
+
+Name: doc/images/ProfileLaunchConfiguration.png
+SHA-256-Digest: Aa1mgtO/9drRaH9P7SUhW+NFF1rWT9UHpeCzCt5hlf0=
+
+Name: doc/images/DebugAs.png
+SHA-256-Digest: Rwc4iKgMD1Q1eSrR5KFxRkEhlSaVG+zAMo5vcE4qJdA=
+
+Name: doc/images/Breakpoint.png
+SHA-256-Digest: beWzPk/9usxO0BCKu2Qy2lRNmqpXYan012NdzVNwCos=
+
+Name: doc/images/NewProjectWizard.png
+SHA-256-Digest: HkudVHSjott+I1/dzBk7F3ZBLZaSV9DbwGHXEfLog3M=
+
+Name: doc/images/RefactorWrapInProtected.png
+SHA-256-Digest: l8crO6FmtE1mT3kHFOiWbPnxGUeR+L3m9JzJuC+fH7c=
+
+Name: doc/index.html
+SHA-256-Digest: ccxpy0okd3jV3GlICYopzEAwf6d4JOdvnT+0bdO8DcA=
+
+Name: doc/images/ErrorFile.png
+SHA-256-Digest: LqevrzhsEmLyK4xoyW0j0RiBrE5A0cG/E3GTD5MjOQc=
+
+Name: doc/images/Coverage.png
+SHA-256-Digest: tsXdz5bk9UGEQRXYCjn2QM7eVrDk+xGdz6iHMBa29s0=
+
+Name: doc/images/IndentationIssue.png
+SHA-256-Digest: 7yzvVuEq4qaPt0bzMe/zHTqehCC9tgrOPZYEBxycngs=
+
+Name: doc/images/NewOtherMenu.png
+SHA-256-Digest: J0ivZ53EF7y3wuV21r8zwQMJpT8qVxPoQrRZIs9m5aQ=
+
+Name: doc/images/LauncherGenerators.png
+SHA-256-Digest: XBFGqO7BzD8fsdJ4ZDh51KLZvngSpR20NMcRo6KwCYA=
+
+Name: plugin.properties
+SHA-256-Digest: X/2nC1x9gDmbdbKpXx5HPiv8gRH0tHGTDR0VuQvwcMk=
+
+Name: doc/images/Indentation.xcf
+SHA-256-Digest: dMr62ww1Hdl2dG0zaXy9z1lxXAhUh5zlgfhpyg3w3H4=
+
+Name: doc/images/InstallDependencies.png
+SHA-256-Digest: nyM+7boQxyAvKs+iIIzf3RlzD9b5GehcYUy7u8r1Jik=
+
+Name: doc/images/JavaGenerators.png
+SHA-256-Digest: Y2nNV18NgkpNzvdBVhoEhK5WKx8c1bFvWpFt8IThtF0=
+
+Name: doc/images/NewModuleWizard.png
+SHA-256-Digest: 8rIAc4OT42NTr7bNU5OH9hkhyYiQWTjjnNvnir1ybk8=
+
+Name: about.html
+SHA-256-Digest: ZkwmTBZyX4/9ZHYFw7/vO4IxgASZ4PERcsptopzOc88=
+
+Name: doc/images/ErrorInProblemsView.png
+SHA-256-Digest: kqMPFBtrlT6ROB7yyVb23EE1gyxxU9+Ti80JYut2oZU=
+
+Name: doc/images/NewModuleContents.png
+SHA-256-Digest: TmJ0gsfkwZDpBijzWLDOwiEi5i40rE/5C8J/mN6X4zs=
+
+Name: doc/images/RefactorWrapInIf.png
+SHA-256-Digest: Vhk7kL3oACBNbvKPMwZDDhoDu9FwpcMb67nLjl+M87A=
+
+Name: doc/images/RefactorWrapInLet.png
+SHA-256-Digest: lxetMY4Ha96FKxfBLeidpeuX73ykzlNe4PbkuOAoGAA=
+
+Name: doc/images/ShowReferences.png
+SHA-256-Digest: +EAV2CTKSyqaiMUQeI8R0QAVLCs40KbKANWosnQI7WI=
+
+Name: doc/images/SyntaxHighlighting.png
+SHA-256-Digest: pxlZcCln7MDfD/C7b3KY+R3DuxDAanPqNV2YQXEvJS4=
+
+Name: doc/images/ContentAssistMetamodel.png
+SHA-256-Digest: TGmeYMALUE51cy7n4apbJwM6Wx9I4CK/7wUEdOh7APA=
+
+Name: doc/images/Indentation.png
+SHA-256-Digest: gddpnD79rDI54gpe2k+pvhGmlAVpKoP8Z7B4gGvKP5c=
+
+Name: doc/images/ProfileFile.png
+SHA-256-Digest: j9mR1mHeC5m9pLgUZ6GhHsZkke1t4IA5CufY6ZYn+Hc=
+
+Name: doc/images/VariablesView.png
+SHA-256-Digest: XMowI73WIU4QhdtLkgTGcbx1lW2gQHU7Ys69GpmLNb4=
+
+Name: doc/images/RefactorExtractTemplate.png
+SHA-256-Digest: dgBopAhnR4rolCa8kHhN7pFzztLDYsFaumIA0Vw2iac=
+
+Name: doc/images/RefactorOrigin.png
+SHA-256-Digest: hsCO9XezdrVS6Z1uaoGEQCvR5aLLrUikDT6dsgugIlw=
+
+Name: doc/images/RefactorRename.png
+SHA-256-Digest: hbfhp6t1ExLboccx9Ud7waY4uteYSKtUf2+9JJqgNjc=
+
+Name: doc/images/NewWizardDialog.png
+SHA-256-Digest: XR/FrGv1qBKcX3avROglIQiV1KtXrFWxf4z07eURx7I=
+
+Name: doc/images/Outline.png
+SHA-256-Digest: 2UHRwVNHEPQDzRimlDlcRgTXZSRTmWoVRR7C2wt9Ua8=
+
+Name: doc/images/ProfileAs.png
+SHA-256-Digest: hYpu0kaS2Rj9EIEl9eWZj85uPXFvb4wl7h/5wmb0KQ0=
+
+Name: toc.xml
+SHA-256-Digest: LmEsDJoViLwYUSSDS1V7VvmQbOId3QzudMwVwQoYAOY=
+
+Name: doc/images/NewProject.png
+SHA-256-Digest: QPH/WpV5EtyUdfX++Fl2/T1TP6n2vt5rVJwC4XwVXVI=
+
+Name: doc/images/QuickOutline.png
+SHA-256-Digest: 0j0BcWSk/RhQwSrIL/RLc4vo8IzZ/Gz1+5CWSHvDud4=
+
+Name: doc/images/ErrorMarker.png
+SHA-256-Digest: Z2Cxj1ciS9eXcIv4G8RJ8MxfvKZHlnqxVRBwiuTbaOs=
+
+Name: doc/images/ErrorTooltip.png
+SHA-256-Digest: TASoh9atTezzBZxkAnt4g//un8ucW8auf2cErkl5pbk=
+
+Name: doc/images/LaunchConfig.png
+SHA-256-Digest: P9t2DwTUZZf3OJo0pLDD6bse1jXrxdumh4bSYa/9hi0=
+

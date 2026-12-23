@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Build-Jdk-Spec: 25
+Bundle-ManifestVersion: 2
+Bundle-Name: %Bundle-Name
+Bundle-SymbolicName: org.eclipse.linuxtools.systemtap.ui.doc;singleton:=
+ true
+Bundle-Version: 2.6.5.202612011959
+Bundle-Vendor: %providerName
+Require-Bundle: org.eclipse.help
+Bundle-Localization: plugin
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-linuxtools/
+ org.eclipse.linuxtools;path="systemtap/org.eclipse.linuxtools.systemtap
+ .ui.doc";commitId=47a156d13e200ad03bd1d7ffa282756df7258bed
+Bundle-License: Eclipse Public License v2.0
+

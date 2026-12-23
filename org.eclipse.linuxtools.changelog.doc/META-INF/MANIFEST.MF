@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Build-Jdk-Spec: 25
+Bundle-ManifestVersion: 2
+Bundle-Name: %Bundle-Name
+Bundle-SymbolicName: org.eclipse.linuxtools.changelog.doc;singleton:=tru
+ e
+Bundle-Version: 2.7.1.202612011959
+Bundle-Vendor: %providerName
+Require-Bundle: org.eclipse.help
+Bundle-Localization: plugin
+Automatic-Module-Name: org.eclipse.linuxtools.changelog.doc
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-linuxtools/
+ org.eclipse.linuxtools;path="changelog/org.eclipse.linuxtools.changelog
+ .doc";commitId=47a156d13e200ad03bd1d7ffa282756df7258bed
+Bundle-License: Eclipse Public License v2.0
+

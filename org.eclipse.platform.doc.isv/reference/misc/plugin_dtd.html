@@ -1,0 +1,40 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+
+<meta name="copyright" content="Copyright (c) IBM Corporation and others 2000, 2011. This page is made available under license. For full details see the LEGAL in the documentation book that contains this page." >
+
+<meta charset="utf-8">
+
+<title>Plug-in manifest dtd</title>
+</head>
+
+
+<body lang="EN-US">
+
+<pre>&lt;?xml encoding=&quot;US-ASCII&quot;?&gt;
+&lt;?eclipse version=&quot;3.2&quot;?&gt;
+
+&lt;!ELEMENT plugin (extension-point*, extension*)&gt;
+
+&lt;!ELEMENT fragment (extension-point*, extension*)&gt;
+
+&lt;!ELEMENT extension-point EMPTY&gt;
+&lt;!ATTLIST extension-point
+ name                CDATA #REQUIRED
+ id                  CDATA #REQUIRED
+ schema              CDATA #IMPLIED
+&gt;
+
+&lt;!ELEMENT extension ANY&gt;
+&lt;!ATTLIST extension
+ point               CDATA #REQUIRED
+ name                CDATA #IMPLIED
+ id                  CDATA #IMPLIED
+&gt;
+</pre>
+
+</body>
+
+</html>

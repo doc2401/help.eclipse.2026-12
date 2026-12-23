@@ -1,0 +1,2635 @@
+Signature-Version: 1.0
+Created-By: 11.0.32.1 (Eclipse Adoptium)
+SHA-256-Digest-Manifest: mgc0Km0Sb4S1Az28Q1A7Zl3vIqXs0EkV7arJbrSawPU=
+SHA-256-Digest-Manifest-Main-Attributes: dFcn0wBqOLcm40Ui8dFIe0x7Zq7i22M
+ YHlnZ+gUGzls=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/util/package-frame.html
+SHA-256-Digest: nyllHkZ6DYcdp2/Qa8NMNEwocue2bX3EjwAAl3PFu3Y=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/package-use.html
+SHA-256-Digest: jexv1nNB5vc3CYrDSusiZvI2Zdk5cyrga1UNX6sLzCQ=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/WorkspaceToInstallationsMapEn
+ tryImpl.html
+SHA-256-Digest: +YqN9iG9nXtN2iBZrW3cmB5pA20lR/76NIU5BLkMzMo=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/impl/ProjectSetImportTa
+ skImpl.html
+SHA-256-Digest: x1C9d+rcyw/7IYvrNU4RGYNTKz5ZJXKCKVA5e1uFujU=
+
+Name: html/user/wizard/ProgressPage.images
+SHA-256-Digest: OjwaPBuqHMIsN8ktgdYH0QDTztEuM6GRgWdr04Jcokk=
+
+Name: images/trees/CFQnYaz5SWFYqU9HbRhlDDtKPq8=.png
+SHA-256-Digest: 1MBEjZpFwHWgq85SuasKNW2LdCkiEpr4S6YrZullcvY=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/impl/class-use/JRETaskImpl.htm
+ l
+SHA-256-Digest: wqCkSYliCssofJMplbP45MKgzpgoOyLOIqhdgp0Mfh8=
+
+Name: javadoc/org/eclipse/oomph/setup/Product.html
+SHA-256-Digest: or+7SgymPc8+x55ONEmTHAtbyihv3DI0ekT6UFo+Mdw=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/class-use/Workbench
+ PackageImpl.html
+SHA-256-Digest: z7mZ7QCc+fzZto/jR6Cqp9zMj/GExxWkDaGa4+asO+0=
+
+Name: images/trees/PwfTDhu_ik59Van87fd2WMcH-EM=.png
+SHA-256-Digest: 7ntni//GZAwOpMXEsL8CWfH2qTrx4ppok5e2snlc408=
+
+Name: javadoc/org/eclipse/oomph/setup/editor/package-use.html
+SHA-256-Digest: AlzN0Jc1wtHEnEf2lPWrr01i0J/swwoyqJqWtwEGkmQ=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/impl/SetupTargletsPackage
+ Impl.html
+SHA-256-Digest: sdVurHpttJ8JkqFOdvtyosBJ4lnBHijr5ESygjeUqYE=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/impl/ProjectSetFactoryI
+ mpl.html
+SHA-256-Digest: vOcXoAGY+3stPUkX0aw1vxWCUqDPA42ctk8MsqOI1CE=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/package-use.html
+SHA-256-Digest: mid2aRegRSnN/0oj4E4RqmmpiKdeN0fRnId6MY3azAw=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/class-use/KeyBindingTask
+ .html
+SHA-256-Digest: LzhLAnGbaifxiT8JF/dZB4uCoOzSL2KPHisVmPg/TJk=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/class-use/ProjectsImportT
+ ask.html
+SHA-256-Digest: ZZqMPHQV1sSUI8rpe445bgaFcMiT6E02HXetEOoW5/0=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/VariableTaskImpl.ht
+ ml
+SHA-256-Digest: PCDCHnHe1MdKcNGiKfM0PZCkd9Bmz9epDA/gHvAioBA=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/Index.html
+SHA-256-Digest: yWWkN7PmDQihYcRXHeSbKarT0Xs8qUSZGDTBmjUe6MA=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/CatalogSelectionImpl.html
+SHA-256-Digest: QxPbBnwrCs9XuVkhZZkEsg5YsVW77xE5FKlLnPkYUM0=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/ProjectContainer.html
+SHA-256-Digest: lYIDwmEj/dL6f/wgo49rINwboyiSrOKBrpPjMXtg4DM=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/package-frame.html
+SHA-256-Digest: /JN6Xfgb1jjP3puk1FTq9PzN/WMiUmOFBbCPCPF7+p8=
+
+Name: images/trees/XEqimyp8votHSPXcgY6EYolpiRM=.png
+SHA-256-Digest: QcKf5tbVDZhAgIidZalHORrVNbT5nxI5ObOQVHC2ipo=
+
+Name: images/trees/tZlwo3sAaCE887VCRTkbIDIy5-E=.png
+SHA-256-Digest: Rchj+qfFS2ZI+w4blr/psj7dvNKaoWxaDs+qCJwTFsk=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/SetupWorkingSetsPackag
+ e.html
+SHA-256-Digest: KW8qh/g00hXlvrl4AUIuCydd30bEVpAOZ/Tq3NtrsIA=
+
+Name: javadoc/org/eclipse/oomph/internal/setup/pde/class-use/PDEPlugin.I
+ mplementation.html
+SHA-256-Digest: EpTyLIn63KiEdbpCnORH0mgMzw+77upwnfk/oxOj3/w=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/ProductToProductVersionMapEnt
+ ryImpl.html
+SHA-256-Digest: RlM+zRmOg9Cl2D523DuBmV05HzbjFM+Eh5OrbQDqIAk=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/impl/P2TaskImpl.html
+SHA-256-Digest: m885YJsj3rV2I9yaEWzgreMDYw+Vb9DrpKyqjzyOTpU=
+
+Name: about.mappings
+SHA-256-Digest: R0CAta69FrTSXk4Yu6NJbDnyK9/bHfh+B8BhVI52cxU=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/util/class-use/Launching
+ Switch.html
+SHA-256-Digest: tDiJdjPm6kRj/iyogwUPbil9EyZkK6SBJzYIiZjV1CU=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/IndexImpl.html
+SHA-256-Digest: OZwJoF2MyQaYSSt/BFZpc+in04uI+2cA61kdmbHHy30=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/impl/LaunchingPackageImp
+ l.html
+SHA-256-Digest: fCpNLizZ8ZG4Bw1jDfQ8kvFNAD8mY8XnoDuqKQiOmR4=
+
+Name: javadoc/org/eclipse/oomph/setup/log/package-frame.html
+SHA-256-Digest: JxWk2xk0ZZzLtwWFhuDLelO+7u/IUIts1H8N/ErVRA8=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/SetupWorkingSetsPackag
+ e.Literals.html
+SHA-256-Digest: XuxhGup1KuR8CHkokTgcWLphJdVAJusiG1utAKxLQIE=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/util/class-use/MylynAdapterF
+ actory.html
+SHA-256-Digest: DairAJ/9FpTB5GnBq+9FABG9BNrpkqrnhkt7UWVzCGk=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/SetupP2Package.Literals.html
+SHA-256-Digest: BehJPo4iVWsKfAKPrCqZnCPIlMAAaZTrHhTn4XJjI/0=
+
+Name: javadoc/org/eclipse/oomph/setup/util/DownloadUtil.html
+SHA-256-Digest: oCwo6sEiVMUS6cKR0R0WNxAucZGl9vMqr76aBhWZ5aw=
+
+Name: html/user/wizard/DocProgressPage.html
+SHA-256-Digest: RdyALHxAlpstbUTGWhbmM4jIs2EK0ULk3aInlwLrLOM=
+
+Name: javadoc/org/eclipse/oomph/setup/git/GitCloneTask.html
+SHA-256-Digest: givN7vk4n8tFG3GeB7VdqVJq+GnJNz/WiT+9eRReUNI=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/util/package-summary.html
+SHA-256-Digest: kdjVc+KgzbUJn6VKu7SgZkPiQIXt6SHk6wTbX9f7Uos=
+
+Name: html/concepts/DocScope.html
+SHA-256-Digest: WaOCJPeVUvrEQxbdEPMwPxC8mw9wfI1udbncaEMlYdc=
+
+Name: html/user/wizard/ConfirmationPage.images
+SHA-256-Digest: 9Go/Ku3ucHcWOl9m3P9UxXtdygRh6M1zLfp2bLIjNv4=
+
+Name: images/trees/6AEYv1O6zoEl3yp2A7vRBHZeSAo=.png
+SHA-256-Digest: mUtSx/mAcL16YuKBAaDBuXANkm3PTJ0V3L6xu7gtV9Q=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/InstallationToWorks
+ pacesMapEntryImpl.html
+SHA-256-Digest: WImlTPEBqkw5VbcbjNszWohO1mP5cwCa1rG8GhoWaH4=
+
+Name: images/trees/KgDEQZ0mKFYEuSPtUs3Ll6dUCUI=.png
+SHA-256-Digest: NHGbpK0Zg5bebxBzMEb/F1CjeaHS4meF/HnTn421JEQ=
+
+Name: javadoc/org/eclipse/oomph/setup/AttributeRule.html
+SHA-256-Digest: +EgXAO4mnl8EqHOWyTPGwGqkPsKZfaiZ1s4MopB+fVE=
+
+Name: images/trees/GgbjK-yq4E38L6FLWgSCGDIDbMk=.png
+SHA-256-Digest: kezH31zFKZLjX61AgHQiTv9Oevmu6qtZdpf9lahPT/I=
+
+Name: javadoc/org/eclipse/oomph/setup/util/SetupSwitch.html
+SHA-256-Digest: FJjwoSNLiBvab0kpQl97ymbyq83AhFnAnfUfjdOb6Kg=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/UserImpl.html
+SHA-256-Digest: aoIj/clW+EBVBa6BqzxlbrsyVF1Zrp58iNnaxphyQHU=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/util/PDEAdapterFactory.html
+SHA-256-Digest: BGGFyICqrKciCKQ7GAMv/SmzrSTUGNgJ7X73cxwpd0E=
+
+Name: images/trees/ZhO_6FbqmsbeHn29eT4-F-buauY=.png
+SHA-256-Digest: ug66ocfpDikVfAGanrLtGDLLFuD2slUNUMLN/AQXxP8=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/LicenseInfo.html
+SHA-256-Digest: EupBhssSHqE1NvFhn9bmDc7W34TCTIngtrndEXIt4zg=
+
+Name: images/trees/VHNqLZSGOPVfcDa8ypCyD-uiwIk=.png
+SHA-256-Digest: kcCvExspMDY5NhCCUs8Swy+e+yWJpEtnnQK/b0Nlw3w=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/ProjectsPackage.html
+SHA-256-Digest: G1EYJOgA8c7OMHjJmSil5MtjnhvqwfDj/jk4ZTLHuRs=
+
+Name: images/trees/k3Fhn9GlPO6iP36cYEHyzozjtQI=.png
+SHA-256-Digest: yYW5/abCaSHm9enImYvE9Gg1AqcoEhm5fIH/KuDzGYA=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/ResourceCopyTaskImp
+ l.html
+SHA-256-Digest: rwU56P3LbsH0qJh0VYdohKcGF0T4MUbG27Ud4oyHBdY=
+
+Name: images/trees/dkFZXhn3yqNbmtvRldiU-a-0VZI=.png
+SHA-256-Digest: sEZ7pBo6V0m3dkDlBdCtDDuEnMXgI2I0SVLSpqaOdk8=
+
+Name: javadoc/org/eclipse/oomph/setup/git/util/class-use/GitAdapterFacto
+ ry.html
+SHA-256-Digest: bOZKFQWOGh7ZdTemdiRqk0eoegzI84yKw1dZgwJzHl0=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/package-summary.html
+SHA-256-Digest: u7Vc+Qhg4fIIvb4nYpvJQ+Q37dYDimT9vESI1UENmFU=
+
+Name: html/tree.css
+SHA-256-Digest: a0VsTLYlYz5XM7aGC/1Ub1abVnjlh7PZ2SdwC1RRZkk=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/RedirectionTaskImpl.html
+SHA-256-Digest: JMg8skq/rSMxcwTE+OFPjlXC1rPgCLh46WgBUctE4EI=
+
+Name: html/reference/index.html
+SHA-256-Digest: mHBra2fL3v1iyXEaAivBiVJ7XSf7DOlXPObr9DBCIX8=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/MylynFactoryImpl.html
+SHA-256-Digest: KtoWXmvG0wrU0CTATk16pmBeAQwGN74Rt9CZtTmKQl4=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/impl/TargletTaskImpl.html
+SHA-256-Digest: RBva3LSYExsMxVwvFTDBCC840tw1RoghbLCGK+QeIDk=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/ProjectToStreamMapE
+ ntryImpl.html
+SHA-256-Digest: k3FLDX5bWd4TC/VFJaFBlBYd6/fbZL5Bs7Oz4jT8S/8=
+
+Name: javadoc/org/eclipse/oomph/internal/setup/pde/PDEPlugin.html
+SHA-256-Digest: hSNRUd0TaZ03r3eVbHSlgdeYb3+L7de3zl2upHfbQ3I=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/impl/SetupP2PackageImpl.html
+SHA-256-Digest: +o7qEGsKynZojKdFxBZ5dEkBkIINMXoG4haL+P7a+wU=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/impl/class-use/SetupWo
+ rkingSetsPackageImpl.html
+SHA-256-Digest: KMkojhtBblH6PGwpH12sl3BXL9Yz2p1sgVnYvlGnQAE=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/SetupTargletsFactory.html
+SHA-256-Digest: dnQCOimxG5ATXGsrfWuJ0ATjnEt5C6g1PPex1m6DLhI=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/UserImpl.html
+SHA-256-Digest: tZKbTHrwoM0NlfKM7a02gzCxKnluzGsS4wVeDhwjwQ8=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/package-use.html
+SHA-256-Digest: FLi0h0ASVpoLHGu9Jjao2iaw/0P5GUZqP/lQ7+rcXvA=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/util/package-summary.ht
+ ml
+SHA-256-Digest: Y6B5A4K5bDn3wa5wrbjf37rkqz8DgBmWrko9Ymg9oDI=
+
+Name: javadoc/org/eclipse/oomph/setup/git/impl/GitFactoryImpl.html
+SHA-256-Digest: Dgs5Ms6uJFTsWKcdJdWbh7bYZeMEFaDTZfaxgf4VhZ0=
+
+Name: images/trees/TnOy0W2RlXKUSBG1rFSeaGCAZsM=.png
+SHA-256-Digest: WLMUeJDpGaL4TYarWM6kyNN0yCOcJZjpScu7kGO67ms=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/impl/ProjectsFactoryImpl.
+ html
+SHA-256-Digest: BkeTGLQ23EcYuCdlueo2sCdQrVGAc3KkcR3BgDWlD8w=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/class-use/APIBaselineTask.html
+SHA-256-Digest: 6QRuyPHXTCr70LhUBeqdFxflKLr/chqOtDg0S8ujPKE=
+
+Name: javadoc/resources/background.gif
+SHA-256-Digest: 0I00McHteyMIwuMa/zeXbbPUCFQnggqQoaYpif2ErI4=
+
+Name: images/trees/zGNfGcap-v_d63X57F0cimiz9C4=.png
+SHA-256-Digest: dl4lVcwj/A9BnR7tlQSu3tfnXPgkIHIMfE8hqFnqbxg=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/WorkbenchFactory.html
+SHA-256-Digest: FXzkQ9ONnQxBUzUrCs5WHpjuSaynWmGlozOCnL+Ok1w=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/impl/package-summary.htm
+ l
+SHA-256-Digest: 29kCzDonXtamJiqG/Fh27f35vICdfFt/Gs5y7iYuc9k=
+
+Name: images/trees/XtqwLFCebwJ1D2gyXkeCI9E-ptA=.png
+SHA-256-Digest: ZBsVwy0zAPYy600I/Kbm7uScWfvWjlXCgWciGKC9QrA=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/class-use/MavenPackage.html
+SHA-256-Digest: Wswl0DsP/4r4gTNwAG+EfZAZEloDcbf3RDh3vghvzjE=
+
+Name: images/trees/xoVrkLASnBl32beodSeuzhF95ik=.png
+SHA-256-Digest: 57OklEMIq+P3HmonmH0MEuxQ3DCg/Mbv8BwUUGPNkbk=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/class-use/MylynBuildsTa
+ skImpl.MylynHelper.html
+SHA-256-Digest: u2QxpCQKQvPnLsUaZwfcfRM5Tz9sR0HBqu0xjFXVzMI=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/impl/package-use.html
+SHA-256-Digest: TWqb+Z0Ta2n/0QdA8H1w99HP9C3WElrEhirwqC5BnXM=
+
+Name: images/trees/DULKrP4IGs7HGSVqoXcwRFgPxZQ=.png
+SHA-256-Digest: YJHldEyjAuqVGYZPYIJQI254Mo4QrvT98/oDFKgsfeo=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/package-frame.html
+SHA-256-Digest: c/Z7OyR7NaqcCEdYC0P8akfsp7s46wUpGt+7lyhDSsQ=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/class-use/ProjectsPlugin.
+ Implementation.html
+SHA-256-Digest: G7djnjsuzWHiMLzowQ7bwkPnQUfZ1M5itxzZrjCVlmY=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/util/package-frame.html
+SHA-256-Digest: u33X+r0JtLOtxvJi4UHEyKimS4AgryUi9824X84Tu88=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/class-use/KeyBindin
+ gTaskImpl.html
+SHA-256-Digest: oZ1nAdUDwdvYvSc5RSZgP6nBX6Wn3uVSSAhCISt8FYA=
+
+Name: images/formatter-tree.gif
+SHA-256-Digest: jQjQevTeK5UyRlt6o28eduf1hhSpKZpkhyCwaPhyxOw=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/Project.html
+SHA-256-Digest: eglv7YYyhcowztHtQvpqivL2RQ+Y75hdWvsAeDF7RFs=
+
+Name: images/plugin.gif
+SHA-256-Digest: GW/TAJiTk7dKs6LmTcIp54I9K+S8oR8zPgmsLfFwoXw=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/ProjectsPlugin.html
+SHA-256-Digest: gYqy5yDm+3W/+uMffa6QCgvvS9GOABkDjPuVSfGhrOM=
+
+Name: images/trees/JUvWOxggsr1jdWyG37PRowxIBQo=.png
+SHA-256-Digest: PVzsO1HSJZB51lkFiRsePeXle0/N6D0yWSXaEdJGQkc=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/WorkspaceImpl.html
+SHA-256-Digest: U7w3VJFDOpzxpXv6q1TU9M2+uX88t4xSzgCuEBQJzlM=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/class-use/JDTFactory.html
+SHA-256-Digest: 8C9Z7tMq8tmD58xQIOfuNcklfcO1erTBh74gYVAI2Vk=
+
+Name: javadoc/org/eclipse/oomph/setup/ProductCatalog.html
+SHA-256-Digest: fBgkdumw1ADnUINB2Zk4Alz3vkENDEEIgIx/0dnUep0=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/util/class-use/PDEAdapterFacto
+ ry.html
+SHA-256-Digest: Q7mL+ic/G5rGoIuEUG7WNX6xM6nQ5xI9bSePFYsvD/E=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/MavenImportTask.html
+SHA-256-Digest: /M1yNpEFilad4zhLS5XqaWBO9898taz7BIf6TRJWG28=
+
+Name: javadoc/org/eclipse/oomph/setup/SetupTask.html
+SHA-256-Digest: b48WYAJjw9hWFQ9PQVfx+aE1M5ksthLksfoaYGv4etM=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/class-use/LaunchTask.htm
+ l
+SHA-256-Digest: FagI3xLdnM6UatyJvnmAEKBqsBVtsHJF+cZKV91ZxE4=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/UnsignedPolicy.html
+SHA-256-Digest: cXHOPdL2U1aHxmXIxSf1Prny/XDdVHdQSAYjVdp+q14=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/VariableType.html
+SHA-256-Digest: T/LySTVEu0eKKI/BnmCFMm7fZEVFTqXgFYYkWLB9Wf4=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/impl/class-use/ProjectS
+ etFactoryImpl.html
+SHA-256-Digest: W4aSejgkGGl5oZXVRITnOS0CrR6a500bXBYhK078LSM=
+
+Name: javadoc/org/eclipse/oomph/setup/editor/package-summary.html
+SHA-256-Digest: twer9M+bqBVIbWC2BMNPyQcexQC+zotGGZ6jVU8YIF0=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/util/LaunchingSwitch.htm
+ l
+SHA-256-Digest: A8LvZTDEBYqvU3f0U//PpUE2R/+4RHUeelauMIK4TZk=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/impl/class-use/Working
+ SetTaskImpl.html
+SHA-256-Digest: L9/kEgKilQRtLjhvBAWvDLnyV0M5cGE6QVOGnPh36Vw=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/util/package-use.html
+SHA-256-Digest: X6516iXewFtNiXGbtXGxu+ilZIVPVEyp8HrCqoJJruU=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/SetupTaskContext.html
+SHA-256-Digest: +UW25oPfC7OkZDgrpzIFdq0M0KKgz1WQJ8xrG+fc5SY=
+
+Name: javadoc/org/eclipse/oomph/setup/UnsignedPolicy.html
+SHA-256-Digest: RD/ybhQZMH37Mpf7KpRAnFB3sP1rU+yjJeEy17N7hZs=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/package-frame.html
+SHA-256-Digest: YYYpo8+TaDlq7CTGGJ0AAKoZWCTBuOLVaODuDtcO7TM=
+
+Name: javadoc/org/eclipse/oomph/setup/SetupFactory.html
+SHA-256-Digest: 3JWErEkcrSx5RdTOE+1CqE7cvet97Fypm7V+yj/FyFE=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/InstallationTask.html
+SHA-256-Digest: Ss1UvSVxOtEPfXPtjv1lIRCFmturxhFppWquKkKMk4g=
+
+Name: javadoc/org/eclipse/oomph/setup/log/class-use/ProgressLogMonitor.h
+ tml
+SHA-256-Digest: unbxTj0vBGwxlP+nkiHOEg5qkl1brthNXI2eLcuNyys=
+
+Name: images/trees/QEYs2M8g-kPWgEicZBfFT2hcIG8=.png
+SHA-256-Digest: b8O7nAK2ost9sOaL5c+XiEKL5nC3m9DHFHs82VpB50s=
+
+Name: images/editors/setup.gif
+SHA-256-Digest: ODoTMq3gTP/Hw2Z+b40cHqrgwTsl+ZF9x3Niv7qvzio=
+
+Name: images/trees/CfmNUYa92CVvaDj6YoBsq6MT7hc=.png
+SHA-256-Digest: 7lz5WTd/alWE+hL9Dvjmm03hzXL7yMLtxjCLpBys5Q0=
+
+Name: javadoc/org/eclipse/oomph/setup/editor/class-use/ProjectTemplate.h
+ tml
+SHA-256-Digest: RXPaivtXNpSvvZhbar9VdmbP6vC7ICIO7iB+8m0hpJU=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/ProductCatalog.html
+SHA-256-Digest: FjuEzWhNPOZOGeq2HjRwLS3H8Ngdxy3oCt14njB+mBg=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/class-use/PDEPackage.html
+SHA-256-Digest: ycVE23qsOtTvyE72zOWpqakidydyQ3AZp7uR2ngMpDU=
+
+Name: javadoc/org/eclipse/oomph/setup/git/util/package-frame.html
+SHA-256-Digest: GaplqRlaiABj4Wg5P6kGiSnyCQTLGiunLX+zXPx9DHs=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/package-summary.html
+SHA-256-Digest: pwpECAJ7eAif0RmbbpdRcaaon99nG6ILHcgB/1LnsJM=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/impl/WorkingSetTaskImp
+ l.html
+SHA-256-Digest: 88+7ZfoiF5hFolDeQUn5vinsRnlVwAyYFSJMD5YDv2s=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/SetupP2Package.html
+SHA-256-Digest: zjKWNhutSj9/kZoDEe20zMwEYM8o9m9JfOtGwpMub/U=
+
+Name: javadoc/org/eclipse/oomph/setup/util/StringExpander.html
+SHA-256-Digest: D0f5ykPoKn/Tlyh0eF+LfG7t+33hqN0RxWOWAiWMda4=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/ResourceCreationTas
+ kImpl.html
+SHA-256-Digest: 0687AEg1lvCFX6oiaYvAho/0Ep0DSlKuCJghMABTGAk=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/impl/PDEPackageImpl.html
+SHA-256-Digest: ld43Yne1QuSP5sXfJPvJ6gsXUGSJ5A2e1HPDf74sMRU=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/util/package-summary.html
+SHA-256-Digest: pOz1lFkdDGPwD0DUOp9OsT5opjtQrd5ZKK7nd1YUK/w=
+
+Name: html/editor.css
+SHA-256-Digest: 7dSehMtZTTMM8WWtEK3Zr4zpPCnP13Onbl6QvAWwWHU=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/class-use/PDEPackage.Literals.
+ html
+SHA-256-Digest: vWmXxzG1gZnqmJtnJUz+O03/5de9EhNKeFeTuppIvLc=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/ScopeImpl.html
+SHA-256-Digest: lYYdDnVIVMqVVUOBVQhKIEWPdJ6zrVsFZmpiAKgYMmI=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/class-use/MylynFactoryI
+ mpl.html
+SHA-256-Digest: k+kYf2E7+RVqDkhmokKHG/Hx15Wfjdrnh0k2I6Yh+wo=
+
+Name: javadoc/org/eclipse/oomph/setup/package-summary.html
+SHA-256-Digest: TKWeoLEFJ5tH/zZijsMclAAXlpxza4XzG3iFxyYxQ/w=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/impl/SetupWorkingSetsP
+ ackageImpl.html
+SHA-256-Digest: mn3DdRSsEPOMYg3nM7UJMfp0Qg4uHfvSTxZC2Gs3O/8=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/util/package-summary.html
+SHA-256-Digest: WR8oymAzypCZb4NMNa15YnwW8tgYRJm9Ea9PJKTkPtc=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/ProductVersionImpl.html
+SHA-256-Digest: hUGbsZ+GKoJafpMZUKCwGHw3NXOWVHLUfsiAwRMKqV8=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/package-use.html
+SHA-256-Digest: xvKyOS9DWdbCQNr2rrEsLsZvnEdOYXbtk/bS+k76YlQ=
+
+Name: javadoc/org/eclipse/oomph/setup/package-frame.html
+SHA-256-Digest: 9xEDyBvbpUG4heHO/fjMswSZj8VL6pASYpk0NzQNYRU=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/LocationCatalogImpl
+ .html
+SHA-256-Digest: Hzh8xnm2v9ruObrZwHdO7VtoGTof2Q0h3/VgFzaRXzQ=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/KeyBindingContext.html
+SHA-256-Digest: uDEeYtgF8v6D7QsEwRbZG6muOlKkcsbEpvP71uttFXI=
+
+Name: images/trees/wlyHAwsrPGUc6PKWWhMAJvrmNxE=.png
+SHA-256-Digest: U9KmGCJTd8LvgVOFlpBACOoVNqnEiEV3qsBBSwxlJh0=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/StringSubstitutionTask.h
+ tml
+SHA-256-Digest: oO5fiVNbt89UcRbB8X2ISZ2JJKthHXMMjmnIrD2ApJY=
+
+Name: oomph32.png
+SHA-256-Digest: cKvSBBnrSxDf76KRpXh1y/VHshzZPifOAyeNAsHXzyA=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/impl/MavenPackageImpl.html
+SHA-256-Digest: h0nq8bt2x/Egk11cc1drWRqWD/HvGjC4ez/aqf8IjGE=
+
+Name: javadoc/org/eclipse/oomph/setup/User.html
+SHA-256-Digest: QBCoD6wGgDlJ3AhFSaCBfNIKC8VTbnF7d8Vcg8/B+Es=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/util/package-use.html
+SHA-256-Digest: oR1i/B7rwv+XQQfvtWQwmOIoarLxKq8bIv6IgKZ7k0k=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/Installation.html
+SHA-256-Digest: 10+t6Iw5+HGV8mDnzYgm3rgNswShWir7XjO9ZsaoWuk=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/util/package-frame.html
+SHA-256-Digest: MjKHCTXsp95fsi5QdCi7lxVTBpRmYtX8WoaTugW/c30=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/PDEFactory.html
+SHA-256-Digest: BViNfbV5yBFxcnAxRnS+kf9hXVBMDkrwmoPO13HirXY=
+
+Name: images/trees/byiCSHgPFk5ISKwcXGc0vA_YU9M=.png
+SHA-256-Digest: yeTOlHlj2X4iTDSPfEqSqH3HTJmrcfH48gXdh5reV70=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/SetupTaskImpl.TypedStringToke
+ n.html
+SHA-256-Digest: Lt+H1pbzePxPMG6XMkBJ0V8TAAmo7YGDRg94xCm/WQM=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/CommandParameterImp
+ l.html
+SHA-256-Digest: c57q1KP5hvW9JTL/0/+XVRNpopjfB0I06y/1FZ2Gldc=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/AttributeRuleImpl.h
+ tml
+SHA-256-Digest: sbPTUJN8xLrdfOzHAXAb/o7SOOWvWJgaltE1OGzq7x0=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/ResourceCreationTaskImpl.html
+SHA-256-Digest: P3bIf7wqI8OhDF0rhwQZHikumLn4xaHaMCiDBZivgvM=
+
+Name: html/user/wizard/wizards.png
+SHA-256-Digest: adP6OqXpnJhsGJLbJoJvJpDRLWUk5hy1gCA6XgkOwaw=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/class-use/FileAssoc
+ iationsTaskImpl.html
+SHA-256-Digest: 5E29bGv1cRa2Zdkqy/GWUqZQh2g0bEicjTScO12uUeg=
+
+Name: html/user/wizard/DocConfirmationPage.html
+SHA-256-Digest: UMwMVf2m7rVCB4iX9fGvvQH/CIZK0XyUDqEOdVA63IY=
+
+Name: javadoc/org/eclipse/oomph/setup/Scope.html
+SHA-256-Digest: tVIOTmY2l9xIwa+BEGKjkwPwlI2uVYZ7NYYS+Jw3pC4=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/AttributeRuleImpl.html
+SHA-256-Digest: 6iwsX7JabKM6DKABIR6zPjwAgJSVoIc7yJE8s/SBt2A=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/package-summary.html
+SHA-256-Digest: U5Npz0M3aWcb/a/5kvkaiqZV6crEm2L22T+ZyBAm6S8=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/impl/package-use.html
+SHA-256-Digest: HiYYWWyQU0Lt66eMjxKYW0GiHjAoIXAdm8AY+AjP8Bs=
+
+Name: javadoc/org/eclipse/oomph/setup/CompoundTask.html
+SHA-256-Digest: x5LIpMPg6JY2iHMeMCplE7BCc2xn0r56p8u60SuZvnI=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/util/JDTAdapterFactory.html
+SHA-256-Digest: PTKU3PPiMY5xTDTylNCKqd4fPJxtbiQtfK/frYu1gfg=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/impl/class-use/MavenImportTa
+ skImpl.html
+SHA-256-Digest: 593ewT9qe2j1OdQKvuZsNKoKklfq/b2Ot4ttItlfjQo=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/util/SetupWorkingSetsA
+ dapterFactory.html
+SHA-256-Digest: 7Nbep/vFLi/YKDFWx8QtrdxBSemG4gSqoElitwkV2Qk=
+
+Name: images/backward.png
+SHA-256-Digest: VKU2FDeNRWyteXXfovy528j8jlE8/6na3gA+PmRla7c=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/KeyBindingContextIm
+ pl.html
+SHA-256-Digest: DrBFYa4aIzfU0UdD99HwVp8Ua29eHzq25cPxQUOVHIk=
+
+Name: images/trees/ew5C1Mp70QovHSwVdDgQXIXHjJE=.png
+SHA-256-Digest: dxW5kwwKsnrgzPdCPgqT19sIKauKvyxFlX1yttDe9S0=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/impl/LaunchTaskImpl.html
+SHA-256-Digest: V4ZmAE7UrRq8Wkj46HfG0Ynz4r+kGKF1VQshAHl2md8=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/BuildPlanImpl.html
+SHA-256-Digest: +9vKwHhPFypVMBSFMGkX3JOpJiU2snajVTMSliSWUa4=
+
+Name: javadoc/org/eclipse/oomph/setup/CatalogSelection.html
+SHA-256-Digest: RQhG6lQFOrB2R5QYWxsjgCZldr7El8F6QCisxTgZY3s=
+
+Name: html/user/wizard/ProductPage.images
+SHA-256-Digest: OgZsbJQvl74dyoEthspXZkvPG+ik5OnFzwuyhbuF68s=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/class-use/WorkbenchFacto
+ ry.html
+SHA-256-Digest: vAZq4B7aGNB60/KkUHFB+DbX7EHEr+9s8JFYYN+aBh8=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/class-use/SetupTargletsPa
+ ckage.Literals.html
+SHA-256-Digest: 8b3s/etV9ohIz6RU5LVpeItlJe6Rwd+3KAtRe7fT3+g=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/util/WorkbenchSwitch.htm
+ l
+SHA-256-Digest: Uca2KIYaiPiOcPtcwU38OchvpTvvgYugvxv7OtPQwC8=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/util/MavenSwitch.html
+SHA-256-Digest: 4NHaxb5SkQ4e1/H6c9ZIgOnII57QmYhxcF4ubm0redw=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/WorkbenchFactoryImp
+ l.html
+SHA-256-Digest: uz1ho+WtsXbucC3pcnRgB2xWeI15hukTPn7ZB+ZLlLA=
+
+Name: images/external.gif
+SHA-256-Digest: c7j1G6QhwGcpf2SCCsMMcdA/FX0uWFxd3fjrOuVVDEo=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/util/class-use/MavenAdapterF
+ actory.html
+SHA-256-Digest: Djv9ZtFzuvryy/2TTa/hT+ZfbxHE+79FGhikSjJZlEg=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/class-use/SetupP2Factory.html
+SHA-256-Digest: WjxSjzFmydAKbm65nueAmeyh5sp4J3lUF8a82kp559g=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/MavenPackage.html
+SHA-256-Digest: 9/ggL9FuiIgtMssYtHMj9clsEe8i+/+c1nubcbIL1EU=
+
+Name: javadoc/deprecated-list.html
+SHA-256-Digest: MrNpMWpCuCqwx1WT4mYMtw5xF6+LK1jpWnAQi0Uzrfg=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/WorkspaceImpl.html
+SHA-256-Digest: vg9yZnJSYmdW+AMcNiFdkyITgV9SxvhCDBJG/WC7s1Q=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/impl/package-summary.h
+ tml
+SHA-256-Digest: KXoYRtS5mEnKrSWByIFXx5JALd6EPfQqK8Jd/c0dZWI=
+
+Name: html/user/wizard/index.html
+SHA-256-Digest: XlsJGCcIRvRMvOB80e/31ajZ5XGsc2Td5zZLPAEQuoE=
+
+Name: images/formatter-tree-properties.gif
+SHA-256-Digest: ivGFQJjCXpqm1or9lS4UNxljD9jW8S037EiWJxUiwvw=
+
+Name: javadoc/org/eclipse/oomph/setup/git/util/package-use.html
+SHA-256-Digest: MGRUnKQNkQu1en4AT5uyhbjRvMkUL9JYvSPpHe9DuFQ=
+
+Name: javadoc/org/eclipse/oomph/setup/git/package-summary.html
+SHA-256-Digest: B54zguurnuqyhgCxWimvmuX8Vn3ZD89TvRRt0pyEoQ0=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/PDEPackage.Literals.html
+SHA-256-Digest: I+TD4XdxzBlK1CR20NrMnNVGtGRuwQzoNJHhvlY1JFM=
+
+Name: javadoc/org/eclipse/oomph/setup/LinkLocationTask.html
+SHA-256-Digest: reDegwBEZvIDOYBi1pT9/RCgFBPcL5seoF6D7fhSzXE=
+
+Name: html/concepts/DocVariableRecording.html
+SHA-256-Digest: /wWyDo5gBzqWFE7sUX8CronTwjZVDih82MyCd5IFmG4=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/Trigger.html
+SHA-256-Digest: abJnmhEN6/1gTJh5lJtVCGYngUFsTk2FuJg1H8ruPhM=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/ProductImpl.html
+SHA-256-Digest: mu6zI0L5ALREnMHPIylBtFHp3+TBfJGe+yhH3ZvVyEw=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/LinkLocationTaskImp
+ l.html
+SHA-256-Digest: 13cSe1O917YTpLNikmX+cst3gziQDRRPTac7Rrh6N10=
+
+Name: images/trees/tnayJubtXYmRzY6rWI6OPhMhuRU=.png
+SHA-256-Digest: q5GWBFpOInAfs/dquwRpA9W81crNz347i4PYbhTl7YI=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/util/package-summary.html
+SHA-256-Digest: 4vcTDLn6qHGtnErMcV3UHEZbpKAYryrm7zGw7jdPfRE=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/Query.html
+SHA-256-Digest: Wt20n3LTXy66dWhj3WDMiOIkdsj/H/CpEcc6eNAjG80=
+
+Name: javadoc/package-list
+SHA-256-Digest: /qISSCbtS7Z+FqVwlIv99sp7AoYB2iFiV2VUnqmGvQw=
+
+Name: html/user/wizard/DocProductPage.html
+SHA-256-Digest: 2zY4yDiAD2MA3fgv/lkrvw9qRvBOYCbGTn78VHq5cpo=
+
+Name: javadoc/org/eclipse/oomph/setup/log/ProgressLogFilter.html
+SHA-256-Digest: l2bq7Ijf8Qac5FZDcFkZt0ozjE9agHy5zTIcbzJbgkQ=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/package-summary.html
+SHA-256-Digest: ppJWgWJrIvWybpMEZ5IQzKLTrOrDTd7TPL5JYuQOo5Y=
+
+Name: javadoc/org/eclipse/oomph/setup/log/ProgressLogProvider.html
+SHA-256-Digest: KGppXVury9gYuMADFPr92+O2emJ6SEfWfCasJ6GZoNU=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/WorkspaceTaskImpl.html
+SHA-256-Digest: xR/kQa9vK5qpN5RMkyUrHGj98ftR0C8LMTqxxekoe6A=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/util/class-use/ProjectsAd
+ apterFactory.html
+SHA-256-Digest: WmyvGVabOKDGNuXVPtHv6bBM3h2uRxgIm7+y8vgSl0U=
+
+Name: images/editor-max-hover.png
+SHA-256-Digest: iXZn1lqwP3xYswPL+ZQcSszjmk6BT6JCarDuAdkEOkw=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/util/package-use.html
+SHA-256-Digest: FjdnaBuVGwS/FUqlUBqcSXw7LyNl93Wp7850fsLji8M=
+
+Name: javadoc/org/eclipse/oomph/setup/git/impl/package-frame.html
+SHA-256-Digest: njSn1inygOdI4SOIR+KI3rf60RvMU5VLRd+ilThkPWQ=
+
+Name: javadoc/index.html
+SHA-256-Digest: yKzuTwT2vubLwJzhw2aRLFyL2tddMZyHg10OTqipZGE=
+
+Name: images/trees/5ppp1pM9_DzrpsUYFxo9LM2a6IQ=.png
+SHA-256-Digest: 3CJ+CQ/0ArH36V+txxhVcT2D9t1i8y76shUPmtusobg=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/ProjectsPlugin.Implementa
+ tion.html
+SHA-256-Digest: j4bPZ0r202R77UxYJvhcSeOos3ap1HSj9cTOBcRORII=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/util/SetupP2AdapterFactory.html
+SHA-256-Digest: 4S4EMpb0b5gRD6nP1CpNEd/vN74QJuElPbnjT/n1H9U=
+
+Name: javadoc/org/eclipse/oomph/setup/StringSubstitutionTask.html
+SHA-256-Digest: TDHbdNLjj67vAwrCVT4PYOD7HHmADkcgyjXDTWytYWY=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/impl/package-summary.html
+SHA-256-Digest: +NCKxv63AU2O8q8Kznjrf8aJG92mVuu2bntPuRuktl8=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/KeyBindingTask.html
+SHA-256-Digest: Ia++Z+unVWtIftBPt4oYTyZEEDlFAGiwX6kT2b/Phvc=
+
+Name: images/trees/5HWtOiDz9aUfSmbp92roYK9oNDw=.png
+SHA-256-Digest: 0dXmY1XnwIsfSV0dqcEaKXnXpuSSW3zvvOcmgO6lSMA=
+
+Name: javadoc/org/eclipse/oomph/setup/git/util/GitAdapterFactory.html
+SHA-256-Digest: 8+4qlqlH9fK4HdSheC2e9dDbJR/1dq4FghB3JE4oeZA=
+
+Name: images/trees/T8j9PUbNaA7-sD0jGi-M2ZT90Xc=.png
+SHA-256-Digest: mU8VWLm8ylJGpP3eKa3Id2UHmBMmSv1ZDPrlsyI+abs=
+
+Name: images/trees/7GBW0o_q3lAPMC0kyJInPGwrZLU=.png
+SHA-256-Digest: tc/DTUzPa65KkJ009Vrc/C+bSrPuMUbynZpAvB/R0BQ=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/WorkbenchPackage.html
+SHA-256-Digest: b4sl1L7rD9VnAD6WSRPoeD8OzR7reyTu3iQACoyBsx0=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/class-use/MylynBuildsTask.ht
+ ml
+SHA-256-Digest: hfxLNNmxry50Va1t3MG050LXxmkJBm9rwZYdjU6pGKM=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/VariableChoice.html
+SHA-256-Digest: MR8jaQwrX8MUkWlH5kh23/O+U22vnWq8rjdXdzY7/s0=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/TextModificationImp
+ l.html
+SHA-256-Digest: jndbaXSBS+VdfCuh3rCln7jrvJfUZNdJTwhUvFZQ7Tk=
+
+Name: images/background-1.gif
+SHA-256-Digest: g94PS/aacHJ03mXJtwC7aJ281Scs7TlvKkTNmQf9mag=
+
+Name: images/formatter-xml.gif
+SHA-256-Digest: iKt/ARonzzhEYFEuKhr5yB6vUXNqa5SPmNqNEeuTd3c=
+
+Name: javadoc/org/eclipse/oomph/setup/editor/ProjectTemplate.Container.h
+ tml
+SHA-256-Digest: 5TXYsurVLp3YQmsiAu3R5Cpa529lxJjjl/fp1kSk2yk=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/impl/LaunchingFactoryImp
+ l.html
+SHA-256-Digest: iiuoUUejy7G16Bqa32VHcn8htkOgAM+qTnGOIDMrm0c=
+
+Name: html/user/wizard/DocVariablePage.html
+SHA-256-Digest: R8bGDj59+KDWcfwJ9sUm4dxsIAAoOyJhU3cWtYi2OBw=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/ProjectSetFactory.html
+SHA-256-Digest: YdesXIXdjmCL0Xx06EqHDoG0IlpT+4pBu3qlTCJUKq4=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/impl/package-frame.html
+SHA-256-Digest: 8L66l37Y0Ykq10ucT+pnVYJskVDlIw8cPFT9PFGpZyI=
+
+Name: javadoc/overview-frame.html
+SHA-256-Digest: /urHQfFNDC62AoCPUXWuG9wu7/wt6bOlTFQEBtKH9g4=
+
+Name: javadoc/org/eclipse/oomph/setup/util/class-use/FileUtil.html
+SHA-256-Digest: Cz4cC+i2CwBF5/w7G+v1AWVSLVAbwCnJrVdECzASV/U=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/WorkspaceTask.html
+SHA-256-Digest: ymDwSZK0ngN33xqWOdyIEpR7ukaDfoMCNBr5oxu+HKs=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/class-use/WorkbenchPacka
+ ge.html
+SHA-256-Digest: gkz4lTxTgxcCSmkQqYK8+U6Y03JXeBdE3YAtRwYtU+A=
+
+Name: javadoc/org/eclipse/oomph/setup/VariableChoice.html
+SHA-256-Digest: JxHh8UKYeZ/i8FxqQn631UXYeB0H8rZOW9Uh5xIGQ/Q=
+
+Name: images/trees/qoZIZ_J7CLZc0oBKAAvGUEiUlfE=.png
+SHA-256-Digest: JoElZwmDuwwox04+Nr4yR7NSm8Q4GgsWrGJrRGFxFDc=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/APIBaselineTask.html
+SHA-256-Digest: mDHgoBETEQtqmnAMJbudlatwoGhwGCqcknpXuOPbq50=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/package-frame.html
+SHA-256-Digest: +0o1/Bypr+j+4MCTWXN3B4QCqR5DGte6vE2bwf4KOoo=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/util/ProjectSetSwitch.h
+ tml
+SHA-256-Digest: HeFBitHfSAdfnbR1EIc/yfBy5hLIkbYtMM6NJVjQ0jI=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/class-use/FileEdito
+ rImpl.html
+SHA-256-Digest: TO5RAaE0SWvMV/QKRdWwuREmYCZ6F3HyIhtPiw6lBxg=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/SetupPackageImpl.ht
+ ml
+SHA-256-Digest: AvlYBn251aNGtutkk2vLM3/3RxDfaMguA62Z0Hl/ahQ=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/package-use.html
+SHA-256-Digest: 9tJlooR05L8g1NvAfnuzKMkShqWA2NHsCP0pUKA4Xck=
+
+Name: javadoc/org/eclipse/oomph/setup/util/SetupUtil.html
+SHA-256-Digest: zrz3DeDNTKHeIWPakCsPlGo1+Ez0ecZPty4dMV6QZEU=
+
+Name: images/trees/DNfmoRNYZ2CVb3Rgd1UpE87kpDo=.png
+SHA-256-Digest: iBDS9PbJxFS+ACldvklyXLPFtjAdoPdTd/iNB9zJCl4=
+
+Name: images/trees/93Z_advcHzIxPBey0tbaVclOxzA=.png
+SHA-256-Digest: /rPy2wEeJKikM4GCZLgXkCuMbeRSYGVCwMl5HIMpFCs=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/ProjectsImportTask.html
+SHA-256-Digest: 6rqrC0//z8lkIjgtJXIJihmSMZVNCAPeEWaR5rD3+yI=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/util/package-summary.htm
+ l
+SHA-256-Digest: xU+x0au9qILSBWBKiGGJbm0jpEtKbnkgDmIW/pkcaJM=
+
+Name: javadoc/stylesheet.css
+SHA-256-Digest: sSGf2/a07NwDuC+C+YZfzKDVfoviACEqYusVUbEFYhA=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/StreamImpl.html
+SHA-256-Digest: 8sxr3H2EAEeq03He0eSDE9U9KwTjBHA5eY/sp5YxEkY=
+
+Name: images/trees/5Tm3mcFfg_kubhXg7h6iTU2hJ8k=.png
+SHA-256-Digest: Vg55wSJt1yrFGX8MWHJW1ejBkJzyWRyFKw8HkjJ5uxg=
+
+Name: javadoc/org/eclipse/oomph/setup/git/GitFactory.html
+SHA-256-Digest: S2kctH1N+4t/q6tVRgr2hI1BrgDLTbX6WJ+fTLzGMFw=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/PDEPackage.html
+SHA-256-Digest: gs+LsUNPgpuKIi5xD8DwPHoOKtU2hpYg1JT2PR8rb1g=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/EAnnotationConstants.htm
+ l
+SHA-256-Digest: s+RR0c4nCxjc/F++5k4eq2DvJ/ZGaH86INu3vmNpJhQ=
+
+Name: images/trees/1oR8SatLml_W1fb6M9hwN6HW-Qw=.png
+SHA-256-Digest: TK10ulGFK6TgjWq8fKuNlkmQRb5HozpeXr2tZQ6IHZA=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/class-use/ProjectSetPac
+ kage.Literals.html
+SHA-256-Digest: vguJC7vBJTiZ8lhlaBIMxOynAXuq1zfGzkxj4TreTHs=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/InstallationToWorkspacesMapEn
+ tryImpl.html
+SHA-256-Digest: xu6PBkPEfMuz/DsOtOn6J/0udFVUMOSNaVJysO+pfrw=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/SetupTargletsPackage.html
+SHA-256-Digest: ELp4oacVfRoxVIPTDVvHX8B75Jvh8qV7W/ZolQmlTpY=
+
+Name: images/editor-max.png
+SHA-256-Digest: 0n/YFK0IuEVJvz/QNkLSwykQsGtcdDKkvh84uis7eJE=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/MylynQueriesTaskImpl.My
+ lynHelper.html
+SHA-256-Digest: QrwsiMGSsprMlCgvGcNIAlJizfedQvqP28yI+oXXT1A=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/class-use/KeyBindin
+ gContextImpl.html
+SHA-256-Digest: 9konB/DDhlMhbOg6YbEkr6VN6B0tEB76s0dB2RTJ7Mk=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/RedirectionTask.html
+SHA-256-Digest: tYLtAWUaF7POLe1zVDGAJvx3i3PRYDKi0x33V42mkNM=
+
+Name: images/trees/r9XcxN1ix5YQS24vZc_dRgq6U18=.png
+SHA-256-Digest: 2av9Z6U7Nd60VCQnXINuo0Kogqv3hWuYpVsjrsy08jA=
+
+Name: images/trees/SLODCq1oyTyRTp_45wwxJ8KaA9k=.png
+SHA-256-Digest: M/WWbu0O/S15Yr1uj2p47+MMCyQc7kBwylQLKB9MuG4=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/class-use/KeyBindingCont
+ ext.html
+SHA-256-Digest: 9A+xXOS4iR6MotRI1n6PcKzG1wnQhbn1PvXObJuGyFo=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/LaunchingPackage.html
+SHA-256-Digest: 0UAJ3cgtGdu4tMof9Fpdv189uDMENpdp9nLtvfV4sQg=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/class-use/ProjectsFactory
+ .html
+SHA-256-Digest: eX/PFJqEoMvsPYe75LTLj/8TTC/5W4OuETJNn7EVaY4=
+
+Name: images/trees/DHDbrvOTphCMnkh5obezEYK_0aI=.png
+SHA-256-Digest: q2J6lMDgKgXBq206kolpIHFwrrZWgc8cgu1DuRzCtJY=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/SetupWorkingSetsFactor
+ y.html
+SHA-256-Digest: O3Lx1rzuFquBArVHiLBrPCaS+i3bh+d/pJCf7t0tlsw=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/impl/class-use/APIBaselineTask
+ Impl.html
+SHA-256-Digest: xEEeo+gPVpOSkSW4ty4kDE2h1YXS6EMI/7SsbH39fh8=
+
+Name: images/trees/IbtoiKhSpXd4w9r_gYSbX1evYDc=.png
+SHA-256-Digest: gokrsmANJfbrgOB6OkV4TrLPX8t+kTYt3mAtcSGYqb8=
+
+Name: META-INF/eclipse.inf
+SHA-256-Digest: qhnOXXYnkJIE1tuToJb++kB0PeXD5Q5+oQHCQ9m95Ss=
+
+Name: images/background-2.gif
+SHA-256-Digest: SqFpSZHZOa7Gxq8qXbErKCF8nfGBo/78/bAEBuACc50=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/SetupTaskImpl.html
+SHA-256-Digest: P/Kt8h3ww6y3J7K4zyofM4EPMF9Bzqwilwj5dnxXu0o=
+
+Name: javadoc/org/eclipse/oomph/setup/SetupTaskContext.html
+SHA-256-Digest: BRVcsH/625PiR8cYJAbAXLjq3sskUuz6PmNmN82P7jo=
+
+Name: images/trees/To_psxrMENeKwy_B5oEq4IuD3n4=.png
+SHA-256-Digest: 9pW2Vq8quq9/yvfLUrPomjG5zyJ+BZdWbBGt8uQt2Tg=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/ProjectsFactory.html
+SHA-256-Digest: BVMdp984blPMS5c0Z3HPYLimwRtkqFLsyWfM71GQA60=
+
+Name: images/trees/8SUrSII1gyqLhOkJKlVIajZM52Y=.png
+SHA-256-Digest: N8XmTLPjYFhqZxqpPf/9sthBRqMru0MR3olPU77OV9g=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/impl/ProjectsImportTaskIm
+ pl.html
+SHA-256-Digest: n6xkoPH0WXvId6zaJSLjo5OLK5GTs+xO6sz28KWUxRQ=
+
+Name: images/trees/F3Ep2SiFFeUJwDapoSXIrKThfs8=.png
+SHA-256-Digest: LEQgkS59+R7jg+hK44TINstE4iAQr4xKHNob8h+LBDs=
+
+Name: html/user/wizard/InstallerWizard.images
+SHA-256-Digest: heyG09bCcVHrw+OcKA0Xqoq+VCubV/vBH43T+I9UUuE=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/util/class-use/JDTAdapterFacto
+ ry.html
+SHA-256-Digest: piZhDw5FlTqjXGnHmD3kCrle4rREYNlo2hJlWX0kGYs=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/LaunchingPackage.Literal
+ s.html
+SHA-256-Digest: xiJKT5Gj5mkPKEprXxPrE54ZeahHjW2rS0QYeDnL2eQ=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/ProjectToStreamMapEntryImpl.h
+ tml
+SHA-256-Digest: pofXlXIUR8uYyu1CtsiRSvvFvYFhOPi/unonJkNcbuw=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/package-use.html
+SHA-256-Digest: mjThULU3+Nr4Kndi/FRR3qEOpYHv8iMhRRj7bO+jHHM=
+
+Name: images/trees/x4RtKWPvdxrYx3J5X9o-KDyxvKY=.png
+SHA-256-Digest: C7aQez94bre76GT84KDODA8mDsW8QmVAbJ63E8+k6Rk=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/StreamImpl.html
+SHA-256-Digest: TQsNhrbie6hkEu4JFDDQTjaiMRGnMocoCWBDff2PCLQ=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/class-use/TargetPlatformTask.h
+ tml
+SHA-256-Digest: QM3P/MLSWrRWE/TJNVotM3NnxEpfoIeDNV6jPeEhOEU=
+
+Name: html/Overview.html
+SHA-256-Digest: /EC4oY+xWLdm00z/wzRJWfjWwe9bANFVMf4ytk9syKs=
+
+Name: images/trees/fTMZcIuYs2A2vs-XAvzYW42kzXw=.png
+SHA-256-Digest: YXzWPmaMG899B/JnWna8Tynh3Nmlrw2tOPasjP3vuV4=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/Product.html
+SHA-256-Digest: G3iqEZtqiyw1g5g7jBmq2h0EoEpAdCuPI3yW43lKtv4=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/impl/package-frame.html
+SHA-256-Digest: ep3nWn3MptlSWslpenMxrrnl/vFOPz6t6ZuStNz3Cxc=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/impl/class-use/SetupWo
+ rkingSetsFactoryImpl.html
+SHA-256-Digest: Z4mJtOXmkUCxw6aIrQU0BilA089qwGcQJhSeuRn4OwU=
+
+Name: images/trees/BlYy-ZLRWRErVScIk2cASWltFfM=.png
+SHA-256-Digest: M6XSHwNytoaZGTVnkSBBlkzbudlAtpv1xvEsbz7Or4Y=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/impl/class-use/ProjectsPa
+ ckageImpl.html
+SHA-256-Digest: RIb/LcEN7YhVDMsGS90v54AF6R4/phSZ+UccBK+rXiQ=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/util/class-use/JDTSwitch.html
+SHA-256-Digest: wP5JlnZnb1eN2WHnTO31TC3bbAzIi6vkZffBDw9cHW8=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/util/class-use/SetupP2AdapterFa
+ ctory.html
+SHA-256-Digest: qo9dzOs3Xj0fc7pKkUMPnErl81EPw9+e0nn/LwvDoKs=
+
+Name: javadoc/org/eclipse/oomph/internal/setup/pde/package-frame.html
+SHA-256-Digest: kYympYsu4QPVyK2R9AbXnXuUa3oLdr7kUYJHBTjgdQE=
+
+Name: images/plus.gif
+SHA-256-Digest: 42PVdTTiA8HNAUqisfSVk3HrO02tDwFt4z2UGFjA80o=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/impl/APIBaselineTaskImpl.html
+SHA-256-Digest: Vq2y644tAW6+9hxPPrpg4exyzwhv+dguNDwmDwdZ+dc=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/util/SetupWorkingSetsS
+ witch.html
+SHA-256-Digest: g2rcTb8BiBDhXx6SbnTWYx/5b9VHTzVBJD1fmWdWqwg=
+
+Name: images/trees/uYb4nWf_x4iPtp0TP9sPGZwIPLM=.png
+SHA-256-Digest: ityAqesBd+nTAzRueaM6UoHI4ydHwK5By1V8x9UMa+4=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/MylynPackage.html
+SHA-256-Digest: a6H9H2bQRbWVs/0RXS5PUmz6fKHnQevNbdNrtKxtye4=
+
+Name: images/trees/MAbFUVzTpzQVzXcN1eDMnr-tXGQ=.png
+SHA-256-Digest: uzn/pkc+oge/HjVnRGcB/fiCPTJ/jJyjn8SX4IeiJhg=
+
+Name: javadoc/help-doc.html
+SHA-256-Digest: Q5sjt1q9/JtQEh3HCKxaCl/27oax6HEf4PHiX7fs+lM=
+
+Name: images/forward.png
+SHA-256-Digest: /Bkvjl2DumK7P8vVGmzh6/LuSB5Nbuh1NDdtbxgzTw8=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/TextModification.html
+SHA-256-Digest: YBUbT/gniWZO6jcwyAZWd2xPW2Vf7cxcs3IKbd2v2TU=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/ResourceCreationTask.htm
+ l
+SHA-256-Digest: g977wuK2vnNsqpZi/uF0I6v4JLYwg1AMcq2+2zTHYzE=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/util/ProjectsSwitch.html
+SHA-256-Digest: QH/x6u/BIcuANLZblm6mhLkhUqVteTBiseuK7aEbE0k=
+
+Name: images/editor-1.png
+SHA-256-Digest: SogChbaTNrk8L7Y1oVPioCl4G/HuO77Qp3sTufc02r0=
+
+Name: images/empty.gif
+SHA-256-Digest: 1+t1wsamMdGi8JsKEYN8s71jz9KP92XSE6yrQjypXPs=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/SetupFactoryImpl.html
+SHA-256-Digest: MtuEiKvESZldy0A4ctn0Aaav4vM5osuAxM6ClQNrYMI=
+
+Name: images/trees/HwrL0FO6xc4s5SD8nmEMn2G1xPU=.png
+SHA-256-Digest: F7A+ujFLdwqHXTqq7BLZKjS+06ZXrRlLdoDSN5dliZo=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/SetupTaskImpl.Typed
+ StringToken.html
+SHA-256-Digest: c48WU3AevpIkCvxDPGYFibKZUk+mJZbNgj/pk+04qKg=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/impl/package-use.html
+SHA-256-Digest: uWkjko6OFWQ2wTH1YvXzn/LbTJGGwoxDK3XEwAKjhA4=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/class-use/MylynPackageI
+ mpl.html
+SHA-256-Digest: slIXIOyeeNImRjrtZWGh/LE8+dtmhkXcKjKXYcQIgk8=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/impl/package-use.html
+SHA-256-Digest: cBNJkoEghHXrugoJxh4WqJ/SvZoLpAzBa1iAn/DestY=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/SetupPackage.Literals.ht
+ ml
+SHA-256-Digest: 7/9vNnMG+Uw1KZPam7M93Yr1ITM/0qSug9cyeEd3vzs=
+
+Name: javadoc/org/eclipse/oomph/setup/git/impl/GitCloneTaskImpl.html
+SHA-256-Digest: poNR3YZJOgeJnaWJqGLhlnRFi2lAHb6Fjkgn34o6lEQ=
+
+Name: html/user/wizard/PromptPage.images
+SHA-256-Digest: CMVcQZ3199tf++F5IfL8G/u6FXxpWz3THAjiRkaRc9M=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/class-use/BuildPlan.html
+SHA-256-Digest: DlQyBYhoDEsc20B/d1FxpbiLHAb8aRAwq+8YBEzEttI=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/MavenFactory.html
+SHA-256-Digest: /Wi8xeU6gqpbtTaWKWqfDhlG6KJSYEkwsi51GgYtaUA=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/util/SetupTargletsAdapter
+ Factory.html
+SHA-256-Digest: kw0H4eBCamF945ait2/otvgpCrf16ozC208iAnxuK3c=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/impl/class-use/MavenPackageI
+ mpl.html
+SHA-256-Digest: lacIr3JmKcIt6cF7oJBYrGsoJdYsDD2hE9d0OHOiTOE=
+
+Name: images/trees/pFK_nmheXIYKOzEGC1OcQEKRycw=.png
+SHA-256-Digest: 598INPx17luzoA/STSAVYpMiuw4VE8VNdvOjgtq4k/4=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/ProjectImpl.html
+SHA-256-Digest: ymjB95F5krqZHVz1kueHKtfavh32ZD+g16HLi4bJf7c=
+
+Name: images/callout-9.png
+SHA-256-Digest: KQ5VS2FJok0GxfzIm7uitP3ZszI7Ob0ATN3SXOFUYmQ=
+
+Name: javadoc/org/eclipse/oomph/setup/git/class-use/GitCloneTask.html
+SHA-256-Digest: F3N2FU/U+jVqSixnAvsNIgo7G1h+Do5cS6p900uMwRc=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/class-use/MylynPackage.html
+SHA-256-Digest: HipLgv1pA43ZxOH1w5QrKqvBO90DbdoGpHuXn+ExdeA=
+
+Name: about.properties
+SHA-256-Digest: 2IHftCqqdSS0f8N79LbKlsQsKQPMFsY6/fK6N8PMpAU=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/PreferenceTask.html
+SHA-256-Digest: Eht/MdGlHU26WGdLAgRGEun8zf4MB311t0vOr8hHBzA=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/TextModifyTaskImpl.
+ html
+SHA-256-Digest: wdN9eNTQdI8QkhHvZ9GS2yfFcEj0ghD4weV9Lnmki5k=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/class-use/CommandPa
+ rameterImpl.html
+SHA-256-Digest: 3XbVxKa91uwUTl1uBXkrUPFjP6g6Bs50FEreWn+5KjY=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/JRETask.html
+SHA-256-Digest: bBIrx7Xk+RgsQ4PSF8BjHiN/i3PSv7OsS5X+okTBw6Y=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/PathVariableTask.html
+SHA-256-Digest: 0hV1Pcb5NharSe4UKwtlyNcMFLrRP6NRPhL9EiO5CH4=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/impl/class-use/PathVariab
+ leTaskImpl.html
+SHA-256-Digest: il8MIUvOSZrSeuLjkFMg0tbCzVOPGh7H07WfQKymuac=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/impl/class-use/SetupTargl
+ etsPackageImpl.html
+SHA-256-Digest: 79aJPL9hY2oXL6ZE/b0Napgq/OCtOt8Ou1qZBOnHUvY=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/FileAssociationsTas
+ kImpl.html
+SHA-256-Digest: wvXw/HxJkndq+lZOkWWTsBXkwwJYSrWZ+dPIXwnj5kw=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/impl/package-frame.html
+SHA-256-Digest: nRZ1f7XgeTElm0pluX6y5iZOzJHAR5garJlo0avB0BA=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/package-use.html
+SHA-256-Digest: XA9n3GhDA1hFwb9Vz3HSadMOeC1eo9bn5csCMwFEdNM=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/JDTFactory.html
+SHA-256-Digest: RC46GjKeCkIqeRJsO9sEwXBYDjWl6N3vMULaBlTJrUQ=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/class-use/MavenImportTask.ht
+ ml
+SHA-256-Digest: kMnNXJrpW1yaQIUo/v655I6P4RW7hOWYizym0Nd9nmM=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/CatalogSelectionImp
+ l.html
+SHA-256-Digest: hJMduYiBnzoAkT3Sg9/jX0CoF+GUY9PJM/FgCrweEYU=
+
+Name: images/trees/Hh78px1IhS-fJmTdTGrfkzG-kt8=.png
+SHA-256-Digest: DRh2r20/i8xPpuDH27PP02T6UC4gNud98GgJG7R3WWo=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/class-use/P2Task.html
+SHA-256-Digest: scdJnjzWoqZoOvHboedFieQWgjt/G4U+KHu8WvSprkg=
+
+Name: javadoc/org/eclipse/oomph/setup/editor/package-frame.html
+SHA-256-Digest: AEyafbMHIX+UoRG0BRSNMe9Rd4nWAUh84BFuS6ZrOos=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/FileMapping.html
+SHA-256-Digest: 4XAVrvDYnqSrs8UfgQEM0/9Hr12gtf08hgSlEZumOTU=
+
+Name: META-INF/maven/org.eclipse.oomph/org.eclipse.oomph.setup.doc/pom.x
+ ml
+SHA-256-Digest: W1yhwaBMxPt5dpReAiFu1iwfWxbTg0oQGQwL0ISOMZY=
+
+Name: images/trees/d1oc319-J3BBydXH0OyEzaZ8I6c=.png
+SHA-256-Digest: bSivy4k0Eac5M2kIQIP/z+n2wTmgu2hUe5Y7U26s4aY=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/WorkbenchPackage.Literal
+ s.html
+SHA-256-Digest: w5Lt3qpHj+PVknQjMyQO1GVtscfONZkMPN816MWhONE=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/SetupP2Factory.html
+SHA-256-Digest: l9xH7MiD3f1fpJa61gTBovOjwbKgMRVycIYBg1UznXg=
+
+Name: images/trees/H7cJ4njpdj9yES3e8MVU4uZvvPI=.png
+SHA-256-Digest: vh0AfkI2ZvMSJZyMiJRrWAgSEWVbvw6ikRi3jnLbsv0=
+
+Name: javadoc/org/eclipse/oomph/internal/setup/pde/package-summary.html
+SHA-256-Digest: Moa1e91cAC+hY4a/zGODLV6YWYI10+Ub/aDb+bmZdPE=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/User.html
+SHA-256-Digest: ct+g5aCGlo958KNcq9HuJG2Q2CKF6No3cMyTsrVYW+c=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/impl/package-summary.html
+SHA-256-Digest: 5EB4VGGEu6i8h7nyBDA6LzlcRHNhX+AdBYxX4drvObs=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/impl/class-use/ProjectS
+ etPackageImpl.html
+SHA-256-Digest: dd/xyUjRNOWYc1ChbUtbN8Cx7hzcQO14rvJisk4XlRc=
+
+Name: javadoc/allclasses-frame.html
+SHA-256-Digest: mujmJXhQ3uHq7sWZqmT3HOBua2bcZLDX8HPDwS27HrU=
+
+Name: javadoc/org/eclipse/oomph/setup/git/GitPackage.Literals.html
+SHA-256-Digest: RhsaDVoYsdIyN05y/q+yYZTanjN/C92WXEqDeSVlHB8=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/impl/package-summary.html
+SHA-256-Digest: adLWS+kAjLJ0PCzpcvo3PuMQnd4giPTw1eKT8aDmC9k=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/class-use/MavenPackage.Liter
+ als.html
+SHA-256-Digest: L4ThdGci2U1XGJzZ8nJ2ca1OZAv6qvCqhv/FppN9V+A=
+
+Name: images/trees/Mxq_81JQshh6-jI-EneaxdlC4qo=.png
+SHA-256-Digest: XvanQAOh7vdQe+l+758cZXTzq4wK6N5uORbM08sfpRA=
+
+Name: javadoc/org/eclipse/oomph/internal/setup/pde/class-use/PDEPlugin.h
+ tml
+SHA-256-Digest: ZxUk2hVTEgb3imjxlbsiMY+NyUgH0935GD8x/C7QDPM=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/util/class-use/SetupTargl
+ etsAdapterFactory.html
+SHA-256-Digest: zIen5r6C+dhh3GLFZEJO2CU4M/KTCJ+iaBA6udnri4o=
+
+Name: javadoc/org/eclipse/oomph/setup/git/util/GitSwitch.html
+SHA-256-Digest: suSgzE44BJU8ha5coNDaHB95VeOMtxfWTHaSXx7B3O4=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/util/package-frame.html
+SHA-256-Digest: lI1qMq3oc5qT8xFadKQ6FeZyRm3aWNU63iNLhUpeiJ4=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/util/package-use.html
+SHA-256-Digest: KNkKh/zHCA4wql+1pkNv8iERo05Uom40CpJ1+k3zYOA=
+
+Name: javadoc/org/eclipse/oomph/setup/PreferenceTask.html
+SHA-256-Digest: h1+WvjvL+7/etE9k3NPnpmIKJZPgi+FPRh4NfIsTEH8=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/package-summary.html
+SHA-256-Digest: VHg03yTv25tzv2ldmyj8di3Ph3EKJvff5gz9h09uGDo=
+
+Name: images/trees/30xrELXA4PEQ6rtR5ibuOtGByiI=.png
+SHA-256-Digest: PRFzAAvALAxQxSxNNMUkY05O6alqUFKJKIvi1G+iZZo=
+
+Name: javadoc/org/eclipse/oomph/setup/VariableType.html
+SHA-256-Digest: iUJNKtnUD4BMGWFojStiHhwM6Xtgc2XY1b13l0JfQGA=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/class-use/LaunchingPacka
+ ge.html
+SHA-256-Digest: MOcz/Dq09IViA7KZLY1axO/612+Vwn2a4UhOdhka6ME=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/package-summary.html
+SHA-256-Digest: H6ycqzHXMbwdWN9AJF56N5odKdQhWQPCsai42gO+OkU=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/ResourceCopyTaskImpl.html
+SHA-256-Digest: hyFA9+sFG4O2JCY2WgvQEc5duPp6Fb6D0CxdygrzqCQ=
+
+Name: images/editor-2.png
+SHA-256-Digest: L/UzF2eJOja1CbZS/PFt9qjMYWosHpE+p7zVqJ7xm30=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/class-use/JDTPackage.html
+SHA-256-Digest: BZViTp2lWQD+CxHoJyBgrBwO14G2W7pOMpKKaZxWIeE=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/util/package-frame.html
+SHA-256-Digest: GtyYEaDYBBP2D7/RHkjkWA610ioLceHddE1NEHcWvxM=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/util/ProjectSetAdapterF
+ actory.html
+SHA-256-Digest: 3J1lAaGIb3SAinMumA3qhUne9S7zRgRs99fMODcF3vg=
+
+Name: javadoc/constant-values.html
+SHA-256-Digest: PIfOrv682/o3RCrCmw/cZuMqGl16NgGEAkwnagoAK2w=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/WorkbenchPackageImp
+ l.html
+SHA-256-Digest: AA92rWCJgLw1BQUgjDAiIH3jK+hfEkxP525CpmPaCWw=
+
+Name: javadoc/org/eclipse/oomph/setup/log/class-use/ProgressLogProvider.
+ html
+SHA-256-Digest: NgbAtScnFehzaOf3JaDw4WIX5UKyMQ0940Y/3Df5MZ0=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/util/package-use.html
+SHA-256-Digest: nVxOfvugdfuKQKwIz9TyBDLEatgT5OiBgl4exdxGAK4=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/impl/class-use/Launching
+ PackageImpl.html
+SHA-256-Digest: 5cBoqUqfiEqUN78b7EJsD6K3v0rqa+Ng9Ozkn6UQ8iM=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/ProjectSetPlugin.Implem
+ entation.html
+SHA-256-Digest: IGRiQeueGACaPfWhLhuwEl6yiLodazho2zGdTT6/KzE=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/impl/package-use.html
+SHA-256-Digest: OZrapoy29x9r+2YCfJkDe+ckyXtZu3TicGSvYxffnDo=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/InstallationImpl.html
+SHA-256-Digest: 41mYpkEhPhT37Sz4m5KllF+lVkYWpz1/Qm1Zdz8knf8=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/SetupFactoryImpl.ht
+ ml
+SHA-256-Digest: Uu/+n+YtuiAnX4GKx+iX+IcWEjXFc9arYQzly5rQoQM=
+
+Name: schemadoc/org_eclipse_oomph_resources_backendSystemFactories.html
+SHA-256-Digest: zcGjNJVb2G65+w+GtH9pSY+vak+NXDOQxDYQCjL5nTY=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/class-use/JRETask.html
+SHA-256-Digest: HficpGfCYLzn3PGcswwqjmooLCy6HaMcUwpDzENJSK8=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/TargetPlatformTask.html
+SHA-256-Digest: O10CpopccanMfBRlFq7RXk8wVupY4YhOe8nPL2DfCvg=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/util/class-use/ProjectsSw
+ itch.html
+SHA-256-Digest: TGcqjGzRAN8cO6vK4Z8jmFOb7uM5VBfVPia+km+mYe8=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/impl/package-use.html
+SHA-256-Digest: qjAdvwtNZdV7tRqg4ZBuypq5NXyGfs/hErqQVeOXmSk=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/util/LaunchingAdapterFac
+ tory.html
+SHA-256-Digest: VHo+LL6y5s8HrZn5QXTccD/EybhvLHL+oRcRsjFH/O4=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/package-frame.html
+SHA-256-Digest: k0pO9Bi2ffV2BHFfmn3TMqA69gQerZCtvf3HkpihO3w=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/package-use.html
+SHA-256-Digest: 9Mt/S9OmHZEdO77lreLWzb/aZP72EEwSK5krfH082hU=
+
+Name: javadoc/org/eclipse/oomph/setup/WorkspaceTask.html
+SHA-256-Digest: wXvBNHt+4NUzIRtVoEkWjg0ZDhlKxvSN5k1EpVhGsWM=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/impl/MavenImportTaskImpl.htm
+ l
+SHA-256-Digest: davX60CntJK6Z34Ku0FSf037fEBPdTOwgfXuz7LtEeY=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/package-summary.html
+SHA-256-Digest: RjU/MPSsPsEQ63sB6zDusu+ngJG/NxHkAdaLw3FX+gU=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/util/package-summary.htm
+ l
+SHA-256-Digest: PsECHoXqnl7qkHUvC0ErdNRyW3CLnGcrtxWRrsTyjsQ=
+
+Name: images/callout-7.png
+SHA-256-Digest: Dwv4SLjoAI9tuAgYFz8kO0YOCvDQ/NR6ffIpeEleRhs=
+
+Name: javadoc/org/eclipse/oomph/setup/SetupPackage.Literals.html
+SHA-256-Digest: ZmMzFPdKsCP2howBhm0vqOzHeWc/244gc4Chx+/1RKE=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/impl/JRETaskImpl.html
+SHA-256-Digest: Lq7qr1cXiWNtzb50kYapb8/DAGE+rCi3bfHKiChcCWA=
+
+Name: html/concepts/DocTask.html
+SHA-256-Digest: 5rrLu81DWXu+Xbi7ENUAC9RTWxwSnURz+60UIm/LQYw=
+
+Name: images/trees/QW8aB8fWVui3ok2_3FXi0UUuYQk=.png
+SHA-256-Digest: hPIvtClABkp4uSZ7+DUjCF6I4u/s0YIaAMi86uFAGUQ=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/CompoundTaskImpl.html
+SHA-256-Digest: 8zSvZrGbHYOyyxJTsWNFjm0yMH7DasN2Ag9Qqyyo8IA=
+
+Name: images/trees/4hpVml5Wj3VDZgPkJ45Ba9r3R88=.png
+SHA-256-Digest: Nh1KurZXOjxogFks9Ex08xL6Ho44yHR4a47LeJTgcdE=
+
+Name: javadoc/org/eclipse/oomph/setup/SetupTaskContainer.html
+SHA-256-Digest: AFWcwRWY4WCt7OqMHbVgLXgIi/qoMaSPMcMUYxvh5MQ=
+
+Name: html/user/wizard/DocInstallWizard.html
+SHA-256-Digest: 1uYiKnONf0g09AMeNg8om6sOs8GRxdnDCkuotfI+IN4=
+
+Name: images/trees/dq8Il7SUpWCiZxM0cfVaM-qE_aA=.png
+SHA-256-Digest: dSEnWWJyDyP4KynEI05l+UP7ZBQd/gw05VkrclIY+pg=
+
+Name: images/trees/0_0dMHf7iBxCrgK0-9HyCW8TWhs=.png
+SHA-256-Digest: 2eEywLiGf60KP+RiRjsc9Udbc1ce277rZd5/UNIwY6A=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/LaunchingPlugin.Implemen
+ tation.html
+SHA-256-Digest: n8AomJWoOf5LR+4ZYRqteqAQj7Gu9EPpmvmATk8NQN4=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/class-use/ProjectSetPac
+ kage.html
+SHA-256-Digest: YJJEvOSrIgwTFkV19bWkCPJe7KB9U1jAOcFCrFZAMqM=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/class-use/SetupWorking
+ SetsPackage.Literals.html
+SHA-256-Digest: JtuYJiuP4oSZPBsUnYJ0CGsNlVUIM67zQDsEq2CQoH8=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/util/class-use/Workbench
+ Switch.html
+SHA-256-Digest: h94JO+t+Re3LeeuthV2epTHX8pGJHx24e6RZGLlb5n8=
+
+Name: javadoc/org/eclipse/oomph/setup/EclipseIniTask.html
+SHA-256-Digest: 3i3kMeFJ3njxyRgcX8ET8twuiak2z58J99Ybolce0O8=
+
+Name: images/trees/VKQY52NAUoicXMTjFMuOupLmB18=.png
+SHA-256-Digest: Hdq0+ShLTaLhac03nHwtr0qakP987HggrhG6jAfUKTs=
+
+Name: images/trees/sHgxVOWhebWGeG4VPfi04TEWk0s=.png
+SHA-256-Digest: oZUFlzbeQihptgK8N+zv7WWAzk5IWdGknqwizzRjHRI=
+
+Name: javadoc/org/eclipse/oomph/setup/LocationCatalog.html
+SHA-256-Digest: 39qk7RBEasY8j9hUbUdXxo1O69OShpJLrxoDJ6wl1Zw=
+
+Name: images/trees/qvp3Y4OrAtsKD79B-IKhTZ_z_xI=.png
+SHA-256-Digest: SeHr1ml6h+tqk7isM1iX1xBh7SGqpoIQZEB5/vR2pGw=
+
+Name: images/trees/gXaGfmnk2Ci7A9JaWUwbRgtXFnM=.png
+SHA-256-Digest: KvpojqZR1C7cjbgXcYoJY1QtJ11ZBAJdzQBWpuXiSm0=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/package-use.html
+SHA-256-Digest: 7aPvum0HE7hNmTEtfW9ZK+gs6aO9PWYz5mKfnt8x5PA=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/PreferenceTaskImpl.
+ html
+SHA-256-Digest: FWGauZbLUVPcHFX+0AzidY84X4na4yTSmuoapdYZPzE=
+
+Name: html/user/wizard/DocUpdateWizard.html
+SHA-256-Digest: oXYMGCZ/kf6Zx9dnEXweTGBPioRmTxKpXVaJV3yL+KA=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/class-use/LaunchingPlugi
+ n.html
+SHA-256-Digest: IOHFp1Vfpn7B41ym1b4mjY9uaIBxUAr84ic8OvrMtcQ=
+
+Name: images/trees/bFy37lQh-I01Y-JfD9D-h37UZNE=.png
+SHA-256-Digest: SZ3YNZcJ46FmIUS7SffjWAPKcDdGl0ZsATiuN0iGW9c=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/CatalogSelection.html
+SHA-256-Digest: e+GrHRiWGYFQ7Smi/HJzmLWFHO1G0xtbk1bdPETUShU=
+
+Name: javadoc/org/eclipse/oomph/setup/git/class-use/GitPackage.Literals.
+ html
+SHA-256-Digest: YrT+O0gxhK3LnaU6+9JvtdYiLzbQfCGM4NkU/AGlx1k=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/impl/package-summary.ht
+ ml
+SHA-256-Digest: pGmDecr/XIrYjkXgHkni0uQe4w/DBiQWcjXZEpRYLb0=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/class-use/ProjectsPackage
+ .html
+SHA-256-Digest: 7YNcCGQ+GiqEFKW/EIMNhcej66V6lWqCE0y38GythTA=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/ProductImpl.html
+SHA-256-Digest: 5nI2srNM6vAfdqOdldTEvex0GIQIl4imTDbUpBAwyo4=
+
+Name: images/editor-3.png
+SHA-256-Digest: ANTb0GUvFoKJxHvfHBwrlTPND/Mr40HnyQ2dA2ag81E=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/SetupTaskImpl.RunnableWithCon
+ text.html
+SHA-256-Digest: V1UrDxGaLT4DZoiJpdJLH6Va/T3cvm9hD8jp9HL4CZI=
+
+Name: javadoc/org/eclipse/oomph/setup/RedirectionTask.html
+SHA-256-Digest: 7CEc7/OwcS0ai5dk2Kp0TkcN09MnLcUZEvNteaQYDPU=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/class-use/SetupP2Package.html
+SHA-256-Digest: /sRdizHMBd8wNaDx0taPltEPlEmW3nXKzU8vzbgZEqs=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/SetupTaskImpl.html
+SHA-256-Digest: DlUW4rM4MrwwXrfpUOjCnIIrycvzHkR7V+U/Fa7k7ZU=
+
+Name: javadoc/resources/tab.gif
+SHA-256-Digest: wrmDB+IhOWHMHXBsXETBgjjJ+/kZs22t8BMTD6xxPdc=
+
+Name: html/concepts/DocConceptOverview.html
+SHA-256-Digest: +x3y3SkD80We2ffTVhLMT3FXtmoXUA9ugzNOmubwW9Y=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/Scope.html
+SHA-256-Digest: QutxSCFjCUZQ/nVO097nSVtaOk9VCbVv0KoihJwpTm8=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/StringSubstitutionT
+ askImpl.html
+SHA-256-Digest: TO89EWOo6r5O85YGlaKY4Pldg02nJGm5a8XghJSlulE=
+
+Name: javadoc/org/eclipse/oomph/setup/git/GitPackage.html
+SHA-256-Digest: TktHKxq+YYUwGeFD3ANbJp1ksW4HE/+3NC/UN16aHcI=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/ScopeImpl.html
+SHA-256-Digest: 2atqzH/6WxKHyBdI0INzy6n0rGPCoaieOBwTdbEkbxI=
+
+Name: images/editor-4.png
+SHA-256-Digest: ZKH6OpYoo9XcYmytkBaCB5lfVWknVLQ1sAsBGpnKeY8=
+
+Name: javadoc/org/eclipse/oomph/setup/Installation.html
+SHA-256-Digest: FwmDfZQ+Gn5USVJY0C594Dz1wPgjmtYDQr0EC1mdEcQ=
+
+Name: images/callout-8.png
+SHA-256-Digest: /4S+ojWRqVmI6B5pDwzk/iMPZI9pG9iCQ2lhvmyH+K4=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/impl/class-use/ProjectsFa
+ ctoryImpl.html
+SHA-256-Digest: 1ELhpbWf4qR+MMNJ76THQWPpN5IjqG11TOLSTVmituM=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/TextModifyTask.html
+SHA-256-Digest: VBp09hhbHsncCpStCrj7eN6dB79UTBpv62LO855+BRI=
+
+Name: javadoc/org/eclipse/oomph/setup/AnnotationConstants.html
+SHA-256-Digest: mUA76lpsE+zWPLOPUmVfQIixpgpbBwoMCh4H3t/Y/Tg=
+
+Name: html/user/index.html
+SHA-256-Digest: a5ojh4jr0lmgNX+Fj/uUtMELPU0ApI4XjVB8OGZ4+lo=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/SetupFactory.html
+SHA-256-Digest: f7G4gTmhjE4VpyaVvqN/HesARQgXRQOLBITysfIyRLk=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/class-use/FileEditor.htm
+ l
+SHA-256-Digest: 46t98/pswApfLkHrN9XyfnOy73J2hLFE89FJTakAjP0=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/package-use.html
+SHA-256-Digest: wdTUVEV+0nEpq9svu1xP7lJQ/DrL8nVrDcDl/FczJ1E=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/BuildPlan.html
+SHA-256-Digest: fIHqYN7EGu+csv6PIR78zlpWQnkRpSo9mM8paAwvz6o=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/package-summary.html
+SHA-256-Digest: nGBOm4Jk/YOP7BBnSrKUE2LTpTcHsOFbjoZn8eVKCuA=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/class-use/SetupP2Package.Litera
+ ls.html
+SHA-256-Digest: IzARSzAyVISlN59kdHR+ihOFPyP4VcF8p0Ey8gjCQio=
+
+Name: images/trees/e6OJryscCShvj6_AKRsXIDOVBBg=.png
+SHA-256-Digest: MHzI+VEaFbbik5jY6sdEr4ngLIi76j6BicPEremy/9M=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/class-use/SetupTargletsFa
+ ctory.html
+SHA-256-Digest: HM7cR17az2p337VrjlXADdFf2pAx5oGnQn9urt17Cbs=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/package-use.html
+SHA-256-Digest: XBllAaN7oEekQpk0w6jqnZZITXCpPFDv5wsVJ/VhngY=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/util/package-use.html
+SHA-256-Digest: sXJ3EQZr8lckIH7ybafW8JhDAL/R4PvrVQLQ6Dk21zQ=
+
+Name: javadoc/overview-summary.html
+SHA-256-Digest: Pr9URYppSCOICWUk/B7T2ZZSlnq9DhvWAl89agKButY=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/util/class-use/Workbench
+ AdapterFactory.html
+SHA-256-Digest: DcvqCCpYuAesjg4LiIY+ll9v0uLnpU5VufZLXuCG5J0=
+
+Name: javadoc/org/eclipse/oomph/setup/ResourceCopyTask.html
+SHA-256-Digest: HUZZ29XlG/dmYWuFgffQc/+Q99Pa+CNEflf2Cdb36Mo=
+
+Name: javadoc/org/eclipse/oomph/internal/setup/pde/PDEPlugin.Implementat
+ ion.html
+SHA-256-Digest: HoO3fm9t+QqIiItZhNaLPFz+CrD9hKebDSCpPoA+33k=
+
+Name: html/user/wizard/UpdateWizard.images
+SHA-256-Digest: 7G1JT7MWEl5KzDsoziANi/dhCjBsYAH8/NarXaKJGZ4=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/class-use/BuildPlanImpl
+ .html
+SHA-256-Digest: nfE3alQygxSZVrSjN/a/Qf8T+df1GgasyL0jnaasrNE=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/ProductCatalogImpl.
+ html
+SHA-256-Digest: TKzk4jA60IuPk24Pap1/xz1YJX4y1CISlDcy6OO283Q=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/class-use/WorkingSetTa
+ sk.html
+SHA-256-Digest: K6J/VfJgjONkY6Fgcw1BZ25LUxdhnmx3vPLWsQmzxg8=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/util/package-use.html
+SHA-256-Digest: tnLUflhy3K3Uv8s3+0HBtnNfnG/irJJ8tEMEz4voNDE=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/VariableChoiceImpl.html
+SHA-256-Digest: ahHo5UgzJQwWnFv9gYginXYqR0Wy9zSsvQfrohp6hp8=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/impl/package-summary.html
+SHA-256-Digest: YFFE8IYxGhmAHvWu2dKvTb+y7Mf0Nsq/Ilzc30t4pdQ=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/MavenPackage.Literals.html
+SHA-256-Digest: JxZETquQrtPSr6yA8qB12J3UuUeSg7CpZ0y/aPOE6Hg=
+
+Name: javadoc/allclasses-noframe.html
+SHA-256-Digest: 9x+DZpEqXhfIojVwwhW/6M1pE2JUpIpssZcVnrw1s+4=
+
+Name: html/concepts/DocInfrastructure.html
+SHA-256-Digest: p90LcukA3sa806Y74wXgA6JX5PxD7aMmZGVHKR+zVpc=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/package-summary.html
+SHA-256-Digest: g8LzuyrMvsv2YhV4N4S1tBxmqZvez6h397/IjfZHaBs=
+
+Name: html/user/wizard/VariablePageExtras.images
+SHA-256-Digest: uLeGLv/l4sIzJ0sqYUk2yLhxdqZRhxQoIYGpYVINvOE=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/LaunchingPlugin.html
+SHA-256-Digest: vpWk6Hj9/I7R8EJSXRukXKRo44apFe/sOyYmOeBTr68=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/impl/package-use.html
+SHA-256-Digest: XemOpS8FB+yj6YsBezxfAWApsvlhcodD7j6k1HzngS4=
+
+Name: html/user/wizard/ProjectImportWizard.images
+SHA-256-Digest: hx4zvQZ2n9+sSTRI40E/S00RDwS12ATQda0sLDL3abE=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/package-summary.html
+SHA-256-Digest: TGiVQfOiJT4bQbmvOnGAHgPeZrwWLX6R8LnrBkMxnng=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/util/MylynSwitch.html
+SHA-256-Digest: +K0VwuRd0En1nknHAKtQXvC9Jrp6Sgrus7Ui1LIeVpA=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/CompoundTask.html
+SHA-256-Digest: 8CFn0bkJ0pzoZuI36K0BiDXe3N8nN5VfOD5FIkkZW3o=
+
+Name: images/trees/6ANNss25FLyUGD8lVbp8xyt_dCU=.png
+SHA-256-Digest: qSJTd57btH4mtQppn1hAhxkJKSlTCOGQ2KzWd7lcyGM=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/class-use/LaunchingPacka
+ ge.Literals.html
+SHA-256-Digest: KIrjz7A/X4jDLeTcaItlodZMHU5BR3oMkmhUtsHCEdY=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/Workspace.html
+SHA-256-Digest: 2wuA98fGKl09oJJcUELOqu/t7k9pPY9HOZp/8eCv+pQ=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/MylynPackage.Literals.html
+SHA-256-Digest: gxUEuD0Jjk5TsZnCEXRotkJzgMglCBIrqRKd9ZW4UTU=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/ProjectCatalogImpl.html
+SHA-256-Digest: UU7rlmW5ugw+0j13ZwmrEfUNoMiyBD8c0CXTpa/b51s=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/WorkingSetTask.html
+SHA-256-Digest: FVyGEUMn2ZRUtnNV1uKyCRwIu09d4J1qCB0KKbebReo=
+
+Name: images/editor-5.png
+SHA-256-Digest: dkL6EEwiQXHKksXx7Y5jCAXVakR3YrH7TDCPUc76A4g=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/util/class-use/SetupWo
+ rkingSetsAdapterFactory.html
+SHA-256-Digest: Zo2zDIDQhSaRRoY2yJksZUyhdNd0w3lco8NrG1UWaaQ=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/class-use/SetupWorking
+ SetsFactory.html
+SHA-256-Digest: 2mru8Df7+c8QIWvuMgS8VJgGs/xXcD/p4ec9hL/x8fo=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/class-use/MylynPackage.Liter
+ als.html
+SHA-256-Digest: teNO6bgmTfFd+QeG67fecczoerzd4zGEqPAu/tq91+s=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/ProductToProductVer
+ sionMapEntryImpl.html
+SHA-256-Digest: Vx/Xle+2PBRRYflo1lWdjQeGgJNk7fwrLCGZx4qpm+M=
+
+Name: images/trees/QpAOam018_69U-ixHblBSLSelug=.png
+SHA-256-Digest: LRboX88atbJUtNWSKdA3/4izfXhxCgqoDkBoEx08PBE=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/FileEditor.html
+SHA-256-Digest: JdiIWq2tOFlLmF/ioycHo0pNxDcYL9OjGwdlHP4c3VY=
+
+Name: images/trees/zs8IaaK6X6z468e2id7QhSgaCD4=.png
+SHA-256-Digest: tbwa38b4GfBjULQAqJ1o5VXbOG6SqQ7PWig70z+9yr4=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/class-use/Query.html
+SHA-256-Digest: 3EASNryJ8eHrS17i85kPuwqItx0C6GzXQI3ai7CqQ74=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/util/class-use/ProjectS
+ etAdapterFactory.html
+SHA-256-Digest: PkwKBVJycyRCOYNcqz9KuMxtqs30b6JzUh3cx/ybfX4=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/util/package-use.html
+SHA-256-Digest: 58qgM+rIWTq4Qon/AHf7CX0VwudmGGnM9e4VQmCSJ7Q=
+
+Name: javadoc/org/eclipse/oomph/setup/Trigger.html
+SHA-256-Digest: M89emKFTL7stjxZWxxqq3Z2RhMaSMQqKs1h9hI06s6Y=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/SetupPackageImpl.html
+SHA-256-Digest: C8mS3/z8PuabXbrU11RmVyEqcnaQ6lyPHMzu/rqqWH4=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/impl/class-use/LaunchTas
+ kImpl.html
+SHA-256-Digest: n/01G+n1fYqm+W+/itGiPTCX259gA/1pSgWrIbDJ9dE=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/class-use/MylynQueriesT
+ askImpl.MylynHelper.html
+SHA-256-Digest: yudGTcKJThiV0CsgiiSa1xwraB0Xnk+kLUDvwYqsy6M=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/class-use/PDEFactory.html
+SHA-256-Digest: owN5iNAmJnwn/GWvkpwqzaVVCfcLD3EVyR/nRltz5Gs=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/FileMappingImpl.htm
+ l
+SHA-256-Digest: ZI7TIRb2rB7Ka6y7gCsJ4CNc+01s5/xGYdF18LfQOw8=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/package-frame.html
+SHA-256-Digest: xU1P+LSABGkjudMrwj2fUsl6gnZCeRa4Qv/9XtivI04=
+
+Name: toc.xmi
+SHA-256-Digest: LL2YrH53xB1AMkIuQTKlJZG9yLbV13i0zqq5s4RgHL4=
+
+Name: images/trees/12rDvU7_gTo3GIyByrmq7s99A8s=.png
+SHA-256-Digest: Q3LtH5s1vR1P3bgr9f56ruhTItIZAldIGNhmLAF9LHE=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/package-summary.html
+SHA-256-Digest: /Ui90px94F4rsuRIR0fBwdSDdLVk9ERi0vt/8P3HpyQ=
+
+Name: javadoc/org/eclipse/oomph/setup/util/class-use/StringExpander.html
+SHA-256-Digest: QCxnl6gTxd89eefHQhKPLI1B0Kpb9h4yMZBaMwtb8H4=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/class-use/FileAssociatio
+ nsTask.html
+SHA-256-Digest: jM3UusmjG8eaFInXPHjX2fXaauV66Ss5IVZiJXhavdM=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/TargletTask.html
+SHA-256-Digest: FfRrFkTXt9V0+mOtSXL9BO9kFElnonBUeDGeVTtRnnM=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/package-use.html
+SHA-256-Digest: 5K6R+8YI6qjqMoM9fC+SpDnvJrKKhfeoKv6nHKP4nhA=
+
+Name: images/trees/tYY12uHbChGLgqGeJV_lpDhkveA=.png
+SHA-256-Digest: D8XinWa379zIkchTFBiEqFGyS5caUAnL6qJTbc6r4Tc=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/impl/package-frame.html
+SHA-256-Digest: tN5iASSirGJd+0x7pdKDr84BGVnFtSTC+BnkjCEOZtA=
+
+Name: images/trees/Bbau1EaDZonVSOeYgdMg1riEnxQ=.png
+SHA-256-Digest: P3AsscL0b+/4laqS5nzzg4M3TLSZyyhEjUH/89/QMlc=
+
+Name: javadoc/resources/titlebar.gif
+SHA-256-Digest: 3+m199tPvmJM9/bSPer9BEHIBQaZQPHi097T5kTbaXk=
+
+Name: toc.xml
+SHA-256-Digest: aS/naVo8rL4BzwEnGtMbIlgukiM1DmYBnjA6H8tw1HM=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/LocationCatalogImpl.html
+SHA-256-Digest: bNCSrQrj2KAzKwL7QHzoHP6gBDM3A9Y09hNRjjf5Km0=
+
+Name: images/callout-5.png
+SHA-256-Digest: NThgV0vrj1gvNcFieEMdKti8YnOmr6nr2xQnMDpzmps=
+
+Name: javadoc/org/eclipse/oomph/setup/log/package-use.html
+SHA-256-Digest: 8SGCNF+gvcIXil4OEI0A1LUNm2noFjem7edA4s1rFmo=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/MylynFactory.html
+SHA-256-Digest: CLv47j10uW3CQZFi5TsKj4VJGJhVNHzKV4ZDQ1F0pco=
+
+Name: html/concepts/DocSetupResource.html
+SHA-256-Digest: jMVJLT70c6NwxQJpPquE0FEakt/fu5MHAQwGv+O4xak=
+
+Name: javadoc/org/eclipse/oomph/setup/log/class-use/ProgressLogRunnable.
+ html
+SHA-256-Digest: yLeSdW8Bwle0gpt3BYe00+OoU5wEY4rFSB/9RctS+cA=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/MylynQueriesTask.html
+SHA-256-Digest: 4X5+J+INTP3BPXP6XdI4s+inRSA3vrd/K3sL4uJalGA=
+
+Name: javadoc/resources/titlebar_end.gif
+SHA-256-Digest: LG6Xlgpi3qpgNmXXtr/pSmtW1c5LGqve7lOIJguWNUc=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/util/package-frame.htm
+ l
+SHA-256-Digest: r52/htlj6eYw7DC8Dt0SP5wl53DR1IVXeGJ/2hgKl6I=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/class-use/MylynQueriesT
+ askImpl.html
+SHA-256-Digest: LjyBT2eVOu7KCxXp1KZ34RzTMFiKUw41Dv1nMOz6yT8=
+
+Name: images/trees/0qa0-Q12iP2OZw-dfA7fWAs8Ki0=.png
+SHA-256-Digest: F46uYwnbVbfXo+fASpjLXd2H5KjowIV72dsUE068Oz8=
+
+Name: images/trees/wvN6HibX-aeSTivHqduoRbHU5go=.png
+SHA-256-Digest: DCN7fqmndSiiOpGyDHg2x1G4N5BN97d1u6Btc5tX0lc=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/package-frame.html
+SHA-256-Digest: 5Z/5wHIH/h4e+qJTE+nOLPe7DAhbpJpQTfdmuHuUfQ0=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/package-summary.htm
+ l
+SHA-256-Digest: 0vfzLuQTUbr9Ozq4zLNXk/TDet9p/EOT/r5Jain2O7E=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/class-use/MavenFactory.html
+SHA-256-Digest: kneGqkRhhL/tMgv8N/6KJu1gM+FOhHgO2466uD7lkZI=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/package-frame.html
+SHA-256-Digest: HmPcPaSemI5W/PlQz1BAVqEuyakf1hxgQzMaZj/xp7I=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/InstallationImpl.ht
+ ml
+SHA-256-Digest: CZc13x1wLEY1t4fAcvOw5j5ViY3aK3WJo1Nd5UtY1CE=
+
+Name: javadoc/org/eclipse/oomph/setup/util/SetupAdapterFactory.html
+SHA-256-Digest: ziQuTe5H9oCa4OiSVF4lekoolLqSH6PGbJ3o00Uca2I=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/ProjectSetPackage.Liter
+ als.html
+SHA-256-Digest: BlIkbgwFCyNR1Dj2lxXGgsnYyV02oWVh8bzmCTrK6BM=
+
+Name: javadoc/org/eclipse/oomph/setup/git/package-frame.html
+SHA-256-Digest: 1Fxf3ruEu/HGb65bZ6Bdzdix+0ajf83ChNxoduBM2cs=
+
+Name: html/online/index.html
+SHA-256-Digest: /mowNAts9xXZ3pAYVI5mLy36vNhVehwcX1qttALqWVY=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/util/class-use/PDESwitch.html
+SHA-256-Digest: /2VTWnl9XugznxgX3OPpPmTtAl/lulbvp/aD1n4B3Ak=
+
+Name: javadoc/org/eclipse/oomph/setup/TextModifyTask.html
+SHA-256-Digest: 79WzMSt2hyCwPXHpP6D/VpOKElhQr08AnobBlDgCxQE=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/util/class-use/SetupWo
+ rkingSetsSwitch.html
+SHA-256-Digest: fymgeVhfJAaKkf1eaf87GjVFI6YueGMf3RWiBqClrgI=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/util/package-frame.html
+SHA-256-Digest: 8+yc3teAtGZV3FnwJAqYDSCquC8b+0AGsLlDSW80eK4=
+
+Name: html/concepts/DocTaskComposition.html
+SHA-256-Digest: T93Tl7uPW5SfDH9iXVmobXPgOIERuQJHEm7dPi7jlPk=
+
+Name: javadoc/org/eclipse/oomph/setup/util/class-use/SetupSwitch.html
+SHA-256-Digest: xZyE5WpuYlfxrGETEp/sleJIiZIs4tfOA1ARyHMS+tw=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/ProjectImpl.html
+SHA-256-Digest: 6nlYAMHg7SfAyjhtYa2tpf7EU/iT8JZtnAA4nRppw+U=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/impl/JDTPackageImpl.html
+SHA-256-Digest: SK5jqxK/0zi6V+D9Ti7JpjzXuEBYNwdHQCgl5HgQHUE=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/SetupTaskContainerImpl.html
+SHA-256-Digest: CYvuVYCfbdvBEvYRvep3Z+QQ9xIzFoIhX2moPA4Xr48=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/impl/class-use/PDEPackageImpl.
+ html
+SHA-256-Digest: owXGvrSj2UdHP3idtm3oH/VLMDcGgbZSBS4umzNHqJU=
+
+Name: html/book.css
+SHA-256-Digest: 74qvrexwtjL3707XcSE8jIyXGBIoYsisN1jH1njrWzk=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/impl/class-use/SetupTargl
+ etsFactoryImpl.html
+SHA-256-Digest: ndAz2cugo6JML2mzvifLuS9Xx+fMt8cMMpzfZMoUQh0=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/util/class-use/MylynSwitch.h
+ tml
+SHA-256-Digest: Tj3uc1wMjG644snPtgp/jyd1/4sPR2kyEUwpHbmrkIA=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/package-frame.html
+SHA-256-Digest: 3UnYgApdp4aNR3WEuE55lrWN9wOyHOONaWnLe4eSBf8=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/impl/package-summary.html
+SHA-256-Digest: Xngyj4gciKUy/9bzwAIFwOEdRxZ0JvjWFrr3ugbTv5U=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/util/SetupP2Switch.html
+SHA-256-Digest: 6UDdWlbs6lUBGHkk/o5I1HcqE6rR0F4daF9XHHusPPc=
+
+Name: javadoc/org/eclipse/oomph/setup/ProductVersion.html
+SHA-256-Digest: ert4Z51uMof1WSRoquezbciBVXCTHtTA2tIWUqk77SM=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/PreferenceTaskImpl.html
+SHA-256-Digest: BbG5N81CW3dXnilLvLTUE6D+snWkvdnVW+vqWoxF/Lo=
+
+Name: javadoc/org/eclipse/oomph/setup/LicenseInfo.html
+SHA-256-Digest: d7aWYOu+BemO6fUXNc7Byym/V2XFB3XlkMGLWiEtRAw=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/class-use/QueryAttribut
+ eImpl.html
+SHA-256-Digest: +WdCYg86U4c8vSmAjzH2MW5SxqmnC3TN7sZZ66dIGTM=
+
+Name: javadoc/org/eclipse/oomph/setup/util/package-use.html
+SHA-256-Digest: Kjqc3p3F5mSUpozFbOkQMMgk6j4LOM84XXgA0fMuq6s=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/EclipseIniTaskImpl.
+ html
+SHA-256-Digest: hi8lqgvxAGSVN8/QojwefDkfhndsMnTbkvQK6og9908=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/VariableChoiceImpl.
+ html
+SHA-256-Digest: UCN7GK8R67n8DCUDfaAqiSBZPeNm6GmBsy89YTVuk2Y=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/util/PDESwitch.html
+SHA-256-Digest: NKzM+hPBro3YdATS/d2EOfAblNHkUXteaSs9BcB6IBk=
+
+Name: images/trees/1ZFqqP-bP1VrLSFo3sI5VIjCgjA=.png
+SHA-256-Digest: 9GZL0U198DB01N4PkBISj/jShe/jS/CWOqPS2mkOUic=
+
+Name: javadoc/org/eclipse/oomph/setup/git/impl/package-use.html
+SHA-256-Digest: JZ/KJ62ynRJVETKj3et/d1wFWifrb/JGAR95t5XgwWg=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/util/package-summary.html
+SHA-256-Digest: 64eqiiqQVM686MqewV1gxADbRXKWyUbwNg//6rsaKrA=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/class-use/WorkbenchPacka
+ ge.Literals.html
+SHA-256-Digest: 9gVTMzgWIfdB7a3TQgnnCPBHuhs4YsuTKqirkZkVkBk=
+
+Name: images/trees/lqeMXKkEMwWpA-eFaB0ClwL0UGY=.png
+SHA-256-Digest: 3Au46dKsQzX2/O8E5KIoTTkJ1z+L+Bw6P680XM5VAls=
+
+Name: images/extpoint.gif
+SHA-256-Digest: U4rJ/tyL5OYBSdpr1b98I+sLyrY34K97x5xJepZBFb8=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/class-use/MylynFactory.html
+SHA-256-Digest: NIq0Hxv5wRAe4eAflVW/KmWzcgwQVlwh21rD/ZAKGS8=
+
+Name: javadoc/org/eclipse/oomph/setup/util/package-summary.html
+SHA-256-Digest: Fbo1Cfrd7SKTPce+9hysM2ezONzW+3FXz9pspqbmgJ4=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/class-use/ProjectsPlugin.
+ html
+SHA-256-Digest: kF790eVofnqXaedvrNU+CU64R+8Rfjxj/Z4L+g6OFyE=
+
+Name: javadoc/org/eclipse/oomph/setup/log/package-summary.html
+SHA-256-Digest: ylu6LxVriWgChU7xOhovzhoM/G+/trh4iiqosIEa2ds=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/class-use/FileMappi
+ ngImpl.html
+SHA-256-Digest: IIq1LA3qC4L5jGfDxxq9EaU7vuhX3wRtCfShZcYqA0I=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/package-frame.html
+SHA-256-Digest: CcuRWoirwEP9ss5qv0ksx65EmlLjZQ+igwC8T8YoGLI=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/LocationCatalog.html
+SHA-256-Digest: yIQjaeojrYLXTYS9OrAqOlw4hW26hUnoak6cIOO7nR4=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/ProductCatalogImpl.html
+SHA-256-Digest: H8fhc+uiSRNbXYzCclYW+KPSkNjqWWxozOqfZWYTn58=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/InstallationTaskImpl.html
+SHA-256-Digest: vLhgk76XUIGeUUJKvgfqXZO3Mx0iaoa032SHsZ6OrMc=
+
+Name: images/callout-6.png
+SHA-256-Digest: S8e4lnCkkIQZzJMooVBa9dAO+WYiJKEM6xDqfJBVPDs=
+
+Name: images/category.gif
+SHA-256-Digest: V7GPR7ZV6h8oCY3c7dSryUQurhXGeqece4N1/JrnSi4=
+
+Name: html/user/wizard/WizardFooter.images
+SHA-256-Digest: ci1ApJOZ6prYUfTZK0X87EfsAj6Q2/71rcOFsKDhZaA=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/SetupTaskContainer.html
+SHA-256-Digest: EfKSBNxaXCuffcwUPbqcKXaWpcqhEU6X1N/CaIgc0Bc=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/util/package-use.html
+SHA-256-Digest: tOXPjpPtWrTRi3MVCI6t4iygZIMjo+m3MdCVuwlbHc0=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/LinkLocationTask.html
+SHA-256-Digest: rfI41wy0aXWTKjkV6HhRXuVhMGauzXN5Kt2rUFzrJqc=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/util/class-use/ProjectS
+ etSwitch.html
+SHA-256-Digest: 4LqTreJucIZIF/0Awt8KFjwtLdt6AKGv8XVJuX6GC+k=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/ProjectSetPlugin.html
+SHA-256-Digest: yOXRnMKM8eL+4MpjCPTtLDt6Y57kzllh3eyAptkWbTo=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/impl/ProjectSetPackageI
+ mpl.html
+SHA-256-Digest: Lh501NjQ/pwoGmlcfmJXIceeg3uv1VQAteQsPzfVzWg=
+
+Name: javadoc/org/eclipse/oomph/setup/git/class-use/GitFactory.html
+SHA-256-Digest: mfprh41FNxJqBZOyjxd+jA/0xw6IBiRbP91P6v94OVc=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/EclipseIniTask.html
+SHA-256-Digest: dpCdkcI8gv6zZYVaNrqXrqaR2Y/6B7MrdmLA+jmPcuA=
+
+Name: images/trees/Xf4Ep1VclhbwML0ziywr3bJ9xTY=.png
+SHA-256-Digest: i5IhEwMG/sqsWeoa9AL9Wje9Hv8m8bILLPq4lASMa7w=
+
+Name: javadoc/org/eclipse/oomph/setup/log/class-use/ProgressLogFilter.ht
+ ml
+SHA-256-Digest: FD3T7I/FzQI9o7R+fftYPLWH+3jegGMVb0MQegqKcG4=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/util/class-use/Launching
+ AdapterFactory.html
+SHA-256-Digest: OVBAZwX9BfXf7Tb36eUFaCJCeICMP5b0jAUeFpd1qio=
+
+Name: images/trees/YaOySXQyJjqyuPq39ogKjlenhOg=.png
+SHA-256-Digest: EzU3VTM8BJ3qz/zKhsIImf6NrdOwUiOXZHbT3lwAL4w=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/MylynBuildsTaskImpl.Myl
+ ynHelper.html
+SHA-256-Digest: kl1dKqXVe/o0ydzV52rgiS9cuWUjF1WgyH7HHqnT9I8=
+
+Name: javadoc/org/eclipse/oomph/setup/git/impl/class-use/GitFactoryImpl.
+ html
+SHA-256-Digest: +NVanHaTHwQIb2V9PuddiiwMGkNOKhNHCXi17aG1LPA=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/impl/class-use/Launching
+ FactoryImpl.html
+SHA-256-Digest: 7b7/eEN1qDJr8KgZ5m2G83/wbTo5fsIGC2D3nSfW0DQ=
+
+Name: images/empty-icon.gif
+SHA-256-Digest: f5X2Ze5lDMmVa6CHEW85Y5dePPSYZi/FJLNxNFoHlCE=
+
+Name: images/package.gif
+SHA-256-Digest: xIPiBeh+ogTO5i4fgpGA3hOzssOixrQUqfQ89lj7XQA=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/class-use/MylynQueriesTask.h
+ tml
+SHA-256-Digest: Cz4BA8bNZ2QbNalS6SkYcp0NNywtQdjvlUwn+iyJBJU=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/ProjectsPackage.Literals.
+ html
+SHA-256-Digest: DFYQUY3cmSiS0EEE1fP4O1edh/OrrTizY9Rmzd6avk0=
+
+Name: javadoc/org/eclipse/oomph/setup/git/package-use.html
+SHA-256-Digest: PNJ5M6QGxvlpsixBUBe73TFbgyUvZCHbSdDgXAmMJVw=
+
+Name: html/concepts/org.eclipse.setup
+SHA-256-Digest: E9p5GSodKvqudwAauWldWZ0rjFYdH6J53y/eQzmGaJY=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/package-frame.html
+SHA-256-Digest: umqthw3qULsYM9uy9UxNApXK4ZYfd8Ht+nMl/NNwgwQ=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/ProjectCatalogImpl.
+ html
+SHA-256-Digest: ZGqZTK3fVF3VAGJs4KYaFFAAyJsdqgKE1CKVd+sBLL8=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/util/package-use.html
+SHA-256-Digest: cU2PUTQ7FMWtMAoytAT3Vx3u5nw4NkeAMnUIK3RRQr0=
+
+Name: javadoc/org/eclipse/oomph/setup/Index.html
+SHA-256-Digest: Tv8hrOMVS9EWp/bOdQp1Oz57QTdkPv7mnFEqXajKf98=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/impl/class-use/SetupP2PackageIm
+ pl.html
+SHA-256-Digest: L2rQoXmAai7huMXIT7S+X3aZjaYizEUnhRIRcGfqDbE=
+
+Name: javadoc/org/eclipse/oomph/setup/package-use.html
+SHA-256-Digest: 7HXA8sl0tNvFhVPyeZJCizK+Y41Au+/T6LkBCqow4dk=
+
+Name: javadoc/org/eclipse/oomph/setup/Stream.html
+SHA-256-Digest: /Rs396q5Kg+vNE0WkhBCoFm2ly0T0qbnQz34Ki1dc+0=
+
+Name: html/concepts/index.html
+SHA-256-Digest: cbn+tWymEec8iAo8p9GIVl9TuLSEAdNu/FbM3PjippM=
+
+Name: plugin.xml
+SHA-256-Digest: A7nLGBCYqaI03eot0q6FMvwAKLEqESw4jsJ5ms5uq3c=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/QueryImpl.html
+SHA-256-Digest: JCfosekhi6ZeepDS5KciyrmwPrLBdi7fLoDhE47VHfQ=
+
+Name: javadoc/org/eclipse/oomph/setup/util/package-frame.html
+SHA-256-Digest: 0lVdccmJtOcpNQiccVHaYTMEGdGMmK8sBoscEWG6S6k=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/JDTPackage.Literals.html
+SHA-256-Digest: yZjQsKtiFjeNVgICXFuRXBCu5PI8bIKpcaOQwrs/byM=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/impl/package-frame.html
+SHA-256-Digest: skCXdKQAjjl+KktVQTe2xZfSix9BkM0pepmXIaspJp8=
+
+Name: book.css
+SHA-256-Digest: yB0g8HQ3r3suhoC8cnp6MuuyCFUFwG6WQuRTzTbrkOo=
+
+Name: about.ini
+SHA-256-Digest: hA7nt2udu3+tGnsLKNW4Se4rcpfvaz3a9hQVR73jBvs=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/class-use/QueryImpl.htm
+ l
+SHA-256-Digest: fl8EZZdCaMjVuAEUuqGuWwG5dknkCg/HXuneOH+2yOg=
+
+Name: javadoc/org/eclipse/oomph/setup/log/ProgressLogMonitor.html
+SHA-256-Digest: uXy+L/4LGXg5IgQwD+Apvih/AXdiEqlgEvoFIZ+/74U=
+
+Name: images/trees/TUITj0e8UABcC4rv-WSMWAT_nbk=.png
+SHA-256-Digest: U6AMrRhhQPS4HPVLqfLBFjL6LfZ6p9DnF97On4FbA6Q=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/SetupTask.html
+SHA-256-Digest: 9JACXV1o3O2AiiwRVw2RvFmTA18X/N5Bujd7EhE213Y=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/util/package-frame.html
+SHA-256-Digest: NIQ/QCr+wGtaE7hKpM265Xhuy7P8BmePBCgVrmfGfZU=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/impl/class-use/TargetPlatformT
+ askImpl.html
+SHA-256-Digest: FGBiZrKxDzGBN25K90UYJAx/SQqk9NY6OfxpzxX2uP4=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/class-use/ProjectSetFac
+ tory.html
+SHA-256-Digest: f4ITW+G+5QWZTCdNHgCgXhIiJWd/uRXqkQ9WoayyD2M=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/impl/MavenFactoryImpl.html
+SHA-256-Digest: tG2O9H+LIETYhmGjfVByDNVvS4+OX5ZVlui74Lksx4M=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/util/WorkbenchAdapterFac
+ tory.html
+SHA-256-Digest: /hkEEFUnNaqd+Hcrg1DUlZky1Ju1/JnyqmCxQp81RXc=
+
+Name: images/trees/K62OQIjOSls_qBdWGo1heoyzSsA=.png
+SHA-256-Digest: Mwex3liFDz2PDVSosFd2QLGTIypIyuJCooAkMdwUcTQ=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/impl/SetupP2FactoryImpl.html
+SHA-256-Digest: dmi4mXixSMe0oFZ5skFBFVj6cpQgwGLd1PSCUI/1URQ=
+
+Name: javadoc/org/eclipse/oomph/setup/git/impl/class-use/GitPackageImpl.
+ html
+SHA-256-Digest: OwEWYMr2EeHtskuI7R1smxO1nrfCiKC2LR0s2vgOaeo=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/MylynQueriesTaskImpl.ht
+ ml
+SHA-256-Digest: +0A1fE+gKOZIbfYpFmvAq5VTQqezedJ27QVDnGm1wJE=
+
+Name: javadoc/org/eclipse/oomph/setup/Workspace.html
+SHA-256-Digest: HEx0a9d6l1/1o6d0dxAlLE4Iuqn4CeS+LgKaABVk/Qw=
+
+Name: images/trees/YyhpQ9s-x87Qpd5syzuyCGaYgO0=.png
+SHA-256-Digest: vkQIag+TCYzVWRDZF5JjWSJ13tYcV7NJEr18+sVdZBg=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/impl/class-use/P2TaskImpl.html
+SHA-256-Digest: /+A2BzlMPpZ6b5UB2AZ1jgFX+E7KqT/cLu1kelDtX9o=
+
+Name: javadoc/org/eclipse/oomph/setup/git/class-use/GitPackage.html
+SHA-256-Digest: MUpNcpwRJAAzYYzLgAqeiZ8nWV4LNaGdCsX9qN4I/xM=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/VariableTask.html
+SHA-256-Digest: VIKZsjfIL7J4x6xKk3MliHvvgyogcACu4oI93y47k3A=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/class-use/SetupTargletsPa
+ ckage.html
+SHA-256-Digest: otQSMok+7Dv/HjTuyLzHP4pfG0z4r0+Lg1lrhaAtI78=
+
+Name: javadoc/org/eclipse/oomph/setup/editor/ProjectTemplate.html
+SHA-256-Digest: oPrwS8CO8EqybhAXWS1RfeF+JQVnN19xQ7m4rdptVlw=
+
+Name: images/trees/sW-7mrD4ob0V1Lm3xjEgWSyX_nY=.png
+SHA-256-Digest: jlKQp2PJzyU2FeqJKZR+qtjExWVjWm2iKW0+7vBv/jw=
+
+Name: javadoc/org/eclipse/oomph/setup/util/class-use/SetupUtil.html
+SHA-256-Digest: u3xLMZZgo2r6pDJNK+bdOp2dOOJIDu0ZCIk/g8k9vMQ=
+
+Name: images/callout-4.png
+SHA-256-Digest: A7ObOc7w1D+iUBf8886Jkv3nVILOnNbRlx0RdHfd5jg=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/class-use/MylynBuildsTa
+ skImpl.html
+SHA-256-Digest: /PcqoqoSImAmiQ2A4Lls6h8WrBw1+hHvS2TPb0Q1KV4=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/class-use/LaunchingFacto
+ ry.html
+SHA-256-Digest: 8qanju7LDMXB1Mb42Q6tYwjV8U6KsB0Yz7+ZXaoIe9U=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/package-summary.html
+SHA-256-Digest: mhU8OT1P7PfdtIN/zJwKHOL3A9RWigTeQn1Xf8Xr7Po=
+
+Name: javadoc/org/eclipse/oomph/setup/git/util/package-summary.html
+SHA-256-Digest: 5+TJXvlZM87XANo1xPg90r4lDHJ/qZfnLrGVTKa/Lmc=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/impl/class-use/MavenFactoryI
+ mpl.html
+SHA-256-Digest: 0wneqjbxvP5tt/3heDQ5t7uOnnnXLs4Y+rQI7xF9Gw0=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/impl/package-frame.htm
+ l
+SHA-256-Digest: i+tB/8ujH3KCaXYIupWI/Ggvo6WiUsMfFDJp2PfH+UU=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/SetupPackage.html
+SHA-256-Digest: oIsB4I1llLrwaBx82sJ/PqEr741rbi8qj9E/1FO8nOI=
+
+Name: javadoc/org/eclipse/oomph/internal/setup/pde/package-use.html
+SHA-256-Digest: F2SHVuelp4CP4acuO8m9x5fBq8C3kh8lkpApg6Nvonk=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/impl/class-use/JDTFactoryImpl.
+ html
+SHA-256-Digest: nHHWfPrTTWIS5IDVtOtrxyHzjoHmpW7j/JGGgA4MhQo=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/impl/package-summary.html
+SHA-256-Digest: GHcIGpmuVfHbCgPt2Mq5IJ+xruO4QkHIsL0LeuJW6Xc=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/ProductVersion.html
+SHA-256-Digest: y7C724TaNy0aTfuwWKpFxtDR2c2yGR4NLih9OkycStA=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/util/package-summary.html
+SHA-256-Digest: xhh5wShB4Kj0YWzx7ZzfWZC74PcJcaW6hqxBCY3FkFM=
+
+Name: images/trees/F5uDPZiGfLRsm6c4lnP4qSyzFXw=.png
+SHA-256-Digest: D3d9ulXicKZzfHgd9lr3WWZlSbJTJ8lFUGXKuPFI+Fg=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/SetupTaskImpl.Runna
+ bleWithContext.html
+SHA-256-Digest: nMSufWkRBxFXlJ660ENCAxCKQLcOB0XuZJQUNPVbty0=
+
+Name: images/trees/fHT2N6VjHAGBsdvNF5OXDq218IY=.png
+SHA-256-Digest: i7NZcRnhDqyZeN4sgjXaFHDwTOA0Zr0K/CAO5smwvqM=
+
+Name: images/trees/9lwi-lULfwqN01dTptVwJw9SSPI=.png
+SHA-256-Digest: nZQr1vhUj04r1irsj/tBKtgMsmHjZMVQLtSnHWwvgi8=
+
+Name: javadoc/index-all.html
+SHA-256-Digest: RAaEq9inrjKIe0CqIikoEhpOBP0OjgeZChdQL+aAepM=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/MylynBuildsTask.html
+SHA-256-Digest: Do+GNiNES54KWO1U8noAADKor/wdge4dt4T4RhI3NrE=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/package-frame.html
+SHA-256-Digest: X13aA3iaFdCgjXVKW8AMRtlvI2kCkL5mMWRayIfPRZ4=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/ResourceCopyTask.html
+SHA-256-Digest: unzKzQED0veKjQuM+TAfKbgYQy/hOpPY1Pyj976ByBM=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/impl/JDTFactoryImpl.html
+SHA-256-Digest: QwOxNGamJ/YBxEPA2TIdAO4V3gtdvACrHY4cSXdnUOs=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/TextModifyTaskImpl.html
+SHA-256-Digest: JevY7kr02sC+HHXxwc6O7IPzNQsp7L0+dMLV8Yjy6BI=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/QueryAttributeImpl.html
+SHA-256-Digest: yLVDK6dPCnP6d5fRAFapUfMx894v5WRtYpCRJWVPv6o=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/package-summary.html
+SHA-256-Digest: cqUSV72m4dH44se8d62dfwt79UB6bWIs8BVituguDZY=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/ScopeType.html
+SHA-256-Digest: 8dJvwAnX0R5wGGTBJQTfYPl5GqMFAq3IYrGrhQriZFU=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/util/package-frame.html
+SHA-256-Digest: Qio9SfSrm0lHu9sFRLwAAXiu2CUwEJqp/c83DlujukA=
+
+Name: images/trees/3ek6jTDBSXdw15cl5UFMDMbH530=.png
+SHA-256-Digest: 2w5/HIGPi8Ax/Jp7NFEViXmjYjXfYdif4yXYPcYpFhQ=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/util/package-frame.html
+SHA-256-Digest: 599PbYbUTTuclcmZdb2ydieFz3iETvt9sEaAYAfbo8Y=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/InstallationTaskImp
+ l.html
+SHA-256-Digest: y9xqDSafZnYyI5QfPxn1bNrVBfrM6rYxwD9yOLNG8qs=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/CommandParameter.html
+SHA-256-Digest: ee3OxIuP3/63RpKvGohlIVgAVbsDNmffgjfpRK7OcA8=
+
+Name: images/trees/X9Mj1oek6kuTBpZyuLlB0yoFWzA=.png
+SHA-256-Digest: ml4l7Y1quaNSV//AWly660n01C5kx1xfpM7pLGaturY=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/JDTPackage.html
+SHA-256-Digest: Irwn9OtMZhAtE5YUtY/A0RMv+tbWHhC0b3AKEj5dAFc=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/AnnotationConstants.html
+SHA-256-Digest: ODO718uIe0oZVI+SvdYjICKqYDeIsREB+LMSVwecgMo=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/class-use/FileMapping.ht
+ ml
+SHA-256-Digest: pinlI16z91J7//wlaYRL/BjfbX4lr2sHlAhLVmJ6+BA=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/util/MavenAdapterFactory.htm
+ l
+SHA-256-Digest: Pm5J4gTPtIpwgtQXEUzPmME9KfL5kRqbAEDFM6xKp3c=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/package-use.html
+SHA-256-Digest: /muAuCvRSdzYZZV04aVQMn57F/L6IvhlGUUeV6UNWi0=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/WorkspaceToInstalla
+ tionsMapEntryImpl.html
+SHA-256-Digest: zph6r2kb1lqEQKHX/A/1jYQd7oXthtL48A5RJ8JINv8=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/impl/package-use.html
+SHA-256-Digest: Q+4zopAaJ+ZQs6D9IX2HX0xJBm7xRe/masKg642Yuok=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/util/class-use/SetupTargl
+ etsSwitch.html
+SHA-256-Digest: wNOYHMaVxG4OzGNGaX3tjkiFxHDy0Jokx3GBlIqmYiM=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/StringSubstitutionTaskImpl.ht
+ ml
+SHA-256-Digest: mDMWZrP9C0w3NDNdtjSlFTq8Onm+pDwFjZ3E9ULnFtg=
+
+Name: images/trees/eGd2T6pC79t_B4E-0JafqPssQD4=.png
+SHA-256-Digest: 9m4f6o5R+7F6k7IVAwKc5A8ubcGDE97gAQ3K9vOMKIo=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/impl/class-use/ProjectsIm
+ portTaskImpl.html
+SHA-256-Digest: 7bQ1xPi+CqQqedfQOjhYtfmumErBTo87HMn1Z3Uk1+M=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/package-frame.html
+SHA-256-Digest: UV/aKpDelO3TaFZZXnWlZ6vH/AbUBjcjJU45HuJNL7c=
+
+Name: images/trees/9f9gYhtHH9GGAGMrAngvTSlsgEs=.png
+SHA-256-Digest: xq3JRuRvfzcwI5L1iJ/kkTCfIIj0lG2hMKM50Ks8Yeo=
+
+Name: html/user/wizard/ProjectPage.images
+SHA-256-Digest: oHLYJ1NJcGdmGvkKSu+X5935Y+gNnV/I5hDZJMbtzVw=
+
+Name: html/user/DocBundlePoolManager.html
+SHA-256-Digest: KgLStpbHjAhyHvXPFlQx6Iox1204ujDuJG/nXsNv1P8=
+
+Name: images/callout-3.png
+SHA-256-Digest: a0jAuJM9nU788oUc2N19S/GNsa5tR1MOB0SvdJjOHtM=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/impl/package-frame.html
+SHA-256-Digest: Oa2B72+KXg+oX4GsW1oxWby5L+/2o3LraDSYskZHOYM=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/class-use/ProjectSetPlu
+ gin.Implementation.html
+SHA-256-Digest: lNAh32+a/N/3HcrneYOC1tieoHyUvxQgdLNI5yNR/c8=
+
+Name: META-INF/maven/org.eclipse.oomph/org.eclipse.oomph.setup.doc/pom.p
+ roperties
+SHA-256-Digest: xXla6gkLws5UD7/3dDI0aekILxI6siPssp5sYyn6f+I=
+
+Name: images/article.gif
+SHA-256-Digest: 4o0/WvolqkN3toN6i6nBK1N1zvNoNucBtT5/qUE5QFE=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/impl/ProjectsPackageImpl.
+ html
+SHA-256-Digest: Iwr3jkoxIdhCzeaXF0rq5MjGq9Pf4RggurmAdyf6ZGI=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/util/ProjectsAdapterFacto
+ ry.html
+SHA-256-Digest: HFSZfRNN4y0MN6qUMcapbpObwFXxFquHlxTqnbCTP3g=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/impl/package-frame.html
+SHA-256-Digest: 1vcY03X7Iawneifi2iI9mlJ8PBUXbFbYrXreZ+C3Jz4=
+
+Name: javadoc/org/eclipse/oomph/setup/ResourceCreationTask.html
+SHA-256-Digest: KuOWV/PFagAToZQUhhDYm7zWYBCvAteiYxvaRGpl/bc=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/MylynBuildsTaskImpl.htm
+ l
+SHA-256-Digest: 76/MUjO6S34zXYrJNLwuoTQ7eiFtHLhdf3h4Jf5wg8w=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/impl/SetupTargletsFactory
+ Impl.html
+SHA-256-Digest: 1dk9rgD5Ro3VmpJ0VOW/xMS1rrgvgYR9tyCZMhLK7OE=
+
+Name: javadoc/org/eclipse/oomph/setup/InstallationTask.html
+SHA-256-Digest: 71+SCG4yE1rAzQUVzlAbgOAxD+ydVrfnOPEqGqfttpw=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/Stream.html
+SHA-256-Digest: 4w+JZK+9IZy6ddv+5YOBgag6SGcKpX19RA1/nHb1eW0=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/util/package-use.html
+SHA-256-Digest: Inggfyd8l+hdBkI9UFwoHMfhh/FK0BfIJKrvPsoWCIs=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/P2Task.html
+SHA-256-Digest: Y5eTYWv5/bT8YB9LlaUf89ioMd+mKYtXQEwJUQ+XY/Q=
+
+Name: javadoc/org/eclipse/oomph/setup/util/class-use/DownloadUtil.html
+SHA-256-Digest: 27Fwb89L27Ui9e5s1W4xh2iR7/QRD8hQwJuvHCA4/Xc=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/AttributeRule.html
+SHA-256-Digest: OpP6uDj4F+BAqpIZQ0wuAOJESqQUIIErkhsAdJZz0bk=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/util/package-frame.html
+SHA-256-Digest: 1eaAGMiC1cK5W7a3Bz5/D1xliP3lbZbUgeQYaVCXTZA=
+
+Name: javadoc/org/eclipse/oomph/setup/git/impl/package-summary.html
+SHA-256-Digest: V9oVRoStJRHl+DnhVpERNhfT7gDCsKKaU4/l2JCpFyI=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/LinkLocationTaskImpl.html
+SHA-256-Digest: 5fvbLG3rSBTKW2e9U3Y2eygVDIgqNw3MbSOuqg35JlA=
+
+Name: images/trees/V-kh8PYyH3eki_hWca__jwYm5Fg=.png
+SHA-256-Digest: WluhNB05CRnHi5vXsH8KGWKdeZfo32yQxE12LSCcRwQ=
+
+Name: javadoc/org/eclipse/oomph/setup/util/class-use/OS.html
+SHA-256-Digest: O6tiCmWrv7yFJ3Cw9bNdiEhq0i/ctGlaAKhyPRnb8G4=
+
+Name: images/trees/_BKvjQ0NyqOEYE3l7xz93OK58Ho=.png
+SHA-256-Digest: qUiUZgYV8zaKlaF+bCfYcSsDizV6pwkivxDVgclpDaQ=
+
+Name: javadoc/org/eclipse/oomph/setup/git/impl/GitPackageImpl.html
+SHA-256-Digest: GXbslYz1zTSeJpjEzH3bjsQn74o1xb7JFABakvhmXek=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/util/package-summary.h
+ tml
+SHA-256-Digest: 1hH5oKxvlwQbEJAXdiLjaIN2JZkZTiBHOKUgRU0tZYE=
+
+Name: javadoc/org/eclipse/oomph/setup/util/FileUtil.html
+SHA-256-Digest: 4RNwCOVnd2yWX00iUhG4zYp92hvJ0jPMuwrrmTSP32w=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/FileEditorImpl.html
+SHA-256-Digest: NhFpv2XZAQi44+k8VPTdy5NICSJsgt+cpMaeaPF+IrE=
+
+Name: images/trees/i4m5a6AaQ_-_z_ela4-zf7XZgLU=.png
+SHA-256-Digest: 39XN+q/tohOYPhTfpL9LKcvAHeI/GTb1Q+21vjps+Ds=
+
+Name: images/trees/Ca1VUVpcqqBwWc0sZb3Cz-qSuDw=.png
+SHA-256-Digest: gq1gqZrwcyxspQ4W5721MwEj1QvQoQigY9yrMTv4jxQ=
+
+Name: javadoc/org/eclipse/oomph/setup/log/ProgressLogRunnable.html
+SHA-256-Digest: FLedbXHTIRT6i//Yd0tPbwIXXadD0UYhA0ssaAhuxZY=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/ProjectSetImportTask.ht
+ ml
+SHA-256-Digest: 1lS3wDSrp/2KmbW6QZQmGTe9az4eJE4dyzDabxMQCKw=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/impl/MylynPackageImpl.html
+SHA-256-Digest: FHCYqltG1dxhT618uPAzCx0jQw2CoK079KZtHXw+dkA=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/KeyBindingTaskImpl.
+ html
+SHA-256-Digest: 4IHjXqhi+OXZI3ME78YbxKy9T149hRTrUub8ZTRAuAo=
+
+Name: images/trees/r-nRm5OvlsQpjIel93Esm8qFf2A=.png
+SHA-256-Digest: DOTCRGqX8sJirS87u6pSvvyXH7k+HVQNjoe1DD2Pnjg=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/RedirectionTaskImpl
+ .html
+SHA-256-Digest: Wv+saPsAyVvpMztQxJDsq5kLEFWvz6oUg0ImiJgEI9Q=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/impl/SetupWorkingSetsF
+ actoryImpl.html
+SHA-256-Digest: c6HqDVpICrVludgHshsoBI5ufWxUR0lrfT1xFkIi+9M=
+
+Name: javadoc/org/eclipse/oomph/setup/VariableTask.html
+SHA-256-Digest: n6c6vBy8LxWK3G50hQ32fBxZ4jKS4g0zbbm1RTUYjUY=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/LaunchTask.html
+SHA-256-Digest: A0hS6axTNBVH/rE3plYn55UsWbObLN3wNWgPfTKsRe8=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/WorkspaceTaskImpl.h
+ tml
+SHA-256-Digest: UzOVaVmYtPrNraUcpOZ5s1FvAy2y925W6BDu/87bsJk=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/package-frame.html
+SHA-256-Digest: KyHnkPUaSTUQ0zlVVh4sCXD1/jM/ICVa9qG4bPkKq2U=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/impl/class-use/TargletTas
+ kImpl.html
+SHA-256-Digest: cU+rHMWoIkML7ejTqut0cw3B25RU8y+D6M0e8mZ4H5s=
+
+Name: images/trees/KGoTzdq5Hxl1DEsdwbLTwaTmIm0=.png
+SHA-256-Digest: /74o1GymPwnyioAMGR2Q4sZQ6tDzGoFjUVDx2UGMO0I=
+
+Name: images/editor-rst.png
+SHA-256-Digest: WWWeoUL37iLHGQJCS35gnHIhk3cb+iBvkfD2cGg0PAk=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/util/package-summary.html
+SHA-256-Digest: UVKyKilRbcgNFkouDs03YBmsSaytdTvEqHcDQuFnBTU=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/class-use/TargletTask.htm
+ l
+SHA-256-Digest: Fy0yenezSoB2743qrPWk8IifcQ0Wq5jZNLo3aDrwZxc=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/EclipseIniTaskImpl.html
+SHA-256-Digest: RY4nnUa4EdPu1ulYz/k0SGFGwsnz6HPHCUv9p48WTok=
+
+Name: javadoc/org/eclipse/oomph/setup/git/impl/class-use/GitCloneTaskImp
+ l.html
+SHA-256-Digest: Z0NvAI7s4u3c7FABJj+n3fY9lhIMvKSOoUCc696Z+JA=
+
+Name: javadoc/org/eclipse/oomph/setup/workingsets/class-use/SetupWorking
+ SetsPackage.html
+SHA-256-Digest: PjC8It1vcl22H4Swiqj1xBPkWVU5LgQoC7L6JMMYzCA=
+
+Name: images/trees/KUQNQbxRJQF78uiKUcV5Jhqohf4=.png
+SHA-256-Digest: loRUTK1VItQxsB5ldsn0S56J8HyPNzn6ezTmmuOsVKI=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/class-use/ProjectSetImp
+ ortTask.html
+SHA-256-Digest: LHJTxvHKiClL6XybEnzA3lbL9GZYS3TLOXxI0CYVRqM=
+
+Name: schemadoc/schema.css
+SHA-256-Digest: ti6Wfxr8VSe8Fv1vGD35Wlp9mYTBXeLjocu5grhgkb8=
+
+Name: images/formatter-java.gif
+SHA-256-Digest: 4DEE6KGQgWiCaC+pUTrNjES5JI3lBFVJwVleifUT1go=
+
+Name: javadoc/org/eclipse/oomph/setup/git/util/class-use/GitSwitch.html
+SHA-256-Digest: n+CT2jqaBVTyZCdZCJGuAGb5jWhU9mQ5UxbCNb6ws/4=
+
+Name: javadoc/org/eclipse/oomph/setup/mylyn/util/MylynAdapterFactory.htm
+ l
+SHA-256-Digest: 4zb/5gF0eQPmhEiIltGSPm+nk9e0nfVT8EnlgiVjlj0=
+
+Name: javadoc/org/eclipse/oomph/setup/SetupPackage.html
+SHA-256-Digest: gC5Knno8l2BbhjWKZ7Ffdcmwy4Jqf8kI9EP3Zxrm5LQ=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/ProductVersionImpl.
+ html
+SHA-256-Digest: riy2SC9/y9cgTrRujKTMGsRZ6+5PB2o5n3mDbeacvfI=
+
+Name: javadoc/org/eclipse/oomph/setup/class-use/ProjectCatalog.html
+SHA-256-Digest: wpoMgiO9NLCEk069xahkdsXRy9r6i+5l8D/J2DvsxLc=
+
+Name: images/trees/S6iPPxM28shdYu396Wlp4WERVb4=.png
+SHA-256-Digest: y/xLgbgTgdzFsYPg/QsUcWlxm0zzu8Ka4wum53ePZLA=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/util/SetupTargletsSwitch.
+ html
+SHA-256-Digest: oEJ/k/G4ZFnjfpbcRlSx449B10QHlw1Jt3Opffq2mno=
+
+Name: images/trees/da9MsJLhqNIoVi8Wahq1klv757E=.png
+SHA-256-Digest: KM9dnCC8ZCuro5DrCnRP56gLs66YiyYWPKO5VRmEhN0=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/LaunchingFactory.html
+SHA-256-Digest: astmdGLjEE/p4s2TAyJYjfB2qMT2m/c5Ay6WHc+hmDk=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/IndexImpl.html
+SHA-256-Digest: OoE9XTEIch5eOD583cvQ/aSMh/+h9oUJcoUWe54oPVk=
+
+Name: javadoc/org/eclipse/oomph/setup/EAnnotationConstants.html
+SHA-256-Digest: rsQ6KbyDE5a2Ztj/eLfteoxrzrALTKryMchJZZIuR3g=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/impl/class-use/JDTPackageImpl.
+ html
+SHA-256-Digest: 8fhXrx2dYh9ylrKQizQlTo6NUOL90qlRShCSWuiHJEY=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/util/JDTSwitch.html
+SHA-256-Digest: H0O5ToXh8qapWJI49jK2pJBHL/BHik2OCeD+GET7HHU=
+
+Name: images/trees/97uzqFxKTfqdSIrMotuNtazSEY0=.png
+SHA-256-Digest: 0CKDhz86gfFuE7bSwvcTFi1QndzE/JXYAIYK5IeBjrk=
+
+Name: javadoc/org/eclipse/oomph/setup/targlets/SetupTargletsPackage.Lite
+ rals.html
+SHA-256-Digest: 4vLQ4/Qfu4ffbU0NZ+Dwos8HdmjhrHN15j6PMAQ23l8=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/impl/PDEFactoryImpl.html
+SHA-256-Digest: VWSKCa+O/Xx+R/tZETWdCyVen1zppC+I9QzfVdwg9Hg=
+
+Name: images/callout-2.png
+SHA-256-Digest: LhR5oEzEXU0k1LAwLPq+nbbuEScsMEdPWQ0EmwBj+2g=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/class-use/PathVariableTas
+ k.html
+SHA-256-Digest: 5LiJUeP9qZHkk/WifPi4bEsHf/03eh/uUdU34unXxAs=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/impl/TargetPlatformTaskImpl.ht
+ ml
+SHA-256-Digest: GIsIQoKpCehEuB1s1KxRXTQrVf+p+kzRGYGixHSqJnM=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/class-use/CommandParamet
+ er.html
+SHA-256-Digest: 4IgjL/izicBYS529NebQ3dhM8eWIP9FXpJqIGwYaWFc=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/class-use/LaunchingPlugi
+ n.Implementation.html
+SHA-256-Digest: KtYTqu9wFaWo94qa7uZ93rakDP/DhPSe3vZZvswBFkQ=
+
+Name: javadoc/org/eclipse/oomph/setup/pde/impl/class-use/PDEFactoryImpl.
+ html
+SHA-256-Digest: XhNkI/1T3SDGSGOTdW0pYeUAOiMoaaa9kiZIxbf6ZuM=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/util/class-use/SetupP2Switch.ht
+ ml
+SHA-256-Digest: aLSb3fGMNT8sbesS24ewepLD0giuzWKn/owR5QPEglE=
+
+Name: html/concepts/DocBundlePool.html
+SHA-256-Digest: Nn0GMzjkOIJDkMY5GpfZnuYCueBRM0g6yTyyBJlrlLM=
+
+Name: html/reference/schema/index.html
+SHA-256-Digest: E8qbQ8vD6IhXPmL5Swi5RSTM1HNbVKbTGzPfEW7iKYM=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/impl/package-frame.html
+SHA-256-Digest: Kz6B2NqNFiceB2wBPmvD9zL7VZuhjYGC6vgDt+q5imM=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/TextModificationImpl.html
+SHA-256-Digest: FJr8gKyK5Xvb2oFCenp3RDuCwPblXA1wz1CkXBtF+Ps=
+
+Name: javadoc/org/eclipse/oomph/setup/ProjectCatalog.html
+SHA-256-Digest: DCTxtZF3twWBn9pEzUBGm6sRWHc3bT/GO5aKmXMWx8g=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/util/class-use/MavenSwitch.h
+ tml
+SHA-256-Digest: WTKc4ouUwJ5x/Y9iHsaEcbw7s1guWyLGjkrRcup1eQU=
+
+Name: javadoc/org/eclipse/oomph/setup/Project.html
+SHA-256-Digest: f31dGedbCh8msE0GdKYKVkcKP5bJKkrpIzZuJ3NFZ+w=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/SetupTaskContainerI
+ mpl.html
+SHA-256-Digest: G2KoKFRDgKCEXtxMrGQHRndEqbwKCvY3MMTJNQl9gv4=
+
+Name: plugin.properties
+SHA-256-Digest: 6btTMAJhZ/OGGRnDV5fZk9gqk+P6lP5qBsle0eBPrW8=
+
+Name: images/trees/8e5IrwgzVvR4OMsSnWfydvsCyWg=.png
+SHA-256-Digest: CrbqFDQnbkHyBSGqpzH92Py30hlVCYxLkUFI4qGpzaM=
+
+Name: javadoc/org/eclipse/oomph/setup/launching/impl/package-use.html
+SHA-256-Digest: TqlfBf2IZt6SLq3Zznq0GbrrTXZdpHSy9G5TSEvRjGo=
+
+Name: images/minus.gif
+SHA-256-Digest: kdr6ebMbFj6ZfCByUNZ9GbziLCeC1djTbRbNad/zp8s=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/impl/class-use/ProjectS
+ etImportTaskImpl.html
+SHA-256-Digest: 74fBSjlaVo6UL+y43vAONnzlK2zdOhhgc603gBMs/6A=
+
+Name: images/trees/6nJ6YXPsvAEtPWeILBlIXip1O5Y=.png
+SHA-256-Digest: 1jFHDBaQhJ2CydV/JIub/pGGUu8JTVqV2dNp812gtuE=
+
+Name: javadoc/org/eclipse/oomph/setup/editor/class-use/ProjectTemplate.C
+ ontainer.html
+SHA-256-Digest: YDn2Wa/mL96kgGsJHVvCUhbhhXDjEmSYDedMFMsbNjw=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/class-use/ProjectsPackage
+ .Literals.html
+SHA-256-Digest: r13v5pqO1XiMvWJkzZ4j8blrhykTy34Ggmxtol4LFIU=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/FileAssociationsTask.htm
+ l
+SHA-256-Digest: khekIXgPvSATR3k0tFpl9Rwxtvgh/JILEv2Yk8w8zzw=
+
+Name: html/user/wizard/DocProjectPage.html
+SHA-256-Digest: YU8oJ7BzKG3LaPR2YAQNRtEvg7bZatUT62ajKCA1gkw=
+
+Name: javadoc/org/eclipse/oomph/setup/jdt/class-use/JDTPackage.Literals.
+ html
+SHA-256-Digest: 8RJJ8QOwZJiCndkhSqyXjP0t89r0Assi/r9+rIvauII=
+
+Name: images/trees/hdvTwuV2MkeVj1bxBcbz2apLWFY=.png
+SHA-256-Digest: 2ohIU8HuVII+V2BTG2JQwxp087nK5RqnKksLrbB9RBA=
+
+Name: images/trees/37udEs0XtIiD_sFwjxuCfulTWFQ=.png
+SHA-256-Digest: bAp/dm4NBBGj3SjEcPwIwtkxStL4SSdv62N+q3s34O0=
+
+Name: javadoc/org/eclipse/oomph/setup/util/class-use/SetupAdapterFactory
+ .html
+SHA-256-Digest: Ow3649P2exz7qV8Lgfn2IEbzTZpMfQcALaJSWXxsJj0=
+
+Name: html/concepts/DocTaskExecution.html
+SHA-256-Digest: uwmToSzKt/ng5cVQA6aeoOqzmYnEWgj7bFZ1IpC70BQ=
+
+Name: javadoc/org/eclipse/oomph/setup/TextModification.html
+SHA-256-Digest: +axdt2gde/xWWjRQ8mcayJWMQt9bp169LwXuc3Fh6h4=
+
+Name: javadoc/org/eclipse/oomph/setup/maven/package-use.html
+SHA-256-Digest: pCqmSpgEsWPw4jxcn33RMiWyw0fquSSpELUQzPIqLkE=
+
+Name: javadoc/org/eclipse/oomph/setup/log/class-use/ProgressLog.html
+SHA-256-Digest: U1RcpY0bA7aq7DWeLg60ytDnj2NNIFAssxpPsQiCdOY=
+
+Name: javadoc/org/eclipse/oomph/setup/projects/impl/PathVariableTaskImpl
+ .html
+SHA-256-Digest: pfpsRSwbru9wkXf7butN7WQZYEzOre05c4QavLcqH5A=
+
+Name: html/user/wizard/DocImportWizard.html
+SHA-256-Digest: FLWEUhOqRP48UgKQE7nvXHzqvRymAp8JAbMfW+K93iU=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/class-use/CompoundTaskImpl.ht
+ ml
+SHA-256-Digest: 9SArcxold421Vt2iVxS9151zwJKBKePk4gROkMcpr/I=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/class-use/ProjectSetPlu
+ gin.html
+SHA-256-Digest: fvU7bIqPEbfqh6DCWm1c50wowmjD3y8lXp2HwwPdQHc=
+
+Name: javadoc/org/eclipse/oomph/setup/impl/VariableTaskImpl.html
+SHA-256-Digest: 5i74BgTxb3Q6n0zl4AUP9DmcEIKw+9kKgFO/ssn+1rk=
+
+Name: javadoc/org/eclipse/oomph/setup/ScopeType.html
+SHA-256-Digest: ig46Zu2mKIU7yl9MeACIlsAZP1jH7WFGOOPQF4bPXvM=
+
+Name: images/editor-rst-hover.png
+SHA-256-Digest: xKGkfz4ZVq0epz3ALSuLCgBC2zC1epBNH4Av/F93dpk=
+
+Name: about.html
+SHA-256-Digest: GlK9A00jHKrt2sqxgvGfi+xWOCxsj4pS2je8wODm0l8=
+
+Name: html/user/wizard/InstallerFooter.images
+SHA-256-Digest: 2WcRMxOGRtoWfMboltwOQN05GvW/vPda64/qVPFGc5s=
+
+Name: javadoc/org/eclipse/oomph/setup/log/ProgressLog.html
+SHA-256-Digest: TqzngZhstQ6zGiMTquxbaEdUZjW1h89t+EAJLeVbeNw=
+
+Name: javadoc/org/eclipse/oomph/setup/p2/impl/class-use/SetupP2FactoryIm
+ pl.html
+SHA-256-Digest: vZBghJAP6ThoaaSWXgX1czmxkb/wIz8G/iMNT/w+q6k=
+
+Name: javadoc/org/eclipse/oomph/setup/workbench/impl/class-use/Workbench
+ FactoryImpl.html
+SHA-256-Digest: o/v02dv6il5kuVNplBFVAfZqLZDLTyW8Ns4eF+tmlUw=
+
+Name: javadoc/org/eclipse/oomph/setup/util/OS.html
+SHA-256-Digest: M0pCZ21I39EQgGHt4leF24afAm1xZjbGLIlnDmxcuwU=
+
+Name: javadoc/org/eclipse/oomph/setup/projectset/ProjectSetPackage.html
+SHA-256-Digest: NHnWgV6picl5vW997aBlGW0iAOjb1eUogFRRMRjdP+s=
+
+Name: images/callout-1.png
+SHA-256-Digest: ejDTty3pFwORTWf8NvmZIN1Ai3J18s83jcXqdyh8Piw=
+
+Name: images/trees/KD6edj8ieVN60Ezz2NeSuhXfrro=.png
+SHA-256-Digest: qPpyqvfoEPNpnvUuK18K6qOhhR62AFxH5wfkxJ6zKII=
+
+Name: javadoc/org/eclipse/oomph/setup/ProjectContainer.html
+SHA-256-Digest: X4Rp+fhtGzqE1ue8wC0X1RGw6YhaHFU80dKivAmlnrg=
+

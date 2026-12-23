@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?NLS TYPE="org.eclipse.help.toc"?>
+
+<toc label="Net4j DB Framework Documentation" topic="html/Overview.html">
+  <topic label="Overview" href="html/Overview.html" icon="article" />
+  <topic label="Programmer's Guide" href="html/programmers/index.html">
+    <topic label="Architecture and Core Concepts" href="html/programmers/Doc01_GeneralUtilities.html" icon="article">
+      <topic label="How the Pieces Fit Together" href="html/programmers/Doc01_GeneralUtilities.html#Architecture" icon="chapter" />
+      <topic label="Adapters, Providers, and Database Instances" href="html/programmers/Doc01_GeneralUtilities.html#AdaptersAndDatabases" icon="chapter" />
+      <topic label="Managed Schema and Connections" href="html/programmers/Doc01_GeneralUtilities.html#ManagedSchemasAndConnections" icon="chapter" />
+      <topic label="Coordinated Schema Access and Statement Caches" href="html/programmers/Doc01_GeneralUtilities.html#SchemaAccessAndCaching" icon="chapter" />
+      <topic label="Ownership, Transactions, and Failure Handling" href="html/programmers/Doc01_GeneralUtilities.html#LifecycleAndFailures" icon="chapter" />
+      <topic label="DBUtil and Supporting Facilities" href="html/programmers/Doc01_GeneralUtilities.html#Utilities" icon="chapter" />
+    </topic>
+    <topic label="Data Definition" href="html/programmers/Doc02_DataDefinition.html" icon="article">
+      <topic label="Standalone and Managed Schema Models" href="html/programmers/Doc02_DataDefinition.html#SchemaModel" icon="chapter" />
+      <topic label="Tables, Fields, Indexes, and Types" href="html/programmers/Doc02_DataDefinition.html#TablesFieldsAndIndexes" icon="chapter" />
+      <topic label="Creating, Reading, and Comparing Schemas" href="html/programmers/Doc02_DataDefinition.html#SchemaInspectionAndComparison" icon="chapter" />
+      <topic label="Schema Transactions and Working Copies" href="html/programmers/Doc02_DataDefinition.html#SchemaTransactions" icon="chapter" />
+      <topic label="Ensure Policies and Migration Review" href="html/programmers/Doc02_DataDefinition.html#EnsureAndMigrationPolicies" icon="chapter" />
+      <topic label="Limitations and Failure Boundaries" href="html/programmers/Doc02_DataDefinition.html#DDLBoundaries" icon="chapter" />
+    </topic>
+    <topic label="Data Manipulation" href="html/programmers/Doc03_DataManipulation.html" icon="article">
+      <topic label="Introduction" href="html/programmers/Doc03_DataManipulation.html#Introduction" icon="chapter">
+        <topic label="Concepts and Architecture" href="html/programmers/Doc03_DataManipulation.html#ConceptsAndArchitecture" icon="chapter" />
+        <topic label="The DML Lifecycle" href="html/programmers/Doc03_DataManipulation.html#DMLLifecycle" icon="chapter" />
+        <topic label="Definitions, Templates, and Compilation" href="html/programmers/Doc03_DataManipulation.html#DefinitionsTemplatesAndCompilation" icon="chapter" />
+      </topic>
+      <topic label="Basic Statements" href="html/programmers/Doc03_DataManipulation.html#BasicStatements" icon="chapter">
+        <topic label="SELECT" href="html/programmers/Doc03_DataManipulation.html#Select" icon="chapter" />
+        <topic label="INSERT and INSERT SELECT" href="html/programmers/Doc03_DataManipulation.html#InsertAndInsertSelect" icon="chapter" />
+        <topic label="UPDATE" href="html/programmers/Doc03_DataManipulation.html#Update" icon="chapter" />
+        <topic label="DELETE" href="html/programmers/Doc03_DataManipulation.html#Delete" icon="chapter" />
+        <topic label="Structured Expressions, IN Lists, and Table Providers" href="html/programmers/Doc03_DataManipulation.html#StructuredExpressionsAndProviders" icon="chapter" />
+      </topic>
+      <topic label="Queries and Composition" href="html/programmers/Doc03_DataManipulation.html#QueriesAndComposition" icon="chapter">
+        <topic label="Conditions and Optional Filters" href="html/programmers/Doc03_DataManipulation.html#ConditionsAndOptionalFilters" icon="chapter" />
+        <topic label="Aliases and Joins" href="html/programmers/Doc03_DataManipulation.html#AliasesAndJoins" icon="chapter" />
+        <topic label="Aggregates, Grouping, and HAVING" href="html/programmers/Doc03_DataManipulation.html#AggregatesGroupingAndHaving" icon="chapter" />
+        <topic label="Subqueries" href="html/programmers/Doc03_DataManipulation.html#Subqueries" icon="chapter" />
+        <topic label="SQL Fragments" href="html/programmers/Doc03_DataManipulation.html#SQLFragments" icon="chapter" />
+      </topic>
+      <topic label="Parameter Binding" href="html/programmers/Doc03_DataManipulation.html#ParameterBinding" icon="chapter">
+        <topic label="Fundamentals" href="html/programmers/Doc03_DataManipulation.html#Fundamentals" icon="chapter">
+          <topic label="Parameters and Occurrences" href="html/programmers/Doc03_DataManipulation.html#ParametersAndOccurrences" icon="chapter" />
+          <topic label="Positional and Identity-Based Binding" href="html/programmers/Doc03_DataManipulation.html#PositionalAndIdentityBinding" icon="chapter" />
+          <topic label="Sequential and Cursor-Based Binding" href="html/programmers/Doc03_DataManipulation.html#SequentialAndCursorBinding" icon="chapter" />
+        </topic>
+        <topic label="Types and Default Binding" href="html/programmers/Doc03_DataManipulation.html#TypesAndDefaultBinding" icon="chapter">
+          <topic label="DBType Inference" href="html/programmers/Doc03_DataManipulation.html#DBTypeInference" icon="chapter" />
+          <topic label="Default JDBC Setters" href="html/programmers/Doc03_DataManipulation.html#DefaultJDBCSetters" icon="chapter" />
+          <topic label="NULL and Explicit JDBC Types" href="html/programmers/Doc03_DataManipulation.html#NullAndExplicitJDBCTypes" icon="chapter" />
+        </topic>
+        <topic label="Custom Binding Strategies" href="html/programmers/Doc03_DataManipulation.html#CustomBindingStrategies" icon="chapter">
+          <topic label="Value Converters" href="html/programmers/Doc03_DataManipulation.html#ValueConverters" icon="chapter" />
+          <topic label="SQLValueSetter" href="html/programmers/Doc03_DataManipulation.html#SQLValueSetters" icon="chapter" />
+          <topic label="Overrides and Precedence" href="html/programmers/Doc03_DataManipulation.html#OverridesAndPrecedence" icon="chapter" />
+          <topic label="SQLDefaultSetter" href="html/programmers/Doc03_DataManipulation.html#SQLDefaultSetters" icon="chapter" />
+        </topic>
+      </topic>
+      <topic label="DBAdapter Customization" href="html/programmers/Doc03_DataManipulation.html#DBAdapterCustomization" icon="chapter">
+        <topic label="Default Binding Architecture" href="html/programmers/Doc03_DataManipulation.html#DefaultBindingArchitecture" icon="chapter" />
+        <topic label="Unknown Parameter Types" href="html/programmers/Doc03_DataManipulation.html#UnknownParameterTypes" icon="chapter" />
+        <topic label="Protected Binding Extension Points" href="html/programmers/Doc03_DataManipulation.html#ProtectedBindingExtensionPoints" icon="chapter" />
+      </topic>
+      <topic label="Statement Lifecycle and Reuse" href="html/programmers/Doc03_DataManipulation.html#StatementLifecycleAndReuse" icon="chapter">
+        <topic label="Templates and Compiled Statements" href="html/programmers/Doc03_DataManipulation.html#TemplatesAndCompiledStatements" icon="chapter" />
+        <topic label="Preparing, Executing, and Closing" href="html/programmers/Doc03_DataManipulation.html#PreparingExecutingAndClosing" icon="chapter" />
+        <topic label="Partial Binding and Statement Reuse" href="html/programmers/Doc03_DataManipulation.html#PartialBindingAndStatementReuse" icon="chapter" />
+      </topic>
+      <topic label="Portability and Limitations" href="html/programmers/Doc03_DataManipulation.html#PortabilityAndLimitations" icon="chapter" />
+    </topic>
+  </topic>
+  <topic label="API Reference" href="javadoc/overview-summary.html">
+    <topic label="Net4j DB Framework" href="javadoc/org/eclipse/net4j/db/package-summary.html" icon="plugin">
+      <topic label="org.eclipse.net4j.db" href="javadoc/org/eclipse/net4j/db/package-summary.html" icon="package">
+        <topic label="Batch" href="javadoc/org/eclipse/net4j/db/Batch.html" icon="class" />
+        <topic label="BatchedStatement" href="javadoc/org/eclipse/net4j/db/BatchedStatement.html" icon="interface" />
+        <topic label="BatchedStatement.Context" href="javadoc/org/eclipse/net4j/db/BatchedStatement.Context.html" icon="interface" />
+        <topic label="BatchingIDChanger" href="javadoc/org/eclipse/net4j/db/BatchingIDChanger.html" icon="class" />
+        <topic label="DBException" href="javadoc/org/eclipse/net4j/db/DBException.html" icon="class" />
+        <topic label="DBType" href="javadoc/org/eclipse/net4j/db/DBType.html" icon="enum" />
+        <topic label="DBUtil" href="javadoc/org/eclipse/net4j/db/DBUtil.html" icon="class" />
+        <topic label="DBUtil.DeserializeRowHandler" href="javadoc/org/eclipse/net4j/db/DBUtil.DeserializeRowHandler.html" icon="interface" />
+        <topic label="DBUtil.RowHandler" href="javadoc/org/eclipse/net4j/db/DBUtil.RowHandler.html" icon="interface" />
+        <topic label="DBUtil.RunnableWithConnection&lt;T&gt;" href="javadoc/org/eclipse/net4j/db/DBUtil.RunnableWithConnection.html" icon="interface" />
+        <topic label="DBUtil.SerializeRowHandler" href="javadoc/org/eclipse/net4j/db/DBUtil.SerializeRowHandler.html" icon="interface" />
+        <topic label="IDBAdapter" href="javadoc/org/eclipse/net4j/db/IDBAdapter.html" icon="interface" />
+        <topic label="IDBAdapter.Registry" href="javadoc/org/eclipse/net4j/db/IDBAdapter.Registry.html" icon="interface" />
+        <topic label="IDBAdapterID" href="javadoc/org/eclipse/net4j/db/IDBAdapterID.html" icon="interface" />
+        <topic label="IDBConnection" href="javadoc/org/eclipse/net4j/db/IDBConnection.html" icon="interface" />
+        <topic label="IDBConnectionProvider" href="javadoc/org/eclipse/net4j/db/IDBConnectionProvider.html" icon="interface" />
+        <topic label="IDBConnectionProvider2" href="javadoc/org/eclipse/net4j/db/IDBConnectionProvider2.html" icon="interface" />
+        <topic label="IDBDatabase" href="javadoc/org/eclipse/net4j/db/IDBDatabase.html" icon="interface" />
+        <topic label="IDBDatabase.RunnableWithSchema" href="javadoc/org/eclipse/net4j/db/IDBDatabase.RunnableWithSchema.html" icon="interface" />
+        <topic label="IDBDatabase.SchemaChangedEvent" href="javadoc/org/eclipse/net4j/db/IDBDatabase.SchemaChangedEvent.html" icon="interface" />
+        <topic label="IDBPreparedStatement" href="javadoc/org/eclipse/net4j/db/IDBPreparedStatement.html" icon="interface" />
+        <topic label="IDBPreparedStatement.ReuseProbability" href="javadoc/org/eclipse/net4j/db/IDBPreparedStatement.ReuseProbability.html" icon="enum" />
+        <topic label="IDBResultSet" href="javadoc/org/eclipse/net4j/db/IDBResultSet.html" icon="interface" />
+        <topic label="IDBRowHandler" href="javadoc/org/eclipse/net4j/db/IDBRowHandler.html" icon="interface" />
+        <topic label="IDBSchemaTransaction" href="javadoc/org/eclipse/net4j/db/IDBSchemaTransaction.html" icon="interface" />
+        <topic label="StatementBatcher" href="javadoc/org/eclipse/net4j/db/StatementBatcher.html" icon="class" />
+        <topic label="StatementBatcher.BatchEvent" href="javadoc/org/eclipse/net4j/db/StatementBatcher.BatchEvent.html" icon="class" />
+        <topic label="StatementBatcher.CloseEvent" href="javadoc/org/eclipse/net4j/db/StatementBatcher.CloseEvent.html" icon="class" />
+        <topic label="StatementBatcher.ResultEvent" href="javadoc/org/eclipse/net4j/db/StatementBatcher.ResultEvent.html" icon="class" />
+      </topic>
+      <topic label="org.eclipse.net4j.db.ddl" href="javadoc/org/eclipse/net4j/db/ddl/package-summary.html" icon="package">
+        <topic label="IDBElement" href="javadoc/org/eclipse/net4j/db/ddl/IDBElement.html" icon="interface" />
+        <topic label="IDBField" href="javadoc/org/eclipse/net4j/db/ddl/IDBField.html" icon="interface" />
+        <topic label="IDBIndex" href="javadoc/org/eclipse/net4j/db/ddl/IDBIndex.html" icon="interface" />
+        <topic label="IDBIndex.Type" href="javadoc/org/eclipse/net4j/db/ddl/IDBIndex.Type.html" icon="enum" />
+        <topic label="IDBIndexField" href="javadoc/org/eclipse/net4j/db/ddl/IDBIndexField.html" icon="interface" />
+        <topic label="IDBNamedElement" href="javadoc/org/eclipse/net4j/db/ddl/IDBNamedElement.html" icon="interface" />
+        <topic label="IDBSchema" href="javadoc/org/eclipse/net4j/db/ddl/IDBSchema.html" icon="interface" />
+        <topic label="IDBSchemaElement" href="javadoc/org/eclipse/net4j/db/ddl/IDBSchemaElement.html" icon="interface" />
+        <topic label="IDBSchemaElement.SchemaElementType" href="javadoc/org/eclipse/net4j/db/ddl/IDBSchemaElement.SchemaElementType.html" icon="enum" />
+        <topic label="IDBSchemaVisitor" href="javadoc/org/eclipse/net4j/db/ddl/IDBSchemaVisitor.html" icon="interface" />
+        <topic label="IDBSchemaVisitor.Default" href="javadoc/org/eclipse/net4j/db/ddl/IDBSchemaVisitor.Default.html" icon="class" />
+        <topic label="IDBSchemaVisitor.StopRecursion" href="javadoc/org/eclipse/net4j/db/ddl/IDBSchemaVisitor.StopRecursion.html" icon="class" />
+        <topic label="IDBTable" href="javadoc/org/eclipse/net4j/db/ddl/IDBTable.html" icon="interface" />
+        <topic label="IDBTable.Provider" href="javadoc/org/eclipse/net4j/db/ddl/IDBTable.Provider.html" icon="interface" />
+        <topic label="SchemaElementNotFoundException" href="javadoc/org/eclipse/net4j/db/ddl/SchemaElementNotFoundException.html" icon="class" />
+      </topic>
+      <topic label="org.eclipse.net4j.db.ddl.delta" href="javadoc/org/eclipse/net4j/db/ddl/delta/package-summary.html" icon="package">
+        <topic label="IDBDelta" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDelta.html" icon="interface" />
+        <topic label="IDBDelta.ChangeKind" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDelta.ChangeKind.html" icon="enum" />
+        <topic label="IDBDelta.DeltaType" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDelta.DeltaType.html" icon="enum" />
+        <topic label="IDBDeltaVisitor" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.html" icon="interface" />
+        <topic label="IDBDeltaVisitor.Copier" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.Copier.html" icon="class" />
+        <topic label="IDBDeltaVisitor.Default" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.Default.html" icon="class" />
+        <topic label="IDBDeltaVisitor.Filter" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.Filter.html" icon="class" />
+        <topic label="IDBDeltaVisitor.Filter.ForbiddenChangeException" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.Filter.ForbiddenChangeException.html" icon="class" />
+        <topic label="IDBDeltaVisitor.Filter.Policy" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.Filter.Policy.html" icon="class" />
+        <topic label="IDBDeltaVisitor.StopRecursion" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaVisitor.StopRecursion.html" icon="class" />
+        <topic label="IDBDeltaWithPosition" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaWithPosition.html" icon="interface" />
+        <topic label="IDBDeltaWithProperties" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBDeltaWithProperties.html" icon="interface" />
+        <topic label="IDBFieldDelta" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBFieldDelta.html" icon="interface" />
+        <topic label="IDBIndexDelta" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBIndexDelta.html" icon="interface" />
+        <topic label="IDBIndexFieldDelta" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBIndexFieldDelta.html" icon="interface" />
+        <topic label="IDBPropertyDelta&lt;T&gt;" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBPropertyDelta.html" icon="interface" />
+        <topic label="IDBPropertyDelta.Type" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBPropertyDelta.Type.html" icon="enum" />
+        <topic label="IDBSchemaDelta" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBSchemaDelta.html" icon="interface" />
+        <topic label="IDBTableDelta" href="javadoc/org/eclipse/net4j/db/ddl/delta/IDBTableDelta.html" icon="interface" />
+      </topic>
+      <topic label="org.eclipse.net4j.db.dml" href="javadoc/org/eclipse/net4j/db/dml/package-summary.html" icon="package">
+        <topic label="SQL" href="javadoc/org/eclipse/net4j/db/dml/SQL.html" icon="class" />
+        <topic label="SQLColumnRef" href="javadoc/org/eclipse/net4j/db/dml/SQLColumnRef.html" icon="interface" />
+        <topic label="SQLCondition" href="javadoc/org/eclipse/net4j/db/dml/SQLCondition.html" icon="interface" />
+        <topic label="SQLDefaultSetter" href="javadoc/org/eclipse/net4j/db/dml/SQLDefaultSetter.html" icon="interface" />
+        <topic label="SQLExpression" href="javadoc/org/eclipse/net4j/db/dml/SQLExpression.html" icon="interface" />
+        <topic label="SQLFragment" href="javadoc/org/eclipse/net4j/db/dml/SQLFragment.html" icon="interface" />
+        <topic label="SQLOrderItem" href="javadoc/org/eclipse/net4j/db/dml/SQLOrderItem.html" icon="interface" />
+        <topic label="SQLParameter" href="javadoc/org/eclipse/net4j/db/dml/SQLParameter.html" icon="interface" />
+        <topic label="SQLParameterBinder" href="javadoc/org/eclipse/net4j/db/dml/SQLParameterBinder.html" icon="interface" />
+        <topic label="SQLSelectItem" href="javadoc/org/eclipse/net4j/db/dml/SQLSelectItem.html" icon="interface" />
+        <topic label="SQLStatement" href="javadoc/org/eclipse/net4j/db/dml/SQLStatement.html" icon="interface" />
+        <topic label="SQLSubSelect" href="javadoc/org/eclipse/net4j/db/dml/SQLSubSelect.html" icon="interface" />
+        <topic label="SQLTableRef" href="javadoc/org/eclipse/net4j/db/dml/SQLTableRef.html" icon="interface" />
+        <topic label="SQLTemplate" href="javadoc/org/eclipse/net4j/db/dml/SQLTemplate.html" icon="interface" />
+        <topic label="SQLValueSetter&lt;JAVA&gt;" href="javadoc/org/eclipse/net4j/db/dml/SQLValueSetter.html" icon="interface" />
+      </topic>
+      <topic label="org.eclipse.net4j.db.dml.fluent" href="javadoc/org/eclipse/net4j/db/dml/fluent/package-summary.html" icon="package">
+        <topic label="SQLBuildStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLBuildStep.html" icon="interface" />
+        <topic label="SQLComparisonStep&lt;NEXT&gt;" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLComparisonStep.html" icon="interface" />
+        <topic label="SQLConditionStep&lt;NEXT&gt;" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLConditionStep.html" icon="interface" />
+        <topic label="SQLDeleteStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLDeleteStep.html" icon="interface" />
+        <topic label="SQLDeleteWhereStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLDeleteWhereStep.html" icon="interface" />
+        <topic label="SQLFragmentStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLFragmentStep.html" icon="interface" />
+        <topic label="SQLInsertAssignmentStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLInsertAssignmentStep.html" icon="interface" />
+        <topic label="SQLInsertColumnsStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLInsertColumnsStep.html" icon="interface" />
+        <topic label="SQLInsertSetStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLInsertSetStep.html" icon="interface" />
+        <topic label="SQLInsertStartStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLInsertStartStep.html" icon="interface" />
+        <topic label="SQLInsertValuesStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLInsertValuesStep.html" icon="interface" />
+        <topic label="SQLInStep&lt;NEXT&gt;" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLInStep.html" icon="interface" />
+        <topic label="SQLSelectBuildStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLSelectBuildStep.html" icon="interface" />
+        <topic label="SQLSelectFromStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLSelectFromStep.html" icon="interface" />
+        <topic label="SQLSelectGroupByStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLSelectGroupByStep.html" icon="interface" />
+        <topic label="SQLSelectHavingStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLSelectHavingStep.html" icon="interface" />
+        <topic label="SQLSelectJoinedStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLSelectJoinedStep.html" icon="interface" />
+        <topic label="SQLSelectJoinStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLSelectJoinStep.html" icon="interface" />
+        <topic label="SQLSelectOrderByStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLSelectOrderByStep.html" icon="interface" />
+        <topic label="SQLSelectProjectionStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLSelectProjectionStep.html" icon="interface" />
+        <topic label="SQLSelectSourceStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLSelectSourceStep.html" icon="interface" />
+        <topic label="SQLSelectWhereStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLSelectWhereStep.html" icon="interface" />
+        <topic label="SQLUpdateAssignmentStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLUpdateAssignmentStep.html" icon="interface" />
+        <topic label="SQLUpdateSetStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLUpdateSetStep.html" icon="interface" />
+        <topic label="SQLUpdateStartStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLUpdateStartStep.html" icon="interface" />
+        <topic label="SQLUpdateWhereStep" href="javadoc/org/eclipse/net4j/db/dml/fluent/SQLUpdateWhereStep.html" icon="interface" />
+      </topic>
+      <topic label="org.eclipse.net4j.spi.db" href="javadoc/org/eclipse/net4j/spi/db/package-summary.html" icon="package">
+        <topic label="DBAdapter" href="javadoc/org/eclipse/net4j/spi/db/DBAdapter.html" icon="class" />
+        <topic label="DBAdapter.FieldInfo" href="javadoc/org/eclipse/net4j/spi/db/DBAdapter.FieldInfo.html" icon="class" />
+        <topic label="DBAdapter.IndexInfo" href="javadoc/org/eclipse/net4j/spi/db/DBAdapter.IndexInfo.html" icon="class" />
+        <topic label="DBSchema" href="javadoc/org/eclipse/net4j/spi/db/DBSchema.html" icon="class" />
+        <topic label="DelegatingDBAdapter" href="javadoc/org/eclipse/net4j/spi/db/DelegatingDBAdapter.html" icon="class" />
+      </topic>
+      <topic label="org.eclipse.net4j.spi.db.ddl" href="javadoc/org/eclipse/net4j/spi/db/ddl/package-summary.html" icon="package">
+        <topic label="InternalDBElement" href="javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBElement.html" icon="interface" />
+        <topic label="InternalDBField" href="javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBField.html" icon="interface" />
+        <topic label="InternalDBIndex" href="javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBIndex.html" icon="interface" />
+        <topic label="InternalDBIndexField" href="javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBIndexField.html" icon="interface" />
+        <topic label="InternalDBNamedElement" href="javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBNamedElement.html" icon="interface" />
+        <topic label="InternalDBSchema" href="javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBSchema.html" icon="interface" />
+        <topic label="InternalDBSchemaElement" href="javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBSchemaElement.html" icon="interface" />
+        <topic label="InternalDBTable" href="javadoc/org/eclipse/net4j/spi/db/ddl/InternalDBTable.html" icon="interface" />
+      </topic>
+    </topic>
+    <topic label="Net4j DB Framework Derby Adapter" href="javadoc/org/eclipse/net4j/db/derby/package-summary.html" icon="plugin">
+      <topic label="org.eclipse.net4j.db.derby" href="javadoc/org/eclipse/net4j/db/derby/package-summary.html" icon="package">
+        <topic label="DerbyAdapter" href="javadoc/org/eclipse/net4j/db/derby/DerbyAdapter.html" icon="class" />
+        <topic label="EmbeddedDerbyAdapter" href="javadoc/org/eclipse/net4j/db/derby/EmbeddedDerbyAdapter.html" icon="class" />
+      </topic>
+    </topic>
+    <topic label="Net4j DB Framework H2 Adapter" href="javadoc/org/eclipse/net4j/db/h2/package-summary.html" icon="plugin">
+      <topic label="org.eclipse.net4j.db.h2" href="javadoc/org/eclipse/net4j/db/h2/package-summary.html" icon="package">
+        <topic label="H2Adapter" href="javadoc/org/eclipse/net4j/db/h2/H2Adapter.html" icon="class" />
+      </topic>
+    </topic>
+    <topic label="Net4j DB Framework HSQLDB Adapter" href="javadoc/org/eclipse/net4j/db/hsqldb/package-summary.html" icon="plugin">
+      <topic label="org.eclipse.net4j.db.hsqldb" href="javadoc/org/eclipse/net4j/db/hsqldb/package-summary.html" icon="package">
+        <topic label="HSQLDBAdapter" href="javadoc/org/eclipse/net4j/db/hsqldb/HSQLDBAdapter.html" icon="class" />
+        <topic label="HSQLDBDataSource" href="javadoc/org/eclipse/net4j/db/hsqldb/HSQLDBDataSource.html" icon="class" />
+      </topic>
+    </topic>
+    <topic label="Net4j DB Framework JDBC Support" href="javadoc/org/eclipse/net4j/db/jdbc/package-summary.html" icon="plugin">
+      <topic label="org.eclipse.net4j.db.jdbc" href="javadoc/org/eclipse/net4j/db/jdbc/package-summary.html" icon="package">
+        <topic label="DelegatingConnection" href="javadoc/org/eclipse/net4j/db/jdbc/DelegatingConnection.html" icon="class" />
+        <topic label="DelegatingConnection.Default" href="javadoc/org/eclipse/net4j/db/jdbc/DelegatingConnection.Default.html" icon="class" />
+        <topic label="DelegatingPreparedStatement" href="javadoc/org/eclipse/net4j/db/jdbc/DelegatingPreparedStatement.html" icon="class" />
+        <topic label="DelegatingResultSet" href="javadoc/org/eclipse/net4j/db/jdbc/DelegatingResultSet.html" icon="class" />
+        <topic label="JDBCUtil" href="javadoc/org/eclipse/net4j/db/jdbc/JDBCUtil.html" icon="class" />
+      </topic>
+    </topic>
+    <topic label="Net4j DB Framework MYSQL Adapter" href="javadoc/org/eclipse/net4j/db/mysql/package-summary.html" icon="plugin">
+      <topic label="org.eclipse.net4j.db.mysql" href="javadoc/org/eclipse/net4j/db/mysql/package-summary.html" icon="package">
+        <topic label="MYSQLAdapter" href="javadoc/org/eclipse/net4j/db/mysql/MYSQLAdapter.html" icon="class" />
+      </topic>
+    </topic>
+    <topic label="Net4j DB Framework PostgreSQL Adapter" href="javadoc/org/eclipse/net4j/db/postgresql/package-summary.html" icon="plugin">
+      <topic label="org.eclipse.net4j.db.postgresql" href="javadoc/org/eclipse/net4j/db/postgresql/package-summary.html" icon="package">
+        <topic label="PostgreSQLAdapter" href="javadoc/org/eclipse/net4j/db/postgresql/PostgreSQLAdapter.html" icon="class" />
+      </topic>
+    </topic>
+  </topic>
+  <topic label="Extension Point Reference" href="html/schema/index.html">
+    <topic label="Net4j DB Framework" href="schemadoc/org_eclipse_net4j_db_dbAdapters.html" icon="plugin">
+      <topic label="dbAdapters" href="schemadoc/org_eclipse_net4j_db_dbAdapters.html" icon="extpoint" />
+    </topic>
+  </topic>
+  <topic label="Homepage" href="https://eclipse.dev/cdo" icon="external" />
+  <topic label="Legal" href="about.html" />
+</toc>

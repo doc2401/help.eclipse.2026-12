@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="copyright" content=
+    "Copyright (c) 2021 Red Hat Inc. Corporation and others. This page is made available under license. For full details see the LEGAL in the documentation book that contains this page." />
+    <meta charset="utf-8">
+    <title>
+      OSGi services used by Platform and open to extensibility
+    </title>
+    <link rel="STYLESHEET" href="../../book.css" type="text/css">
+    <style>
+/*<![CDATA[*/
+    :link { color: #0000FF }
+    :visited { color: #800080 }
+    h1.c1 {text-align:center}
+    /*]]>*/
+    </style>
+  </head>
+
+  <body>
+    <h1 class="c1">
+      Available OSGi Services Interfaces to Extend and Customize the Platform
+    </h1>
+    The Platform can be extended and customized by providing some implementation of OSGi services (for example using Declarative Services).
+    <p>This document lists the service interfaces extenders can provide to the Platform and that Platform will consume as extensions:</p>
+    <h3 id="runtime">
+      Platform Runtime
+    </h3>
+    <ul>
+      <li>
+        <a href="../api/org/eclipse/core/runtime/IAdapterFactory.html">org.eclipse.core.runtime.IAdapterFactory</a> services
+        contribute adapt strategies, similarly to extensions of <a href="../extension-points/org_eclipse_core_runtime_adapters.html">org.eclipse.core.runtime.adapter</a>.
+      </li>
+    </ul>
+    <h3 id="ui">
+      Platform UI
+    </h3>
+    <ul>
+      <li>
+        <a href="../api/org/eclipse/e4/ui/workbench/modeling/IModelProcessorContribution.html">org.eclipse.e4.ui.workbench.modeling.IModelProcessorContribution</a> services
+        contribute model processors, similarly to extensions of <a href="../extension-points/org_eclipse_e4_workbench_model.html">org.eclipse.e4.workbench.model</a>.
+      </li>
+    </ul>
+    <h3 id="workspace">
+      Workspace
+    </h3>
+    <ul>
+      <li>
+        <a href="../api/org/eclipse/core/resources/IResourceChangeListener.html">org.eclipse.core.resources.IResourceChangeListener</a> services
+        contribute a resource change listener to the workspace.
+      </li>
+    </ul>
+    <h3 id="text">
+      Platform Text
+    </h3>
+    <ul>
+      <li>
+        <a href="../api/org/eclipse/jface/text/contentassist/IContentAssistProcessor.html">org.eclipse.jface.text.contentassist.IContentAssistProcessor</a> services
+        contribute to content-assist in the Generic Editor, similarly to extensions of <a href="../extension-points/org_eclipse_ui_genericeditor_contentAssistProcessors.html">org.eclipse.ui.genericeditor.contentAssistProcessors</a>.
+      </li>
+    </ul>
+  </body>
+</html>

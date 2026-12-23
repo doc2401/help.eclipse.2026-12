@@ -1,0 +1,1886 @@
+<!doctype html public "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<head>
+<title>Working with Views (CDO Model Repository Documentation)</title>
+
+<link rel="stylesheet" href="../../book.css" charset="UTF-8" type="text/css">
+
+<noscript></noscript>
+<script type="text/javascript">
+function windowTitle()
+{
+    if (location.href.indexOf('is-external=true') == -1) {
+        parent.document.title="Working with Views (CDO Model Repository Documentation)";
+    }
+}
+</script>
+
+<link rel="stylesheet" href="../../editor.css" charset="UTF-8" type="text/css">
+
+<script src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+<script src="http://code.jquery.com/ui/1.11.0/jquery-ui.min.js"></script>
+
+<link rel="stylesheet" href="http://code.jquery.com/ui/1.11.1/themes/smoothness/jquery-ui.css">
+
+<script>
+$(function() {
+$( ".resizable" ).resizable({ handles:"s,e,se", autoHide:true });
+});
+</script>
+
+<script type="text/javascript">
+function maximize(id)
+{
+  e = document.getElementById('max_' + id);
+  c1 = document.getElementById('editor_content_1_' + id);
+  c2 = document.getElementById('editor_content_2_' + id);
+  pv = document.getElementById('max_pv_' + id); // TreeFormatter
+  if (e.className == 'max')
+  {
+    e.className = 'rst';
+    e.setAttribute('title', 'Restore');
+    c1.setAttribute('style_orig', c1.getAttribute('style'));
+    c1.setAttribute('style', 'border:2px solid #99b4d1; border-top:none;');
+    c2.setAttribute('style', 'padding:8px;');
+    if (pv != null)
+    {
+      pv.setAttribute('width_orig', pv.getAttribute('width'));
+      pv.setAttribute('width', '');
+    }
+  }
+  else
+  {
+    e.className = 'max';
+    e.setAttribute('title', 'Maximize');
+    c1.setAttribute('style', c1.getAttribute('style_orig'));
+    c1.setAttribute('style_orig', '');
+    c2.setAttribute('style', 'padding:8px; overflow:scroll; width:100%; height:100%;');
+    if (pv != null)
+    {
+      pv.setAttribute('width', pv.getAttribute('width_orig'));
+      pv.setAttribute('width_orig', '');
+    }
+  }
+}
+</script>
+</head>
+
+<body bgcolor="white" onload="windowTitle();">
+<!-- <div class="help_breadcrumbs breadcrumbs_top"><a href="../../Overview.html" title="CDO Model Repository Documentation">CDO Model Repository Documentation</a> > <a href="../index.html" title="Category in CDO Model Repository Documentation">Programmer's Guide</a> > <a href="index.html" title="Category in CDO Model Repository Documentation">Developing Client Applications</a></div> -->
+
+<table border="0">
+	<tr>
+		<td width="100%"><h1>Working with Views<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html" target="_top" title="Link to this article in the Help Center">Article Link</a></h1></td>
+		<td align="right" valign="middle" nowrap><a href="Doc03_WorkingWithSessions.html" title="Backward to Working with Sessions"><img src="../../../images/backward.png" border="0"></a>&nbsp;<a href="Doc05_WorkingWithTransactions.html" title="Forward to Working with Transactions"><img src="../../../images/forward.png" border="0"></a></td>
+	</tr>
+</table>
+<p class="author">Author: Eike Stepper</p>
+<p>
+This chapter covers view management, resource handling, querying, transactions, and related options in CDO client
+applications. Views are central to accessing and interacting with model data in a CDO repository. Understanding how
+to use views effectively is key to building responsive and scalable applications.
+<p>
+<b>Table of Contents</b> <p>
+<table border="0">
+<tr><td>1&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#UnderstandingViewsAndTheirTypes" title="Chapter in CDO Model Repository Documentation">Understanding Views and Their Types</a></td></tr>
+<tr><td>2&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#OpeningAndClosingViews" title="Chapter in CDO Model Repository Documentation">Opening and Closing Views</a></td></tr>
+<tr><td>3&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#ThreadSafety" title="Chapter in CDO Model Repository Documentation">Thread Safety</a></td></tr>
+<tr><td></td><td>3.1&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#UsingCriticalSections" title="Chapter in CDO Model Repository Documentation">Using Critical Sections</a></td></tr>
+<tr><td></td><td>3.2&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#UsingDelegableLock" title="Chapter in CDO Model Repository Documentation">Using a Delegable Lock</a></td></tr>
+<tr><td>4&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#UnderstandingTheCDOFileSystem" title="Chapter in CDO Model Repository Documentation">Understanding the CDO File System</a></td></tr>
+<tr><td></td><td>4.1&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#TheRootResource" title="Chapter in CDO Model Repository Documentation">The Root Resource</a></td></tr>
+<tr><td></td><td>4.2&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#ResourceFolders" title="Chapter in CDO Model Repository Documentation">Resource Folders</a></td></tr>
+<tr><td></td><td>4.3&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#ModelResources" title="Chapter in CDO Model Repository Documentation">Model Resources</a></td></tr>
+<tr><td></td><td>4.4&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#BinaryResources" title="Chapter in CDO Model Repository Documentation">Binary Resources</a></td></tr>
+<tr><td></td><td>4.5&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#TextResources" title="Chapter in CDO Model Repository Documentation">Text Resources</a></td></tr>
+<tr><td>5&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#ResourceSetsAndTheirUsage" title="Chapter in CDO Model Repository Documentation">Resource Sets and Their Usage</a></td></tr>
+<tr><td>6&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#NavigatingModels" title="Chapter in CDO Model Repository Documentation">Navigating Models</a></td></tr>
+<tr><td>7&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#WaitingForUpdates" title="Chapter in CDO Model Repository Documentation">Waiting For Updates</a></td></tr>
+<tr><td>8&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#QueryingResources" title="Chapter in CDO Model Repository Documentation">Querying Resources</a></td></tr>
+<tr><td>9&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#QueryingModelObjects" title="Chapter in CDO Model Repository Documentation">Querying Model Objects</a></td></tr>
+<tr><td>10&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#QueryingCrossReferences" title="Chapter in CDO Model Repository Documentation">Querying Cross References</a></td></tr>
+<tr><td>11&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#CustomQueries" title="Chapter in CDO Model Repository Documentation">Custom Queries</a></td></tr>
+<tr><td>12&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#Units" title="Chapter in CDO Model Repository Documentation">Units</a></td></tr>
+<tr><td>13&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#ViewEvents" title="Chapter in CDO Model Repository Documentation">View Events</a></td></tr>
+<tr><td></td><td>13.1&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#InvalidationEvents" title="Chapter in CDO Model Repository Documentation">View Invalidation Events</a></td></tr>
+<tr><td></td><td>13.2&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#LockEvents" title="Chapter in CDO Model Repository Documentation">View Lock Events</a></td></tr>
+<tr><td></td><td>13.3&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#PermissionEvents" title="Chapter in CDO Model Repository Documentation">View Permission Events</a></td></tr>
+<tr><td></td><td>13.4&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#TargetEvents" title="Chapter in CDO Model Repository Documentation">View Target Events</a></td></tr>
+<tr><td></td><td>13.5&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#AdaptersNotifiedEvents" title="Chapter in CDO Model Repository Documentation">Adapter Notification Completion Events</a></td></tr>
+<tr><td></td><td>13.6&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#DurabilityEvents" title="Chapter in CDO Model Repository Documentation">Durability Events</a></td></tr>
+<tr><td></td><td>13.7&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#ProviderEvents" title="Chapter in CDO Model Repository Documentation">Provider Events</a></td></tr>
+<tr><td>14&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#ViewOptions" title="Chapter in CDO Model Repository Documentation">View Options</a></td></tr>
+<tr><td></td><td>14.1&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#LoadNotificationEnabled" title="Chapter in CDO Model Repository Documentation">Load Notification Enabled</a></td></tr>
+<tr><td></td><td>14.2&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#DetachmentNotificationEnabled" title="Chapter in CDO Model Repository Documentation">Detachment Notification Enabled</a></td></tr>
+<tr><td></td><td>14.3&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#InvalidationNotificationEnabled" title="Chapter in CDO Model Repository Documentation">Invalidation Notification Enabled</a></td></tr>
+<tr><td></td><td>14.4&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#InvalidationPolicy" title="Chapter in CDO Model Repository Documentation">Invalidation Policy</a></td></tr>
+<tr><td></td><td>14.5&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#ChangeSubscriptionPolicies" title="Chapter in CDO Model Repository Documentation">Change Subscription Policies</a></td></tr>
+<tr><td></td><td>14.6&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#CacheReferenceType" title="Chapter in CDO Model Repository Documentation">Cache Reference Type</a></td></tr>
+<tr><td></td><td>14.7&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#StrongReferencePolicy" title="Chapter in CDO Model Repository Documentation">Strong Reference Policy</a></td></tr>
+<tr><td></td><td>14.8&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#StaleReferencePolicy" title="Chapter in CDO Model Repository Documentation">Stale Reference Policy</a></td></tr>
+<tr><td></td><td>14.9&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#RevisionPrefetchingPolicy" title="Chapter in CDO Model Repository Documentation">Revision Prefetching Policy</a></td></tr>
+<tr><td></td><td>14.10&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#FeatureAnalyzer" title="Chapter in CDO Model Repository Documentation">Feature Analyzer</a></td></tr>
+<tr><td></td><td>14.11&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#ClearAdapterPolicy" title="Chapter in CDO Model Repository Documentation">Clear Adapter Policy</a></td></tr>
+<tr><td></td><td>14.12&nbsp;</td><td class="te" colspan="3"><a href="Doc04_WorkingWithViews.html#LockNotificationEnabled" title="Chapter in CDO Model Repository Documentation">Lock Notification Enabled</a></td></tr>
+<tr><td>15&nbsp;</td><td class="te" colspan="4"><a href="Doc04_WorkingWithViews.html#ViewProperties" title="Chapter in CDO Model Repository Documentation">View Properties</a></td></tr>
+</table>
+</p>
+
+
+<h2><a name="UnderstandingViewsAndTheirTypes"></a>1&nbsp;&nbsp;Understanding Views and Their Types<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23UnderstandingViewsAndTheirTypes" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+A view binds one client-side <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html" title="Interface in org.eclipse.emf.cdo.view"><code>CDOView</code></a> and its objects to a session, a resource set,
+and a branch point. Use a read-only view for navigation, queries, or a stable historical target; use a
+<a href="../../../javadoc/org/eclipse/emf/cdo/transaction/CDOTransaction.html" title="Interface in org.eclipse.emf.cdo.transaction"><code>CDOTransaction</code></a> when the operation must stage local edits and commit them. A normal head view can receive
+remote invalidations as repository commits arrive, so it is not a frozen snapshot. Audit or historical views read
+an explicit branch/time point and are read-only. Objects are view-scoped: reopen by persistent ID in another view
+instead of carrying model objects across view lifetimes.
+<p>
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_UnderstandingViewsAndTheirTypes_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">OpenReadOnlyView.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('UnderstandingViewsAndTheirTypes_1')" id="max_UnderstandingViewsAndTheirTypes_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_UnderstandingViewsAndTheirTypes_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_UnderstandingViewsAndTheirTypes_1" style="padding:8px;">
+            <code>
+            CDOView&nbsp;view&nbsp;=&nbsp;session.openView();<br/>
+            <br/>
+            <font color="#7f0055"><b>try</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Opened&nbsp;view&nbsp;with&nbsp;ID:&nbsp;&#34;&nbsp;</font>+&nbsp;view.getViewID());<br/>
+            }<br/>
+            <font color="#7f0055"><b>finally</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;view.close();<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+ shows a short-lived read; the transaction example
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_UnderstandingViewsAndTheirTypes_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">ModifyAndCommit.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('UnderstandingViewsAndTheirTypes_2')" id="max_UnderstandingViewsAndTheirTypes_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_UnderstandingViewsAndTheirTypes_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_UnderstandingViewsAndTheirTypes_2" style="padding:8px;">
+            <code>
+            CDOTransaction&nbsp;transaction&nbsp;=&nbsp;session.openTransaction();<br/>
+            <br/>
+            <font color="#7f0055"><b>try</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;CDOObject&nbsp;object&nbsp;=&nbsp;transaction.getObject(objectID);<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>if&nbsp;</b></font>(!object.eClass().getEAllStructuralFeatures().contains(feature))<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>throw&nbsp;new&nbsp;</b></font>IllegalArgumentException(<font color="#2a00ff">&#34;Feature&nbsp;does&nbsp;not&nbsp;belong&nbsp;to&nbsp;the&nbsp;object's&nbsp;EClass&#34;</font>);<br/>
+            &nbsp;&nbsp;}<br/>
+            <br/>
+            &nbsp;&nbsp;object.eSet(feature,&nbsp;value);<br/>
+            &nbsp;&nbsp;transaction.commit();<br/>
+            }<br/>
+            <font color="#7f0055"><b>catch&nbsp;</b></font>(CommitException&nbsp;|&nbsp;RuntimeException&nbsp;ex)<br/>
+            {<br/>
+            &nbsp;&nbsp;transaction.rollback();<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>throw&nbsp;</b></font>ex;<br/>
+            }<br/>
+            <font color="#7f0055"><b>finally</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;transaction.close();<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+ shows an editable view and its commit boundary.
+
+<h2><a name="OpeningAndClosingViews"></a>2&nbsp;&nbsp;Opening and Closing Views<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23OpeningAndClosingViews" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+Open views from a session with <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewContainer.html#openView()" title="Method in org.eclipse.emf.cdo.view.CDOViewContainer"><code>CDOSession.openView()</code></a> for the current branch head, or choose an explicit
+branch point through the session's view-opener overloads. Open a transaction when the operation must modify data;
+a historical view is read-only. The session tracks its open views, their resource sets, caches, listeners, and
+remote view state, so close each view in a finally block or try-with-resources pattern when the work ends.
+Closing a view releases those resources and ends the validity of its model-object context. It does not close the
+session, which may create later views. Avoid sharing a single long-lived view across unrelated operations just to
+avoid reopening it; view lifetime should match the consistency and object-identity scope the application needs.
+<p>
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_OpeningAndClosingViews_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">OpenReadOnlyView.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('OpeningAndClosingViews_1')" id="max_OpeningAndClosingViews_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_OpeningAndClosingViews_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_OpeningAndClosingViews_1" style="padding:8px;">
+            <code>
+            CDOView&nbsp;view&nbsp;=&nbsp;session.openView();<br/>
+            <br/>
+            <font color="#7f0055"><b>try</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Opened&nbsp;view&nbsp;with&nbsp;ID:&nbsp;&#34;&nbsp;</font>+&nbsp;view.getViewID());<br/>
+            }<br/>
+            <font color="#7f0055"><b>finally</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;view.close();<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+ and
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_OpeningAndClosingViews_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">ModifyAndCommit.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('OpeningAndClosingViews_2')" id="max_OpeningAndClosingViews_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_OpeningAndClosingViews_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_OpeningAndClosingViews_2" style="padding:8px;">
+            <code>
+            CDOTransaction&nbsp;transaction&nbsp;=&nbsp;session.openTransaction();<br/>
+            <br/>
+            <font color="#7f0055"><b>try</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;CDOObject&nbsp;object&nbsp;=&nbsp;transaction.getObject(objectID);<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>if&nbsp;</b></font>(!object.eClass().getEAllStructuralFeatures().contains(feature))<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>throw&nbsp;new&nbsp;</b></font>IllegalArgumentException(<font color="#2a00ff">&#34;Feature&nbsp;does&nbsp;not&nbsp;belong&nbsp;to&nbsp;the&nbsp;object's&nbsp;EClass&#34;</font>);<br/>
+            &nbsp;&nbsp;}<br/>
+            <br/>
+            &nbsp;&nbsp;object.eSet(feature,&nbsp;value);<br/>
+            &nbsp;&nbsp;transaction.commit();<br/>
+            }<br/>
+            <font color="#7f0055"><b>catch&nbsp;</b></font>(CommitException&nbsp;|&nbsp;RuntimeException&nbsp;ex)<br/>
+            {<br/>
+            &nbsp;&nbsp;transaction.rollback();<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>throw&nbsp;</b></font>ex;<br/>
+            }<br/>
+            <font color="#7f0055"><b>finally</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;transaction.close();<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+ shows the transaction cleanup pattern.
+
+<h2><a name="ThreadSafety"></a>3&nbsp;&nbsp;Thread Safety<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23ThreadSafety" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+Views in CDO are inherently thread-safe, but this guarantee applies only to <b>individual</b> method calls. When performing
+<b>multiple</b> operations that need to be atomic or consistent, developers must use a <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html" title="Interface in org.eclipse.net4j.util.concurrent"><code>CriticalSection</code></a> to
+synchronize access to the view. A CDO view provides its critical section via the <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#sync()" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.sync()</code></a>.
+<p>
+Each individual access to a view or one of its objects is synchronized with the view's internal work. This does
+not make a sequence of separate calls atomic: an invalidation may occur between calls. Use <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#sync()" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.sync()</code></a>
+around the smallest multi-call operation that must observe one coherent state. Keep that critical section short;
+do not wait for network work, block on another thread, or call arbitrary application callbacks while holding it.
+
+<h3><a name="UsingCriticalSections"></a>3.1&nbsp;&nbsp;Using Critical Sections<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23UsingCriticalSections" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+To ensure thread-safe access to a CDO view when performing multiple operations, use the view's critical section
+object. It is returned by the <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#sync()" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.sync()</code></a> method. The critical section provides methods to execute code blocks
+safely, such as <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html#run(java.lang.Runnable)" title="Method in org.eclipse.net4j.util.concurrent.CriticalSection"><code>CriticalSection.run(Runnable)</code></a> and <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html#call(java.util.concurrent.Callable)" title="Method in org.eclipse.net4j.util.concurrent.CriticalSection"><code>CriticalSection.call(Callable)</code></a>.
+<p>
+Here is an example of using a critical section with a callable to access multiple objects in a view atomically:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_UsingCriticalSections_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">CriticalSectionWithCallable.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('UsingCriticalSections_1')" id="max_UsingCriticalSections_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_UsingCriticalSections_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_UsingCriticalSections_1" style="padding:8px;">
+            <code>
+            CriticalSection&nbsp;sync&nbsp;=&nbsp;view.sync();<br/>
+            <br/>
+            MyResult&nbsp;result&nbsp;=&nbsp;sync.call(()&nbsp;-&gt;&nbsp;{<br/>
+            &nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;Access&nbsp;the&nbsp;view&nbsp;and&nbsp;its&nbsp;objects&nbsp;safely&nbsp;here.</font><br/>
+            &nbsp;&nbsp;CDOObject&nbsp;object1&nbsp;=&nbsp;view.getObject(id1);<br/>
+            &nbsp;&nbsp;CDOObject&nbsp;object2&nbsp;=&nbsp;view.getObject(id2);<br/>
+            &nbsp;&nbsp;CDOObject&nbsp;object3&nbsp;=&nbsp;view.getObject(id3);<br/>
+            <br/>
+            &nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;Return&nbsp;a&nbsp;result&nbsp;object.</font><br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>return&nbsp;new&nbsp;</b></font>MyResult();<br/>
+            });            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+The <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html" title="Interface in org.eclipse.net4j.util.concurrent"><code>CriticalSection</code></a> interface provides the following methods:
+<ul>
+<li><a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html#run(java.lang.Runnable)" title="Method in org.eclipse.net4j.util.concurrent.CriticalSection"><code>run(Runnable)</code></a> - Executes a Runnable within the critical section.
+<li><a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html#call(java.util.concurrent.Callable)" title="Method in org.eclipse.net4j.util.concurrent.CriticalSection"><code>call(Callable)</code></a> - Executes a Callable within the critical section and returns its result.
+<li><a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html#call(java.lang.Class,java.util.concurrent.Callable)" title="Method in org.eclipse.net4j.util.concurrent.CriticalSection"><code>call(Class, Callable)</code></a> - Executes a Callable within the critical section, specifying the exception type it may throw.
+<li><a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html#supply(java.util.function.Supplier)" title="Method in org.eclipse.net4j.util.concurrent.CriticalSection"><code>supply(Supplier)</code></a> - Executes a Supplier within the critical section and returns its result.
+<li><a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html#supply(java.util.function.BooleanSupplier)" title="Method in org.eclipse.net4j.util.concurrent.CriticalSection"><code>supply(BooleanSupplier)</code></a> - Executes a BooleanSupplier within the critical section and returns its boolean result.
+<li><a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html#supply(java.util.function.IntSupplier)" title="Method in org.eclipse.net4j.util.concurrent.CriticalSection"><code>supply(IntSupplier)</code></a> - Executes an IntSupplier within the critical section and returns its int result.
+<li><a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html#supply(java.util.function.LongSupplier)" title="Method in org.eclipse.net4j.util.concurrent.CriticalSection"><code>supply(LongSupplier)</code></a> - Executes a LongSupplier within the critical section and returns its long result.
+<li><a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html#supply(java.util.function.DoubleSupplier)" title="Method in org.eclipse.net4j.util.concurrent.CriticalSection"><code>supply(DoubleSupplier)</code></a> - Executes a DoubleSupplier within the critical section and returns its double result.
+<li><a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/CriticalSection.html#newCondition()" title="Method in org.eclipse.net4j.util.concurrent.CriticalSection"><code>newCondition()</code></a> - Creates a new Condition associated with the critical section.
+</ul>
+<p>
+A view's critical section uses a real reentrant lock; the current default is a non-fair reentrant lock. A lock supplied with
+<a href="../../../javadoc/org/eclipse/emf/cdo/util/CDOUtil.html#setNextViewLock(java.util.concurrent.locks.Lock)" title="Method in org.eclipse.emf.cdo.util.CDOUtil"><code>CDOUtil.setNextViewLock(Lock)</code></a> or the session's delegable-lock option is used when configured. Synchronizing
+directly on the view object is unsupported. By default, CDO detects this when a view lock is next entered and throws
+UnsupportedOperationException, directing the caller to <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#sync()" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.sync()</code></a>. Set
+<code>-Dorg.eclipse.emf.cdo.view.DISABLE_INTRINSIC_MONITOR_CHECK=true</code> to disable that safety check.
+<p>
+Deprecated monitor and lock methods fail fast by default. Set
+<code>-Dorg.eclipse.emf.cdo.view.ENABLE_LEGACY_LOCKING_API=true</code> to re-enable their best-effort behavior.
+The compatibility monitor returned by <code>getViewMonitor()</code> coordinates only callers that synchronize on
+that returned object; it does not coordinate by itself with CDO's internal view lock. The deprecated lock methods
+use the real view lock when enabled.
+<p>
+Here's an example of setting a custom lock for the next view to be opened:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_UsingCriticalSections_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">CustomLockForNextView.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('UsingCriticalSections_2')" id="max_UsingCriticalSections_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_UsingCriticalSections_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_UsingCriticalSections_2" style="padding:8px;">
+            <code>
+            Lock&nbsp;customLock&nbsp;=&nbsp;<font color="#7f0055"><b>new&nbsp;</b></font>ReentrantLock();<br/>
+            CDOUtil.setNextViewLock(customLock);<br/>
+            CDOView&nbsp;view&nbsp;=&nbsp;<font color="#7f0055"><b>null</b></font>;<br/>
+            <font color="#7f0055"><b>try</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;view&nbsp;=&nbsp;session.openView();<br/>
+            &nbsp;&nbsp;CriticalSection&nbsp;sync&nbsp;=&nbsp;view.sync();<br/>
+            <br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>if&nbsp;</b></font>(!(sync&nbsp;<font color="#7f0055"><b>instanceof&nbsp;</b></font>LockedCriticalSection)&nbsp;||&nbsp;((LockedCriticalSection)sync).getLock()&nbsp;!=&nbsp;customLock)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>throw&nbsp;new&nbsp;</b></font>IllegalStateException(<font color="#2a00ff">&#34;The&nbsp;configured&nbsp;lock&nbsp;was&nbsp;not&nbsp;installed&#34;</font>);<br/>
+            &nbsp;&nbsp;}<br/>
+            }<br/>
+            <font color="#7f0055"><b>finally</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>if&nbsp;</b></font>(view&nbsp;!=&nbsp;<font color="#7f0055"><b>null</b></font>)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;view.close();<br/>
+            &nbsp;&nbsp;}<br/>
+            <br/>
+            &nbsp;&nbsp;CDOUtil.setNextViewLock(<font color="#7f0055"><b>null</b></font>);<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+A <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/DelegableReentrantLock.html" title="Class in org.eclipse.net4j.util.concurrent"><code>DelegableReentrantLock</code></a> is useful when a framework synchronously hands work to another thread that must
+access the same view, such as an SWT UI callback. It solves that specific lock-ownership handoff; it is not a
+reason to hold the critical section across arbitrary blocking work. Register the relevant delegate detector and
+enable the session option or install the lock before opening the view.
+
+<h3><a name="UsingDelegableLock"></a>3.2&nbsp;&nbsp;Using a Delegable Lock<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23UsingDelegableLock" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+As an alternative to the default locking strategy of a view's critical section, you can use
+a <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/DelegableReentrantLock.html" title="Class in org.eclipse.net4j.util.concurrent"><code>DelegableReentrantLock</code></a>, which allows to delegate the lock ownership to a
+different thread. This is useful in scenarios where you need to hold the lock while waiting for an
+asynchronous operation to complete in a different thread.
+<p>
+A typical example is the Display.syncExec() method in SWT/JFace UI applications. With the default locking
+strategy this can lead to deadlocks:
+<ol>
+<li>Thread A (not the UI thread) holds the view lock and calls <code>Display.syncExec()</code> to execute some code in the UI
+   thread.
+<li>The Runnable passed to syncExec() is scheduled for execution in the UI thread. Thread A waits for the Runnable to
+   complete.
+<li>The UI thread executes the Runnable, which tries to access the view or an object of the view. This requires
+   the view lock, which is already held by thread A.
+<li>Deadlock: Thread A waits for the Runnable to complete and the UI thread waits for the view lock to be released.
+</ol>
+<p>
+Here is an example that illustrates this scenario:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_UsingDelegableLock_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">DeadlockExample.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('UsingDelegableLock_1')" id="max_UsingDelegableLock_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_UsingDelegableLock_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_UsingDelegableLock_1" style="padding:8px;">
+            <code>
+            CDOObject&nbsp;object&nbsp;=&nbsp;view.getObject(id);<br/>
+            object.eAdapters().add(<font color="#7f0055"><b>new&nbsp;</b></font>AdapterImpl()<br/>
+            {<br/>
+            &nbsp;&nbsp;<font color="#646464">@Override</font><br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>public&nbsp;</b></font><font color="#7f0055"><b>void&nbsp;</b></font>notifyChanged(Notification&nbsp;msg)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;This&nbsp;code&nbsp;is&nbsp;executed&nbsp;in&nbsp;a&nbsp;non-UI&nbsp;thread&nbsp;and&nbsp;holds&nbsp;the&nbsp;view&nbsp;lock.</font><br/>
+            <br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;The&nbsp;following&nbsp;call&nbsp;to&nbsp;Display.syncExec()&nbsp;will&nbsp;execute&nbsp;the&nbsp;Runnable&nbsp;in&nbsp;the&nbsp;UI&nbsp;thread</font><br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;and&nbsp;make&nbsp;the&nbsp;current&nbsp;thread&nbsp;wait&nbsp;for&nbsp;it&nbsp;to&nbsp;complete.&nbsp;During&nbsp;that&nbsp;time&nbsp;the&nbsp;view&nbsp;lock</font><br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;is&nbsp;still&nbsp;held&nbsp;by&nbsp;the&nbsp;current&nbsp;thread.</font><br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;Display.getDefault().syncExec(()&nbsp;-&gt;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;This&nbsp;code&nbsp;is&nbsp;executed&nbsp;in&nbsp;the&nbsp;UI&nbsp;thread.</font><br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;It&nbsp;tries&nbsp;to&nbsp;access&nbsp;the&nbsp;view&nbsp;while&nbsp;the&nbsp;view&nbsp;lock&nbsp;is&nbsp;held&nbsp;by&nbsp;the&nbsp;non-UI&nbsp;thread.</font><br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;The&nbsp;result&nbsp;is&nbsp;a&nbsp;deadlock.</font><br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;CDOResource&nbsp;resource&nbsp;=&nbsp;view.getResource(<font color="#2a00ff">&#34;/my/resource&#34;</font>);<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;});<br/>
+            &nbsp;&nbsp;}<br/>
+            });            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+Note that, in this scenario, Thread A is holding the view lock while waiting for the Runnable to complete. This is kind
+of an anti-pattern, because it blocks other threads from accessing the view for an indeterminate amount of time. In
+addition, it is not necessary to hold the view lock while waiting for the Runnable to complete, because Thread A
+can not access the view in that time.
+<p>
+A <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/DelegableReentrantLock.html" title="Class in org.eclipse.net4j.util.concurrent"><code>DelegableReentrantLock</code></a> can be used to avoid the deadlock. It uses so called <em>lock delegation</em> to
+temporarily transfer the ownership of the lock to a different thread. In the scenario described above,
+Thread A can delegate the lock ownership to the UI thread while waiting for the Runnable to complete.
+When the Runnable completes, the lock ownership is transferred back to Thread A. This way, the UI thread can
+access the view while executing the Runnable and no deadlock occurs.
+<p>
+<code>DelegableReentrantLock</code>
+uses <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/DelegableReentrantLock.DelegateDetector.html" title="Interface in org.eclipse.net4j.util.concurrent.DelegableReentrantLock"><code>DelegateDetector</code></a>s to determine whether the current thread is allowed to delegate the lock ownership
+to a different thread. A <code>DelegateDetector</code> can be registered with the lock by calling
+<a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/concurrent/DelegableReentrantLock.html#addDelegateDetector(org.eclipse.net4j.util.concurrent.DelegableReentrantLock.DelegateDetector)" title="Method in org.eclipse.net4j.util.concurrent.DelegableReentrantLock"><code>DelegableReentrantLock.addDelegateDetector(DelegateDetector)</code></a>. The <code>org.eclipse.net4j.util.ui</code> plugin provides
+a <code>DisplayDelegateDetector</code> for the SWT/JFace UI thread that detects calls to
+<code>Display.syncExec()</code>.
+<p>
+There are two ways to use a <code>DelegableReentrantLock</code> with a CDO view:
+<ol>
+<li>Set the lock as the next view lock by calling <a href="../../../javadoc/org/eclipse/emf/cdo/util/CDOUtil.html#setNextViewLock(java.util.concurrent.locks.Lock)" title="Method in org.eclipse.emf.cdo.util.CDOUtil"><code>CDOUtil.setNextViewLock(Lock)</code></a> before opening the view.
+   This way, the view will use the lock for its critical section. Here's an example:
+   <p>
+   
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_UsingDelegableLock_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">IndividualViewLock.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('UsingDelegableLock_2')" id="max_UsingDelegableLock_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_UsingDelegableLock_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_UsingDelegableLock_2" style="padding:8px;">
+            <code>
+            CDOUtil.setNextViewLock(<font color="#7f0055"><b>new&nbsp;</b></font>DelegableReentrantLock());<br/>
+            <br/>
+            CDOView&nbsp;view&nbsp;=&nbsp;session.openView();<br/>
+            CriticalSection&nbsp;sync&nbsp;=&nbsp;view.sync();<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;Acquire&nbsp;the&nbsp;view&nbsp;lock.</font><br/>
+            sync.run(()&nbsp;-&gt;&nbsp;{<br/>
+            &nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;This&nbsp;code&nbsp;is&nbsp;executed&nbsp;in&nbsp;a&nbsp;non-UI&nbsp;thread&nbsp;and&nbsp;holds&nbsp;the&nbsp;view&nbsp;lock.</font><br/>
+            <br/>
+            &nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;The&nbsp;following&nbsp;call&nbsp;to&nbsp;Display.syncExec()&nbsp;will&nbsp;execute&nbsp;the&nbsp;Runnable&nbsp;in&nbsp;the&nbsp;UI&nbsp;thread</font><br/>
+            &nbsp;&nbsp;Display.getDefault().syncExec(()&nbsp;-&gt;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;This&nbsp;code&nbsp;is&nbsp;executed&nbsp;in&nbsp;the&nbsp;UI&nbsp;thread.</font><br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;It&nbsp;can&nbsp;access&nbsp;the&nbsp;view&nbsp;because&nbsp;the&nbsp;lock&nbsp;ownership&nbsp;has&nbsp;been&nbsp;delegated&nbsp;to&nbsp;the&nbsp;UI&nbsp;thread.</font><br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;CDOResource&nbsp;resource&nbsp;=&nbsp;view.getResource(<font color="#2a00ff">&#34;/my/resource&#34;</font>);<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Resource:&nbsp;&#34;&nbsp;</font>+&nbsp;resource.getURI());<br/>
+            &nbsp;&nbsp;});<br/>
+            });            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+   <p>
+<li>Set <a href="../../../javadoc/org/eclipse/emf/cdo/session/CDOSession.Options.html#setDelegableViewLockEnabled(boolean)" title="Method in org.eclipse.emf.cdo.session.CDOSession.Options"><code>delegableViewLockEnabled</code></a> to <code>true</code> on the session.
+   This way, all views opened from the session will use a <code>DelegableReentrantLock</code> for their critical section.
+   The lock is created automatically and configured with all <code>DelegateDetector</code>s that are registered.
+   Example:
+   <p>
+   
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_UsingDelegableLock_3"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">SetDelegableViewLockEnabled.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('UsingDelegableLock_3')" id="max_UsingDelegableLock_3" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_UsingDelegableLock_3" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_UsingDelegableLock_3" style="padding:8px;">
+            <code>
+            session.options().setDelegableViewLockEnabled(<font color="#7f0055"><b>true</b></font>);<br/>
+            <br/>
+            CDOView&nbsp;view&nbsp;=&nbsp;session.openView();<br/>
+            CriticalSection&nbsp;sync&nbsp;=&nbsp;view.sync();<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;Acquire&nbsp;the&nbsp;view&nbsp;lock.</font><br/>
+            sync.run(()&nbsp;-&gt;&nbsp;{<br/>
+            &nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;This&nbsp;code&nbsp;is&nbsp;executed&nbsp;in&nbsp;a&nbsp;non-UI&nbsp;thread&nbsp;and&nbsp;holds&nbsp;the&nbsp;view&nbsp;lock.</font><br/>
+            <br/>
+            &nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;The&nbsp;following&nbsp;call&nbsp;to&nbsp;Display.syncExec()&nbsp;will&nbsp;execute&nbsp;the&nbsp;Runnable&nbsp;in&nbsp;the&nbsp;UI&nbsp;thread</font><br/>
+            &nbsp;&nbsp;Display.getDefault().syncExec(()&nbsp;-&gt;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;This&nbsp;code&nbsp;is&nbsp;executed&nbsp;in&nbsp;the&nbsp;UI&nbsp;thread.</font><br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;It&nbsp;can&nbsp;access&nbsp;the&nbsp;view&nbsp;because&nbsp;the&nbsp;lock&nbsp;ownership&nbsp;has&nbsp;been&nbsp;delegated&nbsp;to&nbsp;the&nbsp;UI&nbsp;thread.</font><br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;CDOResource&nbsp;resource&nbsp;=&nbsp;view.getResource(<font color="#2a00ff">&#34;/my/resource&#34;</font>);<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Resource:&nbsp;&#34;&nbsp;</font>+&nbsp;resource.getURI());<br/>
+            &nbsp;&nbsp;});<br/>
+            });            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+   <p>
+</ol>
+
+<h2><a name="UnderstandingTheCDOFileSystem"></a>4&nbsp;&nbsp;Understanding the CDO File System<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23UnderstandingTheCDOFileSystem" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+The CDO repository exposes a virtual file system for organizing model resources. This section describes the
+structure and usage of the file system, including root resources, folders, and different resource types.
+<p>
+<img src="FileSystem.png"/>
+
+<h3><a name="TheRootResource"></a>4.1&nbsp;&nbsp;The Root Resource<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23TheRootResource" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+The root resource is the entry point to the CDO file system. It contains all top-level folders and resources,
+providing a hierarchical view of the repository's contents.
+<p>
+Each CDO view or transaction can provide the root resource. Here is an example of how to access and list the
+contents of the root resource:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_TheRootResource_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">GetRootResource.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('TheRootResource_1')" id="max_TheRootResource_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_TheRootResource_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_TheRootResource_1" style="padding:8px;">
+            <code>
+            <font color="#3f7f5f">//&nbsp;Each&nbsp;CDO&nbsp;view&nbsp;or&nbsp;transaction&nbsp;can&nbsp;provide&nbsp;the&nbsp;root&nbsp;resource.</font><br/>
+            CDOResource&nbsp;rootResource&nbsp;=&nbsp;view.getRootResource();<br/>
+            <br/>
+            <font color="#7f0055"><b>for&nbsp;</b></font>(EObject&nbsp;content&nbsp;:&nbsp;rootResource.getContents())<br/>
+            {<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>if&nbsp;</b></font>(content&nbsp;<font color="#7f0055"><b>instanceof&nbsp;</b></font>CDOResourceFolder)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;CDOResourceFolder&nbsp;folder&nbsp;=&nbsp;(CDOResourceFolder)content;<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Folder:&nbsp;&#34;&nbsp;</font>+&nbsp;folder.getName());<br/>
+            &nbsp;&nbsp;}<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>else&nbsp;if&nbsp;</b></font>(content&nbsp;<font color="#7f0055"><b>instanceof&nbsp;</b></font>CDOResource)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;CDOResource&nbsp;resource&nbsp;=&nbsp;(CDOResource)content;<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Model&nbsp;Resource:&nbsp;&#34;&nbsp;</font>+&nbsp;resource.getName());<br/>
+            &nbsp;&nbsp;}<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>else&nbsp;if&nbsp;</b></font>(content&nbsp;<font color="#7f0055"><b>instanceof&nbsp;</b></font>CDOBinaryResource)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;CDOBinaryResource&nbsp;binary&nbsp;=&nbsp;(CDOBinaryResource)content;<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Binary&nbsp;File:&nbsp;&#34;&nbsp;</font>+&nbsp;binary.getName());<br/>
+            &nbsp;&nbsp;}<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>else&nbsp;if&nbsp;</b></font>(content&nbsp;<font color="#7f0055"><b>instanceof&nbsp;</b></font>CDOTextResource)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;CDOTextResource&nbsp;text&nbsp;=&nbsp;(CDOTextResource)content;<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Text&nbsp;File:&nbsp;&#34;&nbsp;</font>+&nbsp;text.getName());<br/>
+            &nbsp;&nbsp;}<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+When you don't have a view or transaction available, you can ask a session for the root resource's ID as follows:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_TheRootResource_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">GetRootResourceID.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('TheRootResource_2')" id="max_TheRootResource_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_TheRootResource_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_TheRootResource_2" style="padding:8px;">
+            <code>
+            CDOID&nbsp;rootResourceID&nbsp;=&nbsp;session.getRepositoryInfo().getRootResourceID();<br/>
+            CDOBranch&nbsp;mainBranch&nbsp;=&nbsp;session.getBranchManager().getMainBranch();<br/>
+            <br/>
+            CDORevision&nbsp;rootResourceRevision&nbsp;=&nbsp;session.getRevisionManager().request().getRevision(rootResourceID,&nbsp;mainBranch.getHead());<br/>
+            System.out.println(<font color="#2a00ff">&#34;Root&nbsp;Resource&nbsp;Revision:&nbsp;&#34;&nbsp;</font>+&nbsp;rootResourceRevision);            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+The root resource of a repository is created automatically when the repository is initialized for the first time.
+It can not be deleted, but its contents can be modified like any other resource.
+
+<h3><a name="ResourceFolders"></a>4.2&nbsp;&nbsp;Resource Folders<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23ResourceFolders" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+The CDO resource hierarchy is a repository-side virtual file system. A <a href="../../../javadoc/org/eclipse/emf/cdo/eresource/CDOResourceFolder.html" title="Interface in org.eclipse.emf.cdo.eresource"><code>CDOResourceFolder</code></a> is a persistent
+model object that contains resource nodes; those nodes may be folders, model resources, binary resources, or text
+resources. Use folders when resource paths need meaningful grouping and use the node APIs to enumerate children
+without loading every model's contents. Folder creation is a transaction change and becomes visible to other
+views only after commit.
+<p>
+For creating resource folders you need a CDOTransaction. Here is an example that illustrates how to create
+folders and subfolders:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_ResourceFolders_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">CreateFolder.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('ResourceFolders_1')" id="max_ResourceFolders_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_ResourceFolders_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_ResourceFolders_1" style="padding:8px;">
+            <code>
+            <font color="#3f7f5f">//&nbsp;Create&nbsp;a&nbsp;new&nbsp;folder&nbsp;at&nbsp;the&nbsp;specified&nbsp;path&nbsp;directly&nbsp;in&nbsp;the&nbsp;transaction.</font><br/>
+            CDOResourceFolder&nbsp;folder&nbsp;=&nbsp;transaction.createResourceFolder(<font color="#2a00ff">&#34;/my/new/folder&#34;</font>);<br/>
+            System.out.println(<font color="#2a00ff">&#34;Created&nbsp;folder:&nbsp;&#34;&nbsp;</font>+&nbsp;folder.getPath());&nbsp;<font color="#3f7f5f">//&nbsp;Outputs:&nbsp;/my/new/folder</font><br/>
+            <br/>
+            CDOResourceFolder&nbsp;parent&nbsp;=&nbsp;folder.getFolder();<br/>
+            System.out.println(<font color="#2a00ff">&#34;Parent&nbsp;folder:&nbsp;&#34;&nbsp;</font>+&nbsp;parent.getPath());&nbsp;<font color="#3f7f5f">//&nbsp;Outputs:&nbsp;/my/new</font><br/>
+            <br/>
+            CDOResourceFolder&nbsp;parent2&nbsp;=&nbsp;parent.getFolder();<br/>
+            System.out.println(<font color="#2a00ff">&#34;Parent&nbsp;parent&nbsp;folder:&nbsp;&#34;&nbsp;</font>+&nbsp;parent2.getPath());&nbsp;<font color="#3f7f5f">//&nbsp;Outputs:&nbsp;/my</font><br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;Create&nbsp;a&nbsp;subfolder&nbsp;within&nbsp;the&nbsp;newly&nbsp;created&nbsp;folder.</font><br/>
+            CDOResourceFolder&nbsp;subfolder&nbsp;=&nbsp;folder.addResourceFolder(<font color="#2a00ff">&#34;subfolder&#34;</font>);<br/>
+            System.out.println(<font color="#2a00ff">&#34;Created&nbsp;subfolder:&nbsp;&#34;&nbsp;</font>+&nbsp;subfolder.getPath());&nbsp;<font color="#3f7f5f">//&nbsp;Outputs:&nbsp;/my/new/folder/subfolder</font><br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;None&nbsp;of&nbsp;the&nbsp;above&nbsp;changes&nbsp;are&nbsp;visible&nbsp;in&nbsp;other&nbsp;views/transactions.</font><br/>
+            <font color="#3f7f5f">//&nbsp;They&nbsp;become&nbsp;visible&nbsp;only&nbsp;after&nbsp;committing&nbsp;the&nbsp;transaction.</font><br/>
+            transaction.commit();            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+Listing subnodes (folders and resources) within a folder does not require a transaction and
+can be done as follows:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_ResourceFolders_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">ListSubNodes.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('ResourceFolders_2')" id="max_ResourceFolders_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_ResourceFolders_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_ResourceFolders_2" style="padding:8px;">
+            <code>
+            <font color="#3f7f5f">//&nbsp;List&nbsp;all&nbsp;nodes&nbsp;(folders&nbsp;and&nbsp;resources)&nbsp;within&nbsp;the&nbsp;folder.</font><br/>
+            <font color="#7f0055"><b>for&nbsp;</b></font>(CDOResourceNode&nbsp;node&nbsp;:&nbsp;folder.getNodes())<br/>
+            {<br/>
+            &nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Node:&nbsp;&#34;&nbsp;</font>+&nbsp;node.getName());<br/>
+            }<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;Access&nbsp;a&nbsp;specific&nbsp;subnode&nbsp;by&nbsp;name.</font><br/>
+            CDOResourceNode&nbsp;subnode&nbsp;=&nbsp;folder.getNode(<font color="#2a00ff">&#34;subfolder&#34;</font>);&nbsp;<font color="#3f7f5f">//&nbsp;May&nbsp;return&nbsp;null.</font><br/>
+            <font color="#7f0055"><b>if&nbsp;</b></font>(subnode&nbsp;<font color="#7f0055"><b>instanceof&nbsp;</b></font>CDOResourceFolder)<br/>
+            {<br/>
+            &nbsp;&nbsp;CDOResourceFolder&nbsp;subfolder&nbsp;=&nbsp;(CDOResourceFolder)subnode;<br/>
+            &nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Subfolder&nbsp;path:&nbsp;&#34;&nbsp;</font>+&nbsp;subfolder.getPath());<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+Note that resource folders <b>are</b> model objects and therefore support EMF features such as adapters,
+notifications, and so on.
+
+<h3><a name="ModelResources"></a>4.3&nbsp;&nbsp;Model Resources<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23ModelResources" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+A <a href="../../../javadoc/org/eclipse/emf/cdo/eresource/CDOResource.html" title="Interface in org.eclipse.emf.cdo.eresource"><code>CDOResource</code></a> is an EMF resource backed by a CDO view. Its root objects and resource metadata participate
+in the view's model and notification behavior; creating a resource or changing its contents requires a
+<a href="../../../javadoc/org/eclipse/emf/cdo/transaction/CDOTransaction.html" title="Interface in org.eclipse.emf.cdo.transaction"><code>CDOTransaction</code></a>. Loading it in a read-only view gives access to repository state through that view's
+ResourceSet. Adding a resource to an ordinary EMF ResourceSet does not persist it in CDO; use the
+CDO transaction's resource-creation APIs and commit the transaction to publish the change.
+<p>
+For creating model resources you need a CDOTransaction. Here is an example that illustrates how to create
+model resources:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_ModelResources_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">CreateResource.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('ModelResources_1')" id="max_ModelResources_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_ModelResources_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_ModelResources_1" style="padding:8px;">
+            <code>
+            <font color="#3f7f5f">//&nbsp;Create&nbsp;a&nbsp;new&nbsp;folder&nbsp;at&nbsp;the&nbsp;specified&nbsp;path&nbsp;directly&nbsp;in&nbsp;the&nbsp;transaction.</font><br/>
+            CDOResource&nbsp;resource&nbsp;=&nbsp;transaction.createResource(<font color="#2a00ff">&#34;/my/new/resource&#34;</font>);<br/>
+            System.out.println(<font color="#2a00ff">&#34;Created&nbsp;resource:&nbsp;&#34;&nbsp;</font>+&nbsp;resource.getPath());&nbsp;<font color="#3f7f5f">//&nbsp;Outputs:&nbsp;/my/new/resource</font><br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;Your&nbsp;method&nbsp;to&nbsp;create&nbsp;the&nbsp;root&nbsp;object.</font><br/>
+            EObject&nbsp;rootObject&nbsp;=&nbsp;createContentTree();<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;Add&nbsp;the&nbsp;root&nbsp;object&nbsp;to&nbsp;the&nbsp;resource's&nbsp;contents.</font><br/>
+            resource.getContents().add(rootObject);<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;CDO&nbsp;resources&nbsp;support&nbsp;multiple&nbsp;root&nbsp;objects.</font><br/>
+            resource.getContents().add(EcoreUtil.copy(rootObject));<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;None&nbsp;of&nbsp;the&nbsp;above&nbsp;changes&nbsp;are&nbsp;visible&nbsp;in&nbsp;other&nbsp;views/transactions.</font><br/>
+            <font color="#3f7f5f">//&nbsp;They&nbsp;become&nbsp;visible&nbsp;only&nbsp;after&nbsp;committing&nbsp;the&nbsp;transaction.</font><br/>
+            transaction.commit();            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+Listing root objects and contained objects within a model resource does not require a transaction and
+can be done as follows:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_ModelResources_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">GetContents.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('ModelResources_2')" id="max_ModelResources_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_ModelResources_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_ModelResources_2" style="padding:8px;">
+            <code>
+            <font color="#3f7f5f">//&nbsp;List&nbsp;root&nbsp;objects&nbsp;in&nbsp;the&nbsp;resource.</font><br/>
+            <font color="#7f0055"><b>for&nbsp;</b></font>(EObject&nbsp;rootObject&nbsp;:&nbsp;resource.getContents())<br/>
+            {<br/>
+            &nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Root&nbsp;object:&nbsp;&#34;&nbsp;</font>+&nbsp;rootObject);<br/>
+            }<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;Iterate&nbsp;over&nbsp;all&nbsp;contained&nbsp;objects&nbsp;in&nbsp;the&nbsp;resource.&nbsp;Normal&nbsp;EMF&nbsp;model&nbsp;object&nbsp;operation.</font><br/>
+            TreeIterator&lt;EObject&gt;&nbsp;allContents&nbsp;=&nbsp;resource.eAllContents();<br/>
+            allContents.forEachRemaining(eObject&nbsp;-&gt;&nbsp;System.out.println(<font color="#2a00ff">&#34;Contained&nbsp;object:&nbsp;&#34;&nbsp;</font>+&nbsp;eObject));            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+Note that model resources <b>are</b> model objects and therefore support EMF features such as adapters,
+notifications, and so on.
+
+<h3><a name="BinaryResources"></a>4.4&nbsp;&nbsp;Binary Resources<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23BinaryResources" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+Binary resources allow storage of non-model data, such as images or files, within the CDO repository.
+They are based on CDO's special data type <a href="../../../javadoc/org/eclipse/emf/cdo/common/lob/CDOBlob.html" title="Class in org.eclipse.emf.cdo.common.lob"><code>CDOBlob</code></a>, which supports efficient handling of large binary objects.
+Large object support is described in detail in the chapter <a href="Doc07_LargeObjects.html" title="Article in CDO Model Repository Documentation">Large Objects</a>.
+<p>
+For creating binary resources you need a CDOTransaction. Here is an example that illustrates how to create
+binary resources:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_BinaryResources_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">CreateBinaryFile.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('BinaryResources_1')" id="max_BinaryResources_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_BinaryResources_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_BinaryResources_1" style="padding:8px;">
+            <code>
+            <font color="#3f7f5f">//&nbsp;Create&nbsp;a&nbsp;new&nbsp;binary&nbsp;file&nbsp;at&nbsp;the&nbsp;specified&nbsp;path&nbsp;directly&nbsp;in&nbsp;the&nbsp;transaction.</font><br/>
+            CDOBinaryResource&nbsp;binary&nbsp;=&nbsp;transaction.createBinaryResource(<font color="#2a00ff">&#34;/my/new/file&#34;</font>);<br/>
+            System.out.println(<font color="#2a00ff">&#34;Created&nbsp;binary&nbsp;file:&nbsp;&#34;&nbsp;</font>+&nbsp;binary.getPath());&nbsp;<font color="#3f7f5f">//&nbsp;Outputs:&nbsp;/my/new/file</font><br/>
+            <br/>
+            CDOBlob&nbsp;blob&nbsp;=&nbsp;transaction.getSession().newBlob(<font color="#7f0055"><b>new&nbsp;</b></font><font color="#7f0055"><b>byte</b></font>[]&nbsp;{&nbsp;<font color="#990000">0</font>,&nbsp;<font color="#990000">1</font>,&nbsp;<font color="#990000">2</font>,&nbsp;<font color="#990000">3</font>,&nbsp;<font color="#990000">4</font>,&nbsp;<font color="#990000">5&nbsp;</font>});<br/>
+            binary.setContents(blob);<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;None&nbsp;of&nbsp;the&nbsp;above&nbsp;changes&nbsp;are&nbsp;visible&nbsp;in&nbsp;other&nbsp;views/transactions.</font><br/>
+            <font color="#3f7f5f">//&nbsp;They&nbsp;become&nbsp;visible&nbsp;only&nbsp;after&nbsp;committing&nbsp;the&nbsp;transaction.</font><br/>
+            transaction.commit();            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+Getting the binary contents of a binary resource does not require a transaction and
+can be done as follows:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_BinaryResources_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">GetContents.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('BinaryResources_2')" id="max_BinaryResources_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_BinaryResources_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_BinaryResources_2" style="padding:8px;">
+            <code>
+            <font color="#3f7f5f">//&nbsp;Get&nbsp;the&nbsp;binary&nbsp;contents.</font><br/>
+            CDOBlob&nbsp;blob&nbsp;=&nbsp;binary.getContents();<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;Print&nbsp;some&nbsp;information&nbsp;about&nbsp;the&nbsp;binary&nbsp;contents.</font><br/>
+            System.out.println(<font color="#2a00ff">&#34;Binary&nbsp;contents&nbsp;ID:&nbsp;&#34;&nbsp;</font>+&nbsp;blob.getID());<br/>
+            System.out.println(<font color="#2a00ff">&#34;Binary&nbsp;contents&nbsp;size:&nbsp;&#34;&nbsp;</font>+&nbsp;blob.getSize());<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;For&nbsp;demonstration&nbsp;purposes,&nbsp;copy&nbsp;the&nbsp;binary&nbsp;contents&nbsp;to&nbsp;System.out.</font><br/>
+            blob.copyTo(System.out);<br/>
+            <br/>
+            <font color="#7f0055"><b>try&nbsp;</b></font>(InputStream&nbsp;stream&nbsp;=&nbsp;blob.getContents())<br/>
+            {<br/>
+            &nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;Or&nbsp;do&nbsp;something&nbsp;else&nbsp;with&nbsp;the&nbsp;InputStream...</font><br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+Note that binary resources <b>are</b> model objects and therefore support EMF features such as adapters,
+notifications, and so on.
+
+<h3><a name="TextResources"></a>4.5&nbsp;&nbsp;Text Resources<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23TextResources" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+Text resources store textual data, such as configuration files or documentation, in the repository.
+They are based on CDO's special data type <a href="../../../javadoc/org/eclipse/emf/cdo/common/lob/CDOClob.html" title="Class in org.eclipse.emf.cdo.common.lob"><code>CDOClob</code></a>, which supports efficient handling of large text objects.
+Large object support is described in detail in the chapter <a href="Doc07_LargeObjects.html" title="Article in CDO Model Repository Documentation">Large Objects</a>.
+<p>
+For creating text resources you need a CDOTransaction. Here is an example that illustrates how to create
+text resources:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_TextResources_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">CreateTextFile.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('TextResources_1')" id="max_TextResources_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_TextResources_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_TextResources_1" style="padding:8px;">
+            <code>
+            <font color="#3f7f5f">//&nbsp;Create&nbsp;a&nbsp;new&nbsp;text&nbsp;file&nbsp;at&nbsp;the&nbsp;specified&nbsp;path&nbsp;directly&nbsp;in&nbsp;the&nbsp;transaction.</font><br/>
+            CDOTextResource&nbsp;text&nbsp;=&nbsp;transaction.createTextResource(<font color="#2a00ff">&#34;/my/new/text&#34;</font>);<br/>
+            System.out.println(<font color="#2a00ff">&#34;Created&nbsp;text&nbsp;file:&nbsp;&#34;&nbsp;</font>+&nbsp;text.getPath());&nbsp;<font color="#3f7f5f">//&nbsp;Outputs:&nbsp;/my/new/file</font><br/>
+            <br/>
+            CDOClob&nbsp;clob&nbsp;=&nbsp;transaction.getSession().newClob(<font color="#2a00ff">&#34;Hello,&nbsp;CDO&nbsp;Text&nbsp;Resource!&#34;</font>);<br/>
+            text.setContents(clob);<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;None&nbsp;of&nbsp;the&nbsp;above&nbsp;changes&nbsp;are&nbsp;visible&nbsp;in&nbsp;other&nbsp;views/transactions.</font><br/>
+            <font color="#3f7f5f">//&nbsp;They&nbsp;become&nbsp;visible&nbsp;only&nbsp;after&nbsp;committing&nbsp;the&nbsp;transaction.</font><br/>
+            transaction.commit();            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+Getting the text contents of a text resource does not require a transaction and
+can be done as follows:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_TextResources_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">GetContents.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('TextResources_2')" id="max_TextResources_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_TextResources_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_TextResources_2" style="padding:8px;">
+            <code>
+            <font color="#3f7f5f">//&nbsp;Get&nbsp;the&nbsp;text&nbsp;contents.</font><br/>
+            CDOClob&nbsp;clob&nbsp;=&nbsp;text.getContents();<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;Print&nbsp;some&nbsp;information&nbsp;about&nbsp;the&nbsp;binary&nbsp;contents.</font><br/>
+            System.out.println(<font color="#2a00ff">&#34;Text&nbsp;contents&nbsp;ID:&nbsp;&#34;&nbsp;</font>+&nbsp;clob.getID());<br/>
+            System.out.println(<font color="#2a00ff">&#34;Text&nbsp;contents&nbsp;size:&nbsp;&#34;&nbsp;</font>+&nbsp;clob.getSize());<br/>
+            <br/>
+            <font color="#3f7f5f">//&nbsp;For&nbsp;demonstration&nbsp;purposes,&nbsp;copy&nbsp;the&nbsp;binary&nbsp;contents&nbsp;to&nbsp;System.out.</font><br/>
+            clob.copyTo(<font color="#7f0055"><b>new&nbsp;</b></font>OutputStreamWriter(System.out));<br/>
+            <br/>
+            <font color="#7f0055"><b>try&nbsp;</b></font>(Reader&nbsp;reader&nbsp;=&nbsp;clob.getContents())<br/>
+            {<br/>
+            &nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;Or&nbsp;do&nbsp;something&nbsp;else&nbsp;with&nbsp;the&nbsp;Reader...</font><br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+Note that text resources <b>are</b> model objects and therefore support EMF features such as adapters,
+notifications, and so on.
+
+<h2><a name="ResourceSetsAndTheirUsage"></a>5&nbsp;&nbsp;Resource Sets and Their Usage<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23ResourceSetsAndTheirUsage" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+A <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html" title="Interface in org.eclipse.emf.cdo.view"><code>CDOView</code></a> is the CDO access context; its <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#getResourceSet()" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>ResourceSet</code></a> is the EMF loading
+context used to resolve CDO resource URIs and keep the resulting objects associated with that view. A session can
+create a ResourceSet for a view or the caller can supply one through a <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewContainer.html#openView(org.eclipse.emf.ecore.resource.ResourceSet)" title="Method in org.eclipse.emf.cdo.view.CDOViewContainer"><code>CDOSession.openView(ResourceSet)</code></a>
+overload. In either case, use that set
+with its view for the view's lifetime. CDO objects are view-scoped; moving a resource to another set does not
+transfer its identity or make its objects usable in another view. Reopen objects there by <a href="../../../javadoc/org/eclipse/emf/cdo/CDOObject.html#cdoID()" title="Method in org.eclipse.emf.cdo.CDOObject"><code>CDOObject.cdoID()</code></a>.
+<p>
+Use <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#getResource(java.lang.String)" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>getResource(path)</code></a> when the repository path is already known. Use
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#createResourceURI(java.lang.String)" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.createResourceURI(String)</code></a> with <a href="https://download.eclipse.org/modeling/emf/emf/javadoc/2.11/org/eclipse/emf/ecore/resource/ResourceSet.html#getResource(org.eclipse.emf.common.util.URI,boolean)" target="_blank" title="Method in org.eclipse.emf.ecore.resource.ResourceSet"><code>ResourceSet.getResource(URI, boolean)</code></a> when integrating
+with code that follows normal EMF URI loading. Proxy resolution then uses the resource set's URI handling and
+resolves CDO targets in the owning view. Ordinary EMF resources may coexist in a ResourceSet when their resource
+factories and URI handlers are registered; those resources retain their own persistence semantics and are not
+made persistent by being placed beside a CDO resource. See <a href="Doc10_IntegratingWithEMFAndOtherFrameworks.html" title="Article in CDO Model Repository Documentation">Integrating with EMF and Other Frameworks</a> for
+broader EMF integration.
+<p>
+The examples show direct path lookup and EMF URI loading from the same view ResourceSet:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_ResourceSetsAndTheirUsage_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">LoadResources.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('ResourceSetsAndTheirUsage_1')" id="max_ResourceSetsAndTheirUsage_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_ResourceSetsAndTheirUsage_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_ResourceSetsAndTheirUsage_1" style="padding:8px;">
+            <code>
+            CDOResource&nbsp;byPath&nbsp;=&nbsp;view.getResource(<font color="#2a00ff">&#34;/library/books&#34;</font>);<br/>
+            ResourceSet&nbsp;resourceSet&nbsp;=&nbsp;view.getResourceSet();<br/>
+            <br/>
+            URI&nbsp;uri&nbsp;=&nbsp;view.createResourceURI(<font color="#2a00ff">&#34;/library/authors&#34;</font>);<br/>
+            Resource&nbsp;byURI&nbsp;=&nbsp;resourceSet.getResource(uri,&nbsp;<font color="#7f0055"><b>true</b></font>);<br/>
+            System.out.println(byPath.getContents().size()&nbsp;+&nbsp;<font color="#2a00ff">&#34;:&nbsp;&#34;&nbsp;</font>+&nbsp;byURI.getURI());            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<h2><a name="NavigatingModels"></a>6&nbsp;&nbsp;Navigating Models<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23NavigatingModels" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+Use ordinary EMF navigation for a known, bounded part of the graph: <a href="https://download.eclipse.org/modeling/emf/emf/javadoc/2.11/org/eclipse/emf/ecore/EObject.html#eContainer()" target="_blank" title="Method in org.eclipse.emf.ecore.EObject"><code>EObject.eContainer()</code></a>,
+<a href="https://download.eclipse.org/modeling/emf/emf/javadoc/2.11/org/eclipse/emf/ecore/EObject.html#eContents()" target="_blank" title="Method in org.eclipse.emf.ecore.EObject"><code>EObject.eContents()</code></a>, <a href="https://download.eclipse.org/modeling/emf/emf/javadoc/2.11/org/eclipse/emf/ecore/EObject.html#eGet(org.eclipse.emf.ecore.EStructuralFeature)" target="_blank" title="Method in org.eclipse.emf.ecore.EObject"><code>EObject.eGet(EStructuralFeature)</code></a>, and generated getters all preserve normal
+EMF semantics. Containment navigation visits already-related objects, while non-containment references can be
+represented by proxies. Resolving a proxy may fetch a target from the repository, so a broad traversal can produce
+many remote loads and a large view cache. Keep navigation in one view; do not compare object identity across views.
+<p>
+For a known persistent identifier use <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#getObject(org.eclipse.emf.cdo.common.id.CDOID)" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.getObject(CDOID)</code></a>; for several identifiers,
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#getObjects(java.util.Collection)" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.getObjects(java.util.Collection)</code></a> retrieves missing objects in one round trip. For repository-wide
+selection by EClass use <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#queryInstances(org.eclipse.emf.ecore.EClass)" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.queryInstances(org.eclipse.emf.ecore.EClass)</code></a>. Prefer traversal for a
+bounded local graph, bulk lookup for a known ID set, and a query when the repository should select candidates.
+The example receives two persistent identifiers: rootID for the traversal root and relatedID for
+the independent bulk lookup. It demonstrates graph walking and batched ID lookup:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_NavigatingModels_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">NavigateAndLoad.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('NavigatingModels_1')" id="max_NavigatingModels_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_NavigatingModels_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_NavigatingModels_1" style="padding:8px;">
+            <code>
+            CDOObject&nbsp;root&nbsp;=&nbsp;view.getObject(rootID);<br/>
+            TreeIterator&lt;EObject&gt;&nbsp;contents&nbsp;=&nbsp;root.eAllContents();<br/>
+            <br/>
+            <font color="#7f0055"><b>while&nbsp;</b></font>(contents.hasNext())<br/>
+            {<br/>
+            &nbsp;&nbsp;EObject&nbsp;child&nbsp;=&nbsp;contents.next();<br/>
+            <br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>for&nbsp;</b></font>(EReference&nbsp;reference&nbsp;:&nbsp;child.eClass().getEAllReferences())<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;child.eGet(reference);<br/>
+            &nbsp;&nbsp;}<br/>
+            }<br/>
+            <br/>
+            CDOObject&nbsp;related&nbsp;=&nbsp;view.getObjects(Collections.singleton(relatedID)).get(relatedID);<br/>
+            System.out.println(related);            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<h2><a name="WaitingForUpdates"></a>7&nbsp;&nbsp;Waiting For Updates<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23WaitingForUpdates" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html" title="Interface in org.eclipse.emf.cdo.view"><code>CDOView</code></a> implements <a href="../../../javadoc/org/eclipse/emf/cdo/util/CDOUpdatable.html" title="Interface in org.eclipse.emf.cdo.util"><code>org.eclipse.emf.cdo.util.CDOUpdatable</code></a>. Its
+<a href="../../../javadoc/org/eclipse/emf/cdo/util/CDOUpdatable.html#getLastUpdateTime()" title="Method in org.eclipse.emf.cdo.util.CDOUpdatable"><code>org.eclipse.emf.cdo.util.CDOUpdatable.getLastUpdateTime()</code></a> reports the timestamp of the last processed
+update; this may be inaccurate when <a href="../../../javadoc/org/eclipse/emf/cdo/common/CDOCommonSession.Options.html#isPassiveUpdateEnabled()" title="Method in org.eclipse.emf.cdo.common.CDOCommonSession.Options"><code>passive updates</code></a> are
+disabled. <a href="../../../javadoc/org/eclipse/emf/cdo/util/CDOUpdatable.html#waitForUpdate(long,long)" title="Method in org.eclipse.emf.cdo.util.CDOUpdatable"><code>org.eclipse.emf.cdo.util.CDOUpdatable.waitForUpdate(long, long)</code></a> blocks until the view has
+processed at least the requested commit timestamp or its timeout expires, returning true only when the
+timestamp is reached. Pass <a href="../../../javadoc/org/eclipse/emf/cdo/util/CDOUpdatable.html#NO_TIMEOUT" title="Field in org.eclipse.emf.cdo.util.CDOUpdatable"><code>org.eclipse.emf.cdo.util.CDOUpdatable.NO_TIMEOUT</code></a> to wait indefinitely.
+<p>
+Waiting does not enable passive updates. That is session-wide configuration and must be enabled on
+<a href="../../../javadoc/org/eclipse/emf/cdo/session/CDOSession.Options.html" title="Interface in org.eclipse.emf.cdo.session.CDOSession"><code>CDOSession.Options</code></a>; it affects views from that session. Head views then process remote commits according
+to their invalidation policy. A historical view remains at its selected branch point. For event-driven UI work,
+observe view invalidation events instead of polling. Never wait while holding <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#sync()" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.sync()</code></a>: update
+processing may need the view's synchronization lock. Also avoid blocking a UI thread or a callback needed by the
+update dispatcher.
+<p>
+This example waits for an expected commit timestamp with a bounded timeout. In a two-session application, obtain
+the timestamp from the committing session's commit result or commit-info event and pass it to the observing view:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_WaitingForUpdates_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">WaitForRemoteCommit.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('WaitingForUpdates_1')" id="max_WaitingForUpdates_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_WaitingForUpdates_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_WaitingForUpdates_1" style="padding:8px;">
+            <code>
+            <font color="#7f0055"><b>boolean&nbsp;</b></font>received&nbsp;=&nbsp;view.waitForUpdate(commitTime,&nbsp;<font color="#990000">10</font>_000);<br/>
+            <font color="#7f0055"><b>if&nbsp;</b></font>(received)<br/>
+            {<br/>
+            &nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;View&nbsp;reached&nbsp;commit&nbsp;time&nbsp;&#34;&nbsp;</font>+&nbsp;view.getLastUpdateTime());<br/>
+            }<br/>
+            <font color="#7f0055"><b>else</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Timed&nbsp;out;&nbsp;last&nbsp;processed&nbsp;update&nbsp;was&nbsp;&#34;&nbsp;</font>+&nbsp;view.getLastUpdateTime());<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<h2><a name="QueryingResources"></a>8&nbsp;&nbsp;Querying Resources<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23QueryingResources" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#queryResources(org.eclipse.emf.cdo.eresource.CDOResourceFolder,java.lang.String,boolean)" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.queryResources(CDOResourceFolder, String, boolean)</code></a> searches child resource nodes in one folder;
+pass null for the folder to search at the repository root. With exactMatch == true, the name must
+match exactly; otherwise the name is a prefix. The synchronous method returns a java.util.List. Its
+asynchronous counterpart <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#queryResourcesAsync(org.eclipse.emf.cdo.eresource.CDOResourceFolder,java.lang.String,boolean)" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.queryResourcesAsync(CDOResourceFolder, String, boolean)</code></a> streams through
+a <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/collection/CloseableIterator.html" title="Interface in org.eclipse.net4j.util.collection"><code>org.eclipse.net4j.util.collection.CloseableIterator</code></a>, which must be closed even when iteration stops
+early. A resource query does not recursively search every descendant folder. Use it to select nodes before loading
+model contents, rather than walking a large folder tree and opening every resource.
+<p>
+This example contrasts exact matching with prefix matching and closes the asynchronous iterator:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_QueryingResources_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">FindResources.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('QueryingResources_1')" id="max_QueryingResources_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_QueryingResources_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_QueryingResources_1" style="padding:8px;">
+            <code>
+            List&lt;CDOResourceNode&gt;&nbsp;exact&nbsp;=&nbsp;view.queryResources(folder,&nbsp;<font color="#2a00ff">&#34;books&#34;</font>,&nbsp;<font color="#7f0055"><b>true</b></font>);<br/>
+            System.out.println(<font color="#2a00ff">&#34;Exact&nbsp;matches:&nbsp;&#34;&nbsp;</font>+&nbsp;exact.size());<br/>
+            <br/>
+            CloseableIterator&lt;CDOResourceNode&gt;&nbsp;matches&nbsp;=&nbsp;view.queryResourcesAsync(folder,&nbsp;<font color="#2a00ff">&#34;book&#34;</font>,&nbsp;<font color="#7f0055"><b>false</b></font>);<br/>
+            <br/>
+            <font color="#7f0055"><b>try</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>while&nbsp;</b></font>(matches.hasNext())<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(matches.next().getPath());<br/>
+            &nbsp;&nbsp;}<br/>
+            }<br/>
+            <font color="#7f0055"><b>finally</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;matches.close();<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<h2><a name="QueryingModelObjects"></a>9&nbsp;&nbsp;Querying Model Objects<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23QueryingModelObjects" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#queryInstances(org.eclipse.emf.ecore.EClass)" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.queryInstances(org.eclipse.emf.ecore.EClass)</code></a> selects instances of an <a href="https://download.eclipse.org/modeling/emf/emf/javadoc/2.11/org/eclipse/emf/ecore/EClass.html" target="_blank" title="Interface in org.eclipse.emf.ecore"><code>org.eclipse.emf.ecore.EClass</code></a>;
+use <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#queryInstancesAsync(org.eclipse.emf.ecore.EClass,boolean)" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.queryInstancesAsync(org.eclipse.emf.ecore.EClass, boolean)</code></a> when results should be consumed
+incrementally. The exact flag controls whether only that EClass is matched or compatible subtypes are
+included. Returned EObjects belong to the querying view and must not outlive or be passed to another view as if
+their identity were shared. Asynchronous iterators are closeable and should be used in try-with-resources.
+<p>
+Repository selection is useful when a matching set is spread across resources. Avoid querying an overly broad
+base type when the result is large; constrain the EClass or use a supported custom query when the predicate needs
+server-side expression. Transaction queries have transaction-specific behavior for local changes; see
+<a href="../../../javadoc/org/eclipse/emf/cdo/transaction/CDOTransaction.html" title="Interface in org.eclipse.emf.cdo.transaction"><code>CDOTransaction</code></a> and do not treat them as arbitrary in-memory graph scans. Here is a synchronous and
+asynchronous pattern, where type is the desired package classifier:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_QueryingModelObjects_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">FindInstances.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('QueryingModelObjects_1')" id="max_QueryingModelObjects_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_QueryingModelObjects_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_QueryingModelObjects_1" style="padding:8px;">
+            <code>
+            List&lt;EObject&gt;&nbsp;all&nbsp;=&nbsp;view.queryInstances(type);<br/>
+            System.out.println(<font color="#2a00ff">&#34;Instances:&nbsp;&#34;&nbsp;</font>+&nbsp;all.size());<br/>
+            <br/>
+            CloseableIterator&lt;EObject&gt;&nbsp;matches&nbsp;=&nbsp;view.queryInstancesAsync(type,&nbsp;<font color="#7f0055"><b>true</b></font>);<br/>
+            <br/>
+            <font color="#7f0055"><b>try</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>while&nbsp;</b></font>(matches.hasNext())<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;EObject&nbsp;object&nbsp;=&nbsp;matches.next();<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(CDOUtil.getCDOObject(object).cdoID());<br/>
+            &nbsp;&nbsp;}<br/>
+            }<br/>
+            <font color="#7f0055"><b>finally</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;matches.close();<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<h2><a name="QueryingCrossReferences"></a>10&nbsp;&nbsp;Querying Cross References<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23QueryingCrossReferences" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#queryXRefs(org.eclipse.emf.cdo.CDOObject,org.eclipse.emf.ecore.EReference[])" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.queryXRefs(CDOObject, EReference...)</code></a> and its set overload ask the repository for incoming
+references to one or several targets. An empty reference array means all source references; supplying features
+narrows the search. Each <a href="../../../javadoc/org/eclipse/emf/cdo/CDOObjectReference.html" title="Interface in org.eclipse.emf.cdo"><code>CDOObjectReference</code></a> describes the referencing
+source object and the source reference (and, for many-valued features, the list index); it is not an inverse
+reference value already loaded into the target EObject. This server-assisted lookup is useful when inverse edges
+have not been loaded. If the local graph is already loaded and bounded, normal EMF traversal may be simpler.
+<p>
+The asynchronous form streams results and requires closure. The example filters by one EReference:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_QueryingCrossReferences_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">FindIncomingReferences.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('QueryingCrossReferences_1')" id="max_QueryingCrossReferences_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_QueryingCrossReferences_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_QueryingCrossReferences_1" style="padding:8px;">
+            <code>
+            CloseableIterator&lt;CDOObjectReference&gt;&nbsp;refs&nbsp;=&nbsp;view.queryXRefsAsync(Collections.singleton(target),&nbsp;reference);<br/>
+            <br/>
+            <font color="#7f0055"><b>try</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>while&nbsp;</b></font>(refs.hasNext())<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;CDOObjectReference&nbsp;ref&nbsp;=&nbsp;refs.next();<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(ref.getSourceObject()&nbsp;+&nbsp;<font color="#2a00ff">&#34;&nbsp;via&nbsp;&#34;&nbsp;</font>+&nbsp;ref.getSourceReference().getName());<br/>
+            &nbsp;&nbsp;}<br/>
+            }<br/>
+            <font color="#7f0055"><b>finally</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;refs.close();<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<h2><a name="CustomQueries"></a>11&nbsp;&nbsp;Custom Queries<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23CustomQueries" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+A <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOQuery.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOQuery</code></a> is a request associated with the creating view. Create it with
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#createQuery(java.lang.String,java.lang.String)" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.createQuery(String, String)</code></a> or its context overload, set named arguments with
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOQuery.html#setParameter(java.lang.String,java.lang.Object)" title="Method in org.eclipse.emf.cdo.view.CDOQuery"><code>org.eclipse.emf.cdo.view.CDOQuery.setParameter(String, Object)</code></a>, and optionally cap transfer with
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOQuery.html#setMaxResults(int)" title="Method in org.eclipse.emf.cdo.view.CDOQuery"><code>org.eclipse.emf.cdo.view.CDOQuery.setMaxResults(int)</code></a>. Query language identifiers and expressions are
+interpreted by a matching server <a href="../../../javadoc/org/eclipse/emf/cdo/server/IQueryHandler.html" title="Interface in org.eclipse.emf.cdo.server"><code>IQueryHandler</code></a>; availability depends on server registration and any
+required integration bundles. A client-side language constant alone does not install server support.
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOQuery.html#getResult(java.lang.Class)" title="Method in org.eclipse.emf.cdo.view.CDOQuery"><code>org.eclipse.emf.cdo.view.CDOQuery.getResult(Class)</code></a> waits for the complete typed result list;
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOQuery.html#getResultAsync(java.lang.Class)" title="Method in org.eclipse.emf.cdo.view.CDOQuery"><code>org.eclipse.emf.cdo.view.CDOQuery.getResultAsync(Class)</code></a> returns a streaming closeable iterator.
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOQuery.html#getResultValue(java.lang.Class)" title="Method in org.eclipse.emf.cdo.view.CDOQuery"><code>org.eclipse.emf.cdo.view.CDOQuery.getResultValue(Class)</code></a> is for a scalar result produced by the handler.
+Choose the result type expected by that handler. Async iterators must be closed, including on errors or early
+termination. Invalid parameter names or value types can fail during binding; parsing and execution failures are
+reported by query execution. For server handler implementation and registration, see
+<a href="../server/Doc08_SecurityQueriesAndSpecializedExtensions.html#QueryHandlers" title="Chapter in CDO Model Repository Documentation">Query Handlers</a>.
+<p>
+This example uses the optional OCL integration and therefore requires its server handler to be installed. The
+supplied context object must have a purchaseOrders reference:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_CustomQueries_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">ExecuteOCLQuery.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('CustomQueries_1')" id="max_CustomQueries_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_CustomQueries_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_CustomQueries_1" style="padding:8px;">
+            <code>
+            CDOQuery&nbsp;query&nbsp;=&nbsp;view.createQuery(<font color="#2a00ff">&#34;ocl&#34;</font>,&nbsp;<font color="#2a00ff">&#34;self.purchaseOrders-&gt;size()&#34;</font>,&nbsp;company);<br/>
+            Integer&nbsp;count&nbsp;=&nbsp;query.getResultValue(Integer.<font color="#7f0055"><b>class</b></font>);<br/>
+            System.out.println(<font color="#2a00ff">&#34;Purchase&nbsp;orders:&nbsp;&#34;&nbsp;</font>+&nbsp;count);            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<h2><a name="Units"></a>12&nbsp;&nbsp;Units<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23Units" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+A <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOUnit.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOUnit</code></a> is a managed set of disjunct object subtrees rooted at CDO objects.
+Unlike a resource, a unit can gather related subtrees without requiring one common containment root. The view's
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.html#getUnitManager()" title="Method in org.eclipse.emf.cdo.view.CDOView"><code>unit manager</code></a> discovers and opens units, creates them, and manages units opened
+for the view. Unit APIs expose roots and loaded element counts; they do not change the transaction boundary or make
+arbitrary objects outside the unit free to access. Unit availability and persistence behavior depend on the
+repository/store implementation and its capabilities, so do not assume every store supports every operation.
+<p>
+Units belong to their view and must be closed before that view. Closing releases retained elements and
+subscriptions. Open units can receive change notifications according to their subscription configuration.
+Retaining a large unit trades fewer later loads for client memory. CDO also manages resource units for
+resource-backed loading; these are distinct from explicitly created units. Create/open operations have explicit
+lifetimes; use on-demand opening only when a missing unit should be created. Create through a transaction and
+supply a root object from that same view. Repository configuration must support units. This example creates and
+closes one:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_Units_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">CreateAndCloseUnit.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('Units_1')" id="max_Units_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_Units_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_Units_1" style="padding:8px;">
+            <code>
+            CDOUnit&nbsp;unit&nbsp;=&nbsp;transaction.getUnitManager().createUnit(root,&nbsp;true,&nbsp;<font color="#7f0055"><b>null</b></font>);<br/>
+            <br/>
+            <font color="#7f0055"><b>try</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Unit&nbsp;root:&nbsp;&#34;&nbsp;</font>+&nbsp;unit.getRoot());<br/>
+            &nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Loaded&nbsp;elements:&nbsp;&#34;&nbsp;</font>+&nbsp;unit.getElements());<br/>
+            }<br/>
+            <font color="#7f0055"><b>finally</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;unit.close();<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+To open an existing unit, use <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOUnitManager.html#openUnit(org.eclipse.emf.ecore.EObject,boolean,org.eclipse.core.runtime.IProgressMonitor)" title="Method in org.eclipse.emf.cdo.view.CDOUnitManager"><code>org.eclipse.emf.cdo.view.CDOUnitManager.openUnit(EObject, boolean, org.eclipse.core.runtime.IProgressMonitor)</code></a>.
+The inspection example checks membership using <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOUnitManager.html#getOpenUnit(org.eclipse.emf.ecore.EObject)" title="Method in org.eclipse.emf.cdo.view.CDOUnitManager"><code>org.eclipse.emf.cdo.view.CDOUnitManager.getOpenUnit(EObject)</code></a>:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_Units_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">InspectUnit.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('Units_2')" id="max_Units_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_Units_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_Units_2" style="padding:8px;">
+            <code>
+            CDOUnit&nbsp;unit&nbsp;=&nbsp;view.getUnitManager().getOpenUnit(root);<br/>
+            <font color="#7f0055"><b>if&nbsp;</b></font>(unit&nbsp;!=&nbsp;<font color="#7f0055"><b>null</b></font>)<br/>
+            {<br/>
+            &nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Unit&nbsp;root:&nbsp;&#34;&nbsp;</font>+&nbsp;unit.getRoot());<br/>
+            &nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;Loaded&nbsp;elements:&nbsp;&#34;&nbsp;</font>+&nbsp;unit.getElements());<br/>
+            &nbsp;&nbsp;unit.close();<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<h2><a name="ViewEvents"></a>13&nbsp;&nbsp;View Events<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23ViewEvents" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewEvent.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOViewEvent</code></a> is the common view-scoped event contract; its source is the affected
+view. Listen on the view's <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/event/INotifier.html#addListener(org.eclipse.net4j.util.event.IListener)" title="Method in org.eclipse.net4j.util.event.INotifier"><code>org.eclipse.net4j.util.event.INotifier.addListener(org.eclipse.net4j.util.event.IListener)</code></a>
+mechanism and remove the same listener when its owner is disposed. Events may be delivered on CDO-managed threads.
+Copy the event data needed by the UI and dispatch UI work to the UI thread; do not block update processing or hold
+a view critical section while calling application code. Session lifecycle events remain session events. EMF
+notifications go to adapters attached to model objects; option-change events come from view.options();
+and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewEventProducer.html" title="Class in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOViewEventProducer</code></a> produces events for its specialized adapters. These
+channels have different sources and purposes. See <a href="Doc09_NotificationsAndEventHandling.html" title="Article in CDO Model Repository Documentation">Notifications and Event Handling</a> for general guidance.
+<p>
+Registering and removing a listener:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_ViewEvents_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">ObserveViewEvents.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('ViewEvents_1')" id="max_ViewEvents_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_ViewEvents_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_ViewEvents_1" style="padding:8px;">
+            <code>
+            IListener&nbsp;listener&nbsp;=&nbsp;event&nbsp;-&gt;&nbsp;{<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>if&nbsp;</b></font>(event&nbsp;<font color="#7f0055"><b>instanceof&nbsp;</b></font>CDOViewEvent)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<font color="#2a00ff">&#34;View&nbsp;event:&nbsp;&#34;&nbsp;</font>+&nbsp;event.getClass().getSimpleName());<br/>
+            &nbsp;&nbsp;}<br/>
+            };<br/>
+            <br/>
+            view.addListener(listener);<br/>
+            view.removeListener(listener);            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<h3><a name="InvalidationEvents"></a>13.1&nbsp;&nbsp;View Invalidation Events<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23InvalidationEvents" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewInvalidationEvent.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOViewInvalidationEvent</code></a> is emitted after a view processes a remote commit.
+It exposes the commit timestamp, dirty objects, revision deltas, and detached objects. It reports view update
+processing; adapters receive their own EMF notifications separately. Keep listeners fast and use the timestamp
+to correlate with <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewAdaptersNotifiedEvent.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOViewAdaptersNotifiedEvent</code></a>.
+
+<h3><a name="LockEvents"></a>13.2&nbsp;&nbsp;View Lock Events<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23LockEvents" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewLocksChangedEvent.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOViewLocksChangedEvent</code></a> reports lock changes visible to the view, including
+sender and affected objects. Use it to refresh lock decorations; it is distinct from a lock acquisition call
+result. Delivery follows view event threading rules.
+
+<h3><a name="PermissionEvents"></a>13.3&nbsp;&nbsp;View Permission Events<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23PermissionEvents" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewPermissionsChangedEvent.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOViewPermissionsChangedEvent</code></a> carries a map of object IDs to old/new
+permissions when permissions visible to the view change. Applications can refresh enabled actions from this
+event. Permission state may also depend on server security configuration.
+
+<h3><a name="TargetEvents"></a>13.4&nbsp;&nbsp;View Target Events<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23TargetEvents" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewTargetChangedEvent.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOViewTargetChangedEvent</code></a> reports the old and new branch point when a
+movable view changes target. It is useful for invalidating client presentations tied to a branch point. A
+fixed historical view does not advance merely because a commit occurs.
+
+<h3><a name="AdaptersNotifiedEvents"></a>13.5&nbsp;&nbsp;Adapter Notification Completion Events<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23AdaptersNotifiedEvents" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewAdaptersNotifiedEvent.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOViewAdaptersNotifiedEvent</code></a> indicates that the view has finished notifying
+EMF adapters for a remote commit; its timestamp correlates with the invalidation event. This is a view event
+about completed adapter delivery, not an individual <a href="https://download.eclipse.org/modeling/emf/emf/javadoc/2.11/org/eclipse/emf/common/notify/Notification.html" target="_blank" title="Interface in org.eclipse.emf.common.notify"><code>Notification</code></a> and not an adapter notification itself.
+
+<h3><a name="DurabilityEvents"></a>13.6&nbsp;&nbsp;Durability Events<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23DurabilityEvents" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewDurabilityChangedEvent.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOViewDurabilityChangedEvent</code></a> reports changes to a view's durable-locking
+identifier, exposing the old and new IDs. Use it to track durability state; lock operations and lock-change
+events remain separate APIs.
+
+<h3><a name="ProviderEvents"></a>13.7&nbsp;&nbsp;Provider Events<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23ProviderEvents" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewProviderChangedEvent.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOViewProviderChangedEvent</code></a> reports the old and new provider associated with
+a view. It is primarily useful to infrastructure managing view-provider selection; ordinary clients rarely
+need it. Treat it as a view event and keep its callback short.
+
+<h2><a name="ViewOptions"></a>14&nbsp;&nbsp;View Options<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23ViewOptions" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html" title="Interface in org.eclipse.emf.cdo.view.CDOView"><code>CDOView.Options</code></a> controls view-local notification, invalidation, cache, and loading behavior. These
+settings differ from <a href="../../../javadoc/org/eclipse/emf/cdo/session/CDOSession.Options.html" title="Interface in org.eclipse.emf.cdo.session.CDOSession"><code>CDOSession.Options</code></a>, which configures the session and can affect all its views (for
+example passive updates). Option changes emit <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/options/IOptionsEvent.html" title="Interface in org.eclipse.net4j.util.options"><code>org.eclipse.net4j.util.options.IOptionsEvent</code></a>s from the
+options object, not <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOViewEvent.html" title="Interface in org.eclipse.emf.cdo.view"><code>org.eclipse.emf.cdo.view.CDOViewEvent</code></a>s from the view. Defaults below refer to the
+current API implementation; session configuration and repository capabilities can affect observed behavior.
+<p>
+A listener can observe option changes directly:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_ViewOptions_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">WatchOptions.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('ViewOptions_1')" id="max_ViewOptions_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_ViewOptions_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_ViewOptions_1" style="padding:8px;">
+            <code>
+            IListener&nbsp;listener&nbsp;=&nbsp;event&nbsp;-&gt;&nbsp;System.out.println(event.getClass().getSimpleName());<br/>
+            <br/>
+            view.options().addListener(listener);<br/>
+            view.options().setLoadNotificationEnabled(<font color="#7f0055"><b>true</b></font>);<br/>
+            view.options().removeListener(listener);            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<h3><a name="LoadNotificationEnabled"></a>14.1&nbsp;&nbsp;Load Notification Enabled<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23LoadNotificationEnabled" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#isLoadNotificationEnabled()" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.isLoadNotificationEnabled()</code></a> and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#setLoadNotificationEnabled(boolean)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.setLoadNotificationEnabled(boolean)</code></a>
+control EMF adapter notifications when objects load. The implementation default is false. Enable this
+when adapters maintain derived or presentation state that must react to loading. It is separate from remote
+invalidation and subscriptions; changes emit CDOView.LoadNotificationEvent.
+
+<h3><a name="DetachmentNotificationEnabled"></a>14.2&nbsp;&nbsp;Detachment Notification Enabled<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23DetachmentNotificationEnabled" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#isDetachmentNotificationEnabled()" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.isDetachmentNotificationEnabled()</code></a> and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#setDetachmentNotificationEnabled(boolean)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.setDetachmentNotificationEnabled(boolean)</code></a>
+control adapter notification when remote changes detach objects. The default is false. Enable it when
+clients need to discard references to removed objects. It does not subscribe objects; changes emit
+CDOView.DetachmentNotificationEvent.
+
+<h3><a name="InvalidationNotificationEnabled"></a>14.3&nbsp;&nbsp;Invalidation Notification Enabled<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23InvalidationNotificationEnabled" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#isInvalidationNotificationEnabled()" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.isInvalidationNotificationEnabled()</code></a> and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#setInvalidationNotificationEnabled(boolean)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.setInvalidationNotificationEnabled(boolean)</code></a>
+control object adapter invalidation notifications. Default is false. This controls EMF notifications,
+not whether the view processes remote commits or emits its view-level invalidation event. Changes emit
+CDOView.InvalidationNotificationEvent.
+
+<h3><a name="InvalidationPolicy"></a>14.4&nbsp;&nbsp;Invalidation Policy<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23InvalidationPolicy" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#getInvalidationPolicy()" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.getInvalidationPolicy()</code></a> and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#setInvalidationPolicy(org.eclipse.emf.cdo.view.CDOInvalidationPolicy)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.setInvalidationPolicy(org.eclipse.emf.cdo.view.CDOInvalidationPolicy)</code></a>
+select how a view treats remotely changed objects. The default is
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOInvalidationPolicy.html#RELAXED" title="Field in org.eclipse.emf.cdo.view.CDOInvalidationPolicy"><code>org.eclipse.emf.cdo.view.CDOInvalidationPolicy.RELAXED</code></a>; <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOInvalidationPolicy.html#STRICT" title="Field in org.eclipse.emf.cdo.view.CDOInvalidationPolicy"><code>org.eclipse.emf.cdo.view.CDOInvalidationPolicy.STRICT</code></a>
+clears the object's revision on invalidation and reports objects that have become invalid, while RELAXED leaves
+that handling to later access. This is view-local and requires the session to receive passive updates. Changes
+emit CDOView.InvalidationPolicyEvent.
+
+<h3><a name="ChangeSubscriptionPolicies"></a>14.5&nbsp;&nbsp;Change Subscription Policies<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23ChangeSubscriptionPolicies" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#getChangeSubscriptionPolicies()" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.getChangeSubscriptionPolicies()</code></a>, <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#addChangeSubscriptionPolicy(org.eclipse.emf.cdo.view.CDOAdapterPolicy)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.addChangeSubscriptionPolicy(CDOAdapterPolicy)</code></a>,
+and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#removeChangeSubscriptionPolicy(org.eclipse.emf.cdo.view.CDOAdapterPolicy)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.removeChangeSubscriptionPolicy(CDOAdapterPolicy)</code></a> select adapted objects registered
+for remote changes. Initially the policy set is empty. Common policies are <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOAdapterPolicy.html#NONE" title="Field in org.eclipse.emf.cdo.view.CDOAdapterPolicy"><code>CDOAdapterPolicy.NONE</code></a>,
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOAdapterPolicy.html#ALL" title="Field in org.eclipse.emf.cdo.view.CDOAdapterPolicy"><code>CDOAdapterPolicy.ALL</code></a>, and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOAdapterPolicy.html#CDO" title="Field in org.eclipse.emf.cdo.view.CDOAdapterPolicy"><code>CDOAdapterPolicy.CDO</code></a>; an object needs a matching adapter. Session
+passive updates must also be enabled. Changes emit CDOView.ChangeSubscriptionPoliciesEvent.
+
+<h3><a name="CacheReferenceType"></a>14.6&nbsp;&nbsp;Cache Reference Type<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23CacheReferenceType" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#getCacheReferenceType()" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.getCacheReferenceType()</code></a> and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#setCacheReferenceType(org.eclipse.net4j.util.ref.ReferenceType)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.setCacheReferenceType(org.eclipse.net4j.util.ref.ReferenceType)</code></a>
+select strong, soft, or weak references in the view cache. The implementation default is
+<a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/ref/ReferenceType.html#SOFT" title="Enum constant in org.eclipse.net4j.util.ref.ReferenceType"><code>org.eclipse.net4j.util.ref.ReferenceType.SOFT</code></a>. Strong references retain objects and increase memory;
+soft and weak references permit collection subject to the strong-reference policy. Passing null
+restores soft references. The setter reports whether it changed and emits
+CDOView.CacheReferenceTypeEvent.
+
+<h3><a name="StrongReferencePolicy"></a>14.7&nbsp;&nbsp;Strong Reference Policy<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23StrongReferencePolicy" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#getStrongReferencePolicy()" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.getStrongReferencePolicy()</code></a> and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#setStrongReferencePolicy(org.eclipse.emf.cdo.view.CDOAdapterPolicy)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.setStrongReferencePolicy(CDOAdapterPolicy)</code></a>
+choose which adapted objects remain strongly referenced when the cache reference type is non-strong. Default
+is <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOAdapterPolicy.html#ALL" title="Field in org.eclipse.emf.cdo.view.CDOAdapterPolicy"><code>CDOAdapterPolicy.ALL</code></a>; policies can be narrowed to NONE, CDO, or a custom policy.
+Balance memory use against adapter/object continuity. Changes emit CDOView.StrongReferencePolicyEvent.
+
+<h3><a name="StaleReferencePolicy"></a>14.8&nbsp;&nbsp;Stale Reference Policy<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23StaleReferencePolicy" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#getStaleReferencePolicy()" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.getStaleReferencePolicy()</code></a> and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#setStaleReferencePolicy(org.eclipse.emf.cdo.view.CDOStaleReferencePolicy)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.setStaleReferencePolicy(org.eclipse.emf.cdo.view.CDOStaleReferencePolicy)</code></a>
+control references to objects absent at the view target. The default is
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOStaleReferencePolicy.html#PROXY" title="Field in org.eclipse.emf.cdo.view.CDOStaleReferencePolicy"><code>org.eclipse.emf.cdo.view.CDOStaleReferencePolicy.PROXY</code></a>, which supplies a dynamic proxy; the
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOStaleReferencePolicy.html#EXCEPTION" title="Field in org.eclipse.emf.cdo.view.CDOStaleReferencePolicy"><code>org.eclipse.emf.cdo.view.CDOStaleReferencePolicy.EXCEPTION</code></a> policy throws an
+<a href="../../../javadoc/org/eclipse/emf/cdo/util/ObjectNotFoundException.html" title="Class in org.eclipse.emf.cdo.util"><code>org.eclipse.emf.cdo.util.ObjectNotFoundException</code></a>. The older Behaviour methods are deprecated. Changes
+emit CDOView.StaleReferencePolicyEvent.
+
+<h3><a name="RevisionPrefetchingPolicy"></a>14.9&nbsp;&nbsp;Revision Prefetching Policy<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23RevisionPrefetchingPolicy" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#getRevisionPrefetchingPolicy()" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.getRevisionPrefetchingPolicy()</code></a> and
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#setRevisionPrefetchingPolicy(org.eclipse.emf.cdo.view.CDORevisionPrefetchingPolicy)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.setRevisionPrefetchingPolicy(org.eclipse.emf.cdo.view.CDORevisionPrefetchingPolicy)</code></a>
+control fetching revisions in advance to reduce later round trips. The current implementation initializes the
+policy to NO_REVISION_PREFETCHING; DEFAULT_REVISION_PREFETCHING is a policy constant, not a
+guarantee of every read's batch size. Profile before tuning because prefetching trades transfer and memory for
+fewer later requests. Changes emit CDOView.RevisionPrefetchingPolicyEvent.
+
+<h3><a name="FeatureAnalyzer"></a>14.10&nbsp;&nbsp;Feature Analyzer<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23FeatureAnalyzer" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#getFeatureAnalyzer()" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.getFeatureAnalyzer()</code></a> and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#setFeatureAnalyzer(org.eclipse.emf.cdo.view.CDOFeatureAnalyzer)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.setFeatureAnalyzer(org.eclipse.emf.cdo.view.CDOFeatureAnalyzer)</code></a>
+install analysis of feature access for loading strategies. Default is <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOFeatureAnalyzer.html#NOOP" title="Field in org.eclipse.emf.cdo.view.CDOFeatureAnalyzer"><code>CDOFeatureAnalyzer.NOOP</code></a>. It does
+not change model semantics. Changes emit CDOView.FeatureAnalyzerEvent.
+
+<h3><a name="ClearAdapterPolicy"></a>14.11&nbsp;&nbsp;Clear Adapter Policy<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23ClearAdapterPolicy" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#getClearAdapterPolicy()" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.getClearAdapterPolicy()</code></a> and <a href="../../../javadoc/org/eclipse/emf/cdo/view/CDOView.Options.html#setClearAdapterPolicy(org.eclipse.emf.cdo.view.CDOAdapterPolicy)" title="Method in org.eclipse.emf.cdo.view.CDOView.Options"><code>CDOView.Options.setClearAdapterPolicy(CDOAdapterPolicy)</code></a>
+select which adapters CDO removes when clearing object adapters. Per-view default is null, so the view
+set's default policy applies. Changes emit CDOView.ClearAdapterPolicyEvent.
+
+<h3><a name="LockNotificationEnabled"></a>14.12&nbsp;&nbsp;Lock Notification Enabled<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23LockNotificationEnabled" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h3>
+<p>
+This inherited option is managed by <a href="../../../javadoc/org/eclipse/emf/cdo/common/CDOCommonView.Options.html#isLockNotificationEnabled()" title="Method in org.eclipse.emf.cdo.common.CDOCommonView.Options"><code>org.eclipse.emf.cdo.common.CDOCommonView.Options.isLockNotificationEnabled()</code></a>
+and <a href="../../../javadoc/org/eclipse/emf/cdo/common/CDOCommonView.Options.html#setLockNotificationEnabled(boolean)" title="Method in org.eclipse.emf.cdo.common.CDOCommonView.Options"><code>org.eclipse.emf.cdo.common.CDOCommonView.Options.setLockNotificationEnabled(boolean)</code></a>. Default is
+false; enabling it requests protocol lock-state updates for this view and requires appropriate server
+support. The session's <a href="../../../javadoc/org/eclipse/emf/cdo/common/CDOCommonSession.Options.html#setLockNotificationMode(org.eclipse.emf.cdo.common.CDOCommonSession.Options.LockNotificationMode)" title="Method in org.eclipse.emf.cdo.common.CDOCommonSession.Options"><code>org.eclipse.emf.cdo.common.CDOCommonSession.Options.setLockNotificationMode(org.eclipse.emf.cdo.common.CDOCommonSession.Options.LockNotificationMode)</code></a>
+also controls notification delivery modes. Changes emit the inherited
+<a href="../../../javadoc/org/eclipse/emf/cdo/common/CDOCommonView.Options.LockNotificationEvent.html" title="Interface in org.eclipse.emf.cdo.common.CDOCommonView.Options"><code>org.eclipse.emf.cdo.common.CDOCommonView.Options.LockNotificationEvent</code></a>; this is an option event, not a
+view event.
+
+<h2><a name="ViewProperties"></a>15&nbsp;&nbsp;View Properties<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/client/Doc04_WorkingWithViews.html%23ViewProperties" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+<a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/properties/IPropertiesContainer.html#properties()" title="Method in org.eclipse.net4j.util.properties.IPropertiesContainer"><code>CDOView.properties()</code></a> exposes the view's <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/properties/IPropertiesContainer.html" title="Interface in org.eclipse.net4j.util.properties"><code>org.eclipse.net4j.util.properties.IPropertiesContainer</code></a>
+for application metadata. Properties are local to that view's lifetime, are not persisted in the repository, and
+are distinct from session properties and persistent EStructuralFeatures. Use application-owned keys and remove
+values when they are no longer needed, especially if they retain large UI or model graphs. Property access and
+listener behavior follow the properties-container API; do not assume cross-thread safety beyond the guarantees
+of the concrete container. The example sets, reads, and removes a value:
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_ViewProperties_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">UseViewProperties.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('ViewProperties_1')" id="max_ViewProperties_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_ViewProperties_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_ViewProperties_1" style="padding:8px;">
+            <code>
+            String&nbsp;key&nbsp;=&nbsp;<font color="#2a00ff">&#34;com.example.selection&#34;</font>;<br/>
+            view.properties().put(key,&nbsp;<font color="#2a00ff">&#34;current-page&#34;</font>);<br/>
+            <br/>
+            Object&nbsp;selection&nbsp;=&nbsp;view.properties().get(key);<br/>
+            System.out.println(selection);<br/>
+            <br/>
+            view.properties().remove(key);            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<p align="right">
+<a href="Doc03_WorkingWithSessions.html" title="Backward to Working with Sessions"><img src="../../../images/backward.png" border="0"></a>&nbsp;<a href="Doc05_WorkingWithTransactions.html" title="Forward to Working with Transactions"><img src="../../../images/forward.png" border="0"></a></p>
+<!-- <div class="help_breadcrumbs breadcrumbs_bottom"><a href="../../Overview.html" title="CDO Model Repository Documentation">CDO Model Repository Documentation</a> > <a href="../index.html" title="Category in CDO Model Repository Documentation">Programmer's Guide</a> > <a href="index.html" title="Category in CDO Model Repository Documentation">Developing Client Applications</a></div> -->
+
+<div class="copyright">Copyright (c) 2004-2026 Eike Stepper (Loehne, Germany) and others.<br>All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v1.0 which accompanies this distribution, and is available at http://www.eclipse.org/legal/epl-v10.html</div>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Asciidoctor 2.0.23">
+<title>Property Pane</title>
+<style>
+P.Code {
+	display: block;
+	text-align: left;
+	text-indent: 0.00pt;
+	margin-top: 0.000000pt;
+	margin-bottom: 0.000000pt;
+	margin-right: 0.000000pt;
+	margin-left: 15pt;
+	font-size: 10.000000pt;
+	font-weight: normal;
+	font-style: normal;
+	color: #4444CC;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+	font-family: "Courier New", Courier, monospace;
+}
+H6.CaptionFigColumn {
+	display: block;
+	text-align: left;
+	text-indent: 0.000000pt;
+	margin-top: 3.000000pt;
+	margin-bottom: 11.000000pt;
+	margin-right: 0.000000pt;
+	margin-left: 0.000000pt;
+	font-size: 9.000000pt;
+	font-weight: normal;
+	font-style: Italic;
+	color: #000000;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+P.Note {
+	display: block;
+	text-align: left;
+	text-indent: 0pt;
+	margin-top: 19.500000pt;
+	margin-bottom: 19.500000pt;
+	margin-right: 0.000000pt;
+	margin-left: 30pt;
+	font-size: 11.000000pt;
+	font-weight: normal;
+	font-style: Italic;
+	color: #000000;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+EM.UILabel {
+	font-weight: Bold;
+	font-style: normal;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+EM.CodeName {
+	font-weight: Bold;
+	font-style: normal;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+	font-family: "Courier New", Courier, monospace;
+}
+
+img { vertical-align: top; }
+
+body, html { border: 0px }
+
+
+/* following font face declarations need to be removed for DBCS */
+
+body, h1, h2, h3, h4, h5, h6, p, table, td, caption, th, ul, ol, dl, li, dd, dt {font-family: Arial, Helvetica, sans-serif; color: #000000}
+pre				{ font-family: "Courier New", Courier, monospace;}
+
+/* end font face declarations */
+
+/* following font size declarations should be OK for DBCS */
+
+body, h1, h2, h3, h4, h5, h6, p, table, td, caption, th, ul, ol, dl, li, dd, dt {font-size: 10pt; }
+pre				{ font-size: 10pt}
+
+/* end font size declarations */
+
+body	     { background: #FFFFFF; margin-bottom: 1em }
+h1           { font-size: 18pt; margin-top: 5; margin-bottom: 1 }	
+h2           { font-size: 14pt; margin-top: 25; margin-bottom: 3 }
+h3           { font-size: 11pt; margin-top: 20; margin-bottom: 3 }
+h4           { font-size: 10pt; margin-top: 20; margin-bottom: 3; font-style: italic }
+p            { margin-top: 10px; margin-bottom: 10px }
+pre          { margin-left: 6; font-size: 9pt; } // color: #4444CC 
+/*a:link	     { color: #0000FF }*/
+/*a:hover	     { color: #000080 }*/
+/*a:visited    { text-decoration: underline }*/
+ul	     { margin-top: 10px; margin-bottom: 10px; }
+li	     { margin-top: 5px; margin-bottom: 5px; } 
+li p	     { margin-top: 5px; margin-bottom: 5px; }
+ol	     { margin-top: 10px; margin-bottom: 10px; }
+dl	     { margin-top: 10px; margin-bottom: 10px; }
+dt	     { margin-top: 5px; margin-bottom: 5px; font-weight: bold; }
+dd	     { margin-top: 5px; margin-bottom: 5px; }
+strong	     { font-weight: bold}
+em	     { font-style: italic}
+var	     { font-style: italic}
+div.revision { border-left-style: solid; border-left-width: thin; 
+				   border-left-color: #7B68EE; padding-left:5 }
+th	     { font-weight: bold }
+
+a.command-link {
+}
+a.command-link img {
+	border-width: 0px;
+	border-style: none;
+	vertical-align: middle;
+}
+
+pre code {
+	display: block;
+	border: 1px solid gray;
+	margin: 1em;
+	padding: 1em;
+	background-color: #F3F3F3;
+}
+
+</style>
+</head>
+<body class="book">
+<div id="header">
+<h1>Property Pane</h1>
+</div>
+<div id="content">
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p><span class="image"><img src="images/property_pane.png" alt="image"></span></p>
+</div>
+<div class="paragraph">
+<p>The <strong>Property Pane</strong> displays properties and events of the selected
+components and provides editable text fields, lists and other controls
+to allow you to edit properties and
+<a href="../features/event_handling.html">events</a>. Select the control in the
+<a href="component_tree.html"><strong>Component Tree</strong></a> or on the
+<a href="design_view.html"><strong>Design View</strong></a> to display its properties in the
+<strong>Property Pane</strong>.  Once visible in the <strong>Property Pane</strong>, these values can
+be edited.</p>
+</div>
+<div class="paragraph">
+<p>When multiple controls are selected, all of their shared properties are
+listed in the <strong>Property Pane</strong>. If not all the selected controls have the
+same value for a property, the property editor in the <strong>Property Pane</strong>
+will be blank.</p>
+</div>
+<div class="paragraph">
+<p>By default, the <strong>Property Pane</strong> displays normal properties. Preferred
+properties are shown in <strong>bold</strong> and expert properties are shown in
+<em>italics</em> (click the <strong>Show advanced properties</strong>
+<span class="image"><img src="images/filter_advanced_properties.gif" alt="image" width="16" height="16"></span>
+button to reveal them). A gray background indicates a property set to
+its default value while a white background indicates a property that has
+been set to a non-default value. Click the <strong>Restore default value</strong>
+<span class="image"><img src="images/properties_default.gif" alt="image" width="16" height="16"></span> button to
+set a property back to its default value.</p>
+</div>
+<div class="paragraph">
+<p>You can select a property by clicking on the property title or value.
+When a property is selected, an editor is displayed instead of the
+value, so you can change it value. In most property editors <strong>Enter</strong>
+should be used to apply the value, and <strong>Esc</strong> to return to the previous
+value. If you select some property, you can use the arrow keys to
+navigate between properties.</p>
+</div>
+<div class="paragraph">
+<p>The <strong>Property Pane</strong> supports simple properties such as Strings and ints
+and complex properties that consist of several other properties, such as
+layouts and layout datas. Complex properties are displayed with a plus
+or minus sign before the title. You can expand/collapse complex
+properties in several different ways:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>double click on the property title or value</p>
+</li>
+<li>
+<p>single click on plus or minus sign</p>
+</li>
+<li>
+<p>select property and press
+<span class="image"><img src="images/plus.png" alt="image"></span> to expand,
+<span class="image"><img src="images/minus.png" alt="image"></span> to collapse</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Some properties, such as <a href="property_editor_string.html">strings</a>,
+<a href="property_editor_color.html">colors</a>,
+<a href="property_editor_font.html">fonts</a> and
+<a href="property_editor_image.html">images</a>, provide a custom property
+editor which can be access by clicking the
+<span class="image"><img src="images/ellipses.png" alt="image"></span> button.</p>
+</div>
+<div class="paragraph">
+<p>The state of a property (expanded or collapsed) is preserved between
+selections of controls, so if you expand the property “style” for one
+control and then select another control, the property “style” will
+remain expanded, so you will able to quickly change the style value for
+several properties without needing to expand it again and again. Once
+you decide, that you don’t need to change the style, you can collapse
+the property “style” and save space for other properties.</p>
+</div>
+<div class="paragraph">
+<p><span class="image"><img src="images/property_pane_context_menu.png" alt="image"></span></p>
+</div>
+<div class="paragraph">
+<p>The <strong>Property Pane</strong> supports selection properties, i.e. properties, whose
+values should be selected from some list. For example “type” property of
+complex “style” property for Buttons is such a property. You can change its
+value in the following ways:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>double click on the property value or for changing value to next value
+in list (or first value, if current value is the last);</p>
+</li>
+<li>
+<p>select property and press Space to expand list and then use arrows to
+change value;</p>
+</li>
+<li>
+<p>select property and press <strong>Delete</strong> to change value to default.</p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>Right-click on the <strong>Property Pane</strong> to access the
+<a href="property_pane_context_menu.html">property pane context menu</a>.</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

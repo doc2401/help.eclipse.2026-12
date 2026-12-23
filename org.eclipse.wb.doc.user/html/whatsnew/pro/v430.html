@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Asciidoctor 2.0.23">
+<title>What&#8217;s New - v4.3.0</title>
+<style>
+P.Code {
+	display: block;
+	text-align: left;
+	text-indent: 0.00pt;
+	margin-top: 0.000000pt;
+	margin-bottom: 0.000000pt;
+	margin-right: 0.000000pt;
+	margin-left: 15pt;
+	font-size: 10.000000pt;
+	font-weight: normal;
+	font-style: normal;
+	color: #4444CC;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+	font-family: "Courier New", Courier, monospace;
+}
+H6.CaptionFigColumn {
+	display: block;
+	text-align: left;
+	text-indent: 0.000000pt;
+	margin-top: 3.000000pt;
+	margin-bottom: 11.000000pt;
+	margin-right: 0.000000pt;
+	margin-left: 0.000000pt;
+	font-size: 9.000000pt;
+	font-weight: normal;
+	font-style: Italic;
+	color: #000000;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+P.Note {
+	display: block;
+	text-align: left;
+	text-indent: 0pt;
+	margin-top: 19.500000pt;
+	margin-bottom: 19.500000pt;
+	margin-right: 0.000000pt;
+	margin-left: 30pt;
+	font-size: 11.000000pt;
+	font-weight: normal;
+	font-style: Italic;
+	color: #000000;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+EM.UILabel {
+	font-weight: Bold;
+	font-style: normal;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+EM.CodeName {
+	font-weight: Bold;
+	font-style: normal;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+	font-family: "Courier New", Courier, monospace;
+}
+
+img { vertical-align: top; }
+
+body, html { border: 0px }
+
+
+/* following font face declarations need to be removed for DBCS */
+
+body, h1, h2, h3, h4, h5, h6, p, table, td, caption, th, ul, ol, dl, li, dd, dt {font-family: Arial, Helvetica, sans-serif; color: #000000}
+pre				{ font-family: "Courier New", Courier, monospace;}
+
+/* end font face declarations */
+
+/* following font size declarations should be OK for DBCS */
+
+body, h1, h2, h3, h4, h5, h6, p, table, td, caption, th, ul, ol, dl, li, dd, dt {font-size: 10pt; }
+pre				{ font-size: 10pt}
+
+/* end font size declarations */
+
+body	     { background: #FFFFFF; margin-bottom: 1em }
+h1           { font-size: 18pt; margin-top: 5; margin-bottom: 1 }	
+h2           { font-size: 14pt; margin-top: 25; margin-bottom: 3 }
+h3           { font-size: 11pt; margin-top: 20; margin-bottom: 3 }
+h4           { font-size: 10pt; margin-top: 20; margin-bottom: 3; font-style: italic }
+p            { margin-top: 10px; margin-bottom: 10px }
+pre          { margin-left: 6; font-size: 9pt; } // color: #4444CC 
+/*a:link	     { color: #0000FF }*/
+/*a:hover	     { color: #000080 }*/
+/*a:visited    { text-decoration: underline }*/
+ul	     { margin-top: 10px; margin-bottom: 10px; }
+li	     { margin-top: 5px; margin-bottom: 5px; } 
+li p	     { margin-top: 5px; margin-bottom: 5px; }
+ol	     { margin-top: 10px; margin-bottom: 10px; }
+dl	     { margin-top: 10px; margin-bottom: 10px; }
+dt	     { margin-top: 5px; margin-bottom: 5px; font-weight: bold; }
+dd	     { margin-top: 5px; margin-bottom: 5px; }
+strong	     { font-weight: bold}
+em	     { font-style: italic}
+var	     { font-style: italic}
+div.revision { border-left-style: solid; border-left-width: thin; 
+				   border-left-color: #7B68EE; padding-left:5 }
+th	     { font-weight: bold }
+
+a.command-link {
+}
+a.command-link img {
+	border-width: 0px;
+	border-style: none;
+	vertical-align: middle;
+}
+
+pre code {
+	display: block;
+	border: 1px solid gray;
+	margin: 1em;
+	padding: 1em;
+	background-color: #F3F3F3;
+}
+
+</style>
+</head>
+<body class="book">
+<div id="header">
+<h1>What&#8217;s New - v4.3.0</h1>
+</div>
+<div id="content">
+<div id="preamble">
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p><a href="#Perspectives">Support for creating and editing RCP Perspectives</a></p>
+</li>
+<li>
+<p><a href="#VisualTabOrderEditing">Support for visual tab order editing</a></p>
+</li>
+<li>
+<p><a href="#NLS">Enhanced NLS support</a></p>
+</li>
+<li>
+<p><a href="#SWT">Enhanced SWT support</a></p>
+</li>
+<li>
+<p><a href="#JFace_RCP">Enhanced JFace &amp; RCP support</a></p>
+</li>
+<li>
+<p><a href="#Swing">Enhanced Swing support</a></p>
+</li>
+<li>
+<p><a href="#CodeGeneration">Code Generation &amp; Parsing enhancements</a></p>
+</li>
+<li>
+<p><a href="#Editor_PropertyPane">Editor &amp; Property Pane Enhancements</a><br>
+ </p>
+</li>
+<li>
+<p><a href="v420.html">v4.2.0</a></p>
+</li>
+<li>
+<p><a href="v410.html">v4.1.0</a></p>
+</li>
+<li>
+<p><a href="v400.html">v4.0.0</a></p>
+</li>
+<li>
+<p><a href="v300.html">v3.0.0</a></p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="Perspectives">Support for creating and editing RCP Perspectives</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>New wizard for creating Perspective Factories</p>
+</li>
+<li>
+<p>Perspective declaration added to plugin.xml</p>
+</li>
+<li>
+<p>Perspective palette includes common and local views</p>
+</li>
+<li>
+<p>Change view locations and sizes with drag/drop</p>
+</li>
+<li>
+<p>Create folders by stacking views</p>
+</li>
+<li>
+<p>Manage placeholder &amp; fast views and view &amp; perspective shortcuts</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="VisualTabOrderEditing">Support for visual tab order editing</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Clicking "Tab Order" button places editor into tab order mode</p>
+</li>
+<li>
+<p>Click on components in desired tab order</p>
+</li>
+<li>
+<p>Ctrl+click a component to move its tab position to another</p>
+</li>
+<li>
+<p>Shift+click to add/remove a tab stop from a component</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="NLS">Enhanced NLS support</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Show widget icons in locale table</p>
+</li>
+<li>
+<p>Added "Internalize key&#8230;&#8203;" &amp; "Remove locale&#8230;&#8203;" actions in locale table</p>
+</li>
+<li>
+<p>Show tooltip with components in locale table</p>
+</li>
+<li>
+<p>Use Enter and Tab to navigate locale table</p>
+</li>
+<li>
+<p>Support for ClassName.class.getName() as BUNDLE_NAME in NLS</p>
+</li>
+<li>
+<p>Automatically sort keys in properties files</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="SWT">Enhanced SWT support</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Support for alignment to any control in FormLayout</p>
+</li>
+<li>
+<p>Enhanced attachment feedback in FormLayout</p>
+</li>
+<li>
+<p>Show warning when change number of columns in GridLayout</p>
+</li>
+<li>
+<p>Support for scrollbars events of ScrolledComposite</p>
+</li>
+<li>
+<p>Support for icons of custom SWT controls</p>
+</li>
+<li>
+<p>Support for custom SWT property editors</p>
+</li>
+<li>
+<p>Support for SWT customizers</p>
+</li>
+<li>
+<p>Support for cross-parent alignment for SWT absolute layout</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="JFace_RCP">Enhanced JFace &amp; RCP support</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Support for SectionParts</p>
+</li>
+<li>
+<p>Support for properties of buttons on JFace Dialogs</p>
+</li>
+<li>
+<p>Support for "parent" argument of ViewPart.createPartControl(Composite parent)</p>
+</li>
+<li>
+<p>Support for custom FormToolkit&#8217;s</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="Swing">Enhanced Swing support</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Support for alignment to any control in SpringLayout</p>
+</li>
+<li>
+<p>Enhanced constraint feedback in SpringLayout</p>
+</li>
+<li>
+<p>Support for morphing to subclass/other</p>
+</li>
+<li>
+<p>Support for "Insets" argument of EmptyBorder</p>
+</li>
+<li>
+<p>Added "Set frame size" menu for frames</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="CodeGeneration">Code Generation &amp; Parsing enhancements</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Major performance enhancements (windows open 2X-3X faster)</p>
+</li>
+<li>
+<p>Option for creating Swing components fields in initializers</p>
+</li>
+<li>
+<p>Option for adding 'final' to event handlers parameters</p>
+</li>
+<li>
+<p>Support for "${default_name}" in variable name template</p>
+</li>
+<li>
+<p>Ignore 'null' assignments in field declarations</p>
+</li>
+<li>
+<p>Support for parents passed as arguments</p>
+</li>
+<li>
+<p>Support for parsing refactored methods in any order</p>
+</li>
+<li>
+<p>Enhanced support for factories</p>
+</li>
+<li>
+<p>Support for static methods from current class</p>
+</li>
+<li>
+<p>Don&#8217;t create default constructors until needed</p>
+</li>
+<li>
+<p>Support for public/protected/default static fields in superclasses</p>
+</li>
+<li>
+<p>Check that variable name is not reserved Java identifier</p>
+</li>
+<li>
+<p>Support for Java5 enum properties and EnumSet</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="Editor_PropertyPane">Editor &amp; Property Pane Enhancements</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Support for required properties</p>
+</li>
+<li>
+<p>Preference for highlight/ignore required properties</p>
+</li>
+<li>
+<p>Show class hierarchy tooltip and double click to open</p>
+</li>
+<li>
+<p>New tree-based image selection dialog</p>
+</li>
+<li>
+<p>Support for selecting images from classpath jar&#8217;s</p>
+</li>
+<li>
+<p>Option for enabling/disabling "Test" action</p>
+</li>
+<li>
+<p>Enable copy, but prevent cut for top level components</p>
+</li>
+<li>
+<p>Minimal support for JBuilder OpenTools API</p>
+</li>
+<li>
+<p>Use better plus/minus images for property table</p>
+</li>
+<li>
+<p>Support for selecting images in projects with multiple source folders</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

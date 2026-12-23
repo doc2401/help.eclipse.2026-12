@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Asciidoctor 2.0.23">
+<title>Installation</title>
+<style>
+P.Code {
+	display: block;
+	text-align: left;
+	text-indent: 0.00pt;
+	margin-top: 0.000000pt;
+	margin-bottom: 0.000000pt;
+	margin-right: 0.000000pt;
+	margin-left: 15pt;
+	font-size: 10.000000pt;
+	font-weight: normal;
+	font-style: normal;
+	color: #4444CC;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+	font-family: "Courier New", Courier, monospace;
+}
+H6.CaptionFigColumn {
+	display: block;
+	text-align: left;
+	text-indent: 0.000000pt;
+	margin-top: 3.000000pt;
+	margin-bottom: 11.000000pt;
+	margin-right: 0.000000pt;
+	margin-left: 0.000000pt;
+	font-size: 9.000000pt;
+	font-weight: normal;
+	font-style: Italic;
+	color: #000000;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+P.Note {
+	display: block;
+	text-align: left;
+	text-indent: 0pt;
+	margin-top: 19.500000pt;
+	margin-bottom: 19.500000pt;
+	margin-right: 0.000000pt;
+	margin-left: 30pt;
+	font-size: 11.000000pt;
+	font-weight: normal;
+	font-style: Italic;
+	color: #000000;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+EM.UILabel {
+	font-weight: Bold;
+	font-style: normal;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+EM.CodeName {
+	font-weight: Bold;
+	font-style: normal;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+	font-family: "Courier New", Courier, monospace;
+}
+
+img { vertical-align: top; }
+
+body, html { border: 0px }
+
+
+/* following font face declarations need to be removed for DBCS */
+
+body, h1, h2, h3, h4, h5, h6, p, table, td, caption, th, ul, ol, dl, li, dd, dt {font-family: Arial, Helvetica, sans-serif; color: #000000}
+pre				{ font-family: "Courier New", Courier, monospace;}
+
+/* end font face declarations */
+
+/* following font size declarations should be OK for DBCS */
+
+body, h1, h2, h3, h4, h5, h6, p, table, td, caption, th, ul, ol, dl, li, dd, dt {font-size: 10pt; }
+pre				{ font-size: 10pt}
+
+/* end font size declarations */
+
+body	     { background: #FFFFFF; margin-bottom: 1em }
+h1           { font-size: 18pt; margin-top: 5; margin-bottom: 1 }	
+h2           { font-size: 14pt; margin-top: 25; margin-bottom: 3 }
+h3           { font-size: 11pt; margin-top: 20; margin-bottom: 3 }
+h4           { font-size: 10pt; margin-top: 20; margin-bottom: 3; font-style: italic }
+p            { margin-top: 10px; margin-bottom: 10px }
+pre          { margin-left: 6; font-size: 9pt; } // color: #4444CC 
+/*a:link	     { color: #0000FF }*/
+/*a:hover	     { color: #000080 }*/
+/*a:visited    { text-decoration: underline }*/
+ul	     { margin-top: 10px; margin-bottom: 10px; }
+li	     { margin-top: 5px; margin-bottom: 5px; } 
+li p	     { margin-top: 5px; margin-bottom: 5px; }
+ol	     { margin-top: 10px; margin-bottom: 10px; }
+dl	     { margin-top: 10px; margin-bottom: 10px; }
+dt	     { margin-top: 5px; margin-bottom: 5px; font-weight: bold; }
+dd	     { margin-top: 5px; margin-bottom: 5px; }
+strong	     { font-weight: bold}
+em	     { font-style: italic}
+var	     { font-style: italic}
+div.revision { border-left-style: solid; border-left-width: thin; 
+				   border-left-color: #7B68EE; padding-left:5 }
+th	     { font-weight: bold }
+
+a.command-link {
+}
+a.command-link img {
+	border-width: 0px;
+	border-style: none;
+	vertical-align: middle;
+}
+
+pre code {
+	display: block;
+	border: 1px solid gray;
+	margin: 1em;
+	padding: 1em;
+	background-color: #F3F3F3;
+}
+
+</style>
+</head>
+<body class="book">
+<div id="header">
+<h1>Installation</h1>
+</div>
+<div id="content">
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>Designer is composed of several components that can either be installed
+as a unit or as separate pieces. Make sure to check the
+<a href="https://github.com/eclipse-windowbuilder/windowbuilder?tab=readme-ov-file#requirements">system requirements</a> before installing the product.</p>
+</div>
+<div class="paragraph">
+<p><span class="red">Warning: If you previously installed using the installer or a zip file,
+you need to uninstall and start with a fresh copy of Eclipse.</span></p>
+</div>
+<div class="paragraph">
+<p>Choose from the following options:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p><a href="#installing-software-by-adding-a-new-update-site-location">Installing software by adding a new update site location</a></p>
+</li>
+<li>
+<p><a href="#updating-already-installed-software">Updating already installed software</a></p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_available_update_sites">Available update sites</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>Latest release: <a href="https://download.eclipse.org/windowbuilder/updates/release/latest" class="bare">https://download.eclipse.org/windowbuilder/updates/release/latest</a></p>
+</li>
+<li>
+<p>Nightly build: <a href="https://download.eclipse.org/windowbuilder/updates/nightly/latest" class="bare">https://download.eclipse.org/windowbuilder/updates/nightly/latest</a></p>
+</li>
+</ul>
+</div>
+<div class="paragraph">
+<p>To install a specific release, use the following update site. Substitue the
+placeholders with the version you want to install:</p>
+</div>
+<div class="paragraph">
+<p><a href="https://download.eclipse.org/windowbuilder/updates/release/1.x.y" class="bare">https://download.eclipse.org/windowbuilder/updates/release/1.x.y</a></p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="installing-software-by-adding-a-new-update-site-location">Installing software by adding a new update site location</h2>
+<div class="sectionbody">
+<div class="ulist">
+<ul>
+<li>
+<p>In Eclipse, click <strong>Help &gt; Install New Software&#8230;&#8203;</strong><br>
+<span class="image"><img src="images/install_new_36.png" alt="Help &gt; Software Updates Menu"></span></p>
+</li>
+<li>
+<p>Get the update site location from the product download page. On the download
+page, right-click on the Update Site URL button and copy the link location to
+your clipboard.</p>
+</li>
+<li>
+<p>In the <strong>Available Software</strong> dialog, enter the product&#8217;s update site location
+and select all the items to install (Click the Select All button). Click
+<strong>Next</strong> to continue.<br>
+<span class="image"><img src="images/install_new_selectall_36.png" alt="Add Site"></span></p>
+</li>
+<li>
+<p>Click Next to confirm installation.</p>
+</li>
+<li>
+<p>Read and accept the license agreement. To continue installing, select <strong>"I
+accept the terms of the license agreement"</strong> and click <strong>Finish</strong>.</p>
+</li>
+<li>
+<p>When prompted to restart Eclipse, click <strong>Yes</strong> to restart.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="updating-already-installed-software">Updating already installed software</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Updates can be installed using the above instructions by simply selecting the
+update site URL from the drop down list. Another way to update is to check for
+updates as follows:</p>
+</div>
+<div class="ulist">
+<ul>
+<li>
+<p>In Eclipse, click <strong>Help &gt; Check for Updates&#8230;&#8203;</strong><br>
+<span class="image"><img src="images/install_check_updates_36.png" alt="Help &gt; Software Updates Menu"></span></p>
+</li>
+<li>
+<p>If updates are available, a dialog comes up asking for confirmation. Select
+all components to update then click <strong>Next</strong> then <strong>Finish</strong> to continue.</p>
+</li>
+<li>
+<p>When prompted to restart Eclipse, click <strong>Yes</strong> to restart.</p>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

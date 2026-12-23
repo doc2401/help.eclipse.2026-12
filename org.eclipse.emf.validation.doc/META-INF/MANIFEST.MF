@@ -1,0 +1,220 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %Plugin.name
+Bundle-SymbolicName: org.eclipse.emf.validation.doc;singleton:=true
+Bundle-Version: 1.6.0.202605251143
+Bundle-Vendor: %Provider.name
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.help;bundle-version="[3.2.0,4.0.0)"
+Eclipse-LazyStart: true
+Bundle-ActivationPolicy: lazy
+Bundle-RequiredExecutionEnvironment: JavaSE-17
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-emfservices
+ /emf-validation.git;path="doc/org.eclipse.emf.validation.doc";commitId=
+ 8417dedb487a2bcf4b7c43c8fd6c046952d8b8f7
+
+Name: about.properties
+SHA-256-Digest: cly7m/CS3x6KAr0L5hCGolwNpx7/u40FM6fkjIMb284=
+
+Name: plugin.xml
+SHA-256-Digest: Y8ymn595o8YoNYOaGylrYWs91wo0S/bJDwN5kKSfALk=
+
+Name: references/overview/images/constraints.svg
+SHA-256-Digest: NA9XRm4NjqrNyq2T+MgYZbhhOsOnHohUFwXqjSScVxE=
+
+Name: references/overview/images/provider.png
+SHA-256-Digest: AjI4IQaoFXLWKVqTwaPImWRp+QeC4EL8ssegknSXBuM=
+
+Name: references/overview/images/notificationGenerator.svg
+SHA-256-Digest: mv9CfOITBGnIAaXUJWNUd/ZAiTvQV5lGUDd4+DYk5To=
+
+Name: references/examples/doc.css
+SHA-256-Digest: lxZR9gwS6t45DAbdgewdS8NsGOyz1RBj6kCqD21CjgI=
+
+Name: META-INF/maven/org.eclipse.emf.validation.plugins/org.eclipse.emf.
+ validation.doc/pom.xml
+SHA-256-Digest: rKIbFhl6pAFi++3QkMZhGorqTHp/VnuTzauVlBdlZSg=
+
+Name: references/overview/ocl.html
+SHA-256-Digest: s/+5fPF0uNs71wMIsDVwn52+/D6d3Az/ib1AvqP45so=
+
+Name: references/overview/images/listener.png
+SHA-256-Digest: 4kJKWGrZTl1KWiN3NXie1wANGltHRdI17w2x/xR7uY8=
+
+Name: references/overview/images/service.svg
+SHA-256-Digest: IDw/yMCCQCDJ+9dHj5bhEbnKS+3TbsdR2/gGZpJnSlc=
+
+Name: tutorials/validationTutorial.html
+SHA-256-Digest: rygSTjIdfvHzSS+UmZDJg3mreUdgu3l0KEyvddgoJuo=
+
+Name: references/examples/oclValidation.gif
+SHA-256-Digest: iB4VOnQLXZfGr5Ounb4qhnvq+hDuzjR1tu9ium6AbI0=
+
+Name: references/overview/images/clientSelector.svg
+SHA-256-Digest: HAakmlwSj45IaUzMLiyW7WuaadL7z69FfeyqG+vITho=
+
+Name: references/overview/images/traversal.svg
+SHA-256-Digest: uEON1Bb52dzhj/WU6LN4ArT+aZKqj+S8P7v3ZCnCp9E=
+
+Name: about.ini
+SHA-256-Digest: eHHHTqN7Y2eiBZGYdFDZeacrMj29Mm7niUh+P3i42Ao=
+
+Name: references/overview/images/parser.svg
+SHA-256-Digest: uhKb4e5duHfFpXtMxAMGICGfmz5ygfqroQA4tXRBg3U=
+
+Name: references/overview/notificationGenerator.dnx
+SHA-256-Digest: oDtlIolunOgP/aeEi4cT/20z2GL6qYJASL7oTHxWILg=
+
+Name: plugin.properties
+SHA-256-Digest: 7TWZOGRNe7+sZMtOok0GzF3B2A698BUI68sCs/gs8kQ=
+
+Name: tutorials/doc.css
+SHA-256-Digest: lxZR9gwS6t45DAbdgewdS8NsGOyz1RBj6kCqD21CjgI=
+
+Name: references/examples/validationExample.html
+SHA-256-Digest: QhQTNocyhcXOiI60G5MtdVxYVjuvxVVlAMTyDM21uCw=
+
+Name: references/overview/images/javaConstraint.png
+SHA-256-Digest: zBV9QkiLSylWOJHBsZ3kb4qvoG+lVhDEr+xkdW0z+C8=
+
+Name: references/overview/invocation.html
+SHA-256-Digest: IQBK5hLbyTHNMVChO6+WB/zM49Tsn0wJCI9MU59+1mw=
+
+Name: references/examples/validation_general.gif
+SHA-256-Digest: WYJfenun7EhLZUa8sI8xP60CupwTdyR8+87zFHsXJ+k=
+
+Name: tutorials/oclValidationTutorial.html
+SHA-256-Digest: uGRKHplDc/yV6IrptOkJILVAFDQsKOLGKHuPriw1MFQ=
+
+Name: references/examples/validationAdapterExample.html
+SHA-256-Digest: Q+RS+h1jRCoio1TlyABLMlkwWVF4N5PSmg3VM3Zv5i0=
+
+Name: references/examples/oclValidationExample.html
+SHA-256-Digest: GlQQYKFJuzscxoDiau2Mk5swCmxIOcmu5XmUPxMtb3M=
+
+Name: references/overview/traversal.dnx
+SHA-256-Digest: QeBX4Y0DmmUk9+Gqqtxt4XP2Tygjb1396gH3vBvjb10=
+
+Name: references/overview/javaConstraint.dnx
+SHA-256-Digest: 3mjPNO0amlRK0GYAB8lRy3DHVwgUrAqoWNcvhoQ6T4g=
+
+Name: references/overview/service.dnx
+SHA-256-Digest: grEYdMP1JnCuntMUFmjKXBpwo0BPcSLK5Gdfv8335DI=
+
+Name: references/overview/images/filters.png
+SHA-256-Digest: ZLhWGGu/KiSIxqP3epron+EeNTXB1rg9NG4ck2SMfyY=
+
+Name: references/overview/traversal.html
+SHA-256-Digest: tvr2Slum1Okeu3M8ur5V+oESI4QBNrBE07PHNMCEBpc=
+
+Name: references/overview/constraints.dnx
+SHA-256-Digest: hazmKTYPeputq+Essg3xGXbl1eylj3ZxhvXDZ0JRkbk=
+
+Name: toc.xml
+SHA-256-Digest: /FRYDMAZOdwdhENis+ixHot+7I2dK5BuQuZl2tnUlz4=
+
+Name: references/overview/ValidationOverview.html
+SHA-256-Digest: LPRSP8NKy3gVd1VERsvQ1OUAVbgL3SeiiA322oNjZLk=
+
+Name: references/overview/images/status.svg
+SHA-256-Digest: JOW0w58tNHdU7OZXF/xXG537TbpTAI3z5UZrHKxZEnU=
+
+Name: references/overview/clientSelector.dnx
+SHA-256-Digest: xxreMn/7NHsViObYnzHfO9Me9Il8ZV1X7dxGnLSq3Qo=
+
+Name: references/overview/status.dnx
+SHA-256-Digest: gIrxLz2jrIAfHT/q0CSL+lBSkBjsm7SoycjbhXiyIiE=
+
+Name: META-INF/maven/org.eclipse.emf.validation.plugins/org.eclipse.emf.
+ validation.doc/pom.properties
+SHA-256-Digest: BqzVGk2Pn2I8hhWhhwF0XcJzJ2b0QG/jLh7zyn6GepY=
+
+Name: references/overview/images/service.png
+SHA-256-Digest: MvinRf33JgEgvTe4864Exg0G374nVQRiDLXH563bJjc=
+
+Name: references/overview/images/listener.svg
+SHA-256-Digest: Rqza6XzEKkkRdAXLmVmU8Ve9e9e2Y8nHwO19EXGq3ys=
+
+Name: references/overview/images/traversal.png
+SHA-256-Digest: plEc1qUQ6x/RETG+aW1cQK9KhMUu52/2cY2IBbPc8b0=
+
+Name: references/overview/images/notificationGenerator.png
+SHA-256-Digest: L9FGwD3lUNwWNYQo/q3TWkt4wQkWsEctwLV9w4E2NWc=
+
+Name: about.mappings
+SHA-256-Digest: H2uozIbCRvD0dXMEWCKXzlWgI6/umbkV3mWAcQ+RKzw=
+
+Name: references/overview/images/constraints.png
+SHA-256-Digest: K/Tr0Kllx/6j5QkX1XIhbl/2FmINghHASGDokeZbnm0=
+
+Name: references/overview/bindings.html
+SHA-256-Digest: b6e0ROfnQWwAtcP8ulUzQbECPniQuA/XdsuEQqASbPo=
+
+Name: references/overview/images/clientSelector.png
+SHA-256-Digest: fhGsg8MyQXGuEfHojwW3/iEENwObUaDOpLPqHi2WrlE=
+
+Name: references/overview/filters.dnx
+SHA-256-Digest: tNXtuR01k74SUiL6QZDmatGR4VzFvzlcCM12B/oTHuA=
+
+Name: references/overview/listeners.html
+SHA-256-Digest: oIAcyLcoyZCe7lZLZ2TW382DNyJJU4MKbt/UWJP/yxw=
+
+Name: references/examples/exampleOverview.html
+SHA-256-Digest: aVk+xegzgrXzVvMwxUt0ZG4FT4taz+YtgrCevqAmZlw=
+
+Name: references/overview/parser.dnx
+SHA-256-Digest: KtZL8pwurHq62+3LXY8R5HJODXkX451Owu6C4wOmQtE=
+
+Name: references/overview/images/provider.svg
+SHA-256-Digest: TIwKlr0OnIr93SOLM6NNzJ/Yi36S1blhPh4/Seo4zrY=
+
+Name: references/overview/provider.dnx
+SHA-256-Digest: jF4h92ZWy6Nq/Khn6gkgLMFFORNtldAIkAhI37dfp78=
+
+Name: tutorials/validationAdapterTutorial.html
+SHA-256-Digest: ekUD6BsP15XmQQB28aEkjESf3mKw6lww546znSThucE=
+
+Name: references/overview/dynamicProviders.html
+SHA-256-Digest: 6QVdUrLiLUK6nSd6cUa9HYicZf6j93bdl3Nw8QKS8UY=
+
+Name: modeling32.png
+SHA-256-Digest: saSrfvJ79Uzl2BFpCbuVBho1UTuf14LrjD+wGJG44Ok=
+
+Name: references/overview/images/javaConstraint.svg
+SHA-256-Digest: KowXUj8fhZ4xDmimBeIYM3O3fckPq4B7maor209OB6U=
+
+Name: about.html
+SHA-256-Digest: dpfSRjG7sb9+W1pyeraaqH2B2yKu/iQOpNASkV0hW/U=
+
+Name: references/overview/customNotifications.html
+SHA-256-Digest: vCZEmJFkeogtkltbYMkX0xF/gnwXxnBQTtZgzyXQLQs=
+
+Name: references/overview/doc.css
+SHA-256-Digest: lxZR9gwS6t45DAbdgewdS8NsGOyz1RBj6kCqD21CjgI=
+
+Name: references/overview/listener.dnx
+SHA-256-Digest: rPhjHaz35sHjm32oEKpf22MHfgGs2II7lN92+EemvuQ=
+
+Name: references/overview/images/parser.png
+SHA-256-Digest: WneGvH5nC7FzXRYJ0qbBxTH5A1ZA4DPSSsovbuIAAhA=
+
+Name: references/examples/extlibrarymodel.gif
+SHA-256-Digest: 6WyBrXjE0Y6UfkRcHGOA32LSU3ilFOfvSaX5cdXyYxU=
+
+Name: references/overview/staticProviders.html
+SHA-256-Digest: 5VBNUu/j2tdoHwxsai3bwltd9/abwVLjSK5NlibFNJU=
+
+Name: references/overview/languages.html
+SHA-256-Digest: FLIlFrICArtkf3G8oi0Q5k9KUqRj/5DOD8oYqWmZTA8=
+
+Name: references/overview/constraints.html
+SHA-256-Digest: 9Yo+1B+6CecLlf/FE5XHA+HxBALPnwxgUZ1v4PePs/U=
+
+Name: references/overview/images/filters.svg
+SHA-256-Digest: Xruul5rmeyPcZH3Hnb+tt0oSU9frIqByYUT0zdShtQ8=
+
+Name: references/overview/images/status.png
+SHA-256-Digest: uNsNtjSbLDcleELtpdPn9acZWXQvzMpLOtYPiAakPRU=
+

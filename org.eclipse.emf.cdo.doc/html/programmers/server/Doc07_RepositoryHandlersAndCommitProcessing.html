@@ -1,0 +1,255 @@
+<!doctype html public "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<head>
+<title>Repository Handlers and Commit Processing (CDO Model Repository Documentation)</title>
+
+<link rel="stylesheet" href="../../book.css" charset="UTF-8" type="text/css">
+
+<noscript></noscript>
+<script type="text/javascript">
+function windowTitle()
+{
+    if (location.href.indexOf('is-external=true') == -1) {
+        parent.document.title="Repository Handlers and Commit Processing (CDO Model Repository Documentation)";
+    }
+}
+</script>
+
+<link rel="stylesheet" href="../../editor.css" charset="UTF-8" type="text/css">
+
+<script src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+<script src="http://code.jquery.com/ui/1.11.0/jquery-ui.min.js"></script>
+
+<link rel="stylesheet" href="http://code.jquery.com/ui/1.11.1/themes/smoothness/jquery-ui.css">
+
+<script>
+$(function() {
+$( ".resizable" ).resizable({ handles:"s,e,se", autoHide:true });
+});
+</script>
+
+<script type="text/javascript">
+function maximize(id)
+{
+  e = document.getElementById('max_' + id);
+  c1 = document.getElementById('editor_content_1_' + id);
+  c2 = document.getElementById('editor_content_2_' + id);
+  pv = document.getElementById('max_pv_' + id); // TreeFormatter
+  if (e.className == 'max')
+  {
+    e.className = 'rst';
+    e.setAttribute('title', 'Restore');
+    c1.setAttribute('style_orig', c1.getAttribute('style'));
+    c1.setAttribute('style', 'border:2px solid #99b4d1; border-top:none;');
+    c2.setAttribute('style', 'padding:8px;');
+    if (pv != null)
+    {
+      pv.setAttribute('width_orig', pv.getAttribute('width'));
+      pv.setAttribute('width', '');
+    }
+  }
+  else
+  {
+    e.className = 'max';
+    e.setAttribute('title', 'Maximize');
+    c1.setAttribute('style', c1.getAttribute('style_orig'));
+    c1.setAttribute('style_orig', '');
+    c2.setAttribute('style', 'padding:8px; overflow:scroll; width:100%; height:100%;');
+    if (pv != null)
+    {
+      pv.setAttribute('width', pv.getAttribute('width_orig'));
+      pv.setAttribute('width_orig', '');
+    }
+  }
+}
+</script>
+</head>
+
+<body bgcolor="white" onload="windowTitle();">
+<!-- <div class="help_breadcrumbs breadcrumbs_top"><a href="../../Overview.html" title="CDO Model Repository Documentation">CDO Model Repository Documentation</a> > <a href="../index.html" title="Category in CDO Model Repository Documentation">Programmer's Guide</a> > <a href="index.html" title="Category in CDO Model Repository Documentation">Developing Server Applications</a></div> -->
+
+<table border="0">
+	<tr>
+		<td width="100%"><h1>Repository Handlers and Commit Processing<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc07_RepositoryHandlersAndCommitProcessing.html" target="_top" title="Link to this article in the Help Center">Article Link</a></h1></td>
+		<td align="right" valign="middle" nowrap><a href="Doc06_RepositoryServicesAndEvents.html" title="Backward to Repository Services and Events"><img src="../../../images/backward.png" border="0"></a>&nbsp;<a href="Doc08_SecurityQueriesAndSpecializedExtensions.html" title="Forward to Security, Queries, and Specialized Extensions"><img src="../../../images/forward.png" border="0"></a></td>
+	</tr>
+</table>
+<p class="author">Author: Eike Stepper</p>
+<p>
+Repository handlers are the focused supported interception points for application behavior. They are not a reason
+to implement a store. Install a handler with <a href="../../../javadoc/org/eclipse/emf/cdo/server/IRepository.html#addHandler(org.eclipse.emf.cdo.server.IRepository.Handler)" title="Method in org.eclipse.emf.cdo.server.IRepository"><code>IRepository.addHandler(IRepository.Handler)</code></a> and remove that
+same instance when the owning extension stops.
+<p>
+<table border="0">
+<tr><td>1&nbsp;</td><td class="te" colspan="3"><a href="Doc07_RepositoryHandlersAndCommitProcessing.html#AccessHandlers" title="Chapter in CDO Model Repository Documentation">Read and Write Access</a></td></tr>
+<tr><td>2&nbsp;</td><td class="te" colspan="3"><a href="Doc07_RepositoryHandlersAndCommitProcessing.html#CommitObservationAndConflicts" title="Chapter in CDO Model Repository Documentation">Commit Information and Conflicts</a></td></tr>
+<tr><td>3&nbsp;</td><td class="te" colspan="3"><a href="Doc07_RepositoryHandlersAndCommitProcessing.html#CommitFlow" title="Chapter in CDO Model Repository Documentation">Application-facing Commit Flow</a></td></tr>
+</table>
+</p>
+
+
+<h2><a name="AccessHandlers"></a>1&nbsp;&nbsp;Read and Write Access<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc07_RepositoryHandlersAndCommitProcessing.html%23AccessHandlers" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+A <a href="../../../javadoc/org/eclipse/emf/cdo/server/IRepository.ReadAccessHandler.html" title="Interface in org.eclipse.emf.cdo.server.IRepository"><code>ReadAccessHandler</code></a> receives the exact requested revisions and a separate list of optimizer-supplied
+additional revisions. If any requested revision is forbidden, throw to reject the request; the handler cannot
+silently remove only part of that array. It may remove speculative additional revisions that the client did not
+request. Keep checks bounded because they execute on the read path.
+<p>
+A <a href="../../../javadoc/org/eclipse/emf/cdo/server/IRepository.WriteAccessHandler.html" title="Interface in org.eclipse.emf.cdo.server.IRepository"><code>WriteAccessHandler</code></a> runs before a transaction reaches the store and, after a successful persistence,
+again in its after-commit callback. The before callback receives the server transaction, commit context, and
+progress monitor. Use <a href="../../../javadoc/org/eclipse/emf/cdo/server/IRepository.WriteAccessHandler.TransactionValidationException.html" title="Class in org.eclipse.emf.cdo.server.IRepository.WriteAccessHandler"><code>WriteAccessHandler.TransactionValidationException</code></a> for semantic validation; its
+message is returned to the client. The commit context is for inspection; if a supported mutation is needed, use
+its documented modify(...) operation rather than altering its internal state directly. The after callback
+is observation-only and must not mutate the context. Both callbacks are on the commit path and should avoid slow
+work. <a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/ObjectWriteAccessHandler.html" title="Class in org.eclipse.emf.cdo.spi.server"><code>ObjectWriteAccessHandler</code></a> is the supported SPI base for object-level write checks.
+
+<h2><a name="CommitObservationAndConflicts"></a>2&nbsp;&nbsp;Commit Information and Conflicts<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc07_RepositoryHandlersAndCommitProcessing.html%23CommitObservationAndConflicts" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+A write handler's after-commit callback observes the specific transaction and commit context immediately after its
+store commit. A <a href="../../../javadoc/org/eclipse/emf/cdo/common/commit/CDOCommitInfoHandler.html" title="Interface in org.eclipse.emf.cdo.common.commit"><code>CDOCommitInfoHandler</code></a> registered with the repository's commit-info manager observes completed
+commit-info records, which is a better seam for indexing or auditing that is organized around commit metadata.
+Neither callback should perform unbounded work inline; copy the required immutable values and submit expensive
+processing to an application executor. <a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/ICommitConflictResolver.html" title="Interface in org.eclipse.emf.cdo.spi.server"><code>ICommitConflictResolver</code></a> is an expert SPI for resolving eligible
+transaction conflicts and is configured as part of repository setup. Its contract exposes commit-context SPI, so
+use it only when policy cannot be expressed through ordinary validation and client conflict handling.
+
+<h2><a name="CommitFlow"></a>3&nbsp;&nbsp;Application-facing Commit Flow<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc07_RepositoryHandlersAndCommitProcessing.html%23CommitFlow" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+A client transaction arrives with authenticated session and transaction context. Repository protection and
+authorization decide whether the user may read or write; before-commit handlers apply application validation;
+conflict policy handles eligible concurrent changes; and the configured store persists the accepted change. The
+repository then publishes commit information and update notifications, while after-commit handlers observe the
+result. These are conceptual application phases; exact signal and store-internal sequencing is not a contract.
+The snippets show a read gate, a validation rule, and completed-commit observation.
+<p>
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_CommitFlow_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">Read&nbsp;check:&nbsp;InstallReadCheck.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('CommitFlow_1')" id="max_CommitFlow_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_CommitFlow_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_CommitFlow_1" style="padding:8px;">
+            <code>
+            ReadAccessHandler&nbsp;handler&nbsp;=&nbsp;<font color="#7f0055"><b>new&nbsp;</b></font>ReadAccessHandler()<br/>
+            {<br/>
+            &nbsp;&nbsp;<font color="#646464">@Override</font><br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>public&nbsp;</b></font><font color="#7f0055"><b>void&nbsp;</b></font>handleRevisionsBeforeSending(ISession&nbsp;session,&nbsp;CDORevision[]&nbsp;revisions,&nbsp;List&lt;CDORevision&gt;&nbsp;additionalRevisions)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>if&nbsp;</b></font>(session.getUserID()&nbsp;==&nbsp;<font color="#7f0055"><b>null</b></font>)<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>throw&nbsp;new&nbsp;</b></font>SecurityException(<font color="#2a00ff">&#34;Authentication&nbsp;is&nbsp;required&#34;</font>);<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+            &nbsp;&nbsp;}<br/>
+            };<br/>
+            <br/>
+            repository.addHandler(handler);<br/>
+            <font color="#7f0055"><b>return&nbsp;</b></font>handler;            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_CommitFlow_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">Semantic&nbsp;validation:&nbsp;RequireCommitComment.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('CommitFlow_2')" id="max_CommitFlow_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_CommitFlow_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_CommitFlow_2" style="padding:8px;">
+            <code>
+            WriteAccessHandler&nbsp;handler&nbsp;=&nbsp;<font color="#7f0055"><b>new&nbsp;</b></font>WriteAccessHandler()<br/>
+            {<br/>
+            &nbsp;&nbsp;<font color="#646464">@Override</font><br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>public&nbsp;</b></font><font color="#7f0055"><b>void&nbsp;</b></font>handleTransactionBeforeCommitting(ITransaction&nbsp;transaction,&nbsp;IStoreAccessor.CommitContext&nbsp;commitContext,&nbsp;OMMonitor&nbsp;monitor)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;String&nbsp;comment&nbsp;=&nbsp;commitContext.getCommitComment();<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>if&nbsp;</b></font>(comment&nbsp;==&nbsp;<font color="#7f0055"><b>null&nbsp;</b></font>||&nbsp;comment.trim().isEmpty())<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>throw&nbsp;new&nbsp;</b></font>TransactionValidationException(<font color="#2a00ff">&#34;A&nbsp;commit&nbsp;comment&nbsp;is&nbsp;required&#34;</font>);<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+            &nbsp;&nbsp;}<br/>
+            <br/>
+            &nbsp;&nbsp;<font color="#646464">@Override</font><br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>public&nbsp;</b></font><font color="#7f0055"><b>void&nbsp;</b></font>handleTransactionAfterCommitted(ITransaction&nbsp;transaction,&nbsp;IStoreAccessor.CommitContext&nbsp;commitContext,&nbsp;OMMonitor&nbsp;monitor)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#3f7f5f">//&nbsp;Keep&nbsp;the&nbsp;after-commit&nbsp;callback&nbsp;observation-only&nbsp;and&nbsp;quick.</font><br/>
+            &nbsp;&nbsp;}<br/>
+            };<br/>
+            <br/>
+            repository.addHandler(handler);<br/>
+            <font color="#7f0055"><b>return&nbsp;</b></font>handler;            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_CommitFlow_3"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">Commit&nbsp;observation:&nbsp;ObserveCommitInfo.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('CommitFlow_3')" id="max_CommitFlow_3" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_CommitFlow_3" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_CommitFlow_3" style="padding:8px;">
+            <code>
+            CDOCommitInfoHandler&nbsp;handler&nbsp;=&nbsp;enqueue::accept;<br/>
+            repository.getCommitInfoManager().addCommitInfoHandler(handler);<br/>
+            <font color="#7f0055"><b>return&nbsp;</b></font>handler;            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<p align="right">
+<a href="Doc06_RepositoryServicesAndEvents.html" title="Backward to Repository Services and Events"><img src="../../../images/backward.png" border="0"></a>&nbsp;<a href="Doc08_SecurityQueriesAndSpecializedExtensions.html" title="Forward to Security, Queries, and Specialized Extensions"><img src="../../../images/forward.png" border="0"></a></p>
+<!-- <div class="help_breadcrumbs breadcrumbs_bottom"><a href="../../Overview.html" title="CDO Model Repository Documentation">CDO Model Repository Documentation</a> > <a href="../index.html" title="Category in CDO Model Repository Documentation">Programmer's Guide</a> > <a href="index.html" title="Category in CDO Model Repository Documentation">Developing Server Applications</a></div> -->
+
+<div class="copyright">Copyright (c) 2004-2026 Eike Stepper (Loehne, Germany) and others.<br>All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v1.0 which accompanies this distribution, and is available at http://www.eclipse.org/legal/epl-v10.html</div>
+</body>
+</html>

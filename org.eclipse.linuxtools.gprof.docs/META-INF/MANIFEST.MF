@@ -1,0 +1,16 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Build-Jdk-Spec: 25
+Bundle-ManifestVersion: 2
+Bundle-Name: %Bundle-Name
+Bundle-SymbolicName: org.eclipse.linuxtools.gprof.docs;singleton:=true
+Bundle-Version: 1.0.0.202612011959
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.help
+Bundle-Vendor: %Bundle-Vendor
+Automatic-Module-Name: org.eclipse.linuxtools.gprof.docs
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-linuxtools/
+ org.eclipse.linuxtools;path="gprof/org.eclipse.linuxtools.gprof.docs";c
+ ommitId=47a156d13e200ad03bd1d7ffa282756df7258bed
+Bundle-License: Eclipse Public License v2.0
+

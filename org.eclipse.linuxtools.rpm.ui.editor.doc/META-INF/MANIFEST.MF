@@ -1,0 +1,17 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Build-Jdk-Spec: 25
+Bundle-ManifestVersion: 2
+Bundle-Name: %bundleName
+Bundle-SymbolicName: org.eclipse.linuxtools.rpm.ui.editor.doc; singleton
+ :=true
+Bundle-Version: 1.0.0.202612011959
+Bundle-Vendor: %provider
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.help
+Automatic-Module-Name: org.eclipse.linuxtools.rpm.ui.editor.doc
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-linuxtools/
+ org.eclipse.linuxtools;path="rpm/org.eclipse.linuxtools.rpm.ui.editor.d
+ oc";commitId=47a156d13e200ad03bd1d7ffa282756df7258bed
+Bundle-License: Eclipse Public License v2.0
+

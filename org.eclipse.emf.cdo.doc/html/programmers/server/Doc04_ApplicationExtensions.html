@@ -1,0 +1,253 @@
+<!doctype html public "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<head>
+<title>Application Extensions (CDO Model Repository Documentation)</title>
+
+<link rel="stylesheet" href="../../book.css" charset="UTF-8" type="text/css">
+
+<noscript></noscript>
+<script type="text/javascript">
+function windowTitle()
+{
+    if (location.href.indexOf('is-external=true') == -1) {
+        parent.document.title="Application Extensions (CDO Model Repository Documentation)";
+    }
+}
+</script>
+
+<link rel="stylesheet" href="../../editor.css" charset="UTF-8" type="text/css">
+
+<script src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+<script src="http://code.jquery.com/ui/1.11.0/jquery-ui.min.js"></script>
+
+<link rel="stylesheet" href="http://code.jquery.com/ui/1.11.1/themes/smoothness/jquery-ui.css">
+
+<script>
+$(function() {
+$( ".resizable" ).resizable({ handles:"s,e,se", autoHide:true });
+});
+</script>
+
+<script type="text/javascript">
+function maximize(id)
+{
+  e = document.getElementById('max_' + id);
+  c1 = document.getElementById('editor_content_1_' + id);
+  c2 = document.getElementById('editor_content_2_' + id);
+  pv = document.getElementById('max_pv_' + id); // TreeFormatter
+  if (e.className == 'max')
+  {
+    e.className = 'rst';
+    e.setAttribute('title', 'Restore');
+    c1.setAttribute('style_orig', c1.getAttribute('style'));
+    c1.setAttribute('style', 'border:2px solid #99b4d1; border-top:none;');
+    c2.setAttribute('style', 'padding:8px;');
+    if (pv != null)
+    {
+      pv.setAttribute('width_orig', pv.getAttribute('width'));
+      pv.setAttribute('width', '');
+    }
+  }
+  else
+  {
+    e.className = 'max';
+    e.setAttribute('title', 'Maximize');
+    c1.setAttribute('style', c1.getAttribute('style_orig'));
+    c1.setAttribute('style_orig', '');
+    c2.setAttribute('style', 'padding:8px; overflow:scroll; width:100%; height:100%;');
+    if (pv != null)
+    {
+      pv.setAttribute('width', pv.getAttribute('width_orig'));
+      pv.setAttribute('width_orig', '');
+    }
+  }
+}
+</script>
+</head>
+
+<body bgcolor="white" onload="windowTitle();">
+<!-- <div class="help_breadcrumbs breadcrumbs_top"><a href="../../Overview.html" title="CDO Model Repository Documentation">CDO Model Repository Documentation</a> > <a href="../index.html" title="Category in CDO Model Repository Documentation">Programmer's Guide</a> > <a href="index.html" title="Category in CDO Model Repository Documentation">Developing Server Applications</a></div> -->
+
+<table border="0">
+	<tr>
+		<td width="100%"><h1>Application Extensions<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc04_ApplicationExtensions.html" target="_top" title="Link to this article in the Help Center">Article Link</a></h1></td>
+		<td align="right" valign="middle" nowrap><a href="Doc03_ManagedContainer.html" title="Backward to The Managed Container"><img src="../../../images/backward.png" border="0"></a>&nbsp;<a href="Doc05_CreatingAndConfiguringRepositories.html" title="Forward to Creating and Configuring Repositories"><img src="../../../images/forward.png" border="0"></a></td>
+	</tr>
+</table>
+<p class="author">Author: Eike Stepper</p>
+<p>
+An <a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/IAppExtension.html" title="Interface in org.eclipse.emf.cdo.spi.server"><code>application extension</code></a> is a supported SPI for application-level server startup work. An OSGi
+bundle contributes an appExtension element to org.eclipse.emf.cdo.server.appExtensions; the server
+instantiates the declared class, so its no-argument construction must not depend on a repository already existing.
+Choose a callback interface for the context and lifecycle you need, install repository-specific listeners or
+handlers in that callback, and remove those exact registrations on stop. An application extension orchestrates
+application behavior; it is not itself a repository handler, a repository listener, or a managed-container factory.
+<p>
+<table border="0">
+<tr><td>1&nbsp;</td><td class="te" colspan="3"><a href="Doc04_ApplicationExtensions.html#VariantsAndContext" title="Chapter in CDO Model Repository Documentation">Choosing an Extension Variant</a></td></tr>
+<tr><td>2&nbsp;</td><td class="te" colspan="3"><a href="Doc04_ApplicationExtensions.html#LifecycleDiscipline" title="Chapter in CDO Model Repository Documentation">Lifecycle Discipline</a></td></tr>
+<tr><td>3&nbsp;</td><td class="te" colspan="3"><a href="Doc04_ApplicationExtensions.html#Examples" title="Chapter in CDO Model Repository Documentation">Repository-aware Extension Example</a></td></tr>
+</table>
+</p>
+
+
+<h2><a name="VariantsAndContext"></a>1&nbsp;&nbsp;Choosing an Extension Variant<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc04_ApplicationExtensions.html%23VariantsAndContext" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+The interfaces extend the base <a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/IAppExtension.html" title="Interface in org.eclipse.emf.cdo.spi.server"><code>IAppExtension</code></a> lifecycle. The packaged server constructs one contributed
+instance at startup, then calls <a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/IAppExtension.html#start(java.io.File)" title="Method in org.eclipse.emf.cdo.spi.server.IAppExtension"><code>IAppExtension.start(File)</code></a> and later <a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/IAppExtension.html#stop()" title="Method in org.eclipse.emf.cdo.spi.server.IAppExtension"><code>IAppExtension.stop()</code></a>. The base
+form receives the application XML file, but no repository array; look repositories up through a supported
+container context only when appropriate.
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/IAppExtension2.html" title="Interface in org.eclipse.emf.cdo.spi.server"><code>IAppExtension2</code></a> adds <a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/IAppExtension2.html#startDynamic(java.io.Reader)" title="Method in org.eclipse.emf.cdo.spi.server.IAppExtension2"><code>IAppExtension2.startDynamic(Reader)</code></a> for each dynamically configured
+repository. The repository-configuration manager creates a separate extension instance for each dynamic start,
+passes that repository's XML, and calls that instance's stop() when the repository deactivates. A dynamic
+extension must therefore keep per-instance cleanup state and must not assume its base start(File) was
+called for that dynamic instance.
+<p>
+<a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/IAppExtension3.html" title="Interface in org.eclipse.emf.cdo.spi.server"><code>IAppExtension3</code></a> receives the initially configured <a href="../../../javadoc/org/eclipse/emf/cdo/server/IRepository.html" title="Interface in org.eclipse.emf.cdo.server"><code>repositories</code></a> and config file in its
+repository-aware start callback, with a matching repository-array stop callback instead of the base callback
+pair. It is the clearest choice for installing one listener/handler per configured repository. The array describes
+initial startup; later dynamic repositories have their own configuration lifecycle and do not appear in it.
+<a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/IAppExtension4.html" title="Interface in org.eclipse.emf.cdo.spi.server"><code>IAppExtension4</code></a> supplies a numeric priority: smaller values start first within their phase and stop in
+reverse order; extensions without it use the default priority. <a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/IAppExtension5.html" title="Interface in org.eclipse.emf.cdo.spi.server"><code>IAppExtension5</code></a> supplies a logging name and
+selects the early phase through <a href="../../../javadoc/org/eclipse/emf/cdo/spi/server/IAppExtension5.html#startBeforeRepositories()" title="Method in org.eclipse.emf.cdo.spi.server.IAppExtension5"><code>IAppExtension5.startBeforeRepositories()</code></a>. Early callbacks run before the
+repository configurator and must not use repository state. These are orthogonal choices; an extension can
+implement more than one variant.
+
+<h2><a name="LifecycleDiscipline"></a>2&nbsp;&nbsp;Lifecycle Discipline<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc04_ApplicationExtensions.html%23LifecycleDiscipline" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+Startup and stop callbacks run synchronously on the server application lifecycle path. Keep them bounded. Retain
+only the repository/listener/handler pairs needed for teardown. If setup fails after installing some listeners,
+remove the partial set in the start method's failure path: the packaged application logs an extension exception
+and continues, but does not call stop() as rollback for a failed start. On normal stop, remove those
+registrations before the owning repositories deactivate. Repository listener callbacks may run on the event
+delivery thread, so queue expensive work elsewhere. The contribution's predecessor attribute suppresses
+a competing extension implementation; it is not an ordering mechanism. Do not depend on internal repository
+classes merely because the packaged application uses them.
+
+<h2><a name="Examples"></a>3&nbsp;&nbsp;Repository-aware Extension Example<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc04_ApplicationExtensions.html%23Examples" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+This repository-aware extension notifies an application service when its session state changes. It stores every
+listener that it adds, unwinds partial setup if installation fails, and removes exactly those listeners on shutdown.
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_Examples_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">CreateSessionObserverExtension.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('Examples_1')" id="max_Examples_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_Examples_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_Examples_1" style="padding:8px;">
+            <code>
+            <font color="#7f0055"><b>return&nbsp;new&nbsp;</b></font>IAppExtension3()<br/>
+            {<br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>private&nbsp;final&nbsp;</b></font>Map&lt;IRepository,&nbsp;IListener&gt;&nbsp;listeners&nbsp;=&nbsp;<font color="#7f0055"><b>new&nbsp;</b></font>HashMap&lt;&gt;();<br/>
+            <br/>
+            &nbsp;&nbsp;<font color="#646464">@Override</font><br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>public&nbsp;</b></font><font color="#7f0055"><b>void&nbsp;</b></font>start(File&nbsp;configFile)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;}<br/>
+            <br/>
+            &nbsp;&nbsp;<font color="#646464">@Override</font><br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>public&nbsp;</b></font><font color="#7f0055"><b>void&nbsp;</b></font>start(IRepository[]&nbsp;repositories,&nbsp;File&nbsp;configFile)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>try</b></font><br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>for&nbsp;</b></font>(IRepository&nbsp;repository&nbsp;:&nbsp;repositories)<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IListener&nbsp;listener&nbsp;=&nbsp;event&nbsp;-&gt;&nbsp;sessionStateChanged.accept(repository);<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;repository.getSessionManager().addListener(listener);<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;listeners.put(repository,&nbsp;listener);<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>catch&nbsp;</b></font>(RuntimeException&nbsp;|&nbsp;Error&nbsp;ex)<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;removeListeners();<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>throw&nbsp;</b></font>ex;<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+            &nbsp;&nbsp;}<br/>
+            <br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>private&nbsp;</b></font><font color="#7f0055"><b>void&nbsp;</b></font>removeListeners()<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;<font color="#7f0055"><b>for&nbsp;</b></font>(Map.Entry&lt;IRepository,&nbsp;IListener&gt;&nbsp;entry&nbsp;:&nbsp;listeners.entrySet())<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;entry.getKey().getSessionManager().removeListener(entry.getValue());<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;}<br/>
+            <br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;listeners.clear();<br/>
+            &nbsp;&nbsp;}<br/>
+            <br/>
+            &nbsp;&nbsp;<font color="#646464">@Override</font><br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>public&nbsp;</b></font><font color="#7f0055"><b>void&nbsp;</b></font>stop(IRepository[]&nbsp;repositories)<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;removeListeners();<br/>
+            &nbsp;&nbsp;}<br/>
+            <br/>
+            &nbsp;&nbsp;<font color="#646464">@Override</font><br/>
+            &nbsp;&nbsp;<font color="#7f0055"><b>public&nbsp;</b></font><font color="#7f0055"><b>void&nbsp;</b></font>stop()<br/>
+            &nbsp;&nbsp;{<br/>
+            &nbsp;&nbsp;&nbsp;&nbsp;removeListeners();<br/>
+            &nbsp;&nbsp;}<br/>
+            };            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+<p>
+Contribute the extension from its bundle's plugin.xml with
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_Examples_2"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-xml.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">plugin.xml</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('Examples_2')" id="max_Examples_2" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_Examples_2" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_Examples_2" style="padding:8px;">
+            <code>
+</font><font color="#0000e1">&lt;plugin&gt;</font><font color="#000080"><br/>
+&nbsp;&nbsp;</font><font color="#0000e1">&lt;extension&nbsp;point=</font><font color="#000080">"org.eclipse.emf.cdo.server.appExtensions"<font color="#0000e1">&gt;</font><font color="#000080"><br/>
+&nbsp;&nbsp;&nbsp;&nbsp;</font><font color="#0000e1">&lt;appExtension&nbsp;class=</font><font color="#000080">"com.example.server.SessionObserverExtension"<font color="#0000e1">/&gt;</font><font color="#000080"><br/>
+&nbsp;&nbsp;</font><font color="#0000e1">&lt;/extension&gt;</font><font color="#000080"><br/>
+</font><font color="#0000e1">&lt;/plugin&gt;</font><font color="#000080"><br/>
+</font>            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+.
+
+<p align="right">
+<a href="Doc03_ManagedContainer.html" title="Backward to The Managed Container"><img src="../../../images/backward.png" border="0"></a>&nbsp;<a href="Doc05_CreatingAndConfiguringRepositories.html" title="Forward to Creating and Configuring Repositories"><img src="../../../images/forward.png" border="0"></a></p>
+<!-- <div class="help_breadcrumbs breadcrumbs_bottom"><a href="../../Overview.html" title="CDO Model Repository Documentation">CDO Model Repository Documentation</a> > <a href="../index.html" title="Category in CDO Model Repository Documentation">Programmer's Guide</a> > <a href="index.html" title="Category in CDO Model Repository Documentation">Developing Server Applications</a></div> -->
+
+<div class="copyright">Copyright (c) 2004-2026 Eike Stepper (Loehne, Germany) and others.<br>All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v1.0 which accompanies this distribution, and is available at http://www.eclipse.org/legal/epl-v10.html</div>
+</body>
+</html>

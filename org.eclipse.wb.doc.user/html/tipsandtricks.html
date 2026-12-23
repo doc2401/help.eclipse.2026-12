@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Asciidoctor 2.0.23">
+<title>Tips and Tricks</title>
+<style>
+P.Code {
+	display: block;
+	text-align: left;
+	text-indent: 0.00pt;
+	margin-top: 0.000000pt;
+	margin-bottom: 0.000000pt;
+	margin-right: 0.000000pt;
+	margin-left: 15pt;
+	font-size: 10.000000pt;
+	font-weight: normal;
+	font-style: normal;
+	color: #4444CC;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+	font-family: "Courier New", Courier, monospace;
+}
+H6.CaptionFigColumn {
+	display: block;
+	text-align: left;
+	text-indent: 0.000000pt;
+	margin-top: 3.000000pt;
+	margin-bottom: 11.000000pt;
+	margin-right: 0.000000pt;
+	margin-left: 0.000000pt;
+	font-size: 9.000000pt;
+	font-weight: normal;
+	font-style: Italic;
+	color: #000000;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+P.Note {
+	display: block;
+	text-align: left;
+	text-indent: 0pt;
+	margin-top: 19.500000pt;
+	margin-bottom: 19.500000pt;
+	margin-right: 0.000000pt;
+	margin-left: 30pt;
+	font-size: 11.000000pt;
+	font-weight: normal;
+	font-style: Italic;
+	color: #000000;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+EM.UILabel {
+	font-weight: Bold;
+	font-style: normal;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+EM.CodeName {
+	font-weight: Bold;
+	font-style: normal;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+	font-family: "Courier New", Courier, monospace;
+}
+
+img { vertical-align: top; }
+
+body, html { border: 0px }
+
+
+/* following font face declarations need to be removed for DBCS */
+
+body, h1, h2, h3, h4, h5, h6, p, table, td, caption, th, ul, ol, dl, li, dd, dt {font-family: Arial, Helvetica, sans-serif; color: #000000}
+pre				{ font-family: "Courier New", Courier, monospace;}
+
+/* end font face declarations */
+
+/* following font size declarations should be OK for DBCS */
+
+body, h1, h2, h3, h4, h5, h6, p, table, td, caption, th, ul, ol, dl, li, dd, dt {font-size: 10pt; }
+pre				{ font-size: 10pt}
+
+/* end font size declarations */
+
+body	     { background: #FFFFFF; margin-bottom: 1em }
+h1           { font-size: 18pt; margin-top: 5; margin-bottom: 1 }	
+h2           { font-size: 14pt; margin-top: 25; margin-bottom: 3 }
+h3           { font-size: 11pt; margin-top: 20; margin-bottom: 3 }
+h4           { font-size: 10pt; margin-top: 20; margin-bottom: 3; font-style: italic }
+p            { margin-top: 10px; margin-bottom: 10px }
+pre          { margin-left: 6; font-size: 9pt; } // color: #4444CC 
+/*a:link	     { color: #0000FF }*/
+/*a:hover	     { color: #000080 }*/
+/*a:visited    { text-decoration: underline }*/
+ul	     { margin-top: 10px; margin-bottom: 10px; }
+li	     { margin-top: 5px; margin-bottom: 5px; } 
+li p	     { margin-top: 5px; margin-bottom: 5px; }
+ol	     { margin-top: 10px; margin-bottom: 10px; }
+dl	     { margin-top: 10px; margin-bottom: 10px; }
+dt	     { margin-top: 5px; margin-bottom: 5px; font-weight: bold; }
+dd	     { margin-top: 5px; margin-bottom: 5px; }
+strong	     { font-weight: bold}
+em	     { font-style: italic}
+var	     { font-style: italic}
+div.revision { border-left-style: solid; border-left-width: thin; 
+				   border-left-color: #7B68EE; padding-left:5 }
+th	     { font-weight: bold }
+
+a.command-link {
+}
+a.command-link img {
+	border-width: 0px;
+	border-style: none;
+	vertical-align: middle;
+}
+
+pre code {
+	display: block;
+	border: 1px solid gray;
+	margin: 1em;
+	padding: 1em;
+	background-color: #F3F3F3;
+}
+
+</style>
+</head>
+<body class="book">
+<div id="header">
+<h1>Tips and Tricks</h1>
+</div>
+<div id="content">
+<div id="preamble">
+<div class="sectionbody">
+<div class="paragraph">
+<p>Here is a collection of useful commands to make you even more
+productive.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_directly_editing_widget_text_in_the_design_view">Directly editing widget text in the Design View</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>To quickly edit the text property a component, select the component in
+the <a href="userinterface/design_view.html"><strong>Design View</strong></a>, and hit the
+<strong>Space</strong> key to reveal an edit box in which you can set the component&#8217;s
+text property.</p>
+</div>
+<div class="paragraph">
+<p><span class="image"><img src="userinterface/images/direct_edit.png" alt="image"></span></p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_adding_multiple_widgets_of_the_same_type">Adding multiple widgets of the same type</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Multiple widgets of the same type may be added to the
+<a href="userinterface/design_view.html"><strong>Design View</strong></a> by holding down the
+<strong>Ctrl</strong> key when selecting the widget in the
+<a href="userinterface/palette.html"><strong>Palette</strong></a>.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_editing_properties_of_multiple_widgets_at_the_same_time">Editing properties of multiple widgets at the same time</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>When multiple controls are selected, all of their shared properties are
+listed in the <a href="userinterface/property_pane.html"><strong>Property Pane</strong></a>. If
+not all the selected controls have the same value for a property, the
+property editor in the <a href="userinterface/property_pane.html">*Property
+Pane</a> will be blank.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_configuring_the_palette">Configuring the Palette</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>The <a href="userinterface/palette_manager.html"><strong>Palette Manager</strong></a> dialog
+allows the toolkit-specific palette to be fully configured. Categories,
+and entries may be added, edited, rearranged and removed.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_editing_advanced_widget_properties">Editing advanced widget properties</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>By default, the <a href="userinterface/property_pane.html"><strong>Property Pane</strong></a>
+displays normal properties. To edit expert properties (shown in
+<em>italics</em>) click the <strong>Show advanced properties</strong>
+<span class="image"><img src="userinterface/images/filter_advanced_properties.gif" alt="image"></span>
+button to reveal them.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_reverting_a_widget_property_to_its_default_value">Reverting a widget property to its default value</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>To quickly revert a property to its default value, select the property
+in the <a href="userinterface/property_pane.html"><strong>Property Pane</strong></a> and hit
+the <strong>Delete</strong> key or click <strong>Restore default value</strong>
+<span class="image"><img src="userinterface/images/properties_default.gif" alt="image" width="16" height="16"></span>
+button.</p>
+</div>
+</div>
+</div>
+<div class="sect1">
+<h2 id="_hiding_code_from_the_parser">Hiding code from the parser</h2>
+<div class="sectionbody">
+<div class="paragraph">
+<p>Code can be hidden from the parser by enclosing it in
+<a href="preferences/preferences_code_parsing.html">code hiding tags</a>. This
+can be useful, if you need to add some complex dynamic code to your
+layout that can&#8217;t be parsed by the tool.</p>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>

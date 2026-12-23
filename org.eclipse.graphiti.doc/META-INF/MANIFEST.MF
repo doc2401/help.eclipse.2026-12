@@ -1,0 +1,3676 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %pluginName
+Bundle-SymbolicName: org.eclipse.graphiti.doc;singleton:=true
+Bundle-Version: 0.19.4.202605180746
+Bundle-Vendor: %providerName
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.help;bundle-version="[3.6.0,5.0.0)",org.ecli
+ pse.graphiti;bundle-version="0.19.4";resolution:=optional,org.eclipse.g
+ raphiti.export.batik;bundle-version="0.19.4";resolution:=optional,org.e
+ clipse.graphiti.mm;bundle-version="0.19.4";resolution:=optional,org.ecl
+ ipse.graphiti.pattern;bundle-version="0.19.4";resolution:=optional,org.
+ eclipse.graphiti.ui;bundle-version="0.19.4";resolution:=optional
+Bundle-ClassPath: .
+Bundle-RequiredExecutionEnvironment: JavaSE-17
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/package-tree.ht
+ ml
+SHA-256-Digest: fa4HCCeSto11hdM0q398IBe43rj6/KAYcCD4dP1149A=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/package-summary.html
+SHA-256-Digest: GBd/7FmOOANMEj6RmS0PpesVVytTXoeVfG/Ar7piCpE=
+
+Name: javadoc/overview-tree.html
+SHA-256-Digest: yVXks2huD+AxQ3CF41wjVRunmS6aIZReqjCuii1hHcY=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractPrintFeature.ht
+ ml
+SHA-256-Digest: DWxdUGQbYg5J8GPy5zzv55FdOAD2oCP10A1K8PbRRHA=
+
+Name: javadoc/org/eclipse/graphiti/internal/features/context/impl/base/P
+ ictogramElementContext.html
+SHA-256-Digest: hwkVMynHAuAxay88B5pOKBdDQzdJ3e7av6eS7RjQ/pI=
+
+Name: javadoc/org/eclipse/graphiti/palette/impl/ConnectionCreationToolEn
+ try.html
+SHA-256-Digest: GqzcshbPcTGZR08QSFb3BK+w/d+NMb5TeAf6AUSEw5Y=
+
+Name: javadoc/org/eclipse/graphiti/palette/package-tree.html
+SHA-256-Digest: C+8uGI15NOwLG0W/m6WEGOPBBR2NvC6RMYHoMZ9F57o=
+
+Name: javadoc/org/eclipse/graphiti/services/ICreateService.html
+SHA-256-Digest: A1OHdVNz9Rv+sMbKjqIsM/MCzmp4S8H1ILQJ9F/SCM0=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ITargetContext.html
+SHA-256-Digest: U/OwDMu8GHkKRFM2gzjk/kcII80sbNSMPScQwUjc36U=
+
+Name: javadoc/org/eclipse/graphiti/func/IDirectEditing.html
+SHA-256-Digest: HB29BB9vig61wxCemqKS3K+mxLDPFChJaqEdS61wExI=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractAddFeature.html
+SHA-256-Digest: 5QfiEtT3jL7PTjk+jLmDG7lWv7AGG2aVRad2c3YHBqA=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/ILinkCreationInfo.htm
+ l
+SHA-256-Digest: uo/9TY4rSOcyiMXCg4hym4Fe2tgkZiQLYSH6qY2yygQ=
+
+Name: resources/docu/gfw/visio/ecore-editor-example.png
+SHA-256-Digest: oELdH5lmPFqIGoKZ8aLH6z0GYrBdNnGf77e8dsM2cV8=
+
+Name: javadoc/org/eclipse/graphiti/tb/ISelectionInfo.html
+SHA-256-Digest: PbbqVTnTtMqX00F90PWh+OufbnYcN4zUAZdwdDm7o0c=
+
+Name: resources/docu/gfw/dark-feature-processing.htm
+SHA-256-Digest: 6sP0Bc92H5lnuj5IlX8ltD+2GXP8GFRi25c7f/DRm6s=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/StructureMappingGrid.
+ html
+SHA-256-Digest: +rLLA/KdgLIZcdjoxfvg2y1EKM+4yZNcJSua7M+dZLg=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/Font.html
+SHA-256-Digest: JQB3wmRq3Cagy18N4QG0DJLppDSNbq+Wet/sk47ull8=
+
+Name: javadoc/org/eclipse/graphiti/features/IFeatureProvider.html
+SHA-256-Digest: CEfA4GsftzhUeTZPtH83nSFU/ZyOP8E76o9pDZ+z0Ro=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/ICommand.html
+SHA-256-Digest: +M2MMm/ne7qi2H+D9GjxrLoElCgr3erJPZ1tYiJNrbc=
+
+Name: javadoc/org/eclipse/graphiti/internal/package-summary.html
+SHA-256-Digest: IupIMcv7I0Hrpf2Au3Wvij9/Kdq3eUnjG6WH3SaX0Sk=
+
+Name: resources/docu/examples/Filesystem.htm
+SHA-256-Digest: NB32lXv7Ui2DSdpfvkzhkwNNNRlhrwlqCz3WLkRDU+c=
+
+Name: javadoc/org/eclipse/graphiti/ui/print/package-tree.html
+SHA-256-Digest: RGcGcsOaW3oTWIB9NWI7y+RVxmm1/Xd+VbfCrKvtnAQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/GFHandleHelpe
+ r.html
+SHA-256-Digest: n/MMm34IpzC/gfY3hUYvAHbFwlUfVf2MaTHcKj4Z95A=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/GraphitiInternal.ht
+ ml
+SHA-256-Digest: TTVxRgtCU3aw1wh8p9uQ2Oqpn86vOw/APHAogrfAmE4=
+
+Name: javadoc/org/eclipse/graphiti/internal/ExternalPictogramLink.html
+SHA-256-Digest: P2vyjfwyLPIOzSsiM6SjVTOcRVCBoLdLGGGP7k8oQBw=
+
+Name: javadoc/org/eclipse/graphiti/pattern/UpdateFeatureForPattern.html
+SHA-256-Digest: 6Zspdml5JAf/kIrRzaEDfjXQeB5f7sYoPoeXU0v10sE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/DiagramChangeListe
+ ner.html
+SHA-256-Digest: xvYvXqEwp2G5/G1qlFBjx5wA9Hom94XmF3G0eOfiM9c=
+
+Name: javadoc/org/eclipse/graphiti/internal/pref/PreferenceInitializer.h
+ tml
+SHA-256-Digest: ekae1F7dDs3WkJL0rPeuYTgsyS5bw02a2cE0AcaWfUg=
+
+Name: resources/docu/gfw/create-feature.htm
+SHA-256-Digest: W9RY/Nuy5KzChVcLiy21jO6u1rl6ZkjbUuQpQtWwf3E=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/FeatureExecutionHa
+ ndler.html
+SHA-256-Digest: 0KJkZs4+CNdg5yapIqFa3QQYs9XyiGaIZ9MIEMmw7RU=
+
+Name: javadoc/org/eclipse/graphiti/tb/package-summary.html
+SHA-256-Digest: lPJ3T9nUX88Hj58/GtZeGwOqgjY7SU4jiOm0UUIHPDI=
+
+Name: javadoc/package-search-index.js
+SHA-256-Digest: E8JT4uHwf8VR9/k+RHs5d4INlU62PXYsuKYsRXGoVgM=
+
+Name: javadoc/org/eclipse/graphiti/func/IReconnection.html
+SHA-256-Digest: RtcV4bWopcss1T2iVvGKuTGshDXtVyT1gF/ub224chI=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/EllipseImpl.html
+SHA-256-Digest: Y9+BquLpi8S4CGLaYcxk5E+FhKDvGLtgf8VShFQpGnY=
+
+Name: resources/docu/gfw/default_values.html
+SHA-256-Digest: avUx1AqoB7GmRhtfk6yNIamm4Y8SqHDWnnmWN0Mq7iU=
+
+Name: javadoc/org/eclipse/graphiti/internal/features/context/impl/base/D
+ efaultContext.html
+SHA-256-Digest: uqSl1HdtnfpnW9+Vnfy5zqDZi56PYJdwTp8Gmz/iJvg=
+
+Name: javadoc/org/eclipse/graphiti/palette/ICreationToolEntry.html
+SHA-256-Digest: 8l+DH1UWga0+BMFz4BKRmk55LqflcMRGBztik7KIqAY=
+
+Name: resources/docu/gfw/visio/new-graphiti-project.png
+SHA-256-Digest: +Ad/nHNKWGicWwMPUQyzakAl9pDfYJerw0iLT7wx3ZQ=
+
+Name: resources/docu/Legal.html
+SHA-256-Digest: WGuZ2FNssPp+1wlyy7ixEYJ6zdMiQiHal11kzIp5ZC8=
+
+Name: resources/docu/gfw/visio/palette-stack-2.png
+SHA-256-Digest: RcUtiyBbQQeVWPU9IHqasw7Ome25oPf4SfA1qwpNtYE=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/PrintContext.ht
+ ml
+SHA-256-Digest: cMBw41Acf0GD7f3vC3eDNWPwHD/9wWSZvOAIWzqyD8E=
+
+Name: javadoc/org/eclipse/graphiti/tb/AbstractDecorator.html
+SHA-256-Digest: w8wWLPq4PPqEsq0kkwRE19Jp8pz+HzpIleKzukKIPwk=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/GraphicsAlgorithmI
+ mpl.html
+SHA-256-Digest: Cb/Mxe2/roK4/KakhEp8LmSPzfoq6WqK2ElX12wb818=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/package-summary.htm
+ l
+SHA-256-Digest: vGueOF+tyKKtfqFDXexxVvzQa37Fv/hfCe92750wVZ8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/package-tree.html
+SHA-256-Digest: ds7H1tsv/gHgBCE7J3j/oxRjwl8d1rpZFI9PCAO6w6Q=
+
+Name: javadoc/org/eclipse/graphiti/internal/datatypes/impl/package-summa
+ ry.html
+SHA-256-Digest: xIlCQaPGA5Wo2w3jmjU8aGh8KI8jPNl/Njjn+Aczs3A=
+
+Name: javadoc/org/eclipse/graphiti/func/IDelete.html
+SHA-256-Digest: t6WQR6UxV37Nm0sI+RbDUKPoeqN20AvVlyP+rbkfawY=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFAbstractPointLi
+ stShape.html
+SHA-256-Digest: 6B3GmV6AbLMO+Pwq31+C9ChR0beR+oxEyYcII7UCF00=
+
+Name: resources/docu/gfw/remove-and-delete-feature.htm
+SHA-256-Digest: WpiazWpMxatEc9NrQpzg61amMrVEYCmVIsJTLZjD45A=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ISaveImageContext.ht
+ ml
+SHA-256-Digest: Qyi9cDKZtFZTQICovcpSHwW5i2Ba3ro2z23vRWuzNpU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFMarqueeSelection
+ Tool.html
+SHA-256-Digest: WXVRVqLX26M/4f3Gbcocou+Uj5pxIdzp5Ie3OTtUQE0=
+
+Name: javadoc/org/eclipse/graphiti/ui/features/DefaultDeleteFeature.html
+SHA-256-Digest: lyMVbUWAJBu9p19QgL8mcn7gJmxQbOzzjBp1Z7v+6SQ=
+
+Name: resources/docu/gfw/visio/reconnection-1.png
+SHA-256-Digest: WuP0hvi5G9tvE7gE/N0SMwlltV98bqRVuMJXBK2Hp6k=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/MoveConnectionD
+ ecoratorContext.html
+SHA-256-Digest: Cnp16y1P6L/vbpocTUiTWzNegNCBw0l8H4pMtElogxY=
+
+Name: javadoc/org/eclipse/graphiti/features/IFeature.html
+SHA-256-Digest: FNTPnnB+SIARBjfY7o03wMCLQHxTnpTLfmxLDM73Wuo=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/AbstractCommand.h
+ tml
+SHA-256-Digest: E7LGpghPTqUO2KpAMTMzWmU8mZs9Yx05SFmRgTmvxuE=
+
+Name: javadoc/org/eclipse/graphiti/pattern/id/IdPattern.html
+SHA-256-Digest: 1BOq0Q51VpdGk+njTG1ysEJ2kpOnfXgifSYCmZ0b+Og=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GefOnEmfCommand.ht
+ ml
+SHA-256-Digest: VLrejAd61fZn45onnun72Pb9Z7uZra7Tjh5i7H/cKCU=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/FreeFormConnection
+ Impl.html
+SHA-256-Digest: qNo6NhXK2rFu0byke6fx4L0Yf5spxTynq2I71JyDiOI=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IRemoveBendpointCont
+ ext.html
+SHA-256-Digest: 4i54qIucSdL/dvmRACgDOOeYbKMn4P/XXE3j9hNx2qY=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/impl/CreateServiceI
+ mpl.html
+SHA-256-Digest: qbdKu66C6yu/Nu13QvuDDWGSpPCmN95AfQ1hYAMCnbE=
+
+Name: javadoc/org/eclipse/graphiti/palette/impl/StackEntry.html
+SHA-256-Digest: SG4z3dqY8mNjQ4TmVbJHBXdbalL8TcPXy4iXxJG4Wiw=
+
+Name: javadoc/org/eclipse/graphiti/features/IResizeConfiguration.html
+SHA-256-Digest: xifFCsL2fOwxzcFGKGWD6cUS2ecRbhfhSyeSIlThcfA=
+
+Name: javadoc/org/eclipse/graphiti/util/ILook.html
+SHA-256-Digest: tKP3JcUfbhsly8a4lWIxq9FQtHp0p4NHzXqc7/W7g4I=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IAddBendpointContext
+ .html
+SHA-256-Digest: VRl3BFllXvQ3O5xj91Pir2MmwPH3mFxiXtvXX7RBiFE=
+
+Name: resources/docu/NaNimages/CallbacksConnection.png
+SHA-256-Digest: ARq8LZVsakQl581UuHXMsdYvzbu+LJjpG652t3SzGDU=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/DefaultMoveBendpointFea
+ ture.html
+SHA-256-Digest: NhfiNnzBbhA0dIc4phlpV/nzeVWGKarROk2qoiypByA=
+
+Name: javadoc/org/eclipse/graphiti/internal/contextbuttons/AbstractConte
+ xtButtonPadDeclaration.html
+SHA-256-Digest: c8eAgRQBBUa6qyO/xMTrc+552wJz2OWHgZAjF+q1fUw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/ReconnectCommand.
+ html
+SHA-256-Digest: p8gp3ha3md6LupDZh9WDUQOp/5WuahKl2wETfUB40eI=
+
+Name: resources/docu/gfw/visio/polygon-rounded.gif
+SHA-256-Digest: AYQvxasxjHnLROLRnpCOllPClQTX0Nc+KfiW7FC/8MI=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/package-summary.ht
+ ml
+SHA-256-Digest: XGlb2JY8ldXD/Iw+L6tAIF/DOrn2nqMNq8ZD/tYd0QQ=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/GenericFeatureComman
+ dWithContext.html
+SHA-256-Digest: cJY6t44rMDZ8ftkKjAUwBV8ylxFml3QMXY4Y+OFR2/I=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/DefaultEditPolicyF
+ actory.html
+SHA-256-Digest: IUnhlMyI8CTw37/Dq9EMmMMwcgLQHDPBcCRdvRjN+Hc=
+
+Name: javadoc/org/eclipse/graphiti/ui/features/package-tree.html
+SHA-256-Digest: dm2dtsFOAKummR7vp9mnAGMWZH+NpZtS84zFkvT1HWM=
+
+Name: javadoc/org/eclipse/graphiti/ui/platform/package-summary.html
+SHA-256-Digest: F0f+ssXlCV4CBFMXAPrAN8CPVDTKeOzD2iZ0oSdbKng=
+
+Name: javadoc/org/eclipse/graphiti/features/custom/AbstractAsynchronousC
+ ustomFeature.html
+SHA-256-Digest: KBLCcEQdKAoj1OY/EzF3KLgVubgaFWJQwpcHgILKVdo=
+
+Name: javadoc/org/eclipse/graphiti/func/IProposal.html
+SHA-256-Digest: LILODdCcaRwIeatWiNok1uDu5FUdtucQhjeo3ChiIB4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/directedit/TextCell
+ Editor.html
+SHA-256-Digest: gZEmclM8+3AWO2OVYAKUGd8JyUYXEyJwFbdtWxvEDfY=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IConnectionDecorato
+ rEditPart.html
+SHA-256-Digest: QycDWrJ/Ij9QycilrYFJMs7gja0PhGIrjunymFpSmHk=
+
+Name: resources/docu/gfw/drill-down.htm
+SHA-256-Digest: 5aM/T4tOqRcH6wCJ5xvpSVPcAAiQpMItbdhdCm++UOs=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ReflectionUtil.html
+SHA-256-Digest: KzWyCo0yH4SNw7jldplQcnrDtRRDqwraQkcG93kJwBk=
+
+Name: javadoc/org/eclipse/graphiti/platform/IPlatformImageConstants.html
+SHA-256-Digest: rkli5sPpJHjEAkMoBAwtX6+nFxdkvcx3p8s2AemH49g=
+
+Name: resources/docu/gfw/visio/user-defined-gradient.png
+SHA-256-Digest: iJKdlj2iQ9PzgT++/70DDVoqkACcfoMlcujavl188IA=
+
+Name: javadoc/org/eclipse/graphiti/pattern/FeatureForPatternDelegate.htm
+ l
+SHA-256-Digest: VueOaGkkW+yD9QmrIkYM1pPwgkEHia/+1rpYOWWB+wU=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/CompositeConnection.htm
+ l
+SHA-256-Digest: EpZZiMzs4DGxwXcZOv+Zv672Op+pokYnLqWAewUs1s0=
+
+Name: resources/docu/NaNimages/PluginWizard.png
+SHA-256-Digest: SUbRax1QSGfCq6kco3SUTeoVHEZ28gcFI6RCbO8ms3Y=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/gef/ZoomManagerWithA
+ nimation.html
+SHA-256-Digest: hRc6iWMMjx/JTIynJsYMF+W0FEjOHNNOWCgIp/i2lUk=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/fixed/package-tree.html
+SHA-256-Digest: DN2hl4W4BQOeWoxwm94lGXPgameSuI0IbWfI1HsBszk=
+
+Name: javadoc/org/eclipse/graphiti/dt/package-summary.html
+SHA-256-Digest: Q2r3FK6ke5Q4xeKISUhV480mU/qzbEc4U57/QDNjIik=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/config/IEditPartFactory.h
+ tml
+SHA-256-Digest: fxcvzKUZD9ufyNICXR60tSxrfM1lkvWzuH3TCD7gD/s=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/BendpointEditPolic
+ yFixed.html
+SHA-256-Digest: +NMV6MvtmNNmv6LyBz38tEmzQTalZEcc0Hzi3HpkbXo=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFAbstractShape.h
+ tml
+SHA-256-Digest: 7y+ke7DRMMItJZw8vkI7lwkQzrwiQNtcDTw9CL2b2cc=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/TextStyleIm
+ pl.html
+SHA-256-Digest: QEqwKoOuvauqFM/AKwdORKj/imx0LrRZsArX9nH33Eo=
+
+Name: javadoc/org/eclipse/graphiti/notification/package-summary.html
+SHA-256-Digest: wZq5dSKe6nUQUPCcV+/GsiYm+3e5GdQdZgCoPifqhX8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/package-summary.h
+ tml
+SHA-256-Digest: /NA/LrW/8+0OhogknLXMIgaqgUcGox+6qRN1Xm0KI0c=
+
+Name: javadoc/org/eclipse/graphiti/pattern/RemoveFeatureForPattern.html
+SHA-256-Digest: oH/C6imQefsHHLq9TcBS7lBwIYEjg7KgW6PhIUkruTo=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractDirectEditingFe
+ ature.html
+SHA-256-Digest: /77Gi3DptOtDaWtfQKPMT/gKhO4PKFnKt0xEpZvAmuA=
+
+Name: javadoc/org/eclipse/graphiti/internal/pref/package-summary.html
+SHA-256-Digest: S9hQr2ZooZ6o6CYJ/7BTEq84cXWlS7zwStPoUjXBzUU=
+
+Name: javadoc/org/eclipse/graphiti/internal/datatypes/impl/package-tree.
+ html
+SHA-256-Digest: 7ke5S2zXCgM79rzVR7maBCBYkuKUbUc9N9sf3RywHn0=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/CopyContext.htm
+ l
+SHA-256-Digest: +1oqLhJbBy1KTPnUH4q2zxQ/PUq2ky89hdFWcVmavd4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/print/PrintFigure
+ ScaleableOperation.html
+SHA-256-Digest: 3AT0xglNZfHt2ByjOKlpGrzrLsFhJC9XOTF5yYIJXpw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFDragConnectionTo
+ ol.html
+SHA-256-Digest: l64KPJA6ce1Cw5aGyVfByz5DsEiG+9kDU/m3MFQyiyo=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/DefaultResizeShapeFeatu
+ re.html
+SHA-256-Digest: /k25UMC1X6NAbLCRHUs6n9nEuBprQBJ1715b/eQAdLk=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/ShapeEditPart.html
+SHA-256-Digest: r415+Dqkmk648x3TqE0l+jjncYXQGafd8X2ey0K3CAM=
+
+Name: resources/docu/gfw/visio/palette-compartment.png
+SHA-256-Digest: 3V0ZsF+tGw5wF8+EILeL315f6EJMJx7mzS2+APRNrLo=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/LineSeg.KeyPo
+ int.html
+SHA-256-Digest: aOIHL4rDDlj2oqiuQ+bMIacUjgru7OskIKKbW2ScKEo=
+
+Name: javadoc/org/eclipse/graphiti/pattern/ReconnectionFeatureForPattern
+ .html
+SHA-256-Digest: G4CPvTzJhr7HKG1WA/J+z5t8mF0ECWTTpEmNEtuVFlU=
+
+Name: resources/docu/gfw/visio/reconnection-2.png
+SHA-256-Digest: t016+FtJy7UFwizgLNXf1vzzvR1Y4oGXJuKBkpAHNOA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/directedit/ContentP
+ roposalListener.html
+SHA-256-Digest: dLURHo/og6m4Kp294L822lV8jjKbxHGeWVz3HlWU2vY=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/feature/package-tree.html
+SHA-256-Digest: wV+aMKSqleU56NDClHMHPw1JZj39LvmNarPoM7v6Tts=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/print/DefaultPrin
+ tPreferences.html
+SHA-256-Digest: 1NmAItWTNb6ded0eDmOtR4n3j1IkrMcTJ4RK+VHj9W8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/impl/CommandServ
+ ice.html
+SHA-256-Digest: nu9OKKQlFDrHclzn4o9PwRNvGYLTOerklSCdvklHTyc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/contextbuttons/ContextBut
+ tonManagerForPad.html
+SHA-256-Digest: 06TJgI4D6VJiL3I39u+HGJvMianx4aHNhybK6cUtHZ4=
+
+Name: javadoc/org/eclipse/graphiti/features/package-summary.html
+SHA-256-Digest: 4EHwTC3tEj2sJn+GKjDDSWPtKDCn3WPlezc7SZ5ijek=
+
+Name: resources/docu/gfw/visio/eclass-editor.png
+SHA-256-Digest: 53LFe274vkVaZ2794obp8zRwSGLwOOuzSBsZ7YUEmvo=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/Polyline.html
+SHA-256-Digest: pZ/TbXRq+XGvoKfEprZ3UOiwvxhNlXiEvzvW0zt5Ulg=
+
+Name: javadoc/org/eclipse/graphiti/services/ILinkService.html
+SHA-256-Digest: oe5pF+DdxF6eN3+auwTChZ9gc5dCLv+gzYP8PlxRakk=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IBendpointContext.ht
+ ml
+SHA-256-Digest: gFqaF1nZe75sIH+w6Z54mrFBjQ6i9O0qIll96ODj9Zs=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/IDisposable.html
+SHA-256-Digest: tZEj651/O3fHpJsD+CfmPEGecqqIzx2bu64kcE4Flto=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IPictogramElementsCo
+ ntext.html
+SHA-256-Digest: yeDTEZkEvRPXOMphpRMMVM57XLOG0lHrqz3qRBOjuog=
+
+Name: javadoc/org/eclipse/graphiti/util/PredefinedColoredAreas.html
+SHA-256-Digest: hDPtx8YYXOeX3cq0u9C/Ewb+s+AIt9JrMQ/YJ/oGKGQ=
+
+Name: javadoc/org/eclipse/graphiti/tb/ContextEntryHelper.html
+SHA-256-Digest: 45HUJV1le8g/zb0OSqb3pX4pwa8+wSFT7/vegdrtjLM=
+
+Name: resources/docu/gfw/visio/predefined-eclass.png
+SHA-256-Digest: KK2iLPfNFxHtgZDLvcsz/e40//tznwuoAuJHfVr3tJ4=
+
+Name: javadoc/org/eclipse/graphiti/features/IPasteFeature.html
+SHA-256-Digest: C/9xn896aMDWd6xg60h2/sF7RnsGPoE19eni8QjnvpI=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFText.html
+SHA-256-Digest: t4WsP10rkkhCXbuO1RcfzD/9fjY75IkNdBme1gJBzUk=
+
+Name: javadoc/org/eclipse/graphiti/ui/platform/package-tree.html
+SHA-256-Digest: V4BcrtsVe6XBBXb4R4wOZWRwoCMfnJQPtquGh/VoJPQ=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IMoveContext.html
+SHA-256-Digest: eW8pksmH9qLTg/Ubd5mukgA0P4i0IqiCfLdIXS/tAgY=
+
+Name: javadoc/org/eclipse/graphiti/datatypes/IAdvancedDimension.html
+SHA-256-Digest: 10TDRfTkCmabbE2rB/QElqXPpM3qdPc6QHVmmRjmQkM=
+
+Name: resources/docu/gfw/copy-and-paste-feature.htm
+SHA-256-Digest: m2pBTnx56hFE/xNQdn78RvzTv+dkDVUfznUSFNzb8+U=
+
+Name: resources/docu/gfw/visio/anchor-chopbox.png
+SHA-256-Digest: B33FDV7AHyvjDzPi90SoqLtRXH9AcyOGdeSfM+q2uMY=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/GradientCol
+ oredAreasImpl.html
+SHA-256-Digest: CyYe/vTgX7m+oTDO8bwFHa008WrC/t7m0rf4Yvguz/c=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/PopupMenu.html
+SHA-256-Digest: KJds+Tlt41TPtKOtyCPip3lgG6VjmQVYXfDHUA/70GI=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/util/package-summary.ht
+ ml
+SHA-256-Digest: hxZPc8J2JCdbo0SAIfS9HxKmsOF7FUjZcDb0MmHKKl8=
+
+Name: javadoc/org/eclipse/graphiti/palette/package-summary.html
+SHA-256-Digest: m5kekhsYn75W+Jrstyj6V1wWnAQAUSDjvQXo6FYSnyU=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/RoundedRectangleIm
+ pl.html
+SHA-256-Digest: NtVcsbIZ19NPXbGA2E6HVf4pxH0I+h8R4ZjL085jGxM=
+
+Name: javadoc/allpackages-index.html
+SHA-256-Digest: FAFrOkEWfyBkPtP1PQF4p1DLAUfQqN38vtrh08SV6lk=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/impl/package-tree.h
+ tml
+SHA-256-Digest: ZP3HKqXUICFKi1wIOeixOI92KGNUguKET/+o5IzrYy8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/package-tree.html
+SHA-256-Digest: R+mIa3iZQdlPw3Hj0tLsIFMtJvT/oSSBucN0KbqaTmg=
+
+Name: javadoc/org/eclipse/graphiti/notification/INotificationService.htm
+ l
+SHA-256-Digest: Osq3fXFEbmV7AGwMk+sLPncoQkqc8uMOOtL7kOn3EyU=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IResizeShapeContext.
+ html
+SHA-256-Digest: K22J9tYkAiKtnUF1ewcGqJpL+Hcs9rdTGQYB0u+KLAA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/IGefService.html
+SHA-256-Digest: GnFDBMOWecDPcRhIDZaP9aQTtLMRllYVJ3gHSHeKyqI=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/FeatureCommand.html
+SHA-256-Digest: 5BqwurJF3g0RUfUInFfuyaU3kT37xmEvZCmuf9QQd7w=
+
+Name: javadoc/org/eclipse/graphiti/services/IGaCreateService.html
+SHA-256-Digest: Yg+MhZ24/j05tp9IEjHviqzk+vD+K5AqwlLLp9ERK0g=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/IResourceManager.html
+SHA-256-Digest: pcSXuRnojGQWaTnF3V638EHJQvAvaQU04nxz44+u+IU=
+
+Name: javadoc/script-dir/jquery-ui.min.css
+SHA-256-Digest: qwHx5dlR+c+l/thNNwBLowck0L783h1rb87fcEGTYkQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/ContainerShapeEditP
+ art.html
+SHA-256-Digest: SHcbQloy570WITdaTGykCHp+rVNh9SGBSR+Orvr/JIM=
+
+Name: resources/docu/gfw/selection-behavior.htm
+SHA-256-Digest: vuW/qXAWhON8eTtJkIL9cOCTwNJp7nW4wbMMQVUYicw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/directedit/package-
+ summary.html
+SHA-256-Digest: wwgXpGFai30AhW/icId+feTPILNIfPETY0aUDz8eveM=
+
+Name: resources/docu/gfw/visio/rendering-area-2aa.png
+SHA-256-Digest: 3w1OU1fmLvXuiV3uyDkoD0HoH8EFfVDJZNjWP20jnZU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/RefreshPerformance
+ Cache.html
+SHA-256-Digest: SDQErtIZ9oAqliKOtpjt+Fxn1th71y6IoxElnHFydx0=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/Orientation.html
+SHA-256-Digest: CnFoARMoRtfIgQKZU3gnA0mIB+908bBvPgcpCyrXqc8=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/SaveImageContex
+ t.html
+SHA-256-Digest: rX+JSiBuUHQOjK+JURLZ3dunBi8975LQ7kAtDy2LXUg=
+
+Name: javadoc/org/eclipse/graphiti/util/ILocationInfo.html
+SHA-256-Digest: DuWe6x8dnUauXkGRhXDcHxKzwUJ73csVphrvROWA/0c=
+
+Name: javadoc/org/eclipse/graphiti/platform/AbstractExtension.html
+SHA-256-Digest: vbW7tm4VXsT9Z9UOrouNcuxcyndOlK/v+mnbcKwjiLI=
+
+Name: javadoc/org/eclipse/graphiti/pattern/id/IdLayoutContext.html
+SHA-256-Digest: V3qeFtg71mfexcLcxJFye2/sbYhRtfruS23PZOuu2+s=
+
+Name: javadoc/org/eclipse/graphiti/features/IPrintFeature.html
+SHA-256-Digest: kQdxXRBYi5lH2BxJG9TjY5TAJRnrJ7QIvZQvruwy4/o=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/AlgorithmsFactory.html
+SHA-256-Digest: yTqA4qGwoICgyTdTYveaC9MYazDKjhyROPPusLC9F2E=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFPolygon.html
+SHA-256-Digest: ZqlcVa5uOJMFwzS7yvqyIA2M9Dwn70AzKgZtTNlrxmg=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/AlgorithmsPackageI
+ mpl.html
+SHA-256-Digest: NQwfoXlGw4FaRqcW02CtdYNi14YnQN3t+cyZEdhiLzk=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IReconnectionContext
+ .html
+SHA-256-Digest: luTdwfBXoOUmFjQK/RSGJX0t3o3UsSQcRwcdkpTlEeQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/print/AbstractFig
+ ureSelectionDialog.html
+SHA-256-Digest: KApqW5EylWuyqAjL8X93yMY2d/F/cRscCOqb6gMjNJI=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/PointImpl.h
+ tml
+SHA-256-Digest: 2edUE5y1ZNqT4xDHrb/IP7xbxC5yuvImUgiAEPBMBEg=
+
+Name: javadoc/org/eclipse/graphiti/dt/IDiagramType.html
+SHA-256-Digest: 8C1F3LatvLGGSd0Ex7PBgO+udru01nvkaUUICCsUeNI=
+
+Name: javadoc/org/eclipse/graphiti/internal/util/AbstractTracer.html
+SHA-256-Digest: J1OZEj5olZCz8ievZItaWHg2S6EgSXhajLCH4IpBtdA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/DoubleField.html
+SHA-256-Digest: VrHZSlUHTJdebm+sXFBCMKwyA1GIEFO7ihJzflmHN4o=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/requests/GFDirectEditRequ
+ est.html
+SHA-256-Digest: dRwC99RlLPd+R2nWySHvqkl71wqBUBmW4HNBfVr5it8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/GFBendpointHa
+ ndle.html
+SHA-256-Digest: uU9cMIfi+i0q8Ttr0FUEHFT2tJ9TjuKfnBrU+fZ/Fmg=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/StyleImpl.h
+ tml
+SHA-256-Digest: BRHoNGWhoF58ckCZwgFEhOrjum6TBJhsQxYAVHPSoFw=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/package-tree.html
+SHA-256-Digest: BshoxMoJxBhrmVtpyHilDdCJjlZuqrsGalPPNpfy0rs=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/FreeFormConnection.html
+SHA-256-Digest: 3qmfLz9iM+l6cNAQ5WI6KW1zAWqPJSgELk/YlM1b9/w=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/IResourceRegistryHolder.h
+ tml
+SHA-256-Digest: 7AvIC6iHayMWjiZK8kqImXNuo5VXreS4jO5Si3PlStA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IDiagramEditPart.ht
+ ml
+SHA-256-Digest: 8bhhmmHubsu45rdZW0upTpGcjFZThHUiGy8Q+PulVHg=
+
+Name: javadoc/org/eclipse/graphiti/services/package-tree.html
+SHA-256-Digest: LrjKrz3teEegvvFDWGcR+qioEkMBfu28iIraaZxJKGU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFMarqueeToolEntry
+ .html
+SHA-256-Digest: vA0XtumrFpsYTQDT+pi4c38qHWBjjRUgPuVGC9Ds6jc=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/package-tree.html
+SHA-256-Digest: S6LXGGyFYvWQruT8sCz9ME4DSwzIeFzIoldTWgHzDGs=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/DiagramImpl.html
+SHA-256-Digest: cxKxVuOD9Ghkq+6JTWGOER7H/ItcMcOU9hNyglyYPkk=
+
+Name: javadoc/org/eclipse/graphiti/internal/features/context/impl/base/p
+ ackage-tree.html
+SHA-256-Digest: FRl5d7fSlbfu2PIeeDCNX2OXrHFisq9WlIBpMl7o/nI=
+
+Name: javadoc/org/eclipse/graphiti/mm/StyleContainer.html
+SHA-256-Digest: 8Qn11mRGYlLLuYJS3WoTuXBtnZTAjNagyjoV550FhgU=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/MappingProviderProvid
+ er.html
+SHA-256-Digest: dL/GuE0Ph7/z37YraD/sv3/h5ifDldgm/bmLkP2wM4o=
+
+Name: javadoc/org/eclipse/graphiti/ui/platform/IImageProvider.html
+SHA-256-Digest: 25GlS+HiJdcU73jchxNkrAedyhVt7YLr2TgwJa/Afbw=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/ConnectionImpl.htm
+ l
+SHA-256-Digest: +YSfpcBZsZdcUK8WiVM0QoLmdBx0cx8Nxt8kiGzQFSQ=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/RoundedRectangle.html
+SHA-256-Digest: VDX02ZJI1qLjxLZXUlzh0V6bT9HXAwHrHqPz4c5w554=
+
+Name: javadoc/org/eclipse/graphiti/features/ICreateConnectionFeature.htm
+ l
+SHA-256-Digest: rQfHjqstW2b0i2lLXMvJmGZGn0qc5TsofioYRl3EwxI=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFFigureUtil.html
+SHA-256-Digest: 1mK6TnzCeGefidqR8zYEoVhCZJbBmVnAuQZI+lHQ2FA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/DiagramBehaviorDum
+ my.html
+SHA-256-Digest: UWDzpFSJ4ej6buKX7OhUj9czZ+5PegWmhcDLseOzIcQ=
+
+Name: javadoc/org/eclipse/graphiti/features/IFeatureCheckerHolder.html
+SHA-256-Digest: chgJg3ywxx3loCUWC0Ui7wRF+SRc5bOEFZBS3hE1R8k=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/package-summary.html
+SHA-256-Digest: mWEFKR2Rg0dUWl8khHKBtP+kDdVu10aXE78TtQcUPwg=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/DomainModelWorkspa
+ ceSynchronizerDelegate.html
+SHA-256-Digest: 5a+EIppIJwi+ahu9ss3mzQ9qhJhQct+Npe0pEyjQ224=
+
+Name: javadoc/org/eclipse/graphiti/tb/TextDecorator.html
+SHA-256-Digest: E1LJDhtBmf3qkT6MfQhSUdCBwGWAGPFRCyfG1JEqrWA=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/FontImpl.ht
+ ml
+SHA-256-Digest: DMC3a0jWGaIQ7ha58upLfugZ5TEcEwMWHKgg1GZ1VH8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/CreateConnectionC
+ ommand.html
+SHA-256-Digest: TFoZfkGmpZskniRXJXa9idSzdM/b7sBCAjqLPTcjois=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/DiagramEditorDummy
+ .html
+SHA-256-Digest: 6ll2xppcAOFdEsj1kFGiXNobZNUFb1N5e245sovr1XA=
+
+Name: javadoc/org/eclipse/graphiti/features/ICreateFeature.html
+SHA-256-Digest: l2J6iT/qBMn+3bynIFoR9KZqmPRSVToovsGY9EuXELc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFConnectionCreati
+ onTool.html
+SHA-256-Digest: BHjcfA5ovSvBhX0iMvvspzjxeF7gxUw5O9ZKsEZunok=
+
+Name: javadoc/org/eclipse/graphiti/features/ISaveImageFeature.html
+SHA-256-Digest: XQ1NlpAOGWQAJ/qzAGxg9ZKOUmos0D120iFgGr+NrMo=
+
+Name: javadoc/org/eclipse/graphiti/DiagramScrollingBehavior.html
+SHA-256-Digest: Z3ErDmyW8V13LRCnVqDQFhqYFyvYDtynsLL5WgWhQRQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/IDiagramBehaviorUI.html
+SHA-256-Digest: YN1wriIplQC6uiT41OFfjxtBVUT5HzQzcYMDfqkt8i8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/gef/ScalableRootEdit
+ PartAnimated.html
+SHA-256-Digest: vgqTlheP295a4HSr2FuwvQKXP3dcWU7tHP/2m82eJEg=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/config/AbstractConfigurat
+ ionProviderHolder.html
+SHA-256-Digest: Lo0kOE0vRiFrfhE9s6M6lsHlJTY38kFVciD6t+GkLK4=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/Rectangle.html
+SHA-256-Digest: le1SOYkWe/I2LN3j3EZMK6McF3FZ95eocybcCSFifX0=
+
+Name: javadoc/module-search-index.js
+SHA-256-Digest: gUoFmD4yZ9WRx+YrMU646wUE7uhEyKcNSU9u26oPTxg=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/package-tree.html
+SHA-256-Digest: WB5GjZVUfz7rmuN3ah9IDvqyFwYTF2OHrnmkLcJyxks=
+
+Name: javadoc/org/eclipse/graphiti/internal/datatypes/impl/DimensionImpl
+ .html
+SHA-256-Digest: k0hSHnoKbq51HRsRTvPfzvmVTT5kqUlNF77qVNy0U6s=
+
+Name: javadoc/org/eclipse/graphiti/tb/ConnectionSelectionInfoImpl.html
+SHA-256-Digest: PTynv1dbrBmJL8YzNp4EjUzcSLYsxaUI+Cg0eIM/r1U=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/package-tree.html
+SHA-256-Digest: nvECqhAunOVlGVxWvTfW+cE5zpZCzqLWhI3o9vhdtqA=
+
+Name: javadoc/org/eclipse/graphiti/tb/IAnchorSelectionInfo.html
+SHA-256-Digest: JjM7Si6UICBQhe8XZ50IxgJdClFoxNMXvVK5io/UWcY=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/PictogramElementIm
+ pl.html
+SHA-256-Digest: V7DTz9IAWljL7fwDqYGmnlClb18vQ5FY5QDNSvPS8UI=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/impl/package-tre
+ e.html
+SHA-256-Digest: q/OOEfWojLW7PSfEG1Qkp7FNk3PVjQuUS/KwV6nN3jI=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DefaultUpdateBehavior.Defau
+ ltUpdateAdapter.html
+SHA-256-Digest: YHcCr5od6TvgeKdDkN3mAu1s4rHInfaJj13Sm2+nj5w=
+
+Name: resources/docu/gfw/reconnection-feature.htm
+SHA-256-Digest: 1yNwdhkelyyA8fPxEt+U6PZYkCtoT8GIHKe6BAaXWKQ=
+
+Name: javadoc/org/eclipse/graphiti/pattern/config/package-summary.html
+SHA-256-Digest: WEYrfAHmMBtbQkulhbc4Vzw1URwpmsTqw3RXEMTVJqk=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/IIndependenceSolver.htm
+ l
+SHA-256-Digest: kT1yWBnV+SXX2J367fBTYJNfe3F4jb5CAZOl7GizVgU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFWorkspaceCommand
+ StackImpl.html
+SHA-256-Digest: bjCnT/7HeOFFRHd+Z+eGFVcSFLRyb9hQkzu2K6KnFas=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/RendererContext.html
+SHA-256-Digest: HRxxMvABC173S3kNHaIq1kd4hpR0L+9Qcugk0HrBVKc=
+
+Name: javadoc/org/eclipse/graphiti/pattern/config/IPatternConfiguration.
+ html
+SHA-256-Digest: XO9eCBqdcNM8LCC31uDwE10GIr6ZvXIptkWPNiMIJ4s=
+
+Name: javadoc/org/eclipse/graphiti/services/IPeLayoutService.html
+SHA-256-Digest: vrlLzTDgb04muY4n+/mi+FOcuCVqHhqNrJ+8ybrwDNE=
+
+Name: javadoc/org/eclipse/graphiti/func/ICreateConnection.html
+SHA-256-Digest: wyijYnMDJwwwzWjWI1Cxenvxi81q5xkFO0eMnAY1p64=
+
+Name: resources/docu/gfw/visio/pictogram-model.png
+SHA-256-Digest: YGY8TaHdBQRRxmcSbeL8iTUaOc4nNYaY7b6qvmido0M=
+
+Name: resources/docu/code.css
+SHA-256-Digest: xOGjbXzouWbiZ/OGv5mSsIZ0z+lSvi74qW6cxWiSffc=
+
+Name: javadoc/org/eclipse/graphiti/pattern/LayoutFeatureForPattern.html
+SHA-256-Digest: 2Rz+QyIbZ3vSeLIeRORN/Dlo7J3T2N8ArI5AzKput4A=
+
+Name: javadoc/org/eclipse/graphiti/internal/features/context/impl/base/D
+ etailedPictogramElementContext.html
+SHA-256-Digest: w+PVE5ZaTtj+Vw5xFfEtSm0AbE3AHQSWIx7ZafYk5QM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFOnEmfCommand.htm
+ l
+SHA-256-Digest: xWLKYT4L4cBgfZN7kKuLf0jkDgm4AUAx85sN+Lyi2r8=
+
+Name: javadoc/org/eclipse/graphiti/mm/impl/package-summary.html
+SHA-256-Digest: xV1Mxc3lCwSKlsTpJcYhTyEK12Q53zCx5OJFSfbMwWQ=
+
+Name: resources/docu/gfw/visio/anchor-box-relative-example-2.png
+SHA-256-Digest: t4HreVHYV66+PtNr4SkhxMz+XK0JBTvVzxBJbuvEysg=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DiagramEditorMatchingStrate
+ gy.html
+SHA-256-Digest: B5mLfg1ORkPLDKJCOr7UDysSg7HzqkaY7/1UUPo3xMY=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IAddContext.html
+SHA-256-Digest: 5/DTVomVnRc4Gu90FJAKEgxxk7x+5a79ZO5dSQEJqYc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/DefaultFlyoutPalet
+ tePreferences.html
+SHA-256-Digest: oMU3+aIEQsdAguYiMk52vucUXCJ9Gz3/M90JS5w4LtI=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/IEclipseImageDescriptor.htm
+ l
+SHA-256-Digest: m+iXRsy/EJ6Gk3GI2y4MGFNfnj6Al7j2lcjxojRkOyw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/ITraceService.ht
+ ml
+SHA-256-Digest: jMAl7gNexPrKx+QUsnM1pOvpYkNQTGZEXFQyC3OprW4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/GFResizableEditPol
+ icy.html
+SHA-256-Digest: CaXDB5RJHG6z0H9VeA3RbPW44Wo/FlfsSU5pIgoAi+k=
+
+Name: javadoc/search.html
+SHA-256-Digest: n7yHIEiw1XZiXHq9iUrAoAcetpKhrTtZR5AFNxPLdm8=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/impl/EmfService.htm
+ l
+SHA-256-Digest: ZKf/iUpWKkxKTLpCQeiTTvoxhdXTZo/POIaPhtSX7NI=
+
+Name: javadoc/org/eclipse/graphiti/features/IContextHolder.html
+SHA-256-Digest: 57xXnzKMSIH9Vdkbd7ZYH2qsKk1lsMmzf8OycBuLay8=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IConnectionContext.h
+ tml
+SHA-256-Digest: sintc3/jcZ6/Jgens68lQlb9sxUPeHI8xUCcyr4WLwA=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/Polygon.html
+SHA-256-Digest: x93ZhqEYe6IUFg1XWN9PdWpk6Bl9WVqcasJg38TIr84=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/package-tree.html
+SHA-256-Digest: 8/S+vgBy/VnearTWAfepq+6rSiGGonm+BGsMAy0cqhc=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/GradientCol
+ oredAreaImpl.html
+SHA-256-Digest: pLyROZLulWdoAVk2payvmiTQdXtzCEn7IIA1Epy9gt4=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/PasteContext.ht
+ ml
+SHA-256-Digest: f3dECs1dcZTL0+ZiuBIvnyHW7pV9MRrfa+PPuYg55yU=
+
+Name: javadoc/org/eclipse/graphiti/internal/GraphitiPlugin.html
+SHA-256-Digest: i8o2YSacKov4C1Ih2RMKp3kdMvRzZ7i7yiR1enQUxhs=
+
+Name: resources/docu/examples/Chess.htm
+SHA-256-Digest: H4s1ZwYXLyE1XWBkULsADnIoXiWksvt5q5lzjpmwFoM=
+
+Name: javadoc/org/eclipse/graphiti/ui/saveasimage/package-summary.html
+SHA-256-Digest: aAj2pMLKHKYx3M42pnGaMUCidsq9HhP4xstzf8DKdqI=
+
+Name: javadoc/org/eclipse/graphiti/features/IDeleteFeature.html
+SHA-256-Digest: 6kUffO3VLZmrS0ItunEfmUxld4aYxQMeINeO17fFmYE=
+
+Name: javadoc/org/eclipse/graphiti/features/IReconnectionFeature.html
+SHA-256-Digest: hMFH13klUHlFpgD9uqojZ+808YLfuSitN3f+NY9TdWw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/package-tree.html
+SHA-256-Digest: xkgiWnvxcEbQjYCq3FlvXmuYJw7yLaONHVHfD57N+D8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/BezierPoint.html
+SHA-256-Digest: OlkoCqjdGTFVHWrggocDbpk5IhV6XaBeKnNBzML4RTg=
+
+Name: javadoc/org/eclipse/graphiti/services/IGaLayoutService.html
+SHA-256-Digest: gKy7I0rwmxY4iEI1P1X8+rm1NbBdriqrYcy/OUNlQF4=
+
+Name: javadoc/org/eclipse/graphiti/ui/services/package-tree.html
+SHA-256-Digest: /oWE3pUc0zgyrrKrQJ00cG55BMwWaUPPc8yNaMNzyq8=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/ReconnectionCon
+ text.html
+SHA-256-Digest: kYUm/e4j0JdmT+FVYd6/qRCYgm2vkR4CKkFfjiYPZNw=
+
+Name: javadoc/org/eclipse/graphiti/ui/features/AbstractDrillDownFeature.
+ html
+SHA-256-Digest: TvP6sMxbYZdzEX2W9xcxJjHo6iFg8FLNTyx1ZRpA8/g=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/Image.html
+SHA-256-Digest: dbOWwZ9act7pG0O55FljLouzf6jKOnEoqG7EtZOeLYo=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/LineSeg.TrigV
+ alues.html
+SHA-256-Digest: C077CSLbmADdEG5dzjydhZzG1IEcvzOZ82kZKAjqvWk=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/package-sum
+ mary.html
+SHA-256-Digest: STfGHWVnPjgB1Q9meY5RLncD0qCc21maNg+A/bZrcXI=
+
+Name: javadoc/org/eclipse/graphiti/features/IMoveShapeFeature.html
+SHA-256-Digest: b7m2eML1RwMD5xMq3HAfFVISsO2SwQZU0D0tdlbdBpU=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ICopyContext.html
+SHA-256-Digest: 2ynWW2jB+VI4bpwmwQoOgNEhtv+BGXtUrZX/SR9YrtU=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/package-tree.html
+SHA-256-Digest: cuXYFmQfEQqv48KC0j4zD93bZcJm8zTGUzF4QGAi3gI=
+
+Name: javadoc/org/eclipse/graphiti/tb/IContextMenuEntry.html
+SHA-256-Digest: zTpY+d6YM+zSZcVbDg3DO7+Hye1HCy0CVmFEM+34RdE=
+
+Name: javadoc/deprecated-list.html
+SHA-256-Digest: TIgQTbjwkQSF96tPAbZ2WKX1EXcuiC/WlfmBqt88pKk=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/PlatformGraphicsAl
+ gorithmImpl.html
+SHA-256-Digest: IsSjAeU7t+X0rC2we64o7UTM5w1jdWCpYVvBuMdmh3s=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/ResizeContext.h
+ tml
+SHA-256-Digest: kgolY1NTDKHgKnlKMeMUoZ87ePjLnnuFRSATvs2i/Hk=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFCreationTool.htm
+ l
+SHA-256-Digest: 4kZEG5I2n9KlFBJVePISgW7gcqzESoo4PwYW0GYuE6E=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/directedit/GFDirect
+ EditManager.html
+SHA-256-Digest: veH0HlKIkcvxf4KHG1ZlijjdjZbbU+SXPvijQ91azzA=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/package-tree.html
+SHA-256-Digest: gPjgql03Gk7PnDjIVtjhoE/C3kXDwR0QXQq5HjcDlfc=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IMoveConnectionDecor
+ atorContext.html
+SHA-256-Digest: X23D5Sa87cWVgNs41z4ICTIgB/kxa7IGzwlJwRY5vSQ=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/data/ImageDataMapping
+ .html
+SHA-256-Digest: wj4PndzpCL/NovmHieAc89Mk056E82WLoPf209X7wOo=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/package-summary.html
+SHA-256-Digest: bknNnL8kVrIG8Dr6r1vkMCIZiXfUAXwQNOH4JTcDLFI=
+
+Name: resources/docu/gfw/plugin-structure.htm
+SHA-256-Digest: 8ZCGUEKlj0nT1TNQdhbyVcPEq3MLeQ33RAVOpeIfeuY=
+
+Name: javadoc/org/eclipse/graphiti/func/IAdd.html
+SHA-256-Digest: uFWoXBRTdVUbJFn9Cl248NBKpucG5jsPYwX7MspCJXA=
+
+Name: javadoc/org/eclipse/graphiti/features/IMoveFeature.html
+SHA-256-Digest: MbWMGDYmcCdB6EgogoNppuhi60S19iNJYJbun5Hzlko=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFMarqueeDragTrack
+ er.html
+SHA-256-Digest: uueSe9khFpz3T7baE4XuEMMymyzuTp2Gw0hRtnceM48=
+
+Name: javadoc/org/eclipse/graphiti/internal/contextbuttons/SpecialContex
+ tButtonPadDeclaration.html
+SHA-256-Digest: b643EufwovwYzab06pXR4z6UtdCys02DoeigxyBgHpU=
+
+Name: javadoc/org/eclipse/graphiti/ui/services/IEmfService.html
+SHA-256-Digest: pNq8em2Ne2niuRXYSt0qlUpcZ6mO2FEAoOu0+FnGvwI=
+
+Name: resources/docu/gfw/property-sheet.htm
+SHA-256-Digest: dnXU/xang2gSWbsAie0VmBOTHD1jcOZWf4p2weKsJMA=
+
+Name: javadoc/org/eclipse/graphiti/mm/impl/MmFactoryImpl.html
+SHA-256-Digest: FKcwOWPI/52eiNa9bet2gzeIjSKqI+oAqZN5eO+vsWw=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/RenderingStyle.h
+ tml
+SHA-256-Digest: jQSlelG0l36Oa7Iul5MexTEwCDI/3i+hLO8nF7IhrGk=
+
+Name: resources/docu/gfw/scenario-description.htm
+SHA-256-Digest: s70Q2TFcrCBSumvI0m2MWvqHdLgVgjCCAxhsLYzR+DI=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/AdvancedAnchorEditP
+ art.html
+SHA-256-Digest: b2FRFfbRIcI0rgEnJL9Qf/9BtCcV4NAtKbII9/Co4sY=
+
+Name: resources/docu/gfw/visio/connection-decorator-static.png
+SHA-256-Digest: HfT9zRtg1oan3OV5Q1kl3/pv/H3Ujzxo2jdF3VIcUVA=
+
+Name: javadoc/index.html
+SHA-256-Digest: qME4d55FlM8IvdyNjAyzG4G5lEWEI+wGEJGU4doYJAU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/PasteAction.html
+SHA-256-Digest: 49sAIQWY3oHy/7TYZISQVfCZO87gs0KV2Liaq2OOXl0=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/package-tree.html
+SHA-256-Digest: hJJBWEqkNd/qHkZBRtpouuf21C/rELT2cW95oTUeeRI=
+
+Name: resources/docu/gfw/visio/rendering-area-2c.png
+SHA-256-Digest: ZJvGCsFp7+PZ98hlg7Fgb6HKeU/MwBBWAMWPXEBXDxo=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/ZoomingInsets
+ HandleLocator.html
+SHA-256-Digest: +AYBJ/Chs+f4hkX9oiyEGYoHWJWXsstffYyiZSSkK6Y=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/UnderlineStyle.h
+ tml
+SHA-256-Digest: wXbMjoXI2nEfVOdnTpHKIDi0AtvUPuEmYCCcHfRp4xU=
+
+Name: javadoc/org/eclipse/graphiti/mm/util/MmAdapterFactory.html
+SHA-256-Digest: ud/D5jc2aa4vg96WP94WZw+v2X+2Y6X96GOSQkmZt20=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/impl/PeServiceImpl.
+ html
+SHA-256-Digest: l/lkFApOg9ZIeonkMDdejcy7QNEGYqcoHrnbpZVPjnc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/package-summary.ht
+ ml
+SHA-256-Digest: BUXuNz/HG5oTKWB/gvOwXQcFbmQFO628qYqjXI4Bizg=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/data/LabelDataMapping
+ .html
+SHA-256-Digest: uLLv7FvoKEi2t82lzHESmozf01V5oMY3wLvmYqexLxc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GraphitiScrollingG
+ raphicalViewer.html
+SHA-256-Digest: PZKrBGO6pH7IROaYOzeIYmm/FoGKeELZDnLcy2onr7c=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DiagramBehavior.html
+SHA-256-Digest: CT4xPNeYJcpag1y/2Z2lkoAOQVGizGcojn7NzptRSWI=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/Text.html
+SHA-256-Digest: sgyQJX+tDYbgfH3RHDwvH1k5ukrls+yUSVmDU23knXU=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IResizeContext.html
+SHA-256-Digest: zlJSgicLAkP/t/lz9M0P23Ny8GaFvA2LovX1L+OORTI=
+
+Name: javadoc/org/eclipse/graphiti/func/AbstractProposalSupport.html
+SHA-256-Digest: dTrB0nhw9ork4ADmtUndTV8uqp39EAJfVTt/M/GpbzI=
+
+Name: javadoc/org/eclipse/graphiti/ui/print/IPrintPreferences.html
+SHA-256-Digest: 8n8Ojr17HsO3YvxNqSxsb2kmFb9Fr9JQ3POdCCIbRzE=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/package-tree.html
+SHA-256-Digest: qKaJGwdFz+pXCMLBsh26Regiz0DYrhXTz1mcVqf1SGI=
+
+Name: resources/docu/gfw/example-projects.htm
+SHA-256-Digest: lhBo1tA8LP170JtlXuAq/UgjNhB5cgMAcG+ftJrZhZo=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/Connection.html
+SHA-256-Digest: 0cKRFdjKY4+83ZxuqVIEyDuhGrup1Ox4xNqg/WEWL/g=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/directedit/ContentP
+ roposalProvider.html
+SHA-256-Digest: A7uetoTOkPsqr9OZaqnhmvbmPQvRfGif76bews7vKN0=
+
+Name: javadoc/org/eclipse/graphiti/tb/IImageDecorator.html
+SHA-256-Digest: kqvtx4JLVRlRf/HzDBiHQndCbN6bV2ZD8PClN+uUYQw=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/ResizeShapeFeatureCo
+ mmandWithContext.html
+SHA-256-Digest: fcoatXyQ6KSAL9KSf1H4bVIkrdgaABtPmrk6nNQKFV4=
+
+Name: javadoc/org/eclipse/graphiti/services/package-summary.html
+SHA-256-Digest: D53oKFJpr4erice2+BekhEWke3ltz6gbmqv4Ao8BMdA=
+
+Name: javadoc/org/eclipse/graphiti/datatypes/IAdvancedLocation.html
+SHA-256-Digest: JVRxtdyk0wsT/qGEd2YqWrmiU5FK0UTU4OxAWj6sAcg=
+
+Name: javadoc/org/eclipse/graphiti/internal/contextbuttons/PositionedCon
+ textButton.html
+SHA-256-Digest: 77p65FkPtQPnpVbKz3MSmsR7/JCoVAJz9pSy2/2MXME=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/CopyAction.html
+SHA-256-Digest: PLLAguuxg8opGPO7dazwtrK7DhUq76KVdBo5G3eyn+c=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DefaultUpdateBehavior.html
+SHA-256-Digest: OqCV3hkOXe2qg6AHgCTHaccxPu2Y5PJ9OtkGyqBI3f4=
+
+Name: javadoc/org/eclipse/graphiti/features/IMoveConnectionDecoratorFeat
+ ure.html
+SHA-256-Digest: OcoPpz4JE5nbGR5EhBYxGaSuZZvDkBrokFvdeI8rv00=
+
+Name: javadoc/org/eclipse/graphiti/features/IFeatureAndContext.html
+SHA-256-Digest: BVNljpHivb1ti2WM2VGScQuLtxX4CQjEx7rdxq+ZGX0=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/ElementDeleteListener.html
+SHA-256-Digest: EZtV9NSwm6XOPgoXp3VNEgRKyB0Y47WyzLVgAbSYn0Q=
+
+Name: resources/book.css
+SHA-256-Digest: kEcXOjBXxstd9e60Fu/DKsR+t84ipFVi1f5B05lmkHk=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/util/AlgorithmsSwitch.h
+ tml
+SHA-256-Digest: WpLmKw/YCrmVgV41IMQ/GYnGpSeWORid6h5OCcM50U0=
+
+Name: javadoc/org/eclipse/graphiti/palette/impl/PaletteCompartmentEntry.
+ html
+SHA-256-Digest: yUbzF8coF3xSaC9KDvVIetEHJb9MCzUgdB/EOB7WIgk=
+
+Name: javadoc/org/eclipse/graphiti/ui/saveasimage/package-tree.html
+SHA-256-Digest: nhpDXzgzJMi/g+UpSyLdrvA3JkCgCd3aWxBwMF1QCnk=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/DefaultRemoveFeature.ht
+ ml
+SHA-256-Digest: ejR/rdAKqUPUn8SyS+dLGMYzrzbjDFoFhH2p0VU5kKw=
+
+Name: javadoc/org/eclipse/graphiti/features/IMoveAnchorFeature.html
+SHA-256-Digest: 6SZ89NF9ZmFzn4SwR6lxtnPkO+g+Ze3MxjJvd24kAeQ=
+
+Name: javadoc/org/eclipse/graphiti/platform/package-tree.html
+SHA-256-Digest: Gqeeh22CSbi6XeZE5Od7bU35Ne1Q4rVhxJQY7cAWdKQ=
+
+Name: resources/docu/examples/images/DiagramPopup.png
+SHA-256-Digest: qImKAubg2tluPzrIN+e+Z4NaAAE54s0vlzei+MfjS70=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/util/PictogramsSwitch.h
+ tml
+SHA-256-Digest: UG/hx5cPAI/xc5l+tYPfHVkKAXrzNssyAstr52CJe/s=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/LineStyle.html
+SHA-256-Digest: TsyjFifjafNU0hbPbCE9EwJclwUk7tTvp4a28psLjjA=
+
+Name: javadoc/org/eclipse/graphiti/tb/ShapeSelectionInfoImpl.html
+SHA-256-Digest: TlLyXKl65391w0KAcJLHtglhtFTd7POCE9BNZ3l6nAI=
+
+Name: resources/docu/gfw/layout-feature.htm
+SHA-256-Digest: R8QYdaL7KsgB+hnIyVT9yFheYftrempjztYf37cCxCU=
+
+Name: resources/docu/gfw/context-menu.htm
+SHA-256-Digest: GXqs/yMeXMwOzpCUdjw3is9hNr1bwYiMrZRd10/jODw=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/PictogramsFactoryI
+ mpl.html
+SHA-256-Digest: rMak0DJzKecEpRe81VkZ5SCtnlDJsPvyFvLUYOKsZsA=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/AddConnectionCo
+ ntext.html
+SHA-256-Digest: HHcqc6num0xOpAc/TwMO7tH6E3pcN463eJD0DzMvvyo=
+
+Name: javadoc/org/eclipse/graphiti/features/IDirectEditingInfo.html
+SHA-256-Digest: 37rlY6ADhAy7beOP82ptxowD0uEO6Kja+WggNI7Q1YM=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/package-summary.ht
+ ml
+SHA-256-Digest: cJSFkD1AnuMu/U+MZHjgRfgC2C0EldtcksXTNML41n8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/contextbuttons/IContextBu
+ ttonManager.html
+SHA-256-Digest: UsacykyMfX0ntgZCTPHi+hyP8lgI4vCkh3rHjFYI/bY=
+
+Name: resources/docu/examples/images/FilesystemEditor.png
+SHA-256-Digest: huZm+XL5hUetePI8r+bsWyBSQjFk602Bq8rAIcKZayk=
+
+Name: resources/docu/gfw/palette.htm
+SHA-256-Digest: Sn29By5i4JPz2k7eKvONmVjjc7LJ3WzOsv/3QDwh1l8=
+
+Name: javadoc/org/eclipse/graphiti/ui/platform/PlatformImageProvider.htm
+ l
+SHA-256-Digest: rrvoOIcPVXzBWnDosqse/lWOpucJHgs9/icLc2nRS2o=
+
+Name: javadoc/stylesheet.css
+SHA-256-Digest: hAGe/fyUOLnu8sGR08aJwYQRRhIOyOu4uuBV5WyzVm0=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/package-summary.html
+SHA-256-Digest: IBcsWRH2h82IO8FiawVBPo61gZSZmP29QcoVf+4sBpg=
+
+Name: javadoc/org/eclipse/graphiti/pattern/DirectEditingFeatureForPatter
+ n.html
+SHA-256-Digest: DHgars/R8S/QIbov8XLqaOYmMZQH5UUFHXo/Hr5a/as=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/impl/EmfService.
+ html
+SHA-256-Digest: jfxor7DbtJl/cGEQdroROSrhFXi7iLCIgHQzNh6z/G4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/ZoomingRelati
+ veHandleLocator.html
+SHA-256-Digest: 68ELrvT8YR86P2Nh0WPbpNyM7voAXel75D+pQj5DAh0=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/PopupMenu.Cascadi
+ ngMenu.html
+SHA-256-Digest: j5yTg/04G5f9kNVmo/Q/k9qKHxJz/HSatJwnrtva8SY=
+
+Name: resources/docu/gfw/visio/rendering-area-2b.png
+SHA-256-Digest: h47iCQtrekhFXKG+fpvkeBQG1Mr0gZ2w4GmxH/R7W98=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/AbstractStyle.ht
+ ml
+SHA-256-Digest: rGxhRxzB+6jV+WdwXEZ/BGl05u7euMRf4qPPNotjaFM=
+
+Name: javadoc/org/eclipse/graphiti/util/LocationInfo.html
+SHA-256-Digest: 9WIrYeCDrJY83zXnzmzjDqIGyy9xsPy25nSP8iCqivQ=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IAreaContext.html
+SHA-256-Digest: Ag3m8rpITKz4YIGQCpB3nvOnkznfPSaCAV5p/apjUXw=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/package-summary.ht
+ ml
+SHA-256-Digest: cmHIkE/XP2aS6h4p5c31XpCZs8f+5O8zDepaxQgMBr0=
+
+Name: resources/docu/gfw/visio/anchor-box-relative.png
+SHA-256-Digest: T1nPb+w5FHHYniCpQAvnVh78VoLTQl3Hx3dhY91TQZw=
+
+Name: javadoc/org/eclipse/graphiti/features/FeatureCheckerAdapter.html
+SHA-256-Digest: r+h7s4Qt9w3U/NVYdw+aqJeYiVPAEe0lWpYi7GmWa1I=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/SaveImageAction.ht
+ ml
+SHA-256-Digest: HU4OhhhdufutxHz4H884Xs0YPpLZ2fE1xdxW/6UKzuw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/package-tree.html
+SHA-256-Digest: urgBVpypIv7SGb6j2DBDJkZ5XWoXxb1uFViy3yEr7u4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/T.html
+SHA-256-Digest: HvjsS93d7nhOYETysiWod2FhodekyHE5xSci3zdZH7E=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/ChopboxAnchor.html
+SHA-256-Digest: u3F3p9zzzFXUBZT5/f+PKnL6sr0gQzUzZYTGD1B82mc=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/UpdateNoBoFeature.html
+SHA-256-Digest: JfC/49v18FxlsorWZBq3ILs3t4PBBeJvb/9enfxE9RA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/PictogramElementDel
+ egate.html
+SHA-256-Digest: /jBvjTQN0tHmXWdrA8R/Q6kbiLXv+Ji8KIwdwKFNZ1Y=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/impl/ExportDiagr
+ amAsImageDummyImageProvider.html
+SHA-256-Digest: s2yjjd+M6s0ziSRk8ukvBFLW93+yw6toPc4c6+zmkvc=
+
+Name: javadoc/org/eclipse/graphiti/dt/IDiagramTypeProvider.html
+SHA-256-Digest: 7RTCR37yGyLgFDT17WDmQ1ZzljUXjKNOcVHqZwcAJJ8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/print/IDiagramsEx
+ porter.html
+SHA-256-Digest: 2igJGo1v5Zs8nVoyVWSKna6H5owtbuESjtwGUt5CZJg=
+
+Name: javadoc/org/eclipse/graphiti/ui/platform/IConfigurationProvider.ht
+ ml
+SHA-256-Digest: Q0UTlpE0+epqcn4PqdgnZ1X8OPNYRJT/humXHWRxQ5Y=
+
+Name: javadoc/org/eclipse/graphiti/internal/pref/package-tree.html
+SHA-256-Digest: +c5V+jRM4iL9OK/8SCreuZMd39NVZ+6mydf2FT5itQE=
+
+Name: META-INF/maven/org.eclipse.graphiti/org.eclipse.graphiti.doc/pom.p
+ roperties
+SHA-256-Digest: U9oyPbbULxM6AfX3exfOIDcofhM8zIxfbVxcH/fghCQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/package-tree.html
+SHA-256-Digest: ZUf8USqvoBAgHQiQ+HkaGevPmf4IrEid42ueOQcfJlo=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/ShapeContainerAndX
+ YLayoutEditPolicy.html
+SHA-256-Digest: oVU48IW5yMEDsoZFAQxKvQjnKqmln84H5nP3QBXXf4g=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/partfactory/package-tree.
+ html
+SHA-256-Digest: YBgoGmxe0+tIOWfKSIOfDWfejfhcUwW1l5I8xX+SfgU=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/Reason.html
+SHA-256-Digest: JTEqNewgrJVp031nmg+yDs6DdwGwNQBZpGS7CWxHAzE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IShapeEditPart.html
+SHA-256-Digest: 90h8ezetGHBsVhKtDCBnUiZgWbTptxY5srUPcEEKne4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/IEmfService.html
+SHA-256-Digest: 88NWYkyq9ERGptV+PsGbmxZsjDFS/F0Z3/TcMfftYXQ=
+
+Name: javadoc/org/eclipse/graphiti/notification/DefaultNotificationServi
+ ce.html
+SHA-256-Digest: kBufyfrevWd3sZ9DehXl609QyJO47VX680biXSNwq44=
+
+Name: javadoc/serialized-form.html
+SHA-256-Digest: K7p1NLF41jqNWB1HuVuUiF5ZefUndA3unHEAE6doH2Y=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/ConnectionDecorator
+ EditPart.html
+SHA-256-Digest: W3ydjQWz0pYlxzqff3qAG2pG12e9Edcmpy5PUKro06k=
+
+Name: javadoc/org/eclipse/graphiti/features/ConfigurableFeatureProviderW
+ rapper.html
+SHA-256-Digest: kQMtZHNCkfI27XJLavRlarz7S9HLfEp/MbVwufjzuzU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/dnd/ObjectsTransferDropTa
+ rgetListener.html
+SHA-256-Digest: O0nfbjgGhdCLGmlzp+LOVV9Xedmxb8t+3EL3osbO0ps=
+
+Name: javadoc/org/eclipse/graphiti/util/package-tree.html
+SHA-256-Digest: 0IZbLaYds6g63AGtWFMZ5So9C6qyimvA5eZVO3xyvik=
+
+Name: javadoc/org/eclipse/graphiti/palette/IPaletteEntry.html
+SHA-256-Digest: OKu9wn4F62+bD8ku0SYY/cudJIgmlu68hUi1p4UIht4=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/PictogramsPackage.html
+SHA-256-Digest: FtK/Vkbwx7kCrWImFBTL1fCK8KgApmzQ+0ngxI9aRoI=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/requests/package-summary.
+ html
+SHA-256-Digest: fxmN6VfwkaAJ9g0ksHqq/V5haD5JHcAAYGM8mJ/0zS8=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/DefaultExecutionInfo
+ .html
+SHA-256-Digest: gU2NOSda3DYAFW9uUALXD/gQ8efjXz76/eO+bTAutZg=
+
+Name: resources/docu/gfw/direct-editing-activation.htm
+SHA-256-Digest: JxHtQ4R1hzdkoKfcnKkvBAkxSf0+f0ByF773z83z4tg=
+
+Name: resources/docu/gfw/visio/architecture.png
+SHA-256-Digest: w783G2+6HS0jTwEg1yB65QKqMgprW+5XHJnZYd8CUNE=
+
+Name: javadoc/org/eclipse/graphiti/internal/datatypes/impl/LocationImpl.
+ html
+SHA-256-Digest: bgHjvEqLh0tSbYZElV3ddtzcGMplyMjSu5/NQ72P4m0=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/AdaptedGradientC
+ oloredAreas.html
+SHA-256-Digest: QTH7M9sQ2rQpcSgTsmv27j/xWVo5/UNJOq3vjO6gaE8=
+
+Name: javadoc/org/eclipse/graphiti/features/IRemoveBendpointFeature.html
+SHA-256-Digest: NXI29GFmkl1gmhzaDueTNGAIdOPeZIeOcdrspaUNAak=
+
+Name: javadoc/org/eclipse/graphiti/mm/impl/StyleContainerImpl.html
+SHA-256-Digest: p4vv9KaYqHLl+uZvTtPks+fuFRXv7M3QuB2vz3t8MbA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/print/ExportDiagr
+ amDialog.html
+SHA-256-Digest: thlIS7d6cMVkkidZSTbTeZKniJXmaoCcTMoObAy09+w=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/EclipseProgress.h
+ tml
+SHA-256-Digest: 5F+uXtkxKYaxmy4/CE/qzZ12aCW0sIMFRL2OBp0deLo=
+
+Name: javadoc/org/eclipse/graphiti/func/IProposalSupport.html
+SHA-256-Digest: P9q2efr0ykoGhX2KFy8dllJcOeVFdsiEjBmLPwCVlyk=
+
+Name: javadoc/org/eclipse/graphiti/services/impl/package-tree.html
+SHA-256-Digest: 05ZKtBLZOCJX3Zl/rVpdKpOnRduCQpox27Q4fstGLfg=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/package-summary.
+ html
+SHA-256-Digest: jgffFXdkKyVE/J2KbMMRZ9xyRy54I9J8vD1XKCNRtaQ=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/util/PictogramsAdapterF
+ actory.html
+SHA-256-Digest: Te9IwYf+PNWbVaRzYFYzyTjR6vtQuOG/E7BOdDqNnWU=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/FixPointAnchor.html
+SHA-256-Digest: fMGm/zJTw6BvANMXqinm5USCTZAgfgcQekMFvWwYNLo=
+
+Name: javadoc/org/eclipse/graphiti/features/IFeatureHolder.html
+SHA-256-Digest: eBvhN8PdwZt+WOJ+Vqx/GLnqNSdzp0pkz0/8lrNqt2Q=
+
+Name: resources/docu/gfw/visio/package-shape.gif
+SHA-256-Digest: qSihVH+FlS/oPvWhc4OuWTSFbhMHIFImdjLKr0nMSIc=
+
+Name: javadoc/org/eclipse/graphiti/features/IProgressProvider.html
+SHA-256-Digest: bKU+7um12fcJzfaEhji3m1S+srIvWhosp2kTme3qjqM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/AbstractPreDefined
+ Action.html
+SHA-256-Digest: ezS8WB1gLDJFnVVurbe/YVMh8UHXCqM+xzT9IUayuiU=
+
+Name: resources/docu/gfw/connection-visualization.htm
+SHA-256-Digest: PPOIIHt4rmQkr3hJqjSwwutFcwZV9g+Lz5y8EcTNn1E=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/util/package-sum
+ mary.html
+SHA-256-Digest: bgWsAL3+MrL0FXXIDD7HJm+PS/vm8y9z3tFna8+K+C0=
+
+Name: javadoc/org/eclipse/graphiti/tb/ColorDecorator.html
+SHA-256-Digest: s2Rv6QWhHGVjnjNETdNH2H9p9L16o4we4H+wS2faBw8=
+
+Name: javadoc/org/eclipse/graphiti/mm/util/package-summary.html
+SHA-256-Digest: lXMIA5WH6Kgj2Swk2QEDpKfrQwN+DWWOLgtE7g9E5L0=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IFixPointAnchorEdit
+ Part.html
+SHA-256-Digest: VTuqAol8CjlxXuZa/IZkzwQdh+2z0vGN343amtZB9wU=
+
+Name: resources/docu/gfw/double-click.htm
+SHA-256-Digest: zpJREXGYejWHLLswaWAnDlHigmHlL35D5FS6lNmC1+c=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/StylesPackage.ht
+ ml
+SHA-256-Digest: 6BVpjON5YoHtT/69Anxip2qU/b4mACTToSo5mSmUOKE=
+
+Name: javadoc/org/eclipse/graphiti/pattern/config/IMinimumSizeConfigurat
+ ion.html
+SHA-256-Digest: 1G3wZATK5zfvn6wjgDdtfJ8/5W6WY5S3gG8GWlKFMes=
+
+Name: javadoc/org/eclipse/graphiti/pattern/AbstractPattern.html
+SHA-256-Digest: XRcXojP+ehF693N+DtHhoi0n5NSWmJkd2VoTW7goFm8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/FreeFormConnectionE
+ ditPart.html
+SHA-256-Digest: BACKbPr4GNaDaEbqIZGyzR1VoE9jzJnGOC+l65DRAkA=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/AddContext.html
+SHA-256-Digest: 9r6RKQd6z503eKB01CRSGqqGYnkYjpH+kaXJ2gpL3XU=
+
+Name: javadoc/org/eclipse/graphiti/pattern/CreateConnectionFeatureForPat
+ tern.html
+SHA-256-Digest: cSou9VFh8uqArMuOrHX9gHsO2xKrlZ8hTspSK6u8bG0=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/CommandExec.html
+SHA-256-Digest: ngK8WMrHRDFtBt0Gv/nJbbxbplZjt3ZshnAUMlKrAkk=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/GradientColoredL
+ ocation.html
+SHA-256-Digest: v6oiuhfysXehPT/OYaL66DMvvKETVvkbMcw0VA0DjOQ=
+
+Name: resources/docu/gfw/visio/rendering-area-2a.png
+SHA-256-Digest: 8C0v5K/u/4nsIBsVt69NuTm4qqipaVtGrY5kcQAL0a0=
+
+Name: resources/docu/extension-points/diagramTypeProviders.html
+SHA-256-Digest: Ej/DC+tYJQ+ZWnecUuZTEceyA0YT+qj2dAo7snVKgTs=
+
+Name: javadoc/org/eclipse/graphiti/features/IMappingProvider.html
+SHA-256-Digest: /AmxY0C0Zvy7UgcgXsxmm78DoVi9B/aCwQsZ13UPAzg=
+
+Name: javadoc/org/eclipse/graphiti/util/TextBuilder.TextBuilderRegion.ht
+ ml
+SHA-256-Digest: jqnWBOd3RwBAWgIUOX+QBY1EVLhXAVP8EjmH1Pfe44o=
+
+Name: resources/docu/NaNimages/CurvedConnections.png
+SHA-256-Digest: C3FwwR7g5w6HZjIkLAfm2t85wJKaZnPELJdDdCoEVGk=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFPolygonDecorati
+ on.html
+SHA-256-Digest: vCc5+NLrE9AIga23UGmMJARH21Wnx/xneuyrIBBogSQ=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/util/StylesSwitc
+ h.html
+SHA-256-Digest: k3jjmdoJk8uKs/RGXKJp0MJn3YduIpDZj3cRbUw7AUg=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/MoveAnchorFeature
+ CommandWithContext.html
+SHA-256-Digest: vQlYhxyEO/0nu/vlQwQCKugOiURZKbYK+uacsxr8MMI=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/AlgorithmsPackage.html
+SHA-256-Digest: SxG/rzPmzpqDm7Ag42eMmTsR4UBlh2CT688Qh51YGeE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFRectangleFigure
+ .html
+SHA-256-Digest: 5PzKbgZALnm7Vcd3LM09Tj/i2wIOjpe2kkDdeXrueRo=
+
+Name: javadoc/org/eclipse/graphiti/internal/package-tree.html
+SHA-256-Digest: 3KQM7wiTRj+ohd1cKXiz6NJDVYgzsRQwgX1rd7TTwSM=
+
+Name: resources/docu/gfw/custom-feature.htm
+SHA-256-Digest: 1sdmwRVdRNxAndqoDSpBd7WLCHPeZVLs7s03olnh/1g=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DefaultPersistencyBehavior.
+ SaveException.html
+SHA-256-Digest: qytaMAHvZY42l5bCo+5cd8l5Ylcg9hXkfv2Bi2dwgZw=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/data/DataMapping.html
+SHA-256-Digest: /49p5rFeYnjGe+jiohpR40CH97AItTkXmkeqMvUIk6w=
+
+Name: resources/docu/gfw/visio/connection-decorator-dynamic.png
+SHA-256-Digest: v8oj+dZQBRhclLPaJX5Mj/l4Cy6Xa0MYPbd0xWSdOUA=
+
+Name: javadoc/help-doc.html
+SHA-256-Digest: pEoTfV4mAc5GfeQzhT+7uugJ26U49R2zgqgF/RjjoNM=
+
+Name: javadoc/org/eclipse/graphiti/datatypes/IRectangle.html
+SHA-256-Digest: DPfsPf8aOWtMuAtPs1UJjaqWLEYohb4cD/O8fAtjWLI=
+
+Name: resources/docu/advanced/BeyondEditors.htm
+SHA-256-Digest: kowd2QKZQ4SJ+fEYHTd+KWtAkI7fdW+AuAlzoodkNh4=
+
+Name: javadoc/org/eclipse/graphiti/pattern/AbstractBasePattern.html
+SHA-256-Digest: fL/8MBpKHhFkjlq7P6fV8VFR+PztHkcm9lRsQLuCJZU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/dnd/GFTemplateTransferDro
+ pTargetListener.html
+SHA-256-Digest: KTtrrQKiZ+gv5f6oMb6XP1dWBGbt5cfaTMcP66rCTYo=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IMoveAnchorContext.h
+ tml
+SHA-256-Digest: d5JHlbkcdy5wApYr/k0iPMk+gLCYB/cg1uc41Aq18SI=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/GradientCol
+ oredLocationImpl.html
+SHA-256-Digest: ODTqmuu5dn6bRa4hzNAcpR/oYAU9WaaXbbsxY0MkCwQ=
+
+Name: javadoc/org/eclipse/graphiti/util/IPredefinedRenderingStyle.html
+SHA-256-Digest: msoPFJmXhU9Ib6nlUqBnAWuxq1KHjgiWT8g5051eTes=
+
+Name: resources/docu/gfw/visio/diagram-type-agent-new.png
+SHA-256-Digest: 4y7HOTM5x4qMQCP49wKKGebaLDrHqn5zA0IjjZV/Yf0=
+
+Name: javadoc/org/eclipse/graphiti/pattern/ICustomAbortableUndoRedoPatte
+ rn.html
+SHA-256-Digest: Xr0upe+Sqaoc4GD0myKSTv35fgXVz7FLNcAYxUH6jwE=
+
+Name: resources/docu/tools/Overview.html
+SHA-256-Digest: NifJGvlPylAnZb8tzrvMLYEKYu1UCDCZ6LZ6ewZl2B0=
+
+Name: javadoc/org/eclipse/graphiti/tb/SelectionInfoImpl.html
+SHA-256-Digest: O70jHeDVH6SNyK9kRFRX6yvPpOfVBR6qocfOC5CXdjE=
+
+Name: javadoc/org/eclipse/graphiti/ui/print/package-summary.html
+SHA-256-Digest: qwp4txqCxlajWDDkySpmFJaB6v6YRr8LyMpYABp8TWs=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractAddPictogramEle
+ mentFeature.html
+SHA-256-Digest: 406TidjIDYEw27pc6/3wxy5mS+Qa13xqo3rhDX0GXU8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/platform/package-summary.
+ html
+SHA-256-Digest: 7PykALxeyNSgUw86cbgmqid3KAS2GnCkSmSr5JkyHAQ=
+
+Name: javadoc/org/eclipse/graphiti/tb/DefaultContextButtonPadData.html
+SHA-256-Digest: /zjqfG7fRxNuhiTL5vtV/R4a0r2wa+t4Q1CovR1TD4A=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IMoveBendpointContex
+ t.html
+SHA-256-Digest: pxeXAgaqd0tAl4fdX1X2+zof6vALklVtsx14M+bO9ZY=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/DirectEditingCo
+ ntext.html
+SHA-256-Digest: PCGZwdnixCTJ3EVSgDxGMkImmkPCGcxO7HDyKN6UQDQ=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/AddBendpointCon
+ text.html
+SHA-256-Digest: byytosDWXYJ6k1NNFSKkvvixMrdWxIEhAQdmyW0qDPE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/TransparentGh
+ ostFigure.html
+SHA-256-Digest: JP5upYZW7v5NZXJdfBQW9PfjGdJuecS28x7b3efX7tA=
+
+Name: javadoc/org/eclipse/graphiti/internal/util/package-summary.html
+SHA-256-Digest: EJ5Kv1t9lO3f/0O271O0agEXDEF88eGdOJ273h5i1N4=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/package-tre
+ e.html
+SHA-256-Digest: wU7p5v2lT0K3ooDkAiA06jotn1JYQItNP0StYt89CBQ=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/IGraphicsAlgorithmRendere
+ rFactory.html
+SHA-256-Digest: ESyrgH4Lexi+AbW+BDKccaxc1Nw+45TlG1ssYJS73zU=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/IVisualStateChangeListene
+ r.html
+SHA-256-Digest: TF+WfXfcTTKHz5GGh7s9T/PrQbGwcluuJiRpC7aUk3o=
+
+Name: resources/docu/advanced/images/EditorAPI.png
+SHA-256-Digest: Fm0mko5s9SSDyweBj63+MIVfQuxfXVSZfRpYL/3dZVk=
+
+Name: javadoc/org/eclipse/graphiti/pattern/IFeatureForPattern.html
+SHA-256-Digest: qUpgPwQUUYLJLNdg2PB8YVbLdQVsEOqkcOp8DarR+OM=
+
+Name: resources/docu/NaNimages/CompositeConnections.png
+SHA-256-Digest: wqZ2c80SxMojH0l6emubz90UWsgO8AyDrWqI4bRr0mk=
+
+Name: api_docs.xml
+SHA-256-Digest: b+uVwWncXklaNIohrnVk2rsN+XkB4UXc5ul6TS8STmk=
+
+Name: javadoc/org/eclipse/graphiti/internal/features/context/impl/base/p
+ ackage-summary.html
+SHA-256-Digest: fut8urH8xwT131jlky2N3lCw+eA1LMPVvr2vQ/P1WEE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/UpdateAction.html
+SHA-256-Digest: MGFU16EEKKy+cckMngCM79KrTd10krbBo68+05rQN6A=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/PrecisionPo
+ intImpl.html
+SHA-256-Digest: MHcTwPtr9Up3TsNDclgdGONY2/Rc9GLqnhBHYuH5rno=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/package-summary.html
+SHA-256-Digest: Aak2Sgu3jMi/aMh3wmpSpyNLjk7iNIjOhhaYWyec6nQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/DiagramEditPart.htm
+ l
+SHA-256-Digest: OuhGXzXkcaKg4bksBHVUf+j6DQTBNL9X8iSi8pVfeKY=
+
+Name: javadoc/legal/ASSEMBLY_EXCEPTION
+SHA-256-Digest: dSkvA78j09t8mFrswZECm5OIMgByHtI+00ouYBRj3zM=
+
+Name: javadoc/org/eclipse/graphiti/pattern/config/IIndentConfiguration.h
+ tml
+SHA-256-Digest: PfuwPqsu4h/Q4EY8P3J7EpDzSi04PZeUJVLf0M00LGM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/impl/DummyExport
+ AsImageDiagramTypeProvider.html
+SHA-256-Digest: GHWxfXybLkTmAzIBL9wZz6v6X3iBzxqXtjX38bGhXnM=
+
+Name: javadoc/link.svg
+SHA-256-Digest: /rwLDgX3lR+DL3vMhAv/SNcsOaxLGu+DaJKuLda15bs=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/fixed/FixedThumbnail.html
+SHA-256-Digest: XRJkjUnwFmiymJQSApvWLGXH8HtmFuLQwylQ9dhAiiQ=
+
+Name: javadoc/org/eclipse/graphiti/tb/AnchorSelectionInfoImpl.html
+SHA-256-Digest: tuClMNF5XrJgziQ2qUduFk/zylk43xuUtl59sHPJ+5g=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/GFAdapter.html
+SHA-256-Digest: IgiMAap7yYpc3x2UppnNsKODrGVYm1xapSArKlvQWbo=
+
+Name: javadoc/org/eclipse/graphiti/features/IMoveBendpointFeature.html
+SHA-256-Digest: ckJoBSw39NphMwTtIMjdE6sw4obEvamMsj7pTXh91d8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/clipboard/package-su
+ mmary.html
+SHA-256-Digest: OCKIQS8gqimHijcJQWSYSx9KmhC/ocWKVhKlVupD5iM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFPolylineConnect
+ ion.html
+SHA-256-Digest: DJdAhADqIkR6bkwYr9NV3DLvHUG0CPbi6dTSx9NZO7o=
+
+Name: javadoc/org/eclipse/graphiti/mm/impl/GraphicsAlgorithmContainerImp
+ l.html
+SHA-256-Digest: pCiqjILC4qNOCO5tlzwqf0g+fkbQOQQ7INBTYh9xDkM=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/Anchor.html
+SHA-256-Digest: yXTdT/xghMzpN4/NQXnWMi4JhPHYi2Q9Gyu0EuEgLJA=
+
+Name: javadoc/legal/LICENSE
+SHA-256-Digest: S5q+vEM4BIp8LcGE6fgA3rNJNmvfKOsjwmd6d7TIdyY=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/LocationType.htm
+ l
+SHA-256-Digest: Oy/2AO+vBSu2IqE5A28hDVI2PX5lq4/rZc30EtxXSLc=
+
+Name: resources/docu/gfw/visio/diagram-name.png
+SHA-256-Digest: WPFk4iHn+p23TCqV6rQ5oG1LChdjM3hQsvyCZ9It2BU=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/PolygonImpl.html
+SHA-256-Digest: tnuVxjareGJ84eH5jO3OWi2gHzE5ahJZhBsb9Z3EtUg=
+
+Name: resources/docu/gfw/visio/context-buttons-collapse.png
+SHA-256-Digest: SdgoA1aQwC+yVPm0XugsXQt6ApITTan5Tkt+jtxFNss=
+
+Name: javadoc/org/eclipse/graphiti/pattern/ICustomUndoRedoPattern.html
+SHA-256-Digest: anma8TpoB2+hdE4r11Y0qEbjfcYelWwz/I/3fBPCn24=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/TextStyleRe
+ gionImpl.html
+SHA-256-Digest: nlE0C/Xv2cUebX3W9g/U+CidDscxMIqC7QJfHIAYQkc=
+
+Name: javadoc/org/eclipse/graphiti/internal/features/context/impl/base/D
+ oubleClickContext.html
+SHA-256-Digest: hrIm5HLpdj/NJMBLUTtD1GvKNEJnD5TNo3Xnwg4emyk=
+
+Name: resources/docu/gfw/visio/context-buttons-drag.png
+SHA-256-Digest: fw46K31Kdt+zQG63KuBSX2Sycb7W1gQMKmTBQ/pMz4g=
+
+Name: javadoc/org/eclipse/graphiti/features/DefaultResizeConfiguration.h
+ tml
+SHA-256-Digest: Ck0lr3mdr6nmICKjQzd2fcmRlZoEv7Q9owG9RV+ssAU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFPolylineDecorat
+ ion.html
+SHA-256-Digest: fEIpTIueIQigq4h3svhs4VXjgL0weLae6c+AnM9WFVg=
+
+Name: javadoc/org/eclipse/graphiti/mm/impl/MmPackageImpl.html
+SHA-256-Digest: J9nis3/8FMnpqxZymoKe4ddj2Du4QAEZe+2T/cKglfQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFFigureCanvas.htm
+ l
+SHA-256-Digest: NB3a0nZDnWueiotxk45ycKfNL6iYZy9k6x7X3xpHjN4=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/MultiText.html
+SHA-256-Digest: uAg7mVpucBMEdbzBeKW5tYRHypFlLuWfQFFptOKSiYw=
+
+Name: javadoc/search.js
+SHA-256-Digest: bhPg+IIX7l2srDP6V7C4NdcbiUIH+DhxLudRNjqChCU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/fixed/FixedScalableRootEd
+ itPart.html
+SHA-256-Digest: o6tZxXj/Vpqma1eWkMARcXpyJh64PfIhWRgsSNDRMIA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/EmfOnGefCommand.ht
+ ml
+SHA-256-Digest: a5th0hyLEU+UPTrV4Ryul++2iFnEvwITV/7A8cOdXsU=
+
+Name: javadoc/org/eclipse/graphiti/mm/GraphicsAlgorithmContainer.html
+SHA-256-Digest: AAtL1k+cEJr3LYFRdC4zVkkZbLNZZc2C3GRtqvAW5NM=
+
+Name: resources/docu/gfw/anchors.htm
+SHA-256-Digest: JIxgU7pbjZW6n30eg6eKQ5OfP6w9hBAISth94CXNKsY=
+
+Name: javadoc/org/eclipse/graphiti/internal/datatypes/impl/RectangleImpl
+ .html
+SHA-256-Digest: TTLQ42gP2zCe0g3xWjf14A/YrV05/k0OfNxqfS0qu8U=
+
+Name: javadoc/org/eclipse/graphiti/palette/impl/ObjectCreationToolEntry.
+ html
+SHA-256-Digest: TRNy64Qmn5j7zXZKMkhNPdHu7KbSxn5nK3UzKkBqCtE=
+
+Name: resources/docu/gfw/tool-behavior-provider.htm
+SHA-256-Digest: WTHz08XnhMZ1xu9Ogg8cV+eqkecuadw4Jdz4ht8v2+o=
+
+Name: javadoc/org/eclipse/graphiti/internal/DefaultFeatureAndContext.htm
+ l
+SHA-256-Digest: AJVhRyrpkmAtnxGWXoUpUvDDVXXpWsXw6LGv+drdr/c=
+
+Name: resources/docu/examples/Tutorial.htm
+SHA-256-Digest: U2Augm5ChxfxZ+u5b/J6FPfxp6PyaEV/x+X1XzJ9kZA=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DefaultMarkerBehavior.html
+SHA-256-Digest: dT2gqFjC8SFIQGFSfAOe3nzLJ/VAQUZ3zI8vJgzpbmU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/ConnectionHighligh
+ tEditPolicy.html
+SHA-256-Digest: 9fXOGbxPWnnEsAB3PCKPt3Fe9XTV7rDUCkR1m0swqT4=
+
+Name: javadoc/org/eclipse/graphiti/services/IPeService.html
+SHA-256-Digest: fNmMpxeTJh3xESqJ8gO/gQ2ui7/FyViWDFKIBDkabyc=
+
+Name: javadoc/org/eclipse/graphiti/platform/IDiagramContainer.html
+SHA-256-Digest: sp9Cl6YfUBVaSDCvnKQJJ9Rq3yFEJXf8Io/7DAQY01o=
+
+Name: javadoc/org/eclipse/graphiti/pattern/package-tree.html
+SHA-256-Digest: AOnhSz207D2MG4gtgf7B0nQyqo/aM071Gjp3Op7gm1s=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ISingleClickContext.
+ html
+SHA-256-Digest: S9u+kIZ81mqnVheOsbCGOli/FyTqRHVn3U+sg7R/OV0=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DefaultPersistencyBehavior.
+ SaveOperation.html
+SHA-256-Digest: D087KIUZ9Opgv5kYdYjaiPJYzG8KLIm/NxmGOF2JFJM=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractSaveImageFeatur
+ e.html
+SHA-256-Digest: ZMTsvBiGSgLNES8US5QA0adKTodgdtV2ZL6tCIenEGk=
+
+Name: resources/docu/gfw/visio/digram-type-tutorial.png
+SHA-256-Digest: wAbwKiHVYD4HiviRpmgrGiIMp/1seqVPvpEmrOSUfwQ=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IDeleteContext.html
+SHA-256-Digest: hZwrAxy5n+gFhMV+kXrscW+rkinD3+a/Sftu5hYoubs=
+
+Name: javadoc/org/eclipse/graphiti/ui/platform/AbstractPropertySectionFi
+ lter.html
+SHA-256-Digest: GOuIUEPiR/YDFL+FRbHaN5N/JvLqjMSm9JOZJ4SsEnc=
+
+Name: javadoc/org/eclipse/graphiti/internal/contextbuttons/StandardConte
+ xtButtonPadDeclaration.html
+SHA-256-Digest: h7PgSg7rekZ32QsO9bMZOhgqVOi2xEeNXZ6e18axkaI=
+
+Name: javadoc/org/eclipse/graphiti/tb/IContextButtonPadData.html
+SHA-256-Digest: EoZUeYPSP562FXfgACktuHyUW6cTLkYu1PrKYpkXe5o=
+
+Name: javadoc/org/eclipse/graphiti/func/ICreate.html
+SHA-256-Digest: duJmGDvN0szq6G6KS8jXRHo4SGPEo+W00xPmUEG4UxU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/clipboard/UriTransfe
+ rData.html
+SHA-256-Digest: oLYuNNChGqpPHpqU/A9gWbiMMedOl2YXtaBXxVYT5VE=
+
+Name: javadoc/constant-values.html
+SHA-256-Digest: BM5SCGb2wdZFdG3R+bDGVw8zc1uZEitCu79tN0hgq24=
+
+Name: javadoc/org/eclipse/graphiti/notification/package-tree.html
+SHA-256-Digest: cnXESrTX0ZeOLw3zFg+CfTPoFJ/r8sXBIX6DrnOeK64=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/AbstractSty
+ leImpl.html
+SHA-256-Digest: 56ZhIx8z5Z5/783wDJxMv8sUB7z9Z5Dcu4Kl1Rl6jYg=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/directedit/ContentP
+ roposal.html
+SHA-256-Digest: TcVuvY/6evxbuBWL9sCe1+uhhuFP1ONPoEt4IYtHTHw=
+
+Name: javadoc/org/eclipse/graphiti/mm/PropertyContainer.html
+SHA-256-Digest: kwnwkzfNEIIBkP7znqjRQ88szI265qqremcfYPQX95U=
+
+Name: javadoc/org/eclipse/graphiti/palette/impl/PaletteSeparatorEntry.ht
+ ml
+SHA-256-Digest: vaFR7oD4jtietMzgYYty7Xc0RjAv7X8njLz+0+zA6J8=
+
+Name: resources/docu/gfw/visio/key4bo.png
+SHA-256-Digest: Bt4YfTcewwZKfadjHaX4ujiydzmsbvDWuKlSE2lTqbc=
+
+Name: javadoc/org/eclipse/graphiti/dt/package-tree.html
+SHA-256-Digest: pz6QKW5ENFGyq4Z2bqv/vYgNjyfad0qct9F6tv9DoHQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/services/IImageService.html
+SHA-256-Digest: HmS+mlQM10n+KfdJz4rBuUdGdOd7qgo33O8obALjmoU=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/AbstractText.html
+SHA-256-Digest: U+BxdQv1oQ89watYirijoObWeIjeWK4CZcTY1CJGxxM=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/package-tree.html
+SHA-256-Digest: RAioq+ayA+DVE1wN3OG3vhsDZ7+HUbh3ikryM8jBVvs=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/DeleteContext.h
+ tml
+SHA-256-Digest: 0+dUB/QGiBUdLPKMfFERcERnDOlOC6UyeO8cGeIpwyU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/contextbuttons/package-su
+ mmary.html
+SHA-256-Digest: CcMMijI83rep2sleiVyWJR40MNs59yuRz9YbFOW4d/Y=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IPrintContext.html
+SHA-256-Digest: EjENshDx1UgN+5S4lDDN/t7b0StZQVSM3rfy8P2j5iw=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractFeature.html
+SHA-256-Digest: +dMWi2ZMuE40146azJs2V2no0LrvbRiQ88fOZlxG7z4=
+
+Name: javadoc/org/eclipse/graphiti/pattern/IConnectionPattern.html
+SHA-256-Digest: FGm27FjBXttm6F0JZZcYPWZJ0rzibU5xeFok6dfLSec=
+
+Name: javadoc/org/eclipse/graphiti/func/ILayout.html
+SHA-256-Digest: jrn6VWojpzMIN4gRDixQOhfSHbcFP+1JGiDYWnBGk+c=
+
+Name: javadoc/org/eclipse/graphiti/platform/package-summary.html
+SHA-256-Digest: wc/E5yxlcMwJdRxiD/E4PwhZmq+HjH+k8l9MURjo/eA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/fixed/FixedScrollableThum
+ bnail.html
+SHA-256-Digest: 9qR8x8VqTsCE0Ouk4TUzPCIoviDNvMKWFgwnzWcLho0=
+
+Name: javadoc/org/eclipse/graphiti/ui/platform/GraphitiConnectionEditPar
+ t.html
+SHA-256-Digest: kFF2DlZ2Rq+xPQVFP1+Mv/jYM1ZHMZDA5lcg9i10H0E=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/clipboard/ModelClipb
+ oard.html
+SHA-256-Digest: pGJzNRQVeIz0DTBp9cD1r4DvpbmG6KYxdkyaee41h6k=
+
+Name: javadoc/org/eclipse/graphiti/services/IPeCreateService.html
+SHA-256-Digest: gZcBJczBkGgBg7ELPkvqv+S8otuRrxrE23xsCYR2c3I=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/LineSeg.Sign.
+ html
+SHA-256-Digest: g4kFMRrvimLufAkqYfcVD+jCeKtc1vHqZuUOgfVGyrU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/directedit/GFCellEd
+ itorValidator.html
+SHA-256-Digest: mT6rY+GXWMjYToKMpc+Dg2PEF0m1aER9wUxtYUEBQJk=
+
+Name: resources/docu/gfw/visio/direct-editing.png
+SHA-256-Digest: 6Evg9EfA+YpQdJCkYPhvQtg8m6vw+WtGcc6IxzM/9bQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/ShapeHighlightEdit
+ Policy.html
+SHA-256-Digest: cMs9hY6rkKv3zsR/lV6KN4lbkWmyB1CQFdmzpIk2zOg=
+
+Name: javadoc/org/eclipse/graphiti/pattern/id/IdPatternHelper.html
+SHA-256-Digest: L3iJq2nsctD+3rJTGJALGq4eam6NLJ8DW1eXmPrcGbM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/GFConnectionEndpoi
+ ntTracker.html
+SHA-256-Digest: r96TgHXld6+yaDlFk+bzCFlF4Xhe9Df44nJ8xuPzspA=
+
+Name: META-INF/maven/org.eclipse.graphiti/org.eclipse.graphiti.doc/pom.x
+ ml
+SHA-256-Digest: 1Vh3KoiGITfhupsW0wupevHle5Sb1YfwgfeFh10ZOM4=
+
+Name: resources/docu/gfw/visio/ui-spec-blue-white-gloss.png
+SHA-256-Digest: y4+tHbUMl6orAFHN/fbsI5ZoLaUTVZvzSn047Os9SyQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/impl/UiLayoutSer
+ vice.html
+SHA-256-Digest: SrCfhbYvlLbSxsU/dikBpgsEFg8KbMlaYytPHRfFcvI=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFPolyline.html
+SHA-256-Digest: MqGK4QSx+COmwb6v1R81or2aQY3lVODXq1b8vIfk9aE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/package-summary.h
+ tml
+SHA-256-Digest: KkZoYLvQiQxjTRJa26fLcxuYEMZoSEWjQ7y2nVbsm00=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/ResizeShapeCont
+ ext.html
+SHA-256-Digest: NG41g41L/h2a4UyxAkKd5zZFNwSOIQ0s+xGmVzv2lrQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/gef/package-tree.htm
+ l
+SHA-256-Digest: 5JnFQbUGi0c50oFmAkYFDFxiPyX0h4ATl/vgvX8YXqg=
+
+Name: javadoc/org/eclipse/graphiti/internal/features/context/impl/base/A
+ bstractClickContext.html
+SHA-256-Digest: HMoTA6b9kuxTRZTPHAHLJGVoCUvlBeN6355CIJ5XkpQ=
+
+Name: resources/docu/gfw/features.htm
+SHA-256-Digest: VMM4OP8ZRE5qqut9MIwLaFZOWufWlbP6UHRQbdjTeEI=
+
+Name: resources/docu/gfw/add-connection-feature.htm
+SHA-256-Digest: k3KhjzYFRwelhLf+GpPgXVnZVOBDHaDvopGBvAt4qak=
+
+Name: javadoc/org/eclipse/graphiti/tb/ImageDecorator.html
+SHA-256-Digest: 6G5NSf62HtDHsPOgSExqzZ8BebuF5O5tZFWtPYMxHq4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/ShapeXYLayoutEditP
+ olicy.html
+SHA-256-Digest: vWXJ9+xte1gOmBhB+iABkAADidjfdCW7s8AqE9QvALc=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/IVisualState.html
+SHA-256-Digest: fH2E20Hm7Yo51OVA/an+NLIZYB4Ebe0pivzPNLaYSlE=
+
+Name: javadoc/tag-search-index.js
+SHA-256-Digest: zgRFImMWnvod65SGHhS/7NzGbjOfviYUbUuuveqfPC4=
+
+Name: javadoc/org/eclipse/graphiti/dt/AbstractDiagramTypeProvider.html
+SHA-256-Digest: pI8ZcsPQf+3btqbc6rXolV68HS2fU/KxA/9PwUTsGsQ=
+
+Name: resources/docu/gfw/visio/file-new-project.png
+SHA-256-Digest: TM6XSdbvtJ8Ko+R54MKsEFcknkEvNo7SGJlhUZLDN8I=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/AlgorithmsPackage.Liter
+ als.html
+SHA-256-Digest: FT2qAWJhcbFUF8aEXdv3xXOGyEC7Wy7fUbo/sWrqnP8=
+
+Name: javadoc/org/eclipse/graphiti/internal/util/package-tree.html
+SHA-256-Digest: qNeY+TnG91x1eWOC5HPUgG9YrQuw9JkaeDGNw8csgdk=
+
+Name: javadoc/org/eclipse/graphiti/features/custom/ICustomFeature.html
+SHA-256-Digest: 81a1dc0kywzEIAcouTzrtmaUaZP1Zepkldqwwdnmjx0=
+
+Name: javadoc/org/eclipse/graphiti/features/context/package-summary.html
+SHA-256-Digest: 2wDsvTkWnO9FioTWrP25omj6Nm+NxZurpfwSs8GmCwg=
+
+Name: javadoc/org/eclipse/graphiti/tb/IConnectionSelectionInfo.html
+SHA-256-Digest: RGHBUEX3G4CgLnFRsIjKmVHy012dXzOVJGxmU96rS7w=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractCreateConnectio
+ nFeature.html
+SHA-256-Digest: UioWRWPQTRlkFL2HqZPyfdKtzBmoyGVqrWNgHW5eeHo=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/data/package-tree.htm
+ l
+SHA-256-Digest: l2hhVesdD5Z44n2bbzwMtAtWKhvrHpL/6I+xJXGdDh4=
+
+Name: javadoc/org/eclipse/graphiti/ui/services/IExtensionManager.html
+SHA-256-Digest: jn1TyTcy276e+lAHR/owwzf/TUaD8t4aj7foZoPxsVw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/package-summary.html
+SHA-256-Digest: trfZohXxuU48yUE3q7+QoYOKNnClv3ydaJb8pwg7mrQ=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/AreaContext.htm
+ l
+SHA-256-Digest: WElZrF2J0PeGcTWemUdMu0mu5bnGCCPyuloZEgIJUDA=
+
+Name: javadoc/org/eclipse/graphiti/internal/IDiagramVersion.html
+SHA-256-Digest: UjDfI8lj977QbQ4NyGqSS8VeW9ohc8yKXfom+GpTvy4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/IContextAndFeature
+ Provider.html
+SHA-256-Digest: YUJ7i9f16lsmKvvOjJ3pmBE3OAPX1Za+Sw2/BI/xJsU=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/IDiagramContainerUI.html
+SHA-256-Digest: no37OeVofHRANlEarm6Sg5N0RB0vN1IQHSj1WS7/uKE=
+
+Name: javadoc/org/eclipse/graphiti/func/IRemove.html
+SHA-256-Digest: m1wWYjC5BIMCoUAJlndDbmK0fqXAk2lNBOTG7vg0LuU=
+
+Name: resources/docu/gfw/visio/blue-white-gloss.jpg
+SHA-256-Digest: DOhWC3yh8JRzUWqkKPZPhG9Kf8VtzO6aiL7R9+WpGPM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/partfactory/PictogramsEdi
+ tPartFactory.html
+SHA-256-Digest: Tdua+UtpS5mTv2Bwqa8SD+tzwSGc3fjIpVOVhKZiRx0=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/AreaAnchorConte
+ xt.html
+SHA-256-Digest: B4zHmeV6Q3Q4TVeuihzWmrmHeloJjou69r52+Vea2IA=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/IStructureMappingGrid
+ .html
+SHA-256-Digest: GQGnvEyfdE0B5yeqU2W3gqCsd+BjJk9nzTflA8JhKwM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/sfx/GFSnapFeedbac
+ kPolicy.html
+SHA-256-Digest: ia0xsv32OsW5kCKk8gWte0X/PYQ4nig+1jyokRDIx3I=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/ModelObjectDeleteE
+ ditPolicy.html
+SHA-256-Digest: 8oyqUXmssVtH9PkFOKfswMsRuuJ1EawND0nGOZIbz0g=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IPasteContext.html
+SHA-256-Digest: oGhYQdWHs8xKmgjiBjOdyWLitFnE9O7Rjn5ZyOuLves=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/DefaultMoveConnectionDe
+ coratorFeature.html
+SHA-256-Digest: Rw1vUqr5QIr51eD0NAizc4NWRj0B+Nh3CtwIxG3TDFU=
+
+Name: resources/docu/NaNimages/Decorators.png
+SHA-256-Digest: RFdacPQwHDSUFS4oUAzCRRkwBr4GQHoUoNSLq6jQpzo=
+
+Name: javadoc/org/eclipse/graphiti/services/Graphiti.html
+SHA-256-Digest: cjhTWRLFKwBWB/se1Mx/qXCmDueu+jX4OrQGX5EWffQ=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IRemoveContext.html
+SHA-256-Digest: e6A4rUgv6zmzRSPiaz3jLAbpRxcXpWN8Y5nGpfF5e9g=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFEllipseDecorati
+ on.html
+SHA-256-Digest: 4P21sNiylPfwiCuNf+M3b43LhkZui6DM4u1QFYU0aeM=
+
+Name: javadoc/org/eclipse/graphiti/features/IReason.html
+SHA-256-Digest: Hcb8EhqegKpGuQKdae1+rfqdrCabug84s9wQnQ/rFx4=
+
+Name: javadoc/org/eclipse/graphiti/services/impl/GaServiceImpl.html
+SHA-256-Digest: rQSkx0+JgW1i2/NnToTawRIB/YeoAZ/ZHwgHW8JyABM=
+
+Name: javadoc/org/eclipse/graphiti/mm/MmFactory.html
+SHA-256-Digest: p2uTWj+CqtQhEUEfRoTPtlc9Nfi/Xahlui+NDJxgw7s=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IGFAdapter.html
+SHA-256-Digest: Qq9TjRwqGVFT/FzOQ4uTUnCnmdpj5FeXAC0KjwSsg9w=
+
+Name: javadoc/org/eclipse/graphiti/features/custom/package-tree.html
+SHA-256-Digest: w7SYVxYyPASD/Py1jr+s19XsXdqAHMXcsYuzO4wKHnE=
+
+Name: javadoc/org/eclipse/graphiti/pattern/AbstractConnectionPattern.htm
+ l
+SHA-256-Digest: OwWX6d238fNL7eJhgJt+w6uRIaLPPVAnsnbYPhNakQI=
+
+Name: javadoc/org/eclipse/graphiti/ui/features/DefaultFeatureProvider.ht
+ ml
+SHA-256-Digest: Wwr3qMrpoW2kCizyHDDB9E6H5/BBjWf4s7NFtXkkODU=
+
+Name: javadoc/org/eclipse/graphiti/ui/features/package-summary.html
+SHA-256-Digest: 74QbzcnhLKv0iShij5Af7XLDkHeqwRb9en/N69IbiQ4=
+
+Name: javadoc/org/eclipse/graphiti/mm/impl/PropertyImpl.html
+SHA-256-Digest: L1+IoqaOfuhd/8KWvuCgaABDUplJCjOL//K3pI2D2vs=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/StylesFacto
+ ryImpl.html
+SHA-256-Digest: YNSe0N2kECcm2O94cEMMmZqyn0u2Y5j5nSqBsiWjRYE=
+
+Name: javadoc/org/eclipse/graphiti/IReadOnly.html
+SHA-256-Digest: lkq/h4roF8ByA1M0zrktCzGtxc40eAOCWgNv8aQ3tsU=
+
+Name: javadoc/org/eclipse/graphiti/features/ILayoutFeature.html
+SHA-256-Digest: LjvWqtHA2o3qqg4SDOUczUDWJp7f5oXWxNRZ3n0UGEA=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/StructureMappingSingl
+ e.html
+SHA-256-Digest: y2pCejWapxJSrHXwULSs3zkAB1u6mPNkYbByheL9drI=
+
+Name: resources/docu/gfw/user-defined-properties.htm
+SHA-256-Digest: Iv51Uh/v4bgC4KMuzcKeFP6YhloPceiIh7HobiIlxyw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/package-summary.h
+ tml
+SHA-256-Digest: f0CUWL7daAZlncgRWj+8uOyyu+XM7YE19nco9Ejndy4=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/Ellipse.html
+SHA-256-Digest: Gx3TpHD8D1IbZATAfYfEGTuPZ5pzppD774CBy0Wkrw8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/ConnectionBendpoin
+ tEditPolicy.html
+SHA-256-Digest: i2/QiNjnq98DglH4qRgFF+eYAmjK7CZRBZ3GCtfla18=
+
+Name: javadoc/org/eclipse/graphiti/palette/IStackToolEntry.html
+SHA-256-Digest: D85Ft9TGCHDngH+Qgf3dBRPr79Wft8fu69lMWjaMspE=
+
+Name: javadoc/org/eclipse/graphiti/features/IAddFeature.html
+SHA-256-Digest: 9RLv5QKZ2FccNSliNNkoA4q3g5jMZUWQ21S1ERnHO2A=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/VisualState.html
+SHA-256-Digest: jy4njSBnJZG4gp6wzI0cDgHfyRymXG3vmldtuc7JokE=
+
+Name: javadoc/org/eclipse/graphiti/features/custom/AbstractCustomFeature
+ .html
+SHA-256-Digest: HbOhTDwLT9scUvChC/Y6+ncqBC/Y1oIe2oyAS28tm7w=
+
+Name: resources/docu/gfw/color-schemas.htm
+SHA-256-Digest: BM0hzhlUQygNs+Rhmws+hYCh+VRhpOfWQCNQJWXKtGg=
+
+Name: resources/docu/gfw/visio/polygon-rounded-explained.gif
+SHA-256-Digest: lfeWMvh6KByMWwpCt9fyOTAH19lfVOAg6SjcxNmzhOo=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/RemoveContext.h
+ tml
+SHA-256-Digest: y+jHYpEs+FWzpVCTCyRtAnpRIcEiV/C1k0MSDW0eR8k=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/DefaultRemoveBendpointF
+ eature.html
+SHA-256-Digest: Osy/WzWqZtUh9+ON74/YyOmy4gw/VUkoDUWkird5lB4=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ICustomContext.html
+SHA-256-Digest: FPFONqFHiupUtWsRdOOu1nd/QUoNzRS6wSMUozsAVGo=
+
+Name: resources/docu/advanced/Patterns.htm
+SHA-256-Digest: eEy2CM7lVEsElOaPT4mJm3F/TJ9eLTCEPPUz02yc6zA=
+
+Name: javadoc/org/eclipse/graphiti/services/impl/package-summary.html
+SHA-256-Digest: 2a/85V+1JdTRyvYMhjNY57x7xoUk6Y0MKziCl6CYjEg=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/fixed/package-summary.htm
+ l
+SHA-256-Digest: ooKpHpEigGx3QsDLa7XJjZkwyOJVCuBCy9BYRj89hek=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/PictogramsFactory.html
+SHA-256-Digest: G7YI0gSMZUVucjTl0un76IsHhwQceW8S1sAlYaWznmM=
+
+Name: resources/docu/gfw/visio/new-graphiti-project-2.png
+SHA-256-Digest: wIW9s3Qarz5OGPFkheXuwTrWTYB/JD0ZBRZ+PVwGSdk=
+
+Name: resources/docu/gfw/direct-editing-feature.htm
+SHA-256-Digest: 47AaGEiR/wpUsldI4H39AbtN2JJM1Ta4LZzEaZvxK5A=
+
+Name: javadoc/org/eclipse/graphiti/features/IFeatureChecker.html
+SHA-256-Digest: 9wT/bmwUpViM1zR5TPmtjWMHrABcXDkuukP8txGOR64=
+
+Name: resources/docu/extension-points/imageProviders.html
+SHA-256-Digest: fIUQRhkSF7ktnHvtFegVG8XqjqiKoG5agJFPsAuHeK0=
+
+Name: resources/docu/tools/NewPluginWizard.html
+SHA-256-Digest: +K/u+8X9fYBIczigil6zkHmz4o+YuG752XmJFgzXY3I=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IUpdateContext.html
+SHA-256-Digest: TtDxea7CIppeUQKyzQyjpo5/KaPRLn/va0Ab3SOPjtA=
+
+Name: javadoc/overview-summary.html
+SHA-256-Digest: R4ggRNF/TmgA3USo6SYqE6Q0R1CZSnKjsBxsobe2ta0=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/directedit/package-
+ tree.html
+SHA-256-Digest: UmYUHWKhGAgjPoJv391jePPL2gMJ9OncbzaFQeQxPhY=
+
+Name: javadoc/org/eclipse/graphiti/datatypes/IDimension.html
+SHA-256-Digest: r8CjkHQKOHr5d2YEqODcK+TrroqueoT4UvQaVi3zJ+w=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractUpdateFeature.h
+ tml
+SHA-256-Digest: 4jzPJEX+kJTnTpUF62R8oIC0Mu92N/F3meCDclrr04g=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/package-summary
+ .html
+SHA-256-Digest: WeYmrqdzshVUbhkNa114lY94lwjzGjz/yKSfGJm3Uv4=
+
+Name: resources/docu/gfw/visio/connection-routing-direct.png
+SHA-256-Digest: oks7aZSu1m5Lshcoj96fuDwrjO7V4jxzcDELfobn9QI=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/package-tree.htm
+ l
+SHA-256-Digest: UI9Y3NYcGlAEFczSO5J9dcGYaiP0DXEow7Or/9p7tFk=
+
+Name: javadoc/org/eclipse/graphiti/internal/pref/GFPreferences.html
+SHA-256-Digest: W6hwNRMrj7JoZtk/geiwL1EUMUSybGEZUEMPEZFkh5o=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/util/package-tre
+ e.html
+SHA-256-Digest: 3P8ZMwbJ7hSaWgwWtK2Sf7JJIkle6XBuYypnVr2Vrmc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFTextFlow.html
+SHA-256-Digest: NxgzNAbFuHLJnOyJDlOStux6j6Mfpdl0K5Wqz8bgQwM=
+
+Name: resources/docu/gfw/images.htm
+SHA-256-Digest: TWs5UPRd1UrQ6oizs4jVl7TvIBw2G0IEgvsn+AZMsZg=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/Color.html
+SHA-256-Digest: Sj5UkRTtYb4gcS8pE/AXRb00+VVvRSPorWFfHWnIcTs=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/package-tree.html
+SHA-256-Digest: 9Se4OVMAPu38yqANyDFcJwtEKFn3Yl0m3LdlLOSxKBg=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DiagramEditorActionBarContr
+ ibutor.html
+SHA-256-Digest: UJ4iTVr8o8bCd4lKs82L6OuZjNLIPjCy+F64xHAsg3w=
+
+Name: resources/docu/gfw/add-feature.htm
+SHA-256-Digest: kyKFJLot1uOwenYPVpx8Q0DQrkAn6gJMwqJSgLdUlvU=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/UpdateContext.h
+ tml
+SHA-256-Digest: kFlBowplsQLnJqARqUmy2Cz8KVTK4s8da4FF1lcwQiI=
+
+Name: javadoc/org/eclipse/graphiti/pattern/IPatternContainer.html
+SHA-256-Digest: ypwFhLMqQ0Wpje7s5P5CPgmdSnUJljgoLnzmsFmHRFg=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractFeatureProvider
+ .html
+SHA-256-Digest: Jw4aGMrUNJ9IdhlfaVE5pvNA8B1yVe6jobEW/w0czw8=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/package-summary.html
+SHA-256-Digest: t7hZVKnpczBJ8JD4j5rYKDV8Z4xy4wyxP5/IItnSqr0=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/GFBendpointHa
+ ndle.Type.html
+SHA-256-Digest: NOpHhUuejKnXc+FAJ+1iJ0Ylpyc/OSnDMzqwmjQufbg=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/DomainModelChangeL
+ istener.html
+SHA-256-Digest: +BIshFPmZVqzvfAkidpyYjidGZ7oXyeu/DijfAZ3+0M=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/data/IDataMapping.htm
+ l
+SHA-256-Digest: mKZ6RtRPMxNzMsDNPhzVQ+0ddaCLdGUIDP7va925G8Y=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/BoxRelativeAnchorI
+ mpl.html
+SHA-256-Digest: AlZRihVatLI6dn3698b1+UHD9MWGcZMPF3cnvO8KHug=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/AnchorContainer.html
+SHA-256-Digest: tmtm1A03CKHhbnnUi3c3emfzUzsY5nfiiCFFoptwX+c=
+
+Name: resources/docu/gfw/resize-feature.htm
+SHA-256-Digest: Z4qf8K5iyjXcs8fgP5qGvogb/60ldASA+wypC6WXh+Q=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/PrintGraphicalView
+ erAction.html
+SHA-256-Digest: IzaJkv3l0ECeRG3782qxaWoxJI35hPIaSBGhQaP6tTo=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/TextImpl.html
+SHA-256-Digest: 5qOxHiMr86EudpV04aKacCMthD+v412GRttUsAnT2eg=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DiagramEditor.html
+SHA-256-Digest: r87oz63FyB9/pXDKVaW2a9ynsS5J6yAFnJ7jz2uBmr0=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/GFCommand.html
+SHA-256-Digest: DhAAE6I6Rq7KkWCOkYhPFMysOgIeKg0hgMWt5/mncBk=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/IStructureMapping.htm
+ l
+SHA-256-Digest: +5CF+eI1Da41AzZby8JAX7HMALO8Tl8WSjdOV35A34A=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/AnchorImpl.html
+SHA-256-Digest: 7K+Ibpr3CxrP3EX5DZwTNU8CMp+qACk/GO4nKZl2xio=
+
+Name: javadoc/org/eclipse/graphiti/func/IResizeShape.html
+SHA-256-Digest: 4Gxk1sCV9fZdq+RvdALwAR0SEnrS7KUh1ycpU8sKFiM=
+
+Name: javadoc/org/eclipse/graphiti/util/IColorConstant.html
+SHA-256-Digest: JqglzxNZhYgmuMlGygCwfGdhdbhVoJKDplBKdefDM+E=
+
+Name: resources/docu/gfw/visio/class-editor.gif
+SHA-256-Digest: Byn/MxVfXeC2yiwGlyPql6m4+8R67TKiqEfZsCBZTXQ=
+
+Name: resources/docu/gfw/create-connection-feature.htm
+SHA-256-Digest: yt1/dV1SN0vtX8+Ew9js0ylZ0oCxbfKcnk45peph1mM=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/DefaultReconnectionFeat
+ ure.html
+SHA-256-Digest: VjFS6AvpRQL2Sc+h4K4u9cnHbxin0VVaOdwy/l1xY1o=
+
+Name: javadoc/org/eclipse/graphiti/util/ColorUtil.html
+SHA-256-Digest: 6SgqwepRn/nqlD7imQ48QQcinlpBVzdt4hDNzYe94is=
+
+Name: resources/docu/gfw/context-buttons.htm
+SHA-256-Digest: LDaUUiH5TLaOIQ1FIG4yGQ4IADgMSXIM5BVZtFazI9Q=
+
+Name: javadoc/org/eclipse/graphiti/palette/IConnectionCreationToolEntry.
+ html
+SHA-256-Digest: o1ydloRutr+P87ByKHn1LMzCbN3BRJjMbs63WvbohFw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/ICommandService.
+ html
+SHA-256-Digest: KQTn/mvrewJxIAKIp/W9hPqh+WBlSXt7bfF/iU7M6YI=
+
+Name: javadoc/resources/glass.png
+SHA-256-Digest: YNXwWfEcX2H3f2EqLILSqJ628lsZ1oxRrj4dROrXwco=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/PictogramsPackageI
+ mpl.html
+SHA-256-Digest: ieGE6ER7hgwQahZUJi3ig9EHJs+uzR/5Xqtz9FqGlVY=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/directedit/TextCell
+ Locator.html
+SHA-256-Digest: BZOoI1zOWQuE/RKyKtuC41wX4MWDqfiP4js1drY1JCI=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ITargetConnectionDec
+ oratorContext.html
+SHA-256-Digest: 1lCod2q+CLWbJGjkFYXAn2iMgjoXNRb0efcW9GIWeIM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/package-tree.
+ html
+SHA-256-Digest: jJFuibvxzJMViFMMv2jpjPe8hy0jq5zaGYEgSrWtn/U=
+
+Name: javadoc/org/eclipse/graphiti/tb/IDecorator.html
+SHA-256-Digest: r9bCerQhdu5ZBvWLG/Nm4g1ko8plXc2gaxfCVVTh1Ew=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/ChopboxAnchor
+ Fixed.html
+SHA-256-Digest: GQSroEap9Wd8b7zU77eZOmVbIIeUtjHTL8gb7TzqAK8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/requests/package-tree.htm
+ l
+SHA-256-Digest: GggR1JZHINO7b/wS6yHl/H4jqHFzfxAD1lPxIOZ/UJQ=
+
+Name: javadoc/org/eclipse/graphiti/features/IProgress.html
+SHA-256-Digest: XRJHLbBwgHaRcQrD8QIW29UXktOE6PrAXMi3sffZDVI=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/GFPreparableCommand2
+ .html
+SHA-256-Digest: ENNCdhWlEtN9aD5CbM0WVwuajMDoO49MSNjEBvTYzxI=
+
+Name: javadoc/org/eclipse/graphiti/services/IMigrationService.html
+SHA-256-Digest: ocgvk6cp8+uVSLaHO7xBvN99RKLaGBMOAkuq2GKsx2E=
+
+Name: javadoc/org/eclipse/graphiti/tb/IContextEntry.html
+SHA-256-Digest: vdDqmQBeZ8You3Au3hbx3dg+VXBMQWqQ7I2vc8diTdY=
+
+Name: javadoc/org/eclipse/graphiti/internal/features/context/impl/base/P
+ ictogramElementsContext.html
+SHA-256-Digest: WwLYvITYBZW+c4mLj182ZUixJKY+q0bB2/mu215gwxE=
+
+Name: javadoc/org/eclipse/graphiti/features/custom/package-summary.html
+SHA-256-Digest: fE7/Z9tCwIcu2wGjv2W+OUR10C6A+bAqsQ839SWaFpo=
+
+Name: javadoc/search-page.js
+SHA-256-Digest: w/x8l0uBb2v5uuYFAZkG1xY1R313ZBjOESY5IwjXrgw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/contextbuttons/package-tr
+ ee.html
+SHA-256-Digest: ozOMkOwjzIoFKz3zZ4Da6WMIZdIBR67qmLQnTa8GOQE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/config/IConfigurationProv
+ iderInternal.html
+SHA-256-Digest: aokGZbA6o2sdAN0DuRQFMjqcWSA09dDndozxftsq4qs=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/ManhattanConnection.htm
+ l
+SHA-256-Digest: sjN702lhJGFkko8MLYarVDidjhAIBrSgWD3bSxeC2wA=
+
+Name: javadoc/org/eclipse/graphiti/ui/platform/AbstractImageProvider.htm
+ l
+SHA-256-Digest: lEvwLIr0jd5avRa9+9FyXmzPrRTj6HMg5IppGeCT44g=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/impl/GefService.
+ html
+SHA-256-Digest: qVdgt6tXfBVQyooSSdjzgkUYGgWGzuzYrYWOebvs070=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/GraphitiUIPlugin.html
+SHA-256-Digest: POkqyHrsfjSnhNovpqolt2NzYz+LZO9QMiUwZ5u1Ru4=
+
+Name: javadoc/org/eclipse/graphiti/dt/IDiagramTypeProviderHolder.html
+SHA-256-Digest: 0VfEjwmgBbphPWVkX98NnEWX3qBb5UG/hB8itXeZ330=
+
+Name: javadoc/org/eclipse/graphiti/tb/BorderDecorator.html
+SHA-256-Digest: MQ19FINqnEUvZOwz1r+dATgkIH0x0Z0oPq+xG/G9pxk=
+
+Name: javadoc/org/eclipse/graphiti/ui/features/AbstractPasteFeature.html
+SHA-256-Digest: 6FjskTHjmZg3E3LrbLakfi4ks3R6Yo2tOJXju7/OitA=
+
+Name: javadoc/legal/jqueryUI.md
+SHA-256-Digest: eFTS1WiZKuJf9lhnvZAh1lX3BnAULweWspo7BiHxlTA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/sfx/package-summa
+ ry.html
+SHA-256-Digest: simvDVWX3WA0y4I+HJnt2WIaOO+loALTsTsYlhIayp4=
+
+Name: resources/schema.css
+SHA-256-Digest: 9lf/3wTTfLRwOCYIeYfOh+zJ1AdFKec4Mj4XxspmUnA=
+
+Name: javadoc/org/eclipse/graphiti/internal/Messages.html
+SHA-256-Digest: vSbdFqN/17dQ0afXfNVoR8mCQCaoaparUHUsjSM+mcc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/config/package-summary.ht
+ ml
+SHA-256-Digest: pLRfAUqbubyMEvYxJjqjaV/IauE/LTOdqUlyMxEbJNI=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/DataTypeTransformati
+ on.html
+SHA-256-Digest: kkrgMDPo3vwr8jHdHjcXpWv7078jUYMq87oqNE4FXLQ=
+
+Name: javadoc/org/eclipse/graphiti/func/ICreateInfo.html
+SHA-256-Digest: Rb5nW9OFaftUnRRke+iS8DNuE4nbNPFE5YQ9GebEEBs=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/AbstractTextImpl.h
+ tml
+SHA-256-Digest: wIdOdJqdQguHKGtueN07Alon3MPPbhLS8RGpUVfPiLo=
+
+Name: toc.xml
+SHA-256-Digest: ZYjbzFYRAZsMHNLaOuRjJfGotaaBD+EjTdZ8lVSXY7o=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ICreateConnectionCon
+ text.html
+SHA-256-Digest: UVMapL3buqV2vRu1TMY5XIg9SJluU60PRmA5bniPjP8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/fixed/FixedScalableFreefo
+ rmLayeredPane.html
+SHA-256-Digest: 0cIc3UYLkmd6B4VOcgDaRxWsj9z84rSgmja/jZEN+WQ=
+
+Name: resources/docu/gfw/visio/rendering-area-1b.gif
+SHA-256-Digest: OXOarKSPgEsxHJNSjVOW1Zzz4TXJR7NL53uwB7dGmdQ=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IContext.html
+SHA-256-Digest: g4rhO6UgKGrrI9icrviyKGkiltVgW6cKIHqpv7M7CGM=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/DefaultAddBendpointFeat
+ ure.html
+SHA-256-Digest: bfVnWsWrKB101vvZKakuXTdoRSAD0bx205YfrJYp45s=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFRoundedRectangl
+ e.html
+SHA-256-Digest: 1VmIqIj176jDhLGgdEolYmvr2rs602/KeHT5FdbuXsg=
+
+Name: javadoc/element-list
+SHA-256-Digest: pIwrqAaJnvxqYRKCudStVcNuAMX6cXg6VrVXrwMDKyQ=
+
+Name: javadoc/org/eclipse/graphiti/tb/IColorDecorator.html
+SHA-256-Digest: eeh01Ao1KToGisIHg7zn98hXzc0IKB13f5OR+QIQSCo=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/GFCornerHandl
+ e.html
+SHA-256-Digest: 4WSITIfNeKhCsYOmZ7xIxdcGhh7pbepod24RzII5/Tw=
+
+Name: resources/docu/gfw/visio/context-buttons-click.png
+SHA-256-Digest: kc0BXv1dO1WGMwNr91cKY5dLoAF+flFnku7PZdHXjos=
+
+Name: javadoc/org/eclipse/graphiti/pattern/id/package-summary.html
+SHA-256-Digest: cmynG7S34ZX2cNhao0YCjsQeg1iqjSLsE1EKAw1NErY=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/DefaultConnectionE
+ ditPolicy.html
+SHA-256-Digest: Fl8tgbvJGPgeTtpYeahevXOePkn3F1FDq7HvsBaJvJk=
+
+Name: javadoc/org/eclipse/graphiti/pattern/TypedPattern.html
+SHA-256-Digest: NQRyk3egX62XVttPRH1oMQf2kfJ/rCcoB8WGOMT+LFo=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IAnchorEditPart.htm
+ l
+SHA-256-Digest: kSHhLSSCd64451TR5OKc0YpzlW9ilZkAqbB2nw8tI6k=
+
+Name: javadoc/resources/x.png
+SHA-256-Digest: An8O0oMpY0vmRZMuGrfDIb8nuM+vmu0w8sv17kR4lSs=
+
+Name: resources/docu/examples/images/InitialBoard.png
+SHA-256-Digest: gbFv0Kct7WAzQAafvEAjifduwGFDF8XXqv1/YnEP6Hw=
+
+Name: javadoc/org/eclipse/graphiti/tb/AbstractContextEntry.html
+SHA-256-Digest: z0s8KOYZW8f+6+wWlViOEOeIq680dyKuXKilzjfPKZY=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/util/StylesAdapt
+ erFactory.html
+SHA-256-Digest: ammyYSauxnxIGaUIzveblczfjSCwICGgSSqJWNAL93o=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IAnchorContainerEdi
+ tPart.html
+SHA-256-Digest: 5Nn+Oz5ydm6w+x/CIBYZwUcRXN0uSU0lKsWxuXPvl/A=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/util/package-tree.html
+SHA-256-Digest: H158d9GyZqSUvpZiKexOD56siaEsSm3+4xl5oFsFVh4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/print/package-tre
+ e.html
+SHA-256-Digest: ZLcr2ttzdcqZjL3jD1EOkZ83p0KSGjHUjjsFQq0DqS0=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/impl/package-sum
+ mary.html
+SHA-256-Digest: FuJL5n2wEzCb4jqZNuKFYHmMEY1G1/TVgr9jozsLivY=
+
+Name: resources/docu/tools/images/NPW_Settings1.png
+SHA-256-Digest: tGytMDtGuW008JRS/+eHGAUO2cY/i2WPi/oK+If3H88=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/DecoratorImageFig
+ ure.html
+SHA-256-Digest: FSj7F0DjXoAj70OZ3x4xmO5EFwM9krDOqdS5aEMYaOo=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/LineSeg.html
+SHA-256-Digest: TGZ4RS9E0XpfFQLAE6sHJrrHzM2xjGbdTxDcoghAVhw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/print/PrintFigure
+ Dialog.html
+SHA-256-Digest: wN6etlc85G8h2TWQjRYRIw+D5dZ0izR7nVjOqM8sR+c=
+
+Name: javadoc/org/eclipse/graphiti/platform/IDiagramBehavior.html
+SHA-256-Digest: lS9DDdvOthNYl469xNXXh8FftP5K9ZEZr6rqu0DKPpE=
+
+Name: javadoc/org/eclipse/graphiti/palette/IPaletteSeparatorEntry.html
+SHA-256-Digest: cmy7tK90kr0ewGq6E2lQ1hcsZb6YYmth8r7usgkRnbk=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/MoveShapeFeatureComm
+ andWithContext.html
+SHA-256-Digest: 6bP4I05PfAN5MyCtJWjDr5J4VeoC8wFujvamLb8O0kw=
+
+Name: javadoc/org/eclipse/graphiti/mm/impl/package-tree.html
+SHA-256-Digest: pKRXZxTXs5cskejLKOYO7jEiDVtmUfoacVWa183VhwA=
+
+Name: javadoc/org/eclipse/graphiti/package-summary.html
+SHA-256-Digest: PUHLN7MVHhnu2o/Ilf7cfUIY8621P6tYCuzb+t8NROY=
+
+Name: javadoc/org/eclipse/graphiti/internal/contextbuttons/IContextButto
+ nPadDeclaration.html
+SHA-256-Digest: 2OOdmoV7v9SfAvHktKPWvdSlv5CbghCkeDFEK9Q+DGw=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/Diagram.html
+SHA-256-Digest: IULlfrnW3KUSzZouBH+t315Z2+0v4xb0yweknie+YJE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/partfactory/package-summa
+ ry.html
+SHA-256-Digest: fuHk/Mf/MuCsxU8AIgh0kB2EWcnGbRMF5SvKUVspHaE=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/MoveContext.htm
+ l
+SHA-256-Digest: +Elk5miXamJPZg6oLYZAMtIGO04126cTSbBEm3dZkUA=
+
+Name: resources/docu/extension-points/index.html
+SHA-256-Digest: mdrgC8zaX2jIt3AVLer20Tbw7xTn8XBaf2laswOS08s=
+
+Name: resources/docu/gfw/visio/package-shape.vsd
+SHA-256-Digest: y6AOR0vwb854t0aB8zR4LE29UESKiDVDrTXgqbLOLCk=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/MoveShapeContex
+ t.html
+SHA-256-Digest: 6ZyhSthyf5xWcqPK9487RMg9Up65aCqP/gG5Z7zSqQk=
+
+Name: javadoc/org/eclipse/graphiti/package-tree.html
+SHA-256-Digest: 4MPl6aLYgtrpVefMqCevgLHjKRPa4XmY/G7vboXBL48=
+
+Name: resources/docu/gfw/rendering-decorators.htm
+SHA-256-Digest: JZ28+Rg2qMh0FOXgwm7Vlv3eIxbpomHyq7qdlKJALl4=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/DefaultMoveAnchorFeatur
+ e.html
+SHA-256-Digest: rCc+bE9Z8uCsm3fwbt/7P5c4UeNMkRSDwJTNqienwjE=
+
+Name: javadoc/org/eclipse/graphiti/internal/util/LookManager.html
+SHA-256-Digest: 2XMnYKB7KyfeVkQaQMXvzdb0UjKl2JpCNWvJe/lACi8=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/IGraphicsAlgorithmRendere
+ r.html
+SHA-256-Digest: aUyfHNbPAoybsWIU7t5otZJe6KmQVLghcSsthZs8Qkk=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DiagramEditorInputFactory.h
+ tml
+SHA-256-Digest: Mq4kqn50D30RCqEHuqdCK/JXv+o3J/jfXRDoyEgzDtY=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DiagramEditorContextMenuPro
+ vider.html
+SHA-256-Digest: Xm5IehRgrf+RIP1njX/zzNkP5EN/co0bCZ5t5/sKA5M=
+
+Name: javadoc/org/eclipse/graphiti/features/ICopyFeature.html
+SHA-256-Digest: PJgmMtZHAX4KKQ8bIvhIVnnnEQFtnh7f1HcQmc1tqu0=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/IStructureMappingMult
+ i.html
+SHA-256-Digest: RYummp3R/hzCD35ctnYwMWymnXISfpeVFlGATOm7Pzw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/IAvailable.html
+SHA-256-Digest: usUqmVHYfgkisXx9WnlBcvPDsLCtKseIGsg8Nnt9OA0=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IDirectEditingContex
+ t.html
+SHA-256-Digest: T+sWnd8unnwB9RLHJJ7RbgVdgiTMlaknrdTp9OCJMlY=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/data/package-summary.
+ html
+SHA-256-Digest: JLGmV3e9xNpmLUukTPXCOQFEtMhfzrqQZbsAYRKJ1m0=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFEllipse.html
+SHA-256-Digest: gpzUdYA7D9aJcEi4WeKz5d/lNFBWcqX6RDjy9KKhheA=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/AnchorContainerImp
+ l.html
+SHA-256-Digest: QsAlGgNOvImtPgKnyRS/I3YxpLnQVxDu34YkmtE2/oM=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/data/ITextDataMapping
+ .html
+SHA-256-Digest: 2SM0HZr+sWp56CHHxpUUlRPf+z863MX5KS5zmnBBC3E=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DiagramEditorInput.html
+SHA-256-Digest: A9Qy1H2gGzD7KZR1DFlR1xIFhOpPkkiRlaOAojTuCmg=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/EditorInputAdapter.html
+SHA-256-Digest: VBKFpbDFmWp6nxJHHH9Xdw6g145SA+8DloIB2uc3Nfs=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/AddModelObjectCom
+ mand.html
+SHA-256-Digest: 0QMjiZSHArQuuow4NqgyhtIOBqseAXmk5AKeO6LBLpU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/GFNodeEditPolicy.h
+ tml
+SHA-256-Digest: bw8QbEQTL2Ne1xY7f9O1yQtydhJmmEuXiUVgRKCHLC0=
+
+Name: javadoc/org/eclipse/graphiti/mm/package-summary.html
+SHA-256-Digest: Eax6xjEgyIS1R5RV+XeOeD21OeQpL9au834TMGQe0IY=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/impl/LayoutServiceI
+ mpl.html
+SHA-256-Digest: XpB/wdsmCf6JHAieiXcY6Gl1ec01R0puxj++FD0NF5I=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IPictogramElementEd
+ itPart.html
+SHA-256-Digest: hXsYhiSpwnklUy4C70imTA7xJ2HDzDKjqxb38QA5OIM=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/TextStyle.html
+SHA-256-Digest: bOJvDEkETIgyzC1CXf5HA55NBFTp3VptwZiYPNZbiJA=
+
+Name: resources/docu/gfw/export-diagram-as-image.htm
+SHA-256-Digest: jdL+FvQ3PdFQbo5GGOQuUopJzHqRTv0ELv/ZjywVAaY=
+
+Name: javadoc/org/eclipse/graphiti/tb/ContextButtonEntry.html
+SHA-256-Digest: tt1TwylMAogzNUQFArDPg5aq6oGIs58KHK66Smz8W/o=
+
+Name: javadoc/org/eclipse/graphiti/palette/impl/AbstractPaletteEntry.htm
+ l
+SHA-256-Digest: +3uTXspM9FgY34yucXc5+8Ta/v9s1UYgg2cJHUshRBE=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/impl/LinkServiceImp
+ l.html
+SHA-256-Digest: /S+cjhzUPFi/4nNGjPSYxTItixqCawPrEAOo21Ixzz4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/package-tree.html
+SHA-256-Digest: SjSlQGEDioX9h+KKvy5x6YRxCEnT4yKpnUiKDQZZQY0=
+
+Name: javadoc/org/eclipse/graphiti/palette/impl/AbstractPaletteToolEntry
+ .html
+SHA-256-Digest: muvFXubI0/zBPIvowhDb+sPlArjCWFTjNGlk3Q860IU=
+
+Name: javadoc/org/eclipse/graphiti/pattern/DeleteFeatureForPattern.html
+SHA-256-Digest: sgos/K1mIJ5mnGzYUpoWVbK2sp0TFLBVKPnKd1DwqP4=
+
+Name: javadoc/legal/ADDITIONAL_LICENSE_INFO
+SHA-256-Digest: ppvOJ1uno1cK9lecsPVWgs11/t/NSeDo6QIicMRHyRY=
+
+Name: javadoc/org/eclipse/graphiti/ui/platform/GraphitiShapeEditPart.htm
+ l
+SHA-256-Digest: paraDsxRfEIqJvorV4L9KPI8liaAPJcbkwpP1kx/4Q8=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/ContainerShapeImpl
+ .html
+SHA-256-Digest: ghLm0waaQPmFj4DnMJvpnuB/aJ/1LNQ2hBufHnSXFAY=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/ContextEntryComma
+ nd.html
+SHA-256-Digest: H6frh1eTmWELWA+y2Z/AQWfLTwOyDKTHmtisuSbha9w=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/gef/MultiCreationFac
+ tory.html
+SHA-256-Digest: OrA/A2EhtKdp6RESfRtoUfAvipW7lOiHGKS5vIuzTZ0=
+
+Name: javadoc/org/eclipse/graphiti/tb/IShapeSelectionInfo.html
+SHA-256-Digest: wz950lxqcqVPnMhaQWXYls0v7N4PVzett3kWN65zyak=
+
+Name: javadoc/org/eclipse/graphiti/IReadOnlyProvider.html
+SHA-256-Digest: 0KsDE5PLIznnKXi/jvTCxnLC+5MNAB8ZffJwz6i2dMM=
+
+Name: javadoc/org/eclipse/graphiti/mm/package-tree.html
+SHA-256-Digest: lS0LMOhzmRJoMwexg6ZTQIuJ8dE5gkQM2uKGhLQmzZA=
+
+Name: javadoc/org/eclipse/graphiti/tb/DefaultToolBehaviorProvider.html
+SHA-256-Digest: FFRp6FebtMHLEiOey/dVZPvdDBnX9ri6a1J9Lu/XhB4=
+
+Name: resources/docu/gfw/tool-tips.htm
+SHA-256-Digest: 2EPbOAu9LIb8+cyjok3+Q2/2V8SoXNx6Ij7RBEXTqpg=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/contextbuttons/ContextBut
+ ton.html
+SHA-256-Digest: lcMFAA/QUdLbdVoBEXEtZRcLhkVMCnp5WS+6pwbK/UQ=
+
+Name: resources/docu/gfw/visio/project-explorer-editor.png
+SHA-256-Digest: v+2tZHCGvG+g5v9gLJLzzfSrxbV6kGztt/5Iw6qtE+U=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/DefaultDirectEditingInf
+ o.html
+SHA-256-Digest: 0RcDHSFPJAWF3lpah4iiycQlPn2phpfA4xdDWJhc2ew=
+
+Name: javadoc/org/eclipse/graphiti/internal/util/DefaultLook.html
+SHA-256-Digest: DfB4n2jLgniDl15IKjDB4VEIIPgzzcRPd7fMMNQmf14=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IConnectionEditPart
+ .html
+SHA-256-Digest: 7ljwUJRODtmXBSClmiyFq9Wx6kn4LaGf12JtH1EmnLE=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/package-summary.htm
+ l
+SHA-256-Digest: mTeKicenNldr0X+07aenTmjitDBX2azD4ttGRnu1r/A=
+
+Name: javadoc/member-search-index.js
+SHA-256-Digest: OuQve2FZWP76mwyyU3kojLpnyGnF0aAmDTIIsLhekls=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/gef/MouseWheelHorizo
+ ntalScrollHandler.html
+SHA-256-Digest: aBMFqG043DDXWlmqQ3+0VKoCLjPsPbZgu1Fi9kIl9L0=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/VisualStateChangedEvent.h
+ tml
+SHA-256-Digest: 2UHMjBlsOoQAJ3+P/L+UFwqdf2jBILQBbDOblpeQmmA=
+
+Name: javadoc/script-dir/jquery-3.7.1.min.js
+SHA-256-Digest: /JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/config/ConfigurationProvi
+ der.html
+SHA-256-Digest: 7e4Fd34Xfmi5La5UB65E5oydiXdK8Sa/U8ZL5oq6M8Y=
+
+Name: javadoc/org/eclipse/graphiti/pattern/config/IColorConfiguration.ht
+ ml
+SHA-256-Digest: PBc4nwBITHYSHctP228tWU/vnJEE9vI1EK7LdMm/eMM=
+
+Name: javadoc/org/eclipse/graphiti/tb/IContextButtonEntry.html
+SHA-256-Digest: 32lhqS8uRZeokpdW7LwEWrlWsvuN4OL3LP6iJBZSPU0=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/GraphicsAlgorithm.html
+SHA-256-Digest: luqYPqpsHRDm2t1AZ4vVQbIiHaJft0hKRkMgyfbUptE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/GFEditPolicyDelega
+ te.html
+SHA-256-Digest: l49Bhh5YaudSr0SzjDd4nC0QHTY2pb+4wp3McCHclrU=
+
+Name: resources/docu/tools/images/NPW_Template.png
+SHA-256-Digest: Ciaj2hA1jVYtDe6bp+w3x/cDrCDf7CXSvXHIxDRIyuY=
+
+Name: resources/docu/tools/images/NPW_Settings2.png
+SHA-256-Digest: 8G6DgrdGJ1UJcYuG0kXXF5WTRcD5UXWYxcA5QZ5XAdk=
+
+Name: resources/docu/gfw/polygon-and-polyline.htm
+SHA-256-Digest: aYi03JbklvULygc4VUEfiOji+bZXDCu8HUD9EmivQao=
+
+Name: resources/docu/examples/images/EMFmodel.png
+SHA-256-Digest: dAkbwEWw6TrETDy9V4Wckdspp66OBJXxpClpLJzr8e0=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/PlatformGraphicsAlgorit
+ hm.html
+SHA-256-Digest: 4ipcHzhTnV4Z2VRA1fK7F1/iPwTTR7MZ5AwDCVOF4U8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/Tooltip.html
+SHA-256-Digest: xZfyaJZoDNSZMKGJX7YpFvSXdYkeinoic0UJ/teSCxQ=
+
+Name: plugin.xml
+SHA-256-Digest: ToRBYaTszoyghOuVAh9yXfIKPbYntZSrKUJ1nfPYJHY=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/impl/TraceServic
+ e.html
+SHA-256-Digest: oXD6FcK4YwrkCPz38GVq0jhvuPpJqg4/FQjF6vy9QyY=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/Messages.html
+SHA-256-Digest: nCvGGSrX5xoJ26rIj9n1pdMyjtnEAZmMiqOmE2MC/o0=
+
+Name: javadoc/org/eclipse/graphiti/util/TextBuilder.html
+SHA-256-Digest: 8aU4fI9/sq1hgM/OkhQlaRmwZPVUfM+hDGA6p3nkv0Q=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/dnd/package-summary.html
+SHA-256-Digest: lADTYcDtPeK+/FTnu24sfZAPyG09YSFdJngri1W3bZg=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/PictogramLink.html
+SHA-256-Digest: GA7Bw0eSSZS1EMn2gx7NtHOjBZbV6trSFw3Ju1NOTyk=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IContainerShapeEdit
+ Part.html
+SHA-256-Digest: 2GFyEKKNCUD0IzEB0GW86CqfiEQe3l61MCvKFU11w78=
+
+Name: javadoc/org/eclipse/graphiti/services/IGaService.html
+SHA-256-Digest: TAiFNLmLLX6XD10lwyY6zY4hAjLr1VOKu0j0fUtNwBk=
+
+Name: javadoc/org/eclipse/graphiti/mm/MmPackage.html
+SHA-256-Digest: fSuRFMSPsUbZmbegl++zm5yNoUB796sCwUtzShA+k7E=
+
+Name: resources/docu/examples/images/DiagramView.png
+SHA-256-Digest: 8uiEUfxdBoyU9qkiFrfaN1R506jVDWQXFpEkKeLn6tY=
+
+Name: resources/docu/gfw/visio/diagram-type-agent.gif
+SHA-256-Digest: 5V6RJVBs1Howp7JdxdtafQ+dSzS85wJ1ZNg9lp0cC+g=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IAnchorContainerDel
+ egate.html
+SHA-256-Digest: wAbf9hqUuFZrqoiC1/YNXD+v9IkhjgbT51YDc+EDkj0=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractAddShapeFeature
+ .html
+SHA-256-Digest: ns/7aF+NqnhVpJIlVWTAmqZzwM7VPIBBIQkF8wdZfTM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFFlowPage.html
+SHA-256-Digest: 1MjkSg+wLEZwMgFa/dOGoLB4+Q9+Mciw5A9qDczPWvE=
+
+Name: javadoc/org/eclipse/graphiti/palette/IPaletteCompartmentEntry.html
+SHA-256-Digest: JpByZq4Z8g0f1kTaeNxe6+oIGvsy7rXIhTOHVZw625M=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/PolylineImpl.html
+SHA-256-Digest: kfUJpMbVMU3Bmd5/J+1twNBeVOjG3M6GIrEQ6/AplZY=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/ConnectionDecorator.htm
+ l
+SHA-256-Digest: 4jjzJI4ClHiGiRkzBL9U/JTvRxB/Bfh9kYF7iDMqH4M=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/ShapeForbidLayoutE
+ ditPolicy.html
+SHA-256-Digest: p0eIEceg1VZbqMvUUThmlzdNHR+CwweH0gAn+moKGvk=
+
+Name: javadoc/org/eclipse/graphiti/pattern/DefaultFeatureProviderWithPat
+ terns.html
+SHA-256-Digest: QnsozdEIG47oyqfhZQmKmfsUGY/vQEmWVAKSEgHDcYk=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/ToggleContextButto
+ nPadAction.html
+SHA-256-Digest: MWHEKPTf4rXCUTaSZuTG4IZj1BsUQx4ocGGSZc79Pqc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/clipboard/package-tr
+ ee.html
+SHA-256-Digest: 0RQS2O6fo8chcHkmOji/YCyZWysrP5Ls8ra87hgyxcY=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/ConnectionDecorato
+ rImpl.html
+SHA-256-Digest: mXMB3JEnlJbLYliHCWEPM43+UCl94oJ0BFF6cIdjQCg=
+
+Name: javadoc/org/eclipse/graphiti/pattern/AddFeatureForPattern.html
+SHA-256-Digest: k5+otu1UfCnhZAadRG+2VKAqgdV4KCdzc6G8DAs3w5w=
+
+Name: javadoc/org/eclipse/graphiti/internal/contextbuttons/package-summa
+ ry.html
+SHA-256-Digest: 4hs3RU1GNI8zFlS8ocjqFplA/gnwtvkbm4NhecD06xg=
+
+Name: javadoc/org/eclipse/graphiti/palette/IToolEntry.html
+SHA-256-Digest: AtYMXbYUPK2QkpPykT8pEiYhaP/yu2fx8TQFpmqTjEc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/directedit/IDirectE
+ ditHolder.html
+SHA-256-Digest: E3CdQN0i8Kt5Ogbf3/Wt6cOcMmibXtjOmR7tNh2XHv4=
+
+Name: javadoc/org/eclipse/graphiti/ui/services/package-summary.html
+SHA-256-Digest: KJPJspVR41s7IUQz6gAPzU9N5jbD6O4O0R2pTGNWpds=
+
+Name: toc_graphiti.xml
+SHA-256-Digest: f1OYJ37jhq1Ead1qEa3ThTbizeA92qA21VyussAXW6k=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/package-tree.html
+SHA-256-Digest: eouzHcq8xphkj7/w/rjMInQf7jUHHVuTOFbAzkf1b7o=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/CreateContext.h
+ tml
+SHA-256-Digest: 2tklD4PLdH/sQnlILo67xw3hyQgpdvJLDeqdBX+ByRo=
+
+Name: javadoc/org/eclipse/graphiti/internal/contextbuttons/IContextButto
+ nPadDeclaration.PadStyle.html
+SHA-256-Digest: SJOhOcg6s5h3eswxkHP6olhpYIlMWiuN0XJwzyqrYTE=
+
+Name: javadoc/org/eclipse/graphiti/pattern/IFeatureProviderWithPatterns.
+ html
+SHA-256-Digest: 6nP/ZLcgqTRbmWNxj+r4bSvrzvKbDhiQqU6T1uqxU2s=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/GefCommandWrapper
+ .html
+SHA-256-Digest: bUr7T+AML0NZ9Un5nvK5Ook7uwSs/o1nwFvPlZ0A0ks=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/IWorkbenchServic
+ e.html
+SHA-256-Digest: hPQL5/cQiAQ8C8NOngkYVNkxUHLcndHOLrtNs7AYL9I=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/contextbuttons/ContextBut
+ tonPad.html
+SHA-256-Digest: /Ng44szBSnl324bhhCLK0DAiToJVPKjYSB2rx7up4eY=
+
+Name: javadoc/org/eclipse/graphiti/ui/services/GraphitiUi.html
+SHA-256-Digest: YnA7MVbmEOX6Dk8V4tvnRWHXB7a/0mPa7yZWz6Dv5+M=
+
+Name: javadoc/allclasses-index.html
+SHA-256-Digest: hscyEv/su8ywoXSlgdTVfbxvxpQn0nR+W3kPH6fLrU8=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/feature/DebugFeature.html
+SHA-256-Digest: l1fUt8/6ZP2DXtUaDIK+Ki+mvWtWcd2e8Gu4sMtXAjI=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/platform/DiagramTypeImpl.
+ html
+SHA-256-Digest: wskZyLVIvwmYfvcdWZt6O73x46wkPjewrbwii/km+8k=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/PrecisionPoint.h
+ tml
+SHA-256-Digest: u5MvvsApp6f3ifqc4bSq846PKmdT1aZkVx5Z2H0N+SQ=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ITargetConnectionCon
+ text.html
+SHA-256-Digest: 1F2N0CPWbEw975tiLRc4kO6pa0mFow8MpPculC6JdIM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/GFColorConsta
+ nts.html
+SHA-256-Digest: sik6UNyalH/kh7+ic2/dW1g2BTMxDuLQ+J94cn09aNY=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/gef/package-summary.
+ html
+SHA-256-Digest: OGoFG3es+Usk/H1VcFD8dsOpsMGTw+qt9v68xSZSUrU=
+
+Name: resources/docu/gfw/visio/pictogram-model.vsd
+SHA-256-Digest: F7eot/E1LLCNTWYgiVFbmEsM/vdwTiIzPmIOT42TkDE=
+
+Name: javadoc/org/eclipse/graphiti/features/IFeatureProviderHolder.html
+SHA-256-Digest: 9WyKtrc6i2n/docPBNJdfqG57QrpZUIRLIm6sfH0SyU=
+
+Name: javadoc/org/eclipse/graphiti/func/Proposal.html
+SHA-256-Digest: KOzRRy/c9Cre5olw45VOM+MZcHn3XN9ol+qsm7RUcMU=
+
+Name: javadoc/org/eclipse/graphiti/services/ILayoutService.html
+SHA-256-Digest: tSe2CpJxq3bHB5bWhmroxD6LWpkUQfmJg6i245/kzMY=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/IVisualStateHolder.html
+SHA-256-Digest: duZ5KiKKSQbimk+KUhe/LHjRb0w/4mzKffpet6PeD8o=
+
+Name: javadoc/org/eclipse/graphiti/datatypes/ILocation.html
+SHA-256-Digest: hemnfL/M6KTEs8czxFb7dXddkqbZmpAdDWbGWxRhjRc=
+
+Name: javadoc/org/eclipse/graphiti/internal/contextbuttons/package-tree.
+ html
+SHA-256-Digest: Y+B/13RB/bbbb7BcM1vndI6nEBxdefMuUF3G4Dl5hxE=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/IDiagramEditorInput.html
+SHA-256-Digest: AlIpr9vP5si/wdjkcIE4K1oYfRN/vJHTPk2gD1J0x6c=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/package-summary.
+ html
+SHA-256-Digest: fKOAuTPOCtcj7e3jKtPAUJ/yW/CLag3rWG9gZ6Q4S7I=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/RemoveAction.html
+SHA-256-Digest: Ygf38khWQt8jFGCdf70IskGJIrxaF9fYRKOmUjVO96w=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/ManhattanConnection
+ EditPart.html
+SHA-256-Digest: EWGFi3b2vN0fm/3kM78Ugq165meXg9W9WVt5DayDvL8=
+
+Name: javadoc/index-all.html
+SHA-256-Digest: ANkbMHNQq8APqzSDWCbg8P8C/SfwRo5SetixnrNg3cM=
+
+Name: resources/docu/gfw/visio/anchor-points.vsd
+SHA-256-Digest: CLBE+4DqdzoOlD7Z04MmneT4DvBwYjHgUMWiIPCV7tE=
+
+Name: resources/docu/gfw/move-feature.htm
+SHA-256-Digest: rRe2SsYIoFtXlISXPBvz3VQau1AQ6FqjzpgnN78n7RQ=
+
+Name: resources/docu/gfw/visio/project-explorer.png
+SHA-256-Digest: DX14aGsDuPsxVabS+c7hNcGCQ3ee98avPk7NMfsIyT8=
+
+Name: javadoc/org/eclipse/graphiti/ui/features/AbstractCopyFeature.html
+SHA-256-Digest: ZMZq7EHXqvY/B7yr3FFtAkCt0sZAgrNX9eUgs2OBfI4=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/MultiTextImpl.html
+SHA-256-Digest: b3C0vLFLc/b4VvWTkMOyF75+Tx/ZjeMywIqiYUFL2Ow=
+
+Name: resources/docu/gfw/visio/context-buttons-collapse-2.png
+SHA-256-Digest: +yF6pYe0U2wZRZXqIaIewSHuzp4RHXhgEAfO83JlAHM=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/IEmfService.html
+SHA-256-Digest: LWhJC4/evQd9AvLc5xvx4kq9kaHe4Rw3sNDNHs1aprA=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/impl/MigrationServi
+ ceImpl.html
+SHA-256-Digest: 4AWUoXm1Z9VuucXYDXGfIgVgi/WDTrx79s0iqyLjDns=
+
+Name: resources/docu/gfw/visio/anchor-box-relative-example.png
+SHA-256-Digest: TFm71Fq71SOfKin0h97JncnDKAJRIWTv65tBciS4EW4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/ThumbNailView.html
+SHA-256-Digest: pdr0zM6DlaRqgfu80UZ/zO6RMUpy2TPEzVEnJFeVu7g=
+
+Name: javadoc/org/eclipse/graphiti/tb/package-tree.html
+SHA-256-Digest: m4dE1l+4Qf5aRJdswFL7g8MOgEmAXXC2WzOX0ovGO/E=
+
+Name: javadoc/org/eclipse/graphiti/IDescription.html
+SHA-256-Digest: eLjZKJur2247BCYW5eKkhLkj4JIRwfoZfOtw+N6wo+o=
+
+Name: javadoc/org/eclipse/graphiti/features/ICustomUndoRedoFeature.html
+SHA-256-Digest: 53h8bhmrvtCqtXy6QWCu70xdO/VYnSOsMU449gPFuWI=
+
+Name: resources/docu/gfw/visio/rendering-decorator.png
+SHA-256-Digest: /ycS+gxiH9FqNEpJteWkKdXSVrlybtpMRUltpBhIbVM=
+
+Name: resources/docu/gfw/visio/diagram-type-mytutorial.png
+SHA-256-Digest: F86v5HTL6KEM65yoP3rAkbssBOgLHZLccfmMz2L3vlE=
+
+Name: javadoc/org/eclipse/graphiti/pattern/id/IdUpdateContext.html
+SHA-256-Digest: ItURVb5h04kuYC6cfbBOJ+LV0wah4snTk7Q0ohSrR4w=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFAbstractRotatab
+ leDecoration.html
+SHA-256-Digest: dPsz1pdL3jbwil8ufXmdwzi3BjLuzEVrp+P7TyX0ffE=
+
+Name: javadoc/org/eclipse/graphiti/util/IGradientType.html
+SHA-256-Digest: 09QZL5w/wrxJNpKpGrq4P5/VVM80OuvSymOFSd7VQH8=
+
+Name: javadoc/org/eclipse/graphiti/features/IUpdateFeature.html
+SHA-256-Digest: CrmRcqHl2n36ZhdwXZtUZ9odQZaNVcHVvVyqwPXmHvU=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/AlgorithmsFactoryI
+ mpl.html
+SHA-256-Digest: Kz9WOna9gndPRnvVXBzWLE9Azri9m+3J1j8QRbMvNkc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/IEditPolicyFactory
+ .html
+SHA-256-Digest: Nju0uLG3/zsWrG/CDd0g+jIOcIW5GaotNlOYQQfVwWI=
+
+Name: javadoc/org/eclipse/graphiti/mm/util/MmSwitch.html
+SHA-256-Digest: 3EXJvChA6gxSFb7Wdy39ccv9wVlt3XLN+1p/dxAZUW4=
+
+Name: javadoc/org/eclipse/graphiti/internal/util/DynamicLook.html
+SHA-256-Digest: E6f3lo+mOo2sm2DWhXLV8anMX+xdt6l/CGaDxBXnNeQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/CustomAction.html
+SHA-256-Digest: E1wFUhQvQ5/xFlbY8DObLqYIF5HXOnX75Mdbj9v3n4M=
+
+Name: javadoc/org/eclipse/graphiti/tb/ContextMenuEntry.html
+SHA-256-Digest: 2t1oQx8E5MxolHgpbQymWrEblqwkTaCQ60xtIbwriIk=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/util/package-tree.html
+SHA-256-Digest: 0F5K6Svtf1fKWjfG3QArk2aY9o0clypIK2vbc5UhBPk=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/GFConnectionE
+ ndpointHandle.html
+SHA-256-Digest: 8iegoUTXU0yjiYOhizlvREWf9QfrPMu8oz8i28oplzk=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/Shape.html
+SHA-256-Digest: l2moSBK4QlM/TFS0Nl0XBreY1t13LaYLm0h7qNdoI3M=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/GFChopboxAnch
+ or.html
+SHA-256-Digest: hwspSrxJnRMATtDTUR9OEeQI76fcvhwxI2T7pDJwQqQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/CompositeConnection
+ EditPart.html
+SHA-256-Digest: mwaGI6FkwNfkjwALDLS6qXlPq+sX191Bt/mTDRna+Oc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/GraphitiUiIntern
+ al.html
+SHA-256-Digest: miLKyovDPVAzDEKhhiwNoUlK1Hd7j8vgyVCJrKJoKXM=
+
+Name: javadoc/script.js
+SHA-256-Digest: SOXATVrkgelBf3bOS2RTLiwQQOwEcFUgB4RjN74XEQs=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/DefaultDirectEditP
+ olicy.html
+SHA-256-Digest: MOTWvJPkZQDv4a/QuhA0HmggD0424T1ICKHuT9Uko1U=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/GraphicalComposite.html
+SHA-256-Digest: d5R2dgkRhfAMe9bWKNT3lO2xRCkS+4IfARL7GV7kCXs=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/MoveBendpointCo
+ ntext.html
+SHA-256-Digest: wKJJWgNi6xdMqyEIal6DZg1KfKsuf+TCp2a6MK+BVFA=
+
+Name: resources/docu/gfw/visio/polygon.gif
+SHA-256-Digest: MehEPMfC5YkQWWr880YW7vvp9c7BzZfKKWvcgFNjfXY=
+
+Name: javadoc/type-search-index.js
+SHA-256-Digest: xU4A5y2V+NgB2imn/uxsbLB2lqpSt11l2AfCHY0DNrk=
+
+Name: javadoc/org/eclipse/graphiti/pattern/config/package-tree.html
+SHA-256-Digest: 1iQ81r1DJRDnz/4vZJ1uMTNhs6f2gERXvF8ktqoLbuY=
+
+Name: resources/docu/gfw/visio/autolayout-after.gif
+SHA-256-Digest: D/PBRT7xf0ezj6qrz4su45ngu596bhtfub6VXAMXCeg=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/platform/ExtensionManager
+ .html
+SHA-256-Digest: cXmVk4/3QKe3gVgWsSxat1Bjcq7lwJ0xqS+YTSkKR7U=
+
+Name: resources/docu/examples/images/FilesystemModel.png
+SHA-256-Digest: ajdzJZ6cFvd2FMwUc3KOYEzHN4BMoWuDcUuAYCPjZME=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/CurvedConnectionIm
+ pl.html
+SHA-256-Digest: ppFDtVoc7wQKzLyne1tEEQSMAGpNKsfsWS08taPfGQg=
+
+Name: javadoc/org/eclipse/graphiti/features/IResizeFeature.html
+SHA-256-Digest: f19wLWCmVVWKdjpzdB/aF9vbBPOvwD08gSutgt9D2CQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/ConnectionEditPart.
+ html
+SHA-256-Digest: dUgF+F2kWQJ/sY8QzmPWfd23MXof8H0sWQ/3w8ushhU=
+
+Name: resources/docu/advanced/IssueAnalysis.htm
+SHA-256-Digest: IPc7ollr/qlzYvtlaptsHUCcphJocyt+wvdIyPZ/SDM=
+
+Name: javadoc/org/eclipse/graphiti/datatypes/package-tree.html
+SHA-256-Digest: pa0iVnsgScHrM6qe5gatcW2WWVu/SROBU3JSCHA32FI=
+
+Name: javadoc/org/eclipse/graphiti/ui/features/DefaultPrintFeature.html
+SHA-256-Digest: Ow4VSDiyQiIDn7+pIC+OdnBCzA7EWTngPikseRZCU54=
+
+Name: resources/docu/gfw/graphiti-introduction.htm
+SHA-256-Digest: guDWDF9SVtDKs5XnFbIRPKcC3j3eASDlU0v3Afqb0Ko=
+
+Name: javadoc/org/eclipse/graphiti/pattern/CreateFeatureForPattern.html
+SHA-256-Digest: fGn8X2qrkotwRapzsNd39Jt12VA7ySaMXGE8uaYzPu0=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/CreateConnectio
+ nContext.html
+SHA-256-Digest: JNi0UZZn6HzrwOR1plP/CLi5nJ6NsWBJ5zZUiy+26oQ=
+
+Name: resources/docu/whats-new.html
+SHA-256-Digest: Kun/dfIj3g+FGL13GGC24XyyNqDWl0um4F75bIIzaFc=
+
+Name: javadoc/org/eclipse/graphiti/features/DefaultFeatureProviderWrappe
+ r.html
+SHA-256-Digest: OtD1lKtJq3wD/3xhSy6uaB0ll1nROT/p0LAhc4BFDvA=
+
+Name: resources/docu/gfw/visio/rendering-area-1a.gif
+SHA-256-Digest: LUX2UerfYLzC1PCAm/JL53T71HgAbbw2C0PWBcNFy2I=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/command/CreateModelObject
+ Command.html
+SHA-256-Digest: +Asgx5xVu8hsYWt3LVpJFqMUqxeMwYnwqGiZKXYQTlE=
+
+Name: javadoc/org/eclipse/graphiti/util/package-summary.html
+SHA-256-Digest: HDz6dBzjsbVDkM7bS1uP0S65vXhgFt3ROhM4aSsMUqI=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFPaletteRoot.html
+SHA-256-Digest: Vnvz3ZaLeJ9j5pLjFdF2rOq8baaba5TW3Kv8U4di9Es=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/package-summa
+ ry.html
+SHA-256-Digest: Hwcr2jBvLS7dTcISjqgXHtJezY/PseR6hNuAiR+4DPw=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/CompositeConnectio
+ nImpl.html
+SHA-256-Digest: nF8mQi0tYB/r4MIQaj5J+oPbYayEkL0Gg8FJC4ThEgU=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/Style.html
+SHA-256-Digest: GKPIlDtOZGwP8xK6P2RANZ/VqKE8FxOi9eo8mdo7ojA=
+
+Name: javadoc/org/eclipse/graphiti/tb/IToolBehaviorProvider.html
+SHA-256-Digest: m/vCy8WpeN6RKfPMhoVq5hLYjoONs8qG4g7NPYC2PsM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFMultilineText.h
+ tml
+SHA-256-Digest: 0T48mM85qp2mE85UaifJ9T5eLOAZijoTxQ2Frnmd8pU=
+
+Name: javadoc/org/eclipse/graphiti/util/ColorConstant.html
+SHA-256-Digest: dJ1VaOBQ/ksizLAz732Xp1Zc8lBEwxHoi7gj5mb1KG0=
+
+Name: javadoc/org/eclipse/graphiti/features/IDirectEditingFeature.html
+SHA-256-Digest: h1zz8JT5phyZn+JXnzrIOtnenhyh5wfLK+1NsXIpVO0=
+
+Name: resources/docu/extension-points/diagramTypes.html
+SHA-256-Digest: HmRvjFKnRzxKByZT8cCxGuW3CKrwxjo8L0VLwjiHnHU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/fixed/FixedScaledGraphics
+ .html
+SHA-256-Digest: 5v4+lFWS8gid5/7n5rqhTCIZ8JmFYdOYBhWXR0yOsGI=
+
+Name: javadoc/org/eclipse/graphiti/func/package-summary.html
+SHA-256-Digest: fQMoMwJN09/Ew4Fw8hzSbNQtGBIAmHJxLyDhxepgA+s=
+
+Name: javadoc/org/eclipse/graphiti/mm/util/package-tree.html
+SHA-256-Digest: 2rr1nHWhbUmwm9+yikM0pHe0m1zjX81V/cLgRa+eSV8=
+
+Name: javadoc/org/eclipse/graphiti/platform/IExtension.html
+SHA-256-Digest: kFGTdDxILRTqi+6tasdnUypVDfOalxBgt6Zur4Xfy9c=
+
+Name: javadoc/org/eclipse/graphiti/ui/services/IUiLayoutService.html
+SHA-256-Digest: TDG/C0ngLsfuoZvgRNljWSdA2eqqrqVN3N3VxT0IqhM=
+
+Name: resources/docu/gfw/visio/linked-objects.png
+SHA-256-Digest: WKdiaCCzdhdYCfqN7ZvK/JjeFLR4vbG4+6GNafmkz9M=
+
+Name: resources/docu/gfw/update-feature.htm
+SHA-256-Digest: dvJutbOOx6i6ntGYUPaxgBdxD69ELxFEPbHqzSNNPG8=
+
+Name: javadoc/org/eclipse/graphiti/func/package-tree.html
+SHA-256-Digest: BL9zLsK301JORzjYn1vJlyMH8NBykFRoD06LW221ceg=
+
+Name: javadoc/legal/jquery.md
+SHA-256-Digest: to9FTCvViVnIYtlL8PFsP3ii1Tc4jKBg01Q0TbgO5pU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/clipboard/UriTransfe
+ r.html
+SHA-256-Digest: hBDwp/L13/aMMui2PK/Wkv2aMjLdD0f6XxOWW+rla8M=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/GridLayer.htm
+ l
+SHA-256-Digest: 8Rk+JTH9fV1Se2vSLR1LZ5+G7SvX9stXYH0bkT9WApc=
+
+Name: javadoc/org/eclipse/graphiti/pattern/id/package-tree.html
+SHA-256-Digest: S7M2rtZBOnSFtdT1I9YdBGtUDqaVL3/TTE8P2B0Wtoo=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/package-summary.ht
+ ml
+SHA-256-Digest: Mvd41BmKIfjVXkpOA6R31TvchWR4/0XrPIqiUVJEtIs=
+
+Name: resources/docu/gfw/visio/connection-routing.png
+SHA-256-Digest: exnDYuIKoyFKWddYgieAKOPfcOexJYwDW+//UjO8TPA=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/LinkCreationInfo.html
+SHA-256-Digest: ODbHc5WVJpjT9d69grq30UPEFRhs6E3wEX6BXChnFoc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/fixed/FixedScalableFreefo
+ rmRootEditPart.html
+SHA-256-Digest: +ZnwPZr+Y9enezQ7IGAKWbRJfp0txMFJT8rPe0NsLaQ=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/data/IImageDataMappin
+ g.html
+SHA-256-Digest: 8ht6uzpqEnP1oYPDGWvEl/q3BkVuU9YV9VwLWLJ6jPk=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/package-tree.htm
+ l
+SHA-256-Digest: 7EsS2syxbJj+LKz7zF3VJZ6+6mLY2ogdsD3YvUZZaCQ=
+
+Name: javadoc/org/eclipse/graphiti/mm/Property.html
+SHA-256-Digest: 47N959RARDOf0wMIO5Xn5FddWPWwadncKOWf/g/lT9U=
+
+Name: javadoc/org/eclipse/graphiti/features/IResizeShapeFeature.html
+SHA-256-Digest: V52662H/sGVkSckpAROmbO3YyNUowfsdsdj9RQn8lxk=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/CommandContainer.htm
+ l
+SHA-256-Digest: 9dPc1H3xyfMGRMoCREvHAnIUEHzc8rHct/o+j+vC0YM=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IMoveShapeContext.ht
+ ml
+SHA-256-Digest: M2lhkH+9+jFkwNnLToHj3OJ/PW1NiW6YLoFrvtpg6UE=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ISplitConnectionCont
+ ext.html
+SHA-256-Digest: VVaWFthesKwr2mwcCkaZDjzZ/R8I0TxylED8Zob2L2M=
+
+Name: javadoc/org/eclipse/graphiti/ui/features/DefaultSaveImageFeature.h
+ tml
+SHA-256-Digest: n7AJxcaAVaX8HQPXMUB3v1hcHh/PsOL/iu31k7Eq8N0=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/DefaultUpdateDiagramFea
+ ture.html
+SHA-256-Digest: RFFSacoodvJKjPYPlCOSoYbZ+HzqJGtBnEkzrowbZ/8=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DefaultPersistencyBehavior.
+ html
+SHA-256-Digest: keBsIhmKGM9C2b+clvx146daGlmR82gRZMx3SJ63Fus=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DiagramComposite.html
+SHA-256-Digest: bWWd/nR9EsQZxuocNMgG7MSgS+tMSqA8Jw3BUIYP8Sg=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/util/package-summary.ht
+ ml
+SHA-256-Digest: 8d3Jlfj3wD6yGlgAmHePgobCMxfat9b/8a3/FC9ITt4=
+
+Name: javadoc/org/eclipse/graphiti/features/context/package-tree.html
+SHA-256-Digest: Lux2ftjytg4tJ3pHhBvF2A5jY1jYND3Vpt0iVg50/NI=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/StylesFactory.ht
+ ml
+SHA-256-Digest: ZaUvAZwSMWOKmKG5bqePJHs7r1Tn0UQ++yTSJNMNNkc=
+
+Name: javadoc/org/eclipse/graphiti/internal/services/impl/package-summar
+ y.html
+SHA-256-Digest: ViGXVFN/XQkdX74pgCv8kvrP1ZiFVxlQ+SS8fekPUIM=
+
+Name: javadoc/org/eclipse/graphiti/features/IAddBendpointFeature.html
+SHA-256-Digest: avJkMoR36UjK47yINHYDoyntzAj3HWJ1fm71XzNxBns=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IBoxRelativeAnchorE
+ ditPart.html
+SHA-256-Digest: ksl8mV5qDpAJ3EjSPgU9KpwjptnnrG6SV2u0zAJEJYU=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFScrollingGraphic
+ alViewer.html
+SHA-256-Digest: 46bXiOX/kBLOPtiSPtyqlMfBVy0XhVEcIS7ZDmfwu/o=
+
+Name: javadoc/org/eclipse/graphiti/features/IRemoveFeature.html
+SHA-256-Digest: wF/Bt72zRGPsM17YoE/gEWeO5oIt9aOmLeEoxT22JYo=
+
+Name: javadoc/org/eclipse/graphiti/IExecutionInfo.html
+SHA-256-Digest: /h5D69n+vpRAKwMa/K6pvFvw0qziuHzqz6hkmJzoWsU=
+
+Name: javadoc/org/eclipse/graphiti/IName.html
+SHA-256-Digest: qp1obXvkDdzH5YlYOvvwbKCjx14DE8NAVxCb3EG6BpE=
+
+Name: javadoc/org/eclipse/graphiti/tb/IBorderDecorator.html
+SHA-256-Digest: FgrFyjFbq9u+Q3OiOr51zOkkWQwhcosjSzYyUPduHRg=
+
+Name: javadoc/org/eclipse/graphiti/pattern/package-summary.html
+SHA-256-Digest: FEfLPhTwUEzlIZ7hGBhaRq5ktPlVPR696CJ6rg3xTA0=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/feature/package-summary.h
+ tml
+SHA-256-Digest: c7RjnVnar/PKG9Wv5PqOup9NDBnbEYLk8sK2TENgKU4=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/AddFeatureCommandWit
+ hContext.html
+SHA-256-Digest: ZO5xIYn3qaBJPQNtB2B0/18FeJhb+/BXMZUUbzBr/vc=
+
+Name: javadoc/copy.svg
+SHA-256-Digest: mA07pcqmPCEmWKKZb0Ko5RF0vE5bdYtbfYRO0xa+1yQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/ResourceManager.html
+SHA-256-Digest: 6LlxEGuyIir9ZqMdCC3jUrqGrrKLXj8W9P59/94pWcQ=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/IResourceRegistry.html
+SHA-256-Digest: yLLjn1TfA72Mm6skuQrrPOQ/bYwQuwRQlfRTRElUkYo=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractMoveShapeFeatur
+ e.html
+SHA-256-Digest: 5Ip3dc/KLO30WfInvO4gUHg1HsXqW2qALf+N92M7OYU=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/ShapeImpl.html
+SHA-256-Digest: APdSvCPPielpJvW5VUuh6gCz12401pp+kYYzR6Y3Qv0=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/CurvedConnection.html
+SHA-256-Digest: jM35GTJFeJqfw0SlyXQe4jQVzfQKFiJqhkWJ9WiJ4zw=
+
+Name: javadoc/org/eclipse/graphiti/datatypes/package-summary.html
+SHA-256-Digest: vBfjLwrUEsIt8pL02QUcmnCxoA4c3u9N5Lgoie9z2AQ=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/IRendererContext.html
+SHA-256-Digest: 3i2+7iYAal2yIfTlHbfKEablZ3jC296VSianvf8NWFs=
+
+Name: toc_concepts.xml
+SHA-256-Digest: Pac8nHWA9sGLc3d/XJMpVaj1ffHyzAv1U6QuwdEMtqk=
+
+Name: resources/docu/gfw/visio/tool-tip.png
+SHA-256-Digest: z3f17aGMvrMmM1aP9IA+Xb9oGYD4KskhsueKQmXVcFA=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/StructureMapping.html
+SHA-256-Digest: KB4Ft9NgCm2t1peTgiaEaAbStcb07fadkFTZyxLqc0s=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/StylesPacka
+ geImpl.html
+SHA-256-Digest: Zi4TgOv3Gk1cfQltr5BMEBU0ni693LPHqOTXcyD35sg=
+
+Name: javadoc/org/eclipse/graphiti/features/package-tree.html
+SHA-256-Digest: l9y6eCwLcFa6KmfJdMlfoq41zm4JW1ycK2N7ERv+M0E=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/impl/ImageServic
+ e.html
+SHA-256-Digest: Jq4VEWjETdnpYm0wrxm8PRjYZH4jdI5QvdAmb+kLX6o=
+
+Name: javadoc/org/eclipse/graphiti/mm/MmPackage.Literals.html
+SHA-256-Digest: VM7sfpjYTZJn3KXvNLe077riVnn11Uu8hbZblTHBgsw=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/data/ILabelDataMappin
+ g.html
+SHA-256-Digest: Yo3i2MpsJ66MtiRNtu+nvDDUNsTFaCR7CXHgzq8WizE=
+
+Name: javadoc/org/eclipse/graphiti/func/IUpdate.html
+SHA-256-Digest: AK7uc+dO6t6/xwzfONrK9vlX2HncNux/kfD0up7ROb8=
+
+Name: resources/docu/gfw/visio/palette-stack.png
+SHA-256-Digest: BPfTt78Dpg5LN+Q6ZBwRYZd8Ib84p70bfmqk3rAbgWI=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/ManhattanConnectio
+ nImpl.html
+SHA-256-Digest: ZtV2RAFpry9sBFaJd16tIWVDZopEc2OPh9oQ17G1430=
+
+Name: javadoc/org/eclipse/graphiti/features/ICustomAbortableUndoRedoFeat
+ ure.html
+SHA-256-Digest: YKnzEwBZedaXEWwk8YXkwuODdwa6Ln3osBDIY3gbR4E=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/package-summary.html
+SHA-256-Digest: zI88fWm6IEw3oxpZkFreSDAZpRXojBRm/Fh7EwiT8jo=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/CustomContext.h
+ tml
+SHA-256-Digest: jqTMeTC7fWphnDAUEf0G789yjoFsB94RWVsCKsSTDWA=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/LayoutContext.h
+ tml
+SHA-256-Digest: fzfPLtZoneaidw+VOO7kTpGe8SpbPPaTjNOpcvWBS7E=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/data/TextDataMapping.
+ html
+SHA-256-Digest: 3HnxjIrUblVP9pUmvRwbA0ngS73Y7AJaiyBwzwsTWjw=
+
+Name: javadoc/org/eclipse/graphiti/PropertyBag.html
+SHA-256-Digest: n1++r3b5/0VIgCgjb0O6kQIpmCstSyTMOKRSjBHOcKQ=
+
+Name: javadoc/org/eclipse/graphiti/pattern/MoveShapeFeatureForPattern.ht
+ ml
+SHA-256-Digest: 1lrPlcQr32UCau6UdU9P1TdLqeCCNg67HjfP08L16XY=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DefaultRefreshBehavior.html
+SHA-256-Digest: GX7zp8NG8CVQ3Gt5z3GOVogbrT0ohY1VRxkpyMOHWXA=
+
+Name: javadoc/org/eclipse/graphiti/palette/impl/package-tree.html
+SHA-256-Digest: dA9Y8bQEAWsNPmVJPQCDl0vw9sdSU+kje1KLLvQq0wg=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IMultiDeleteInfo.htm
+ l
+SHA-256-Digest: OlxbU4xgWVBH9s3awhqcfBr/D/7hAhQI1XiR0wtYsq8=
+
+Name: javadoc/org/eclipse/graphiti/ui/print/IPrintConfiguration.html
+SHA-256-Digest: y1PRahIzZqt5XVAyOOX9TLM7RqI7rqEaFVj4s76Bx7U=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/requests/ContextButtonDra
+ gRequest.html
+SHA-256-Digest: DbS0qHBGF+nj5rsCVcT3gvFudgN0vT1Pg213WvKpWFo=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ILayoutContext.html
+SHA-256-Digest: uAEoxsSAu2XguCn+eEm2kJFrNaHOwGrdbL3v83teTLE=
+
+Name: javadoc/org/eclipse/graphiti/pattern/IPattern.html
+SHA-256-Digest: T4CtAaa3QeGg17nWjTmPOKmoOY8ylr3j2wYaA+l1hNo=
+
+Name: resources/docu/gfw/styles.htm
+SHA-256-Digest: MtADVc64p3CdReVjngrZIfJ2TMR+pxqYWxBqf8o8P+8=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractLayoutFeature.h
+ tml
+SHA-256-Digest: Ej/JwTqQzu7G52+dKvINknGK06SBBQLjpg4Zd2caJjc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/DoubleFieldWithDr
+ opDown.html
+SHA-256-Digest: 5HgQigb0Un5zV+9FXhmuPddLJCPquEee1t14/mfkShY=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/print/package-sum
+ mary.html
+SHA-256-Digest: j63tIN3V97CGM8RKdGHPtafcVzKVeUWw5YKDavvbCBA=
+
+Name: javadoc/org/eclipse/graphiti/tb/DynamicContextMenuEntry.html
+SHA-256-Digest: 1glKIHIROgvD965xotpj8wO9nqGSb+LbMfGuY8Vy/gM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/config/IConfigurationProv
+ iderHolder.html
+SHA-256-Digest: QtMoCJKqVf9gAfrflK1ir4Pbl8nUMaKlu3+RzixFXoQ=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/AdaptedGrad
+ ientColoredAreasImpl.html
+SHA-256-Digest: dNynBHxuDYt2yITtfqOG8MwoAv80aimXqmf91Toycw0=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ILocationContext.htm
+ l
+SHA-256-Digest: wGbTH7s3IgUKghIGveVSGXwJ3cKTNPkWxdN8hguPCHw=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/AnchorContainerDele
+ gate.html
+SHA-256-Digest: YKET6PJMFH++1TCYEMcxFkYQwq3zJ0XNFMe5oEA9OfY=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/GFImageFigure.htm
+ l
+SHA-256-Digest: 0iBy1Svdt42J6YppFl1h8LTTL5JxBTF9gBkekupNBAc=
+
+Name: resources/docu/advanced/images/FeaturesAndPatterns.png
+SHA-256-Digest: MMHKwK2qfFNQhkFz/a8iwVUfvjPu5XeH2j4zzG3TnZE=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/Point.html
+SHA-256-Digest: u9DqcJxb+W5rJ2M92OamIoJY98TfoC40oXxYEjDBsvU=
+
+Name: javadoc/org/eclipse/graphiti/ui/platform/GFPropertySection.html
+SHA-256-Digest: 7BsKxLm0dc+33qNly11tpx7kB2eNMYGyNGN0+y0+yao=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IPictogramElementCon
+ text.html
+SHA-256-Digest: c6vqT0BEInFi0MpLF9cSMqBJe46sxS9fIVh2szb3kuo=
+
+Name: resources/docu/gfw/visio/outdated-shape-update.png
+SHA-256-Digest: vFZloRzIaP+HVkX/9h96akgZSJJNHiOD6RcjOzxdNN4=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/package-tree.html
+SHA-256-Digest: TFN9DlYRL3xnRITTrfSZx3POHQ+0k/nIMdb4crXeo74=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/RemoveBendpoint
+ Context.html
+SHA-256-Digest: 6RcZEHHJopOp0IXMpU5l+jga95wOgqXxSnKmL90RD0U=
+
+Name: javadoc/org/eclipse/graphiti/ui/editor/DefaultPaletteBehavior.html
+SHA-256-Digest: waTokGbE9WtuYt5G0L6KruaJ3yr8oXg8cr5cMt/1AJ0=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/PictogramsPackage.Liter
+ als.html
+SHA-256-Digest: EomG6zBuQDHh8eEVMsKJEeZxHmBtRPF5lyp4cVHz7rA=
+
+Name: resources/docu/gfw/visio/new-diagram.png
+SHA-256-Digest: ppdeKTNzL7eaRGlDy+NqmzVnJmnTGiTxtRx+Et6ZjXY=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/MultiDeleteInfo
+ .html
+SHA-256-Digest: EsFYJIM6n0jJ0dX+2gfoAuXS02QwQVOVer7zY8Go24w=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/IPictogramElementDe
+ legate.html
+SHA-256-Digest: R40RLhhZZCpN61hmJGXlYlc6Xaj+DOcO1tWv8DcH9r8=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/BoxRelativeAnchor.html
+SHA-256-Digest: W4sbUJtOIUxPD1vo3Ufnb/5aCYvMvfCXIy4kWd2I/AE=
+
+Name: javadoc/org/eclipse/graphiti/platform/ga/IVisualState.Type.html
+SHA-256-Digest: 1Y/ONsqz/xoNdJpMf/Iyv5L6lpqMTS1bQhVCD+i7bB0=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/AbstractCreateFeature.h
+ tml
+SHA-256-Digest: 9g6q2Mt8EnYRgDn8oCE2Kf/XiOnf6KJ4mOOut8P73tw=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/StylesPackage.Li
+ terals.html
+SHA-256-Digest: wBtdEAqE+oXhj8xYtx8ZajVx3uj6HhrG+hXvgn2ukio=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/IStructureMappingSing
+ le.html
+SHA-256-Digest: yIC+/a9R1Qr8+iHbv03zKcECPVYrMpdgVybur4eaAwc=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/action/DeleteAction.html
+SHA-256-Digest: Dy4hFaxvGw+KW3zLzfbpiXof7fXM/14dG9C8+fZovTw=
+
+Name: javadoc/org/eclipse/graphiti/ui/platform/ICellEditorProvider.html
+SHA-256-Digest: w2dJuaXU3iCPYByh5nicwOnb8UXKyMzFef49Ipx8otM=
+
+Name: plugin.properties
+SHA-256-Digest: s4Spph6Ycu4SMEgMtI1SUEF8zdsPslAKarBnYX9SPok=
+
+Name: javadoc/org/eclipse/graphiti/mm/impl/PropertyContainerImpl.html
+SHA-256-Digest: MFBgcToqQXuBWvL+8bzkTdaCRC6xDmUO9wih9OQTz7k=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/DirectEditingFeature
+ CommandWithContext.html
+SHA-256-Digest: fd5pxjeYnVa+tZNE1o5myHke0gMBVRG6ez8Xp7x0s9E=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/GFPreparableCommand.
+ html
+SHA-256-Digest: Jtq1t8cUhF6ZLnpXxwtQ1YEasoDkUq+AKwvTMYvJenA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFCommandStack.htm
+ l
+SHA-256-Digest: BfcAF2dOKDhTyUY+U0KdGZSwmu5KS4Vkp/F5v5OQefo=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/ContainerShape.html
+SHA-256-Digest: KikRF/BAIqrmJCepFZqB9lsnbjC/daN+OKn2lZaCHPQ=
+
+Name: javadoc/org/eclipse/graphiti/features/context/ICreateContext.html
+SHA-256-Digest: eQUi1hdT9buI/U5ajCEHUyn2D7s3w7KZ5L8tXU6dW7Y=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IDoubleClickContext.
+ html
+SHA-256-Digest: BAJ6rN+lhNDUpaCs5KACS+C0Xe6u6Q8HuNfyhMEG1xA=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/PictogramElement.html
+SHA-256-Digest: Z/aIlxb+ck7v7Je8PSEE3xmcnYH4hq+bE4SNfE2A2FM=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/SplitConnection
+ Context.html
+SHA-256-Digest: c/YemcbYtm95sAVksZP1H3zY7ialmobF7hXeHj3ofZE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/FlexibleRotatable
+ Locator.html
+SHA-256-Digest: QS0qSlb2KlpP2KyvTtxyfBeERsYMdzQ35Ce69FRFylk=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/package-summary.html
+SHA-256-Digest: 8F1Gt9c52OfCDmiIhlD3SSwQdsVRGBIScmbCtcdShH4=
+
+Name: resources/docu/gfw/visio/outdated-shape.png
+SHA-256-Digest: CRCYCVmb5KvWj/almEoROrXe2iTnPBcL94m5+yxjcko=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/ShapeHoverEditPoli
+ cy.html
+SHA-256-Digest: u0J1mSm/9QzbwLtYQ1oCPt9KRpMlMzRORj1L4mXMtf8=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/util/AlgorithmsAdapterF
+ actory.html
+SHA-256-Digest: DahMwaKFD/XTlV9I3L/6X/Mf5pF6JeQH9ilrabFu1RA=
+
+Name: resources/docu/gfw/Non-EMF domain objects.htm
+SHA-256-Digest: I+F0JJQwwiBkNTKLQ/ZkCJvLSwprNuGjf2Z4xmTKSxA=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/parts/CurvedConnectionEdi
+ tPart.html
+SHA-256-Digest: yekaZO9hVD5xJj98heu9fqkkTQ92wW4yayMqIMscaSE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/policy/ResourceManagingGr
+ aphicalEditPolicy.html
+SHA-256-Digest: Z22Nc+8v/JombZI+lzKuWZtGfEQMuOd07oZZoW2o37I=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/FixPointAnchorImpl
+ .html
+SHA-256-Digest: XbSE70ZC8QML6yrZumWSoMHcYjMn+IKB8OPu1DaYOhY=
+
+Name: javadoc/org/eclipse/graphiti/internal/util/T.html
+SHA-256-Digest: a7f9sn1IpgDV0snDirfJQRVnIUleF3/1a0MI5jN/XxE=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/ResourceRegistry.html
+SHA-256-Digest: bvzO5pxshJw4NRweav0AXb0/W8kHOr2YcH+2r4wIyg4=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/ImageImpl.html
+SHA-256-Digest: q3yX9FbJzZkfytS4hXK4pLnxeDkq4r2bzG2gPKuTPg0=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/figures/ImageFigureAntial
+ ias.html
+SHA-256-Digest: 2UCfdKv9+y7ZQwX0hPDwBNsErR+aXD33c8Kz9mf7lo8=
+
+Name: resources/docu/examples/Composite.htm
+SHA-256-Digest: yUjnbqizhDukmbuckhnf5QWnFohrChjZX47EmxZmYos=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/AdvancedAnchor.html
+SHA-256-Digest: pS92326XOuHbhleQ4eMXj68wQ8iWd1M+uSak2GA/roM=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/GradientColoredA
+ rea.html
+SHA-256-Digest: FWqQyOa/xCCxeyA2fS1mdihnZfRdlv2YyUZ87fYyTJ0=
+
+Name: javadoc/org/eclipse/graphiti/IPropertyBag.html
+SHA-256-Digest: 3QMC3EF3y0XpgeqGVgY7YlGw71oczmLW2L7dT/zQu7s=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/services/impl/WorkbenchSe
+ rvice.html
+SHA-256-Digest: tVwCveZQjWyc68eVwi/NL8wgF6E2luN8NKLmjcmqKtM=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/draw2d/GFSurrounding
+ Handle.html
+SHA-256-Digest: wdrGLI0y+583yZseCSe9u/4a/ualYbz4ou+HOc35MMU=
+
+Name: javadoc/org/eclipse/graphiti/features/impl/DefaultMoveShapeFeature
+ .html
+SHA-256-Digest: tsLEKfTW9DLiadeFAkXYR15H46h9AH4tgVYQwK49Fro=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/platform/package-tree.htm
+ l
+SHA-256-Digest: kXed5K/SfCl4c+GFXS4itIHBz/XBZtrQnHlyZzVgrq0=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/editor/GFPanningSelection
+ ToolEntry.html
+SHA-256-Digest: Q7/UMh6ODwDd8aFfWO+QzkNe6FVp4dt1wlEB+XYkNBM=
+
+Name: javadoc/org/eclipse/graphiti/features/context/IAddConnectionContex
+ t.html
+SHA-256-Digest: cC8BAuo9JY2MBNgRU04kGbaN0vmx1xWTFRcvFeP6ZfM=
+
+Name: javadoc/org/eclipse/graphiti/tb/ITextDecorator.html
+SHA-256-Digest: nKPuE/ln/wR6ppvrt5V4dvyQ9e7ja8/hnwZm91BI92s=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/config/package-tree.html
+SHA-256-Digest: pruoCNLY3t1A6gbuAt6wuwyI6INLoRS+Kcy7Vd/kT8g=
+
+Name: resources/docu/gfw/diagram.htm
+SHA-256-Digest: YFX/laJrsKrSp6VmYXtK8gHaQbPLdp/vaEZHiKvntgE=
+
+Name: javadoc/org/eclipse/graphiti/palette/IObjectCreationToolEntry.html
+SHA-256-Digest: 7vDvNnYfoy2fFjZ8S++aMECbm61POwN08JV9uBqyYZk=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/TextStyleRegion.
+ html
+SHA-256-Digest: e1Z75y+Cqcf4OKhhI0IczPK2CKw+qIzuv2Vyz1vw6Bk=
+
+Name: javadoc/org/eclipse/graphiti/features/context/impl/LocationContext
+ .html
+SHA-256-Digest: M1RTc8Q8gv4w4iyGcOD2i50Z8Cf8sqYCSG417SY80EA=
+
+Name: javadoc/org/eclipse/graphiti/palette/impl/package-summary.html
+SHA-256-Digest: SBrMPjIh3bL/T/oehrhG0BkRMfNV4BBTkit21Q82GCY=
+
+Name: resources/docu/gfw/visio/autolayout-before.gif
+SHA-256-Digest: 2KHRW4RX/mQhbYaLGzn9S7HPx58A3Sc3IpfUInM3cVk=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ui/sfx/package-tree.
+ html
+SHA-256-Digest: jXySW/I99Ay70f1QJQ8gzos27LkF++xhv5eLXRLJPZM=
+
+Name: javadoc/script-dir/jquery-ui.min.js
+SHA-256-Digest: TAsrZRNFKt8YhALaMvrqRGsybgozYu2m+oYD5zWUpWc=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/ChopboxAnchorImpl.
+ html
+SHA-256-Digest: /PKDY0d2+9qt7G/nrpSBmSssZr64/NYGE6Lvufm0eMY=
+
+Name: about.html
+SHA-256-Digest: 5fkPy9jwczVlVscVcXC3JYhI2Imt+AQ7dzT7Iti91aA=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/GradientColoredA
+ reas.html
+SHA-256-Digest: HVlNBSqjhRlLn7rqMRyxpfzvoSJPD7lUC/8DhYpppuI=
+
+Name: javadoc/org/eclipse/graphiti/func/IMoveShape.html
+SHA-256-Digest: e3h3gzliVP2kqnX64kAzNuLy0M410phPMekVOhwYhgU=
+
+Name: javadoc/org/eclipse/graphiti/ui/saveasimage/ISaveAsImageConfigurat
+ ion.html
+SHA-256-Digest: LmdEN3jfw/79OQTnSa+CBo3bgtVHkdmXYRwWlt0A9Uc=
+
+Name: javadoc/org/eclipse/graphiti/pattern/ResizeShapeFeatureForPattern.
+ html
+SHA-256-Digest: Toki2eq/UUKy9Oh8EINbKOKosBRU7BeKTNR//X5iS00=
+
+Name: resources/docu/gfw/visio/anchor-points.gif
+SHA-256-Digest: 6MPm55EglyECawAIpeYkqplKWZJ9hpnz3FTW6Wg+hps=
+
+Name: javadoc/org/eclipse/graphiti/pattern/mapping/StructureMappingMulti
+ .html
+SHA-256-Digest: aiHElAZNgwFpFGXNo5Mvb6Ti4NZMTjAjydgIX2d5DrQ=
+
+Name: javadoc/org/eclipse/graphiti/internal/command/FeatureCommandWithCo
+ ntext.html
+SHA-256-Digest: fihVMteIX3lgfsxKNb7tnKmGovjno6lNeya6us07dmA=
+
+Name: resources/docu/gfw/visio/process-editor.gif
+SHA-256-Digest: BxoETSjHFCBlpn7BK/SDQr9C3IImLoOdiN/DZvzBt9s=
+
+Name: resources/docu/book.css
+SHA-256-Digest: dDKSruUFvy0bBFJRZshSfdczuCqaXHBeWxArhKfTEH4=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/util/ModelElementNameComp
+ arator.html
+SHA-256-Digest: 6+7j8IUHWjTcutzRTm73kr40nOOZlwVOZPOSAzFi2fI=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/ColorImpl.h
+ tml
+SHA-256-Digest: GJWcw42oT5w5qwQtqI05TsgP03Yz7cUq7jvip9xTxSo=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/impl/RectangleImpl.html
+SHA-256-Digest: 0uF1MLGUBCL9dGmZapiMAd4QHFvikeHfJ1zdLJOpCB0=
+
+Name: javadoc/org/eclipse/graphiti/IGraphicsAlgorithmHolder.html
+SHA-256-Digest: 2wOn8NsuDW+bHzAi+GsdXQwDOeCjiCSwoIoF+ZIUMAA=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/PictogramLinkImpl.
+ html
+SHA-256-Digest: Ekp1hzuS5/jbJVBo+f/PCjE5FFq3hb9WIa6WFa7BGKM=
+
+Name: javadoc/org/eclipse/graphiti/internal/features/context/impl/base/S
+ ingleClickContext.html
+SHA-256-Digest: jYJiSvqPTQnf2v3es3DkXsJFiuteJgSs8b6vsKhjDns=
+
+Name: javadoc/org/eclipse/graphiti/ui/internal/dnd/package-tree.html
+SHA-256-Digest: S8WW7LzmQGtcx0OQ2K/AIlLoo8ElrlzSJCtjGF/LjK0=
+
+Name: resources/docu/gfw/visio/new-other.png
+SHA-256-Digest: Lt+yx+vrXPMgA5iE4cMVRr2zgprxbsSQt09nwyX5iHc=
+
+Name: javadoc/org/eclipse/graphiti/mm/algorithms/styles/impl/RenderingSt
+ yleImpl.html
+SHA-256-Digest: jxxo2Cla+cKXiggOzvaCn5ZF3qlSTDJGgAEsOM700TE=
+
+Name: javadoc/org/eclipse/graphiti/mm/pictograms/impl/AdvancedAnchorImpl
+ .html
+SHA-256-Digest: KSr8R2RJzMZrMrQ8SGlsKqLX8ncWiv/BOYIfJUc/jAE=
+

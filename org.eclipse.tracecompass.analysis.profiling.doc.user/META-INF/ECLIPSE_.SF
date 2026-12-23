@@ -1,0 +1,56 @@
+Signature-Version: 1.0
+Created-By: 11.0.32.1 (Eclipse Adoptium)
+SHA-256-Digest-Manifest: L35gYzrVh6huwJxyiovzfpPqzjTTkslwgxfrtwbLAtM=
+SHA-256-Digest-Manifest-Main-Attributes: 7i36kIeVr8KHwmsHsv09PCmCmbeAUWT
+ QfWNOLG3PmjQ=
+
+Name: about.html
+SHA-256-Digest: lQSvc4Au8ffCRWtjjcHyA6XXHUTgi3+A3rBpryowEXU=
+
+Name: plugin.xml
+SHA-256-Digest: XakhzwH6CRJapGcTN1uvWb4FCkTobi51XJVPVTdmvRU=
+
+Name: doc/Terminology.html
+SHA-256-Digest: +DcUHTmCIPXtvGEGEpQGE2a6rSa5USufjWJc/srWKRc=
+
+Name: doc/images/home.gif
+SHA-256-Digest: YiuvWNVooB9hPh3pmzAaLSa9Xl2ut/BsNpHDeyepgdo=
+
+Name: doc/User-Guide.mediawiki
+SHA-256-Digest: I9CL4tmcGgx4rqjf1ws0i3Po5u+RjElU+qWz1AtIKk0=
+
+Name: META-INF/maven/org.eclipse.tracecompass/org.eclipse.tracecompass.a
+ nalysis.profiling.doc.user/pom.properties
+SHA-256-Digest: EmM4spd5uiTiZehNP593ZKghNUr0BatoH9fVKaIbUFI=
+
+Name: doc/User-Guide.html
+SHA-256-Digest: /3Q9mcRn7AXMMpAgoATYmUMzndSvRQ6MaAVvK1tkYwI=
+
+Name: book.css
+SHA-256-Digest: Nk7dfcX2qsuofAjucBRU/kKrGCi0cr//7nS7dBsenH8=
+
+Name: doc/Analyses-and-views.html
+SHA-256-Digest: 1UEB1lcVLokec5iQobtAxGQhwmE/9ou7SaaXd41wN8A=
+
+Name: plugin.properties
+SHA-256-Digest: X3pQY9R3STWBTi4kaJsPmEIfFJ322+uuNwFfRXNk/0g=
+
+Name: doc/images/next.gif
+SHA-256-Digest: qXCafC9/Bal9jC567KqQgAEkbpaP4mrfydrBeh2bBEw=
+
+Name: doc/Overview.html
+SHA-256-Digest: gOjam0cu8ojk3PCV963u+NwHULZPlDtMpuu6+tt5t+c=
+
+Name: doc/Additional-documentation-for-developers.html
+SHA-256-Digest: QGoYLOBsghgFExKptaVraxv65JzHqV0q1sMKvfuItUU=
+
+Name: META-INF/maven/org.eclipse.tracecompass/org.eclipse.tracecompass.a
+ nalysis.profiling.doc.user/pom.xml
+SHA-256-Digest: KBEJHje+13I7Lmzj+i6lN01VPNlQIzDLssWnyqfc3Ms=
+
+Name: doc/images/prev.gif
+SHA-256-Digest: KU0ZkioZuz4IjLP5hoih44Tpash8Epa4vOrGLnAQRnc=
+
+Name: doc/User-Guide-toc.xml
+SHA-256-Digest: PKryUu7SlfDH3Y6PDXTV0Lt3ZXv8NQk4tYSE4Zaz/Ps=
+

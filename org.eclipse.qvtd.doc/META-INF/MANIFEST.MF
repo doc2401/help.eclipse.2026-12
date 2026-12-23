@@ -1,0 +1,173 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.3
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %pluginName
+Bundle-SymbolicName: org.eclipse.qvtd.doc;singleton:=true
+Bundle-Version: 0.35.0.v20260601-1446
+Bundle-Vendor: %providerName
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.help;bundle-version="[3.5.0,4.0.0)"
+Bundle-ActivationPolicy: lazy
+Automatic-Module-Name: org.eclipse.qvtd.doc
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-qvtd/org.ec
+ lipse.qvtd;path="doc/org.eclipse.qvtd.doc";commitId=2754132744d3f5fc637
+ 37e5f339ea6814f2c8950
+Bundle-License: Eclipse Public License v2.0
+
+Name: help/AppendParameter.html
+SHA-256-Digest: 6+kWvpHyPiMzlTfiBNLlIccS0+oM8k1DqvasS84sEvk=
+
+Name: about.properties
+SHA-256-Digest: gksPGfmnzvQhBpXa4ZEijVHxPjS/tgXlVdWSPO81KHs=
+
+Name: plugin.xml
+SHA-256-Digest: PUWsMID04vGzggHx/NMToJQBVwMnW0nzjb8+qU+ywMc=
+
+Name: help/CheckStatement.html
+SHA-256-Digest: SZ46gzGGn4LERmc29BwMgFTD+wdTkm7VNo/4hkb1sNs=
+
+Name: help/MappingParameterBinding.html
+SHA-256-Digest: RAxan1+FY886uxGJs/zrlHOR0DfIxBpoma1SGk7Yc2w=
+
+Name: help/ConnectionVariable.html
+SHA-256-Digest: Yfwf1xhnlXlD/5e2ZFCMSARf4EtS7ThhbKnrSCzCMqI=
+
+Name: help/GettingStarted.html
+SHA-256-Digest: m5jUr+pJqO/9z9rkrX2dJLhMmHHqnBydUJghpmEXQbY=
+
+Name: help/glossary.html
+SHA-256-Digest: hu89IRWqHB+cb3xaY344uFK7sCCPHMwXqohBhGU3JgU=
+
+Name: topics_Reference.xml
+SHA-256-Digest: I9a5KbS54PMoUIB8W1Tkn4br2l2MBatXyUIQ8+7l0mQ=
+
+Name: help/MappingStatement.html
+SHA-256-Digest: nHgrOg2bv+0hqz7xsGMZKqqq4Ei8qTqLlz833bkAMN4=
+
+Name: help/LoopVariable.html
+SHA-256-Digest: vBpzn2/AuwKiDgxz1D7XQIyFtg2EF12+3IEsLFb2suI=
+
+Name: about.ini
+SHA-256-Digest: eHHHTqN7Y2eiBZGYdFDZeacrMj29Mm7niUh+P3i42Ao=
+
+Name: plugin.properties
+SHA-256-Digest: gKHwqh55cFcvrbMYjxHRJBSsjdT+jjxY7CyEpwVMmfI=
+
+Name: help/Property.html
+SHA-256-Digest: EZ4/g37fBWE0C84VZ4Sen3zaEneOMcV/yJlV1sMYM3Y=
+
+Name: help/index.html
+SHA-256-Digest: GGD/ienlXzioPgw27IUb4VHeReU3DWFkPxsMf/JV96c=
+
+Name: help/ObservableStatement.html
+SHA-256-Digest: TPD1UKNTzZqcoI4v+mfQiM1p7RvYljn/J1h6nsyPmt4=
+
+Name: help/HowDoesItWork.html
+SHA-256-Digest: K+kLEDUkYPgqRnQqr09itT0YaF4vu+oi7+hDKNxRXMk=
+
+Name: help/ImperativeTransformation.html
+SHA-256-Digest: TXizCkHCCkIC1Vba7FpFpfqB0z1lPn6mPHZJyGKHmxg=
+
+Name: help/DeclareStatement.html
+SHA-256-Digest: R9+EQA0zr6VOGz/mx83Owq7TIopMJI8k2aviQb8/4NU=
+
+Name: help/Statement.html
+SHA-256-Digest: 5E6e1mntHK7FG2fEelsEmhozt4rjEpVXmYJGddQghiw=
+
+Name: help/GuardParameter.html
+SHA-256-Digest: e4jpXraH4HgLtiZDaY8DQ/PzC+a7rh9tvQcnrBUi8wk=
+
+Name: help/SimpleParameterBinding.html
+SHA-256-Digest: Q+Yvh8aE+DcpgU7Zp4KCVQDbwyaSKmJBJf04Y6giAuI=
+
+Name: toc.xml
+SHA-256-Digest: hUkLId+ZmAi1sN31n4PPLC0bjO3GbUwTE+G/srqfJ0s=
+
+Name: help/MappingLoop.html
+SHA-256-Digest: AjUXREAAKsdz5Tc/dY4FoSZGw9oB5qKDsQbA1u1n/YE=
+
+Name: help/index.xml
+SHA-256-Digest: A5n96e1VOSJg9WIkLy/WrZUyxoI+iPMtcUJuYPiVn/M=
+
+Name: help/ImperativeModel.html
+SHA-256-Digest: vD+nQtftByLMIn/T4ZT+o/M2iZQqfwLzhq9NfqRA2KU=
+
+Name: help/SetStatement.html
+SHA-256-Digest: XiaJsFcKJDJiPjCo5StpMo76X9iGd90bIGzVc5rqf4U=
+
+Name: help/NewStatement.html
+SHA-256-Digest: 2K0WpOTdy2MGx5be40EhA1lFouwXd4cI+EizFpzamZo=
+
+Name: help/VariableStatement.html
+SHA-256-Digest: UYwBF1sIZQhE88PUMgK5N+NA4GCcipJKBJCSwd9oICg=
+
+Name: help/qvtimperative.html
+SHA-256-Digest: MpRpURCvYRreDgZ9cPJDA1iURnye8a3ahIfpxjw1OMo=
+
+Name: about.mappings
+SHA-256-Digest: 4uVgGMelsIJ0YXS8gErsV6qdvjM12QCfsJ84nXsSLqI=
+
+Name: help/Extensions.html
+SHA-256-Digest: qQO8P8FDiDOIt66FYqowDFMTVMSFV7YLrV0IkV1dPOY=
+
+Name: help/GuardParameterBinding.html
+SHA-256-Digest: IJ9sVt9XBPsXemyFBgQdTRnKOXTYuHUuL+Q+G8vhUlk=
+
+Name: help/VariableDeclaration.html
+SHA-256-Digest: 8BIU/qid6nrcHwkarveoe4AHXKd1qii16geWRV0sUVM=
+
+Name: help/LoopParameterBinding.html
+SHA-256-Digest: bmCaZ24Tz/NV1ZSiIOaUMZhthkSZoCiHaqh9KOHwo1g=
+
+Name: help/Mapping.html
+SHA-256-Digest: LkZqnr7lrj1l1XmwkdxV+bRkJYOTXzjOFftecj46t9w=
+
+Name: help/images/QVThorizontalAlphabet.png
+SHA-256-Digest: LgMxKI8UsV/FA/FTwEOFwO+MEs7to78ApD4ur9DdLc8=
+
+Name: modeling32.png
+SHA-256-Digest: saSrfvJ79Uzl2BFpCbuVBho1UTuf14LrjD+wGJG44Ok=
+
+Name: about.html
+SHA-256-Digest: 7CEK6E6xqBJuRsKTra8uYhPBjmnf94uqKZZenI1HJWY=
+
+Name: help/images/QVTrLaunch.png
+SHA-256-Digest: BD9vFDBbs6vYRTVvUOUZRa4Zw9oo+3bXGzNfnLIdf4w=
+
+Name: help/book.css
+SHA-256-Digest: BVamdWOpxe/XVL7m3xVmShTNeCjQ7YTyvVCs39XQclc=
+
+Name: help/OverviewandGettingStarted.html
+SHA-256-Digest: p8EeXW08l/i0bqvxKAmyHYkSg/tM5NGMyxfLuLIvmx0=
+
+Name: help/SimpleParameter.html
+SHA-256-Digest: 5g1rmCSA1CnCS+3e+VJG18X6P8FVNzRMZk0DlGMLj/M=
+
+Name: help/AppendParameterBinding.html
+SHA-256-Digest: RUuFUpuwJioixMHL0YHVCYsn3N7ep5eLvsY9mxMbDfw=
+
+Name: help/BufferStatement.html
+SHA-256-Digest: Q3EtFUIL+IQ7DUy/4WmaWYFvi8FVwjsFxlVC+sjo/JA=
+
+Name: help/ImperativeTypedModel.html
+SHA-256-Digest: lL5qe4SNqsipMX2wIlwoJJxhqTAIUdTpTmDuz8X//sM=
+
+Name: help/MappingCall.html
+SHA-256-Digest: hlxu2rd2DknsYIRIdPN9cz7aW05ZkEv/lfgz7LAr3ZI=
+
+Name: help/images/QVTrProject.png
+SHA-256-Digest: WIspH500IIkHL+G8uaLLQjpfYAIGgT6SAUKOr5dLvSo=
+
+Name: help/pivot.html
+SHA-256-Digest: VHa4W3UmH2OW1FGJqkCr+teN801ncbsO6QSBvuPhcLk=
+
+Name: help/images/QVTrEditor.png
+SHA-256-Digest: SxIC+R5KsR80j3cE4xBm6S8TcdWSkFHtu5Cl3gPR184=
+
+Name: help/WhoisBehindEclipseQVTd.html
+SHA-256-Digest: RvLVX78tlR79rDMWMKC+ZxrQw2Laa+WcqPohGyT39h0=
+
+Name: help/MappingParameter.html
+SHA-256-Digest: k60/3AQ6lpIf89pmoE9GNBYRZEyhKRnt5R0tm0vx8YI=
+

@@ -1,0 +1,11 @@
+org.eclipse.remote.console
+org.eclipse.remote.console.actions
+org.eclipse.remote.core
+org.eclipse.remote.core.exception
+org.eclipse.remote.core.launch
+org.eclipse.remote.serial.core
+org.eclipse.remote.serial.ui
+org.eclipse.remote.telnet.core
+org.eclipse.remote.ui
+org.eclipse.remote.ui.dialogs
+org.eclipse.remote.ui.widgets

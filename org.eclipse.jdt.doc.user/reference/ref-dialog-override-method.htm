@@ -1,0 +1,150 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+<meta name="copyright" content="Copyright (c) IBM Corporation and others 2000, 2008. This page is made available under license. For full details see the LEGAL in the documentation book that contains this page." >
+    <meta charset="utf-8">
+    <title>
+      Override Methods
+    </title>
+    <link rel="stylesheet" href="../book.css" type="text/css">
+  </head>
+  <body>
+    <h1>
+      Override Methods
+    </h1>
+    <p>
+      This dialog lets you define methods to override.
+    </p>
+	<p>
+     Use <strong>Override/Implement Methods</strong> from the <a href="ref-menu-source.htm">Source menu</a> or the context menu on a selected type or on a text selection in a type. 
+	</p>
+    <p>
+      The dialog presents all methods that can be overridden from supertypes or implemented from interfaces. Abstract methods or unimplemented methods are selected by default.
+    </p>
+    <p>
+      The tree view groups methods by the type declaring the method. If more than one type in the hierarchy declare the same method, the method is only shown once, grouped to the
+      first type in the list of supertypes that implements or defines this method.
+    </p>
+    <p>
+      The flat view shows only methods, sorted alphabetically.
+    </p>
+    <p>
+      When pressing&nbsp;<strong>OK</strong>, method stubs for all selected methods are created.
+    </p>
+    <table class="border">
+		<caption>Override methods settings</caption>
+      <tr>
+        <th>
+          <p>
+            Option
+          </p>
+        </th>
+        <th>
+          <p>
+            Description
+          </p>
+        </th>
+        <th>
+          <p>
+            Default
+          </p>
+        </th>
+      </tr>
+      <tr>
+        <td>
+          <p>
+            Select methods to override or implement
+          </p>
+        </td>
+        <td>
+          Select methods to override or implement
+        </td>
+        <td>
+          Abstract methods from superclasses and unimplemented methods from interfaces are selected
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p>
+            Group methods by types
+          </p>
+        </td>
+        <td>
+          <p>
+            Shows methods grouped by a list of the super types in which they are declared.&nbsp;
+          </p>
+        </td>
+        <td>
+          <p>
+            selected&nbsp;
+          </p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p>
+            Select All
+          </p>
+        </td>
+        <td>
+          <p>
+            Select all methods
+          </p>
+        </td>
+        <td>
+                <p>n/a</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p>
+            Deselect All
+          </p>
+        </td>
+        <td>
+          <p>
+            Deselect all methods
+          </p>
+        </td>
+        <td>
+        <p>n/a</p>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p>
+            Insertion point
+          </p>
+        </td>
+        <td>
+          <p>
+            Defines where in the type body the new methods are inserted
+          </p>
+        </td>
+        <td>
+                <p>Last member or location of the cursor position if invoked from editor</p>
+        </td>        
+      </tr>      
+      <tr>
+        <td>
+          <p>
+            Generate method comments
+          </p>
+        </td>
+        <td>
+          <p>
+            Controls whether Javadoc comments are added to the created methods.
+            The comment templates are defined on the <a href="preferences/java/codestyle/ref-preferences-code-templates.htm">Code Templates</a> preference page.
+          </p>
+        </td>
+ 
+        <td>
+        <p>off</p>
+        </td> 
+      </tr>                     
+    </table>
+    <h3 class="related">Related References</h3>
+      <a href="../reference/ref-menu-source.htm">Source actions</a>
+  </body>
+</html>
+

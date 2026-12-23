@@ -1,0 +1,207 @@
+<!doctype html public "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+
+<head>
+<title>The Managed Container (CDO Model Repository Documentation)</title>
+
+<link rel="stylesheet" href="../../book.css" charset="UTF-8" type="text/css">
+
+<noscript></noscript>
+<script type="text/javascript">
+function windowTitle()
+{
+    if (location.href.indexOf('is-external=true') == -1) {
+        parent.document.title="The Managed Container (CDO Model Repository Documentation)";
+    }
+}
+</script>
+
+<link rel="stylesheet" href="../../editor.css" charset="UTF-8" type="text/css">
+
+<script src="http://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+<script src="http://code.jquery.com/ui/1.11.0/jquery-ui.min.js"></script>
+
+<link rel="stylesheet" href="http://code.jquery.com/ui/1.11.1/themes/smoothness/jquery-ui.css">
+
+<script>
+$(function() {
+$( ".resizable" ).resizable({ handles:"s,e,se", autoHide:true });
+});
+</script>
+
+<script type="text/javascript">
+function maximize(id)
+{
+  e = document.getElementById('max_' + id);
+  c1 = document.getElementById('editor_content_1_' + id);
+  c2 = document.getElementById('editor_content_2_' + id);
+  pv = document.getElementById('max_pv_' + id); // TreeFormatter
+  if (e.className == 'max')
+  {
+    e.className = 'rst';
+    e.setAttribute('title', 'Restore');
+    c1.setAttribute('style_orig', c1.getAttribute('style'));
+    c1.setAttribute('style', 'border:2px solid #99b4d1; border-top:none;');
+    c2.setAttribute('style', 'padding:8px;');
+    if (pv != null)
+    {
+      pv.setAttribute('width_orig', pv.getAttribute('width'));
+      pv.setAttribute('width', '');
+    }
+  }
+  else
+  {
+    e.className = 'max';
+    e.setAttribute('title', 'Maximize');
+    c1.setAttribute('style', c1.getAttribute('style_orig'));
+    c1.setAttribute('style_orig', '');
+    c2.setAttribute('style', 'padding:8px; overflow:scroll; width:100%; height:100%;');
+    if (pv != null)
+    {
+      pv.setAttribute('width', pv.getAttribute('width_orig'));
+      pv.setAttribute('width_orig', '');
+    }
+  }
+}
+</script>
+</head>
+
+<body bgcolor="white" onload="windowTitle();">
+<!-- <div class="help_breadcrumbs breadcrumbs_top"><a href="../../Overview.html" title="CDO Model Repository Documentation">CDO Model Repository Documentation</a> > <a href="../index.html" title="Category in CDO Model Repository Documentation">Programmer's Guide</a> > <a href="index.html" title="Category in CDO Model Repository Documentation">Developing Server Applications</a></div> -->
+
+<table border="0">
+	<tr>
+		<td width="100%"><h1>The Managed Container<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc03_ManagedContainer.html" target="_top" title="Link to this article in the Help Center">Article Link</a></h1></td>
+		<td align="right" valign="middle" nowrap><a href="Doc02_ServerApplicationAndStartup.html" title="Backward to CDO Server Application and Startup"><img src="../../../images/backward.png" border="0"></a>&nbsp;<a href="Doc04_ApplicationExtensions.html" title="Forward to Application Extensions"><img src="../../../images/forward.png" border="0"></a></td>
+	</tr>
+</table>
+<p class="author">Author: Eike Stepper</p>
+<p>
+An <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/container/IManagedContainer.html" title="Interface in org.eclipse.net4j.util.container"><code>IManagedContainer</code></a> combines a factory registry with a registry of named runtime elements. A product group
+identifies a service family, a factory type selects an implementation, and a description carries the instance key
+or configuration (for example, a TCP endpoint). A lookup that needs an absent product can create it through the
+matching factory; a put retains an already-created object. Container events report additions and removals. The
+container coordinates lifecycle for elements it owns, including dependencies acquired by factory products. Choose
+the shared OSGi container for bundle-managed server applications and an independent initialized container for a
+standalone application. Do not deactivate the shared plugin container.
+<p>
+<table border="0">
+<tr><td>1&nbsp;</td><td class="te" colspan="3"><a href="Doc03_ManagedContainer.html#FactoriesAndElements" title="Chapter in CDO Model Repository Documentation">Factories, Product Groups, and Lookup</a></td></tr>
+<tr><td>2&nbsp;</td><td class="te" colspan="3"><a href="Doc03_ManagedContainer.html#LifecycleAndConfiguration" title="Chapter in CDO Model Repository Documentation">Lifecycle and Configuration</a></td></tr>
+<tr><td>3&nbsp;</td><td class="te" colspan="3"><a href="Doc03_ManagedContainer.html#Examples" title="Chapter in CDO Model Repository Documentation">Standalone Container Example</a></td></tr>
+</table>
+</p>
+
+
+<h2><a name="FactoriesAndElements"></a>1&nbsp;&nbsp;Factories, Product Groups, and Lookup<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc03_ManagedContainer.html%23FactoriesAndElements" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+Register an <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/factory/IFactory.html" title="Interface in org.eclipse.net4j.util.factory"><code>factory</code></a> before asking a raw, unprepared container to create its product. An
+<a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/container/IManagedContainer.html#registerFactory(org.eclipse.net4j.util.factory.IFactory)" title="Method in org.eclipse.net4j.util.container.IManagedContainer"><code>registered factory</code></a> is selected by its own product group and type; an
+OSGi application's declarative factories are contributed by bundles and become available through the plugin
+container. Use <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/container/IManagedContainer.html#getProductGroups()" title="Method in org.eclipse.net4j.util.container.IManagedContainer"><code>IManagedContainer.getProductGroups()</code></a> and <a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/container/IManagedContainer.html#getFactoryTypes(java.lang.String)" title="Method in org.eclipse.net4j.util.container.IManagedContainer"><code>IManagedContainer.getFactoryTypes(String)</code></a>
+for discovery, and use component constants rather than literal keys. getElement resolves a factory,
+creates the product if necessary, retains it under the group/type/description key, and activates lifecycle
+products. getElementOrNull only returns an existing element; putElement retains a caller-created
+element. A factory can obtain dependencies from the same container, which makes container ownership extend to the
+assembled runtime graph.
+<p>
+Repositories use <a href="../../../javadoc/org/eclipse/emf/cdo/server/IRepositoryFactory.html#PRODUCT_GROUP" title="Field in org.eclipse.emf.cdo.server.IRepositoryFactory"><code>RepositoryFactory.PRODUCT_GROUP</code></a> and are normally obtained with
+<a href="../../../javadoc/org/eclipse/emf/cdo/server/CDOServerUtil.html#getRepository(org.eclipse.net4j.util.container.IManagedContainer,java.lang.String)" title="Method in org.eclipse.emf.cdo.server.CDOServerUtil"><code>CDOServerUtil.getRepository(IManagedContainer, String)</code></a>. The factory creates a repository; the container
+locates and owns the registered instance. The short lookup form is shown in
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_FactoriesAndElements_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">RepositoryLookup.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('FactoriesAndElements_1')" id="max_FactoriesAndElements_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_FactoriesAndElements_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_FactoriesAndElements_1" style="padding:8px;">
+            <code>
+            <font color="#7f0055"><b>return&nbsp;</b></font>CDOServerUtil.getRepository(container,&nbsp;repositoryName);            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+.
+
+<h2><a name="LifecycleAndConfiguration"></a>2&nbsp;&nbsp;Lifecycle and Configuration<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc03_ManagedContainer.html%23LifecycleAndConfiguration" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+<a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/container/ContainerUtil.html#createContainer()" title="Method in org.eclipse.net4j.util.container.ContainerUtil"><code>ContainerUtil.createContainer()</code></a> returns an empty, inactive ManagedContainer; it has no CDO/Net4j
+factory contributions until the application registers or prepares them. For ordinary standalone use,
+<a href="../../../../org.eclipse.net4j.util.doc/javadoc/org/eclipse/net4j/util/container/ContainerUtil.html#createInitializedContainer()" title="Method in org.eclipse.net4j.util.container.ContainerUtil"><code>ContainerUtil.createInitializedContainer()</code></a> creates a distinct container, loads available platform and
+declarative factory/element-processor contributions, initializes it, and activates it for immediate lookup.
+“Initialized” does not mean that the application's repositories or acceptors already exist: factories are ready,
+while products are created as requested. The convenience method is current; do not call deprecated
+ContainerUtil.prepareContainer, CDOServerUtil.prepareContainer, or component-specific preparation
+methods on its result. A deliberately raw container can instead be prepared through the supported OMBundle
+mechanism and activated by its owner. In OSGi, the shared plugin container is managed globally.
+<p>
+Products created through the container are activated as they are created and stopped when removed or when the
+owner deactivates. Products inserted with putElement are retained and become container-owned; do not
+independently close a product after transferring ownership. For server XML, use the repository configurator
+described in <a href="Doc02_ServerApplicationAndStartup.html" title="Article in CDO Model Repository Documentation">CDO Server Application and Startup</a>, not generic container configuration. Deactivate an
+application-owned container at shutdown so its elements and dependencies are released.
+
+<h2><a name="Examples"></a>3&nbsp;&nbsp;Standalone Container Example<a class="help-center-link" href="../../../../index.html?topic=org.eclipse.emf.cdo.doc/html/programmers/server/Doc03_ManagedContainer.html%23Examples" target="_top" title="Link to this chapter in the Help Center">Chapter Link</a></h2>
+<p>
+The initialized container is the owner of the acceptor created through it. The caller's work runs while that
+acceptor is active; deactivating the container releases it even when the work fails.
+
+
+<div class="snippet" style="margin-left:24px;" align="left">
+  <a name="snippet_Examples_1"></a>
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td width="25px"><div style="position:relative;"><img src="../../../images/editor-1.png"><img style="position:absolute; top:5px; left:5px;" src="../../../images/formatter-java.gif"></div></td>
+      <td style="background-image:url(../../../images/editor-2.png); background-repeat:repeat-x;" width="1px"><font face="Segoe UI,Arial" size="-1">WithStandaloneAcceptor.java</font></td>
+      <td width="1px"><img src="../../../images/editor-3.png"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="right"></td>
+      <td style="background-image:url(../../../images/editor-4.png); background-repeat:repeat-x;" align="center" width="16"><a href="javascript:maximize('Examples_1')" id="max_Examples_1" class="rst" title="Restore">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a></td>
+      <td width="6px"><img src="../../../images/editor-5.png"></td>
+    </tr>
+    <tr>
+      <td colspan="6" align="left" valign="top" style="border:1px solid #a0a0a0; border-top:none;" nowrap>
+        <div id="editor_content_1_Examples_1" class="ui-widget-content resizable" style="border:2px solid #99b4d1; border-top:none;" style_orig="width:600px; height:300px; border:2px solid #99b4d1; border-top:none;">
+          <div id="editor_content_2_Examples_1" style="padding:8px;">
+            <code>
+            IManagedContainer&nbsp;container&nbsp;=&nbsp;ContainerUtil.createInitializedContainer();<br/>
+            <font color="#7f0055"><b>try</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;ITCPAcceptor&nbsp;acceptor&nbsp;=&nbsp;TCPUtil.getAcceptor(container,&nbsp;endpoint);<br/>
+            &nbsp;&nbsp;serverWork.accept(acceptor);<br/>
+            }<br/>
+            <font color="#7f0055"><b>finally</b></font><br/>
+            {<br/>
+            &nbsp;&nbsp;container.deactivate();<br/>
+            }            </code>
+
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</div>
+<p>
+
+
+<p align="right">
+<a href="Doc02_ServerApplicationAndStartup.html" title="Backward to CDO Server Application and Startup"><img src="../../../images/backward.png" border="0"></a>&nbsp;<a href="Doc04_ApplicationExtensions.html" title="Forward to Application Extensions"><img src="../../../images/forward.png" border="0"></a></p>
+<!-- <div class="help_breadcrumbs breadcrumbs_bottom"><a href="../../Overview.html" title="CDO Model Repository Documentation">CDO Model Repository Documentation</a> > <a href="../index.html" title="Category in CDO Model Repository Documentation">Programmer's Guide</a> > <a href="index.html" title="Category in CDO Model Repository Documentation">Developing Server Applications</a></div> -->
+
+<div class="copyright">Copyright (c) 2004-2026 Eike Stepper (Loehne, Germany) and others.<br>All rights reserved. This program and the accompanying materials are made available under the terms of the Eclipse Public License v1.0 which accompanies this distribution, and is available at http://www.eclipse.org/legal/epl-v10.html</div>
+</body>
+</html>

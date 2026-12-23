@@ -1,0 +1,88 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Java-Version: 21
+Build-Jdk-Spec: 25
+Bundle-ManifestVersion: 2
+Bundle-Localization: plugin
+Bundle-Name: %pluginName
+Bundle-SymbolicName: org.eclipse.xtend.doc;singleton:=true
+Bundle-Version: 2.45.0.v20261127-0922
+Bundle-Vendor: %providerName
+Require-Bundle: org.eclipse.help;bundle-version="3.10.600"
+Bundle-ActivationPolicy: lazy
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-xtext/xtext
+ .git;path="org.eclipse.xtend.doc";commitId=9ff9d4a1bd958ba1d4bddedd375e
+ 81467895d2da
+Bundle-License: Eclipse Public License, Version 2.0;link="http://www.ecl
+ ipse.org/legal/epl-2.0"
+
+Name: contents/images/Xtend_and_Java.png
+SHA-256-Digest: 5DewEFkKh4/3Q1VAYF5STcS/jXwWTNbRTaPr8WjcZHg=
+
+Name: about.html
+SHA-256-Digest: 7mbS+ztMDS7S5/aYvJ7U49bPd/pcr0CtAylhJdsaxfA=
+
+Name: plugin.xml
+SHA-256-Digest: SGOkkupQBDDAxZ96OqUxlDHDEsrMnwc6pLhXyyLnESk=
+
+Name: contents/book.css
+SHA-256-Digest: y/UM3+2p37SH9FDoMkSCQCmTJw5re6BC8eHRibZ+LvQ=
+
+Name: contents/code.css
+SHA-256-Digest: H3j7hkXeS+aXyXss+AzpqW3iFSw0OiYd77z0dri6Sas=
+
+Name: contents/toc.xml
+SHA-256-Digest: QGuLRr0XiVRt4XCdEzqVraHkF/6arjoU1ocO1gx/Y5c=
+
+Name: contents/images/getting-started-editor.png
+SHA-256-Digest: LZ0akc1iA3CUrX6aJeVJli0cjh76Ph5JpyynGxEJves=
+
+Name: contents/index.html
+SHA-256-Digest: SrlWatRL5E0jDo7CtAQMtpfYVulFx1cTrQfF/GXp2pI=
+
+Name: contents/images/getting-started-project-layout.png
+SHA-256-Digest: vZj23ZnjZU3aMbiq2L8wz0LhQyNhL4K5wcXhMungzYE=
+
+Name: META-INF/maven/org.eclipse.xtext/org.eclipse.xtend.doc/pom.xml
+SHA-256-Digest: t7AanU6YKIR+4jukxgs4UQh1A7cEfuVO6PVK+SEZeEo=
+
+Name: contents/images/getting-started-wizard.png
+SHA-256-Digest: FIkpiT6MKbDNI85Q8mV2CDBkPaI3l0opR6xehBmWjk8=
+
+Name: contents/203_xtend_expressions.html
+SHA-256-Digest: 7pq9QbfsX5/elP1EDFPK37W5mjVN1hHWFeXHQnpX62Y=
+
+Name: contents/images/Xtend_template_coloring.png
+SHA-256-Digest: IjQyZR9IbGj4uoR5RhtJd8DO3gz9F+zFAs1u9WwH8Oo=
+
+Name: contents/101_gettingstarted.html
+SHA-256-Digest: WZD4Ao/aq9s+6qh7DwyrdUaX85G2rkYuOhrPskgnPoU=
+
+Name: contents/images/pdf_icon.gif
+SHA-256-Digest: SDjAtqMbX0KVTsYQXRP6jCU7yxZ9ekNlik+VT81BfDA=
+
+Name: contents/201_types.html
+SHA-256-Digest: BKugt5YgB0V1GVNQJO+msnXzzhNdYbEUCdme2yt43P4=
+
+Name: contents/204_activeannotations.html
+SHA-256-Digest: uuzUP2+fMcb16tjInQb8pgJpyPXnEM+d/NJKlr/BT/s=
+
+Name: plugin.properties
+SHA-256-Digest: k7NEYQXRcrK3Rv961BlFIyXiK7Yi7p9z9+Beb/FfinY=
+
+Name: contents/images/configure-compiler-in-eclipse.png
+SHA-256-Digest: 2AuPm4qNzpPjyinPDbe49CJFd8TREnDMxiOE0dPBw8o=
+
+Name: META-INF/maven/org.eclipse.xtext/org.eclipse.xtend.doc/pom.propert
+ ies
+SHA-256-Digest: blDilzk2RK87Un8YFr2B16p2H1ZqybYal32ZEwzRklg=
+
+Name: contents/202_xtend_classes_members.html
+SHA-256-Digest: D2QBSwd2xpBajTPnQh4DVq+tLs1eGYIExZGdbwEqMMw=
+
+Name: contents/102_moviesexample.html
+SHA-256-Digest: D0lQ/NsMZl6u9hqBQTXH1hh/oBEDzaovslPHvBiN+2o=
+
+Name: contents/images/Xtend-Logo.png
+SHA-256-Digest: bn4ZX/SYPIWbjcXKqPSE76mrF600f+xfVSB81Iq1y3A=
+

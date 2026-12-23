@@ -1,0 +1,41 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.1
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: %pluginName
+Bundle-SymbolicName: org.eclipse.uml2.doc; singleton:=true
+Bundle-Version: 5.6.0.v20260601-1345
+Bundle-Vendor: %providerName
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.help
+Bundle-ActivationPolicy: lazy
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-uml2/uml2.g
+ it;path="doc/org.eclipse.uml2.doc";commitId=23371ccc15a28bc830c073ccd1a
+ 80e97945f59c6
+Bundle-License: Eclipse Public License v2.0
+
+Name: about.properties
+SHA-256-Digest: tu4XKCH3ZPpGVJQeyfi5cocV61+DxZH150J3kVZqRKU=
+
+Name: about.html
+SHA-256-Digest: RrnRWmByTlTZCj3OwrKwGyLNMdk10wgdt6ZEJp7vMd8=
+
+Name: plugin.xml
+SHA-256-Digest: iaRuYu2CtuQoMqS1eOyVxe8e48TcZkpoqSIv2tO5MlA=
+
+Name: about.ini
+SHA-256-Digest: mCNlGHiEhEePA3g/rNGYTUEbMgxXXA05+JM9cJud+pE=
+
+Name: toc.xml
+SHA-256-Digest: mLqlFDkGg6LQbhqHiJLAne3EhNkOHHikq61dJ3Rgs/Q=
+
+Name: plugin.properties
+SHA-256-Digest: DKwxAt+QUw6e7Uk7vpAoLuyIHdc0U7jvaK2nLMucuKs=
+
+Name: about.mappings
+SHA-256-Digest: TiiePGMgqOS/nxKzBj1C5kiVU4Ufj3LR0ZdY0fa9d90=
+
+Name: modeling32.png
+SHA-256-Digest: saSrfvJ79Uzl2BFpCbuVBho1UTuf14LrjD+wGJG44Ok=
+

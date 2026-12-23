@@ -1,0 +1,116 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+<meta name="copyright" content="Copyright (c) IBM Corporation and others 2012. This page is made available under license. For full details see the LEGAL in the documentation book that contains this page." >
+    <meta charset="utf-8">
+    <title>
+      Runnable JAR File Exporter
+    </title>
+    <link rel="stylesheet" href="../book.css" type="text/css">
+    <script src="PLUGINS_ROOT/org.eclipse.help/livehelp.js"> </script>
+  </head>
+  <body>
+    <h1>
+      Runnable JAR File Exporter
+    </h1>
+    <p>
+      The
+      <a class="command-link" href='javascript:executeCommand("org.eclipse.ui.file.export(exportWizardId=org.eclipse.jdt.internal.ui.fatjarpackager.JarPackageWizard)")'>
+      <img src="PLUGINS_ROOT/org.eclipse.help/command_link.svg" alt="Opens the Runnable JAR export wizard">
+      <b>Runnable Jar Export</b></a> wizard allows you to create a runnable JAR file.
+    </p>
+    <h2>
+      Runnable JAR File Specification
+    </h2>
+	<p>
+	  Runnable JAR Specification Options:
+	</p>
+    <table class="border">
+      <tbody>
+        <tr>
+          <th>
+            <p>
+              Option
+            </p>
+          </th>
+          <th>
+            <p>
+              Description
+            </p>
+          </th>
+        </tr>
+        <tr>
+          <td>
+            <p>
+              Launch configuration
+            </p>
+          </td>
+          <td>
+            <p>
+              Select a 'Java Application' launch configuration to use to create a runnable JAR.
+            </p>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p>
+              Export destination
+            </p>
+          </td>
+          <td>
+            <p>
+              Enter an external file system path and name for a JAR file (either new or existing). 
+              Either type a valid file path in the field or click Browse to select a file via a dialog.
+            </p>
+          </td>
+        </tr>
+        <tr id="library-handling">
+          <td>
+            <p>
+             Library handling
+            </p>
+          </td>
+          <td>
+            <p>
+              You can select any of the following options:
+            </p>
+            <ul>
+              <li>
+                <strong>Extract required libraries into generated JAR </strong>: to inflate the referenced jar files and copy the classes into the generated jar
+              </li>
+              <li>
+                <strong>Package required libraries into generated JAR </strong>: to copy the referenced jar files as is into the generated jar 
+              </li>
+              <li>
+                <strong>Copy required libraries into a sub-folder next to the generated JAR</strong>
+              </li>
+            </ul>
+          </td>
+        </tr>
+        <tr>
+          <td>
+            <p>
+              Save as ANT script
+            </p>
+          </td>
+          <td>
+            <p>
+              If you select this option, you can create an ant script describing the JAR file you are creating. 
+              Either type and/or browse to select a path and name for this new script file.
+            </p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+      <h3 class="related">Related Tasks</h3>
+      <p>
+      <a href="../tasks/tasks-37.htm">Creating Runnable JAR files</a>
+    </p>
+      <h3 class="related">Related References</h3>
+      <p>
+      <a href="../reference/ref-menu-file.htm">File actions</a>
+    </p>
+    
+  </body>
+</html>
+

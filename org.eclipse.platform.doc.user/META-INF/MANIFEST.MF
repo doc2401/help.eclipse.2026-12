@@ -1,0 +1,2037 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Build-Jdk-Spec: 25
+Bundle-ManifestVersion: 2
+Bundle-Name: %pluginName
+Bundle-SymbolicName: org.eclipse.platform.doc.user; singleton:=true
+Bundle-Version: 4.42.0.v20260914-1745
+Bundle-Vendor: %providerName
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.help;bundle-version="[3.2.0,4.0.0)"
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-platform/ec
+ lipse.platform.releng.aggregator.git;path="eclipse.platform.common/bund
+ les/org.eclipse.platform.doc.user";tag="I20260914-2300";commitId=fed462
+ 22d66ff8a9127f334429fcc18fbec6d785
+
+Name: whatsNew/images/code_minig_color.png
+SHA-256-Digest: iC38Ndz1668hIiAA2JUu/WpenvrceVkP7wudwy/iEd8=
+
+Name: tips/images/browser-autorefresh.png
+SHA-256-Digest: fXU/sM40oLhFFC3KfuKp+dqplFyFdUa70IU5I40CQWg=
+
+Name: reference/ref-71.htm
+SHA-256-Digest: JafUJIKwNobzsDlfDOXyEfWK+37cbeyCxBAzA+Nml00=
+
+Name: tasks/tasks-81b.htm
+SHA-256-Digest: atvcp0g4wwDPgSWkHxAbQQsfb5pqsJjIdI/Ml4Cg2Js=
+
+Name: tasks/tasks-3g.htm
+SHA-256-Digest: B5tQHy8dKPSRTzGMODyUV8hbj8vocBXFwse8U3X4M70=
+
+Name: concepts/concepts-21a.htm
+SHA-256-Digest: apCJOPsN9rq/gZojLKJNGcVagKXffdcWfRTmcNUWOwQ=
+
+Name: images/Image602_tar_assist.png
+SHA-256-Digest: i0misn3Jcn+cg1anfYAztDrzDIzskCK2og+THDkjVeE=
+
+Name: images/next_nav2.svg
+SHA-256-Digest: DlB1eT+BeIAsV0Fir0KyJshgjZTRPO6sWMX9UazEh90=
+
+Name: tips/images/help_external_window.svg
+SHA-256-Digest: HUGSo8SA//3rFdLD9LCifhE5oefGeIlpOyqVoFkc4wE=
+
+Name: tasks/tasks-18.htm
+SHA-256-Digest: QCi+OKDpQfrhMD6AENbyTUO/+JJ4lNL15C4Hz1k1OMY=
+
+Name: images/thin_min_view.svg
+SHA-256-Digest: Eaj3FrJemdYif/yynp9ip6JbhypBvmKTsm+JDvlqsrI=
+
+Name: tips/images/overlay-options.png
+SHA-256-Digest: J6MHcB7evOK8CaqsGLQwo2Da4ZNwhF+Sk0Ino5Ulbps=
+
+Name: images/Image82_repo_new.png
+SHA-256-Digest: ++OON8UhFN/GtxU0ofer0GLfnbQqFjwwLzC/1sYi5Eo=
+
+Name: images/ihigh_obj.svg
+SHA-256-Digest: gWC2GN4pW91Djdrkmkr3LHkK0+boVkcgR4aUoAEAIJI=
+
+Name: images/image92-opencheat.png
+SHA-256-Digest: dwOd6CjAbtMQEkKgc6fvjtCzrrS8+d52YFf/1B7EItg=
+
+Name: images/mark_occurrences.svg
+SHA-256-Digest: wMIKeZKHI7c5jIjz3Ec0EidrZBWZvgKiWLzVeCbfROc=
+
+Name: images/ref-2.png
+SHA-256-Digest: hIUqz3i2S/L00O06hNJU4mGzgeukLJg6PFfsGTWShfg=
+
+Name: images/start_task.svg
+SHA-256-Digest: hB07GQ02y4Pa7QjtVfIor/19bgXvbtzezoe78H/3QHU=
+
+Name: tasks/tasks-42.htm
+SHA-256-Digest: gnYpu7lMGB2pS3D1QCYze7XlJ9tg/UDPA+uTDKojHlo=
+
+Name: gettingStarted/qs-07c.htm
+SHA-256-Digest: byXXml0IpDk1xViG/2jKdGTCsiahvn3mTI+m1UwOSBk=
+
+Name: tips/images/help_bookmarks_2.svg
+SHA-256-Digest: Uv4gVE0s0mPBtVee7W6iGd9mluDGv9GeaErqm++yrIY=
+
+Name: images/Image40_import_target.png
+SHA-256-Digest: sNVTX42pQw1qbR2Q1VSwfegsvT/t5bcviXlNmDfKlVc=
+
+Name: tips/images/perspective-other.png
+SHA-256-Digest: n6OYa1CVLmm3J+svFc7SBBylSrwcNNsQ1/Fevmtx2ew=
+
+Name: tasks/tasks-132.htm
+SHA-256-Digest: 23JbSkU+Z28tBD15h3xL08b/Qz9RssM3dxNc4VLqDL8=
+
+Name: tasks/tasks-1d.htm
+SHA-256-Digest: C316ZabWCtAWn6Sl9JFCnY2hzqT1WI2QIzXQNscEbKA=
+
+Name: tasks/tkeybindings.htm
+SHA-256-Digest: LmmLHLGLi86JO2B1ajf9ZEx+HZvOymyZbGcf557dHBQ=
+
+Name: images/dirty_ov.svg
+SHA-256-Digest: 5LTQsjUIrqmbLedQ0DamDN2QfNH8zT05Dl9DGHEyWnQ=
+
+Name: tasks/tasks-97.htm
+SHA-256-Digest: K8hWUT81WUNvq9i7dBYHUYRw7RZ3URLhO7U32C0Xwd0=
+
+Name: gettingStarted/qs-12c.htm
+SHA-256-Digest: pW/59D6fqdFN5HoV8deBmMEJ8oV6ifr2vREmFtr1Bhc=
+
+Name: reference/ref-39.htm
+SHA-256-Digest: vHmFEebmaOXWNK0DPxNqULwMEM4CS0LFPbS9t5h6Mhs=
+
+Name: concepts/cdecorations.htm
+SHA-256-Digest: riIvX31Pj4GRQ5RuRdAXE7ZduxJ7UkyXRLiAF6u88iM=
+
+Name: images/version_controlled.svg
+SHA-256-Digest: fTXbWOkbQIddOIlFoIAXjICOSrK8RY7b/NWC/PDaHsQ=
+
+Name: tasks/tasks-9j.htm
+SHA-256-Digest: 52kGZVkOdunZszbxI+dAic0PgOmFCGsthyw1Sa0vLm8=
+
+Name: concepts/concepts-5.htm
+SHA-256-Digest: 0NRWO3Fmvyb23vR6F2mugkK6JPYXV/5/1eswidqoAsQ=
+
+Name: images/build_exec.svg
+SHA-256-Digest: LwRbYCgf3AsPHQ5RvPSIaaEA7c3dBW+2lhMGdckTjWY=
+
+Name: concepts/cprbview.htm
+SHA-256-Digest: 2F01pN4pN5QEFbcPcIxafkOPC1v62TCDCWP1rf33rEo=
+
+Name: images/Image242_repo_view.png
+SHA-256-Digest: lbD8APjuWY5MI/AGmov/p/lWLsLk5jXff79GmdU64BQ=
+
+Name: images/Image83_jane1.png
+SHA-256-Digest: YAHed3e3Xq0SGBvd9tNdafbxUnVYmkbAFzIqCb4H9I0=
+
+Name: images/Image258_perps_custom.png
+SHA-256-Digest: d5nv3IRzxOYeXrQ+6XRlKSy2EqYylymHPFXOMVvaZgM=
+
+Name: images/targetpublic_obj.svg
+SHA-256-Digest: +dkpVE07prpc/HIprBRdLQAxECSHW97mil6AY6qNqfI=
+
+Name: reference/ref-p2-autoupdate.htm
+SHA-256-Digest: aWXpMpMcJM8jOG5YMUKrL6Jpzldsu/KrwJqb8gfUgJU=
+
+Name: gettingStarted/qs-43f.htm
+SHA-256-Digest: 6iR3OosBqTenZ/hSHDnC9WluaD/Fo2tVSKe981nUBIo=
+
+Name: images/build_tab.svg
+SHA-256-Digest: vXWAIGHkKmKD3P2Avw+9Ow+8o+GBhWZ5n+Xf1NFlrSU=
+
+Name: images/Image20_nav_with_resources.png
+SHA-256-Digest: 2ZWjHfE8I+dHN1P153DuTbMSDfEUwLSUWNr52Qz3JvI=
+
+Name: images/maximize.svg
+SHA-256-Digest: ccdAAI/MbJpOvnzgIC95b3raryWB5IkGCv8AfHJPlS4=
+
+Name: images/Image82_repo_new3.png
+SHA-256-Digest: kfFSg1vMSRBSGnSX3x6lp+73MWnSwzNlyWAVw1CEpW4=
+
+Name: tasks/tasks-66.htm
+SHA-256-Digest: pnJfmPUs8WWdC9EWefPT7wmxV4u92vZcuxneuRLKeak=
+
+Name: gettingStarted/qs-52e.htm
+SHA-256-Digest: REt38cHLDTTJUlueiSHR47zIYhhsKceNKj/HFzHSNF8=
+
+Name: gettingStarted/qs-34b.xhtml
+SHA-256-Digest: vdL/1qLyaO9vBwJgIXQLkr/4sXW71r5cJXCHZbHTleU=
+
+Name: contexts_AntUI.xml
+SHA-256-Digest: thQG1+i7PIEdET0SQ7JC5UJjcxHS2ogZNnoVY/b5Wk0=
+
+Name: tasks/tasks-73.htm
+SHA-256-Digest: jk3mM04FSrKl0D6puxQ0RrZFhhIOVHk3R6VHH2hRf9c=
+
+Name: tasks/tasks-49.htm
+SHA-256-Digest: 7eySvdxLhWPJPdb9HFbOjQiX3IrCO+D+Yix8rtJaXFE=
+
+Name: gettingStarted/qs-36c.htm
+SHA-256-Digest: jjioUJ6jJZNLBZljwkZRuxm6v1Iyv9qvt0APj1R66xY=
+
+Name: tasks/tasks-113b.htm
+SHA-256-Digest: qEGetWDHQm+OJu+dzfLKhgGUOD38ybKiVl6T3XJYvHU=
+
+Name: concepts/concepts-12.htm
+SHA-256-Digest: UjPo+9YYDlBBV0odYNHVnhuW4D/F78Cv6doWaUyhfyc=
+
+Name: images/toc_topic_obj.svg
+SHA-256-Digest: jmCIL50HKeDOgSaJjSXnlUCWzHioTp4S4748E0N7yyU=
+
+Name: reference/ref-15.htm
+SHA-256-Digest: Js9+6wg/qDUJ+afe67H3VsYXwk3obDooBaLcoEHTYhk=
+
+Name: images/remove_co.svg
+SHA-256-Digest: 35Ch6/3sjDSM+CANYDYT9qI2ggglLYBfgb8FJfptAzY=
+
+Name: images/skip_status.svg
+SHA-256-Digest: HgveL5/pgTMWVFxhFhPEwcJainVxZ+Uo10+p/gQhwIk=
+
+Name: topics_Concepts.xml
+SHA-256-Digest: S3bJ42i9UyyEExSBigAGSapR6R107Peo0dZPHrbC4Fo=
+
+Name: images/slocalhelp_obj.svg
+SHA-256-Digest: yELKU4cd0PyBKQg50bcZY+Nohk+ynIo1SgNkPB1lrBg=
+
+Name: images/ant_tar_assist.png
+SHA-256-Digest: g4ZQdcM2N2jpxcx+oK1pnRtRYxqVzOsdxikmVQNlDd4=
+
+Name: whatsNew/images/keybindings_before.png
+SHA-256-Digest: pEJzlq5IP7DbHkLs/scD5AdNcQcMik3d9eiT2p3v/+g=
+
+Name: tasks/timpandexp.htm
+SHA-256-Digest: UXguwg2nscGB0lMTxe/xy8cj6hEsEuz1RdbWCEKcipw=
+
+Name: reference/ref-3.htm
+SHA-256-Digest: kS/wFaFanCMM5XMEsxcupMb4aLmXLSfxBqGbJBVO4Mk=
+
+Name: reference/ref-23.htm
+SHA-256-Digest: VuiqXW5oMxi/ksC3Jzw/WIItTZUcVmYo0jT6d9CZRm4=
+
+Name: concepts/coutline.htm
+SHA-256-Digest: v6Njja59lQ0wSXQk0YP9KeUAHqxkOx6XGTzqztxO4EE=
+
+Name: contexts_P2.xml
+SHA-256-Digest: MwJ9ZzTFurNLnEbJsTwafkHTo4rwmBDPojDzqykgaNI=
+
+Name: images/et_dialog.png
+SHA-256-Digest: juGwxPKc95HkzoWYfCllIzA8PCs/ifJ53tFqU9mh2Ng=
+
+Name: images/prj_obj.svg
+SHA-256-Digest: +LojQ+SqpVm33kqHIM9biB1nPFxYzBUG44ki193mE7o=
+
+Name: gettingStarted/qs-39e.htm
+SHA-256-Digest: yOjixwVMrccpFlfmP7WJZVlokKanuRxtiAUyBscBCUA=
+
+Name: images/newfolder_wiz.svg
+SHA-256-Digest: /k7VIawVlhH4i/pIWGULFosgs6c9F9VDiaJPOnMHwdc=
+
+Name: images/topic_small.svg
+SHA-256-Digest: rHbtVtwJVlzzxVaVv1OKYrGuhDhJeTzb9L9VFjWsPMY=
+
+Name: tasks/large-file-associations.htm
+SHA-256-Digest: OSwXpwnYtzBBaEsuFWphskMZOf8j26iWfeB1vIHg2WE=
+
+Name: tasks/tasks-81.htm
+SHA-256-Digest: K0bk2VqZQ7En/eLAGS2BeqK5SChIhXvCMnR50qMOreY=
+
+Name: tasks/tasks-124.htm
+SHA-256-Digest: K956s8++M31B5frqmoAcmVMbrDKE/7HiVN3ivTZyc7Y=
+
+Name: reference/ref-p2-installupdate.htm
+SHA-256-Digest: fMHNjGo6TcsgKgEkKDnT0QzBde5xMo2chuGs80ZFRYg=
+
+Name: tasks/tasks-exttools-running.htm
+SHA-256-Digest: 61mdktnRasJgl4aP1B4P3EQrhoe2TX0zYMC/DEuP8y8=
+
+Name: tasks/tasks-2.htm
+SHA-256-Digest: T+Z8zlB6QJJkGvTMIlb8q4zcq1ljbloXAWChydyhy4M=
+
+Name: gettingStarted/qs-92_project_builders.htm
+SHA-256-Digest: yA3ENHxYejcC2ynOrfRR1k+viuT+Horju7uHNEo1t0M=
+
+Name: images/refresh_tab.svg
+SHA-256-Digest: 8aG7SwUc2Dl19Ah+5RhDMoHYdnfeFQ/a75CimhzYmgI=
+
+Name: reference/ref-38.htm
+SHA-256-Digest: i3qFHcyLy7uTpBdyMgfVLTf4UL3O86g/NVny6zIOmew=
+
+Name: concepts/concepts-18.htm
+SHA-256-Digest: J7Xu/aG9PAp/mBh9Y5DVbOCL4UaBxBYDSkrR0uweseU=
+
+Name: gettingStarted/qs-39d.htm
+SHA-256-Digest: bKbE6KJJFYNTJD7LF1lNrAEoCCXPvWWZpNVREv24oLg=
+
+Name: contexts_UserAssistance.xml
+SHA-256-Digest: cA+ONy58tMitFuh2um7qRjltyJSDeiy8Z+rgdDvYibU=
+
+Name: gettingStarted/gs_htmldoc_book.book
+SHA-256-Digest: nwPjZ5sWq11jvdgSTTqE2QD2kSYUnOdpzFby3ht8wmE=
+
+Name: gettingStarted/qs-32.htm
+SHA-256-Digest: w+iYKYOk4rVfFzauRo2PL6gEZQAOeAFTICD5o+JFq6g=
+
+Name: gettingStarted/qs-37-2d.htm
+SHA-256-Digest: Y/nwU9dGx+TygD+D3xGE2slBHuX02wST4j0WrnymdUk=
+
+Name: images/error_log_details.png
+SHA-256-Digest: WUSE7iLTtuhxsq1EsL1GovOxUnSl+ShNHohpQSMRYV0=
+
+Name: tasks/tasks-100d.htm
+SHA-256-Digest: xmqezyGxV99Y8r2dZQLOR4b2jSKf3BVn43/NW7zcr0c=
+
+Name: images/classpath_obj.svg
+SHA-256-Digest: jO2Wp4VEiqC9M6Es5ZLBOh206eAcEeETLJG9Zx+kidY=
+
+Name: concepts/concepts-6.htm
+SHA-256-Digest: qtDPCgUGnW8i/6Slz2Idd06K+CjrXSrlOUPOnptA40M=
+
+Name: tasks/tasks-88.htm
+SHA-256-Digest: QCUf0bUK3dUzyras4xMRc0VhxNP5Z6YbuAs/keCCi0A=
+
+Name: tasks/tasks-3h.htm
+SHA-256-Digest: YgUn8XNDgLeS/4GKC+RuUSPpZOZD3/86BPRUzZb954g=
+
+Name: reference/ref-securestorage-recovery.htm
+SHA-256-Digest: G9NzRZFfHn8sjBA6UlgR0PWOcjIVG6BZbdI9lg6Yf2E=
+
+Name: images/equinox_secure_storage_pswd.svg
+SHA-256-Digest: iWyPaJ95CQR8iD7tjbfN7xk1qtF0Fl6Ln7YKpeykGKU=
+
+Name: images/copy_r_co.svg
+SHA-256-Digest: KdYd9t82n7aIZlmyUtdiqQB4N0xHiIAc+00q+Xb2Eek=
+
+Name: images/import_wiz.svg
+SHA-256-Digest: kVPYqaIo7b53OK90XNBDrH1LJp63HipQpTfllV3kHd8=
+
+Name: reference/ref-72.htm
+SHA-256-Digest: rNrNm8Ic/04ckxiT018n06lzsDV5svx1KJLG7KjSamo=
+
+Name: tasks/tasks-131.htm
+SHA-256-Digest: XpZSbsqXpeNgljc7AeDKe8hpTvEz7B38bhsE9+LzW5s=
+
+Name: images/Image39_import_tree.png
+SHA-256-Digest: hOsNq8N0JINaUEk8tnsZ2sZ5JDocPQsJ6s5X2gDXi1I=
+
+Name: tips/images/team-project-set.png
+SHA-256-Digest: JwJbFe0mGdomg0WT6rFF/P/Fmf/SOpAOQaOd2EhEiIM=
+
+Name: tasks/tasks-115.htm
+SHA-256-Digest: qQMrLPNbgRvhjAFhw7rcc6PLyB0HP4KqpyHbt8yQuKc=
+
+Name: images/Image214_toobar_rsrc.png
+SHA-256-Digest: wXwf8eRvaE3pxzIPeWXNoqQZZHf3lnZS5lItSmf7P3c=
+
+Name: images/prev_change_nav.svg
+SHA-256-Digest: s2mU6Y9hkQ3M4CLUXLhXUIzNXi/Jn3l6kqk0E0ekVTM=
+
+Name: images/remote_history_mode.svg
+SHA-256-Digest: D7xs6ciQGM+h6O0y5kxGpA6MjiMuGfreGxXUCLEF2UI=
+
+Name: reference/ref-antformatter.htm
+SHA-256-Digest: 31fvNC1FG6lgZfJbG9ep4JmcIJsA+DbwYZX/3nkblIo=
+
+Name: tasks/tasks-100d1.htm
+SHA-256-Digest: eD/+a9BH8K9V01ds0q8yZbYoy1XmScsVm99GErJp91E=
+
+Name: gettingStarted/qs-55.htm
+SHA-256-Digest: 6gw7pyspFMjHzql+6ujk1eQri+pqvV0ExZfets5Rylc=
+
+Name: reference/ref-48a.htm
+SHA-256-Digest: OvMtNnLZCiDlNj05+ktG4f8Y5fp9OxIFBFk4GW2flhA=
+
+Name: images/saveas_edit.svg
+SHA-256-Digest: LA42F1Wdy16jAFW8IK3ezc5YWQ6c+3Qokf3TP/j4aSw=
+
+Name: gettingStarted/qs-07b.htm
+SHA-256-Digest: uB+v8GfRcT4VEmMdtGVn7S/IGTu4zMZVERRkXK7j20E=
+
+Name: images/et_standalone.png
+SHA-256-Digest: 74jfOW1g9pzJvJHnCtw8pluuQfj3Pxp8bqJulbyJswI=
+
+Name: reference/ref-p2-trust.htm
+SHA-256-Digest: zVWI7FsP0GUNw8DXXy93Onq4yud258kodJuOo1GtLFQ=
+
+Name: images/arch-npi.svg
+SHA-256-Digest: +CUX16F+x9foo9MvMxixl9ZdOF1Y7mZR6oSpfY4GcUI=
+
+Name: reference/ref-securestorage-passwd.htm
+SHA-256-Digest: N0ky0ZljOpPx0SDhyTi8dzInvSG551mK5eyuVHGE2q8=
+
+Name: gettingStarted/qs-12b.htm
+SHA-256-Digest: nc4ZigCFU5DSkUJcarcAYcLe6QlYmiEIm+SLn5xiodA=
+
+Name: images/debug_exc.svg
+SHA-256-Digest: 00b4fyh+2fuuWs+NV/Ji8xuHviORhxknJTj71ijDHPU=
+
+Name: gettingStarted/qs-83_edit.htm
+SHA-256-Digest: xYk/OeV7x+edTymIjzwx+rXHXhqlAR9t2Kl3kjKoZhI=
+
+Name: images/Image55_reset.png
+SHA-256-Digest: 3+82OJLspNFDYU3mWxrsurhFeVb2nDL+KHs6eqkxz3g=
+
+Name: images/error_obj.svg
+SHA-256-Digest: ZGlU2wkZE7iZwQ40woRQ42zFEGafAWACUfHqv4PAsqY=
+
+Name: reference/ref-tracing_preference_page.htm
+SHA-256-Digest: ysyS0zsMinMofxKD6j8rcKsbi6fG1SqhpGW1+j3jYlw=
+
+Name: concepts/accessibility/text_editor.htm
+SHA-256-Digest: oEK7C7jBF3FNdrpzGUNC0ICj8ioGKDUGFw5iQP4U+7k=
+
+Name: images/filter_internal_targets.svg
+SHA-256-Digest: kYWHdBk9/cgH++6MFQM1Os4uXMNIgdgZdQmCtG71UTw=
+
+Name: concepts/concepts-13.htm
+SHA-256-Digest: KMlO7E8S+Si10KqdmPhMp2nwbcf99QH448NnbwMUAuY=
+
+Name: tips/images/new.png
+SHA-256-Digest: zVY4TcGCr6zISA9B6f/5CJvcI1bAxcjaqa8DDUTrrg4=
+
+Name: contexts_Compare.xml
+SHA-256-Digest: jxM8vDshJ2yrKhU1QODMeV2WOSCaMsbov+i9M9kmoqs=
+
+Name: tasks/tasks-importproject.htm
+SHA-256-Digest: uq0Ga20tn+8+CIWL5BgEHoj8P9gqPUelwCWX9Is33Hk=
+
+Name: reference/ref-16.htm
+SHA-256-Digest: skBdj2ZPUUVkhQocEf4mxlF9WhQTXOT543LPZOpeGko=
+
+Name: reference/help_preferences_content.htm
+SHA-256-Digest: SsP+0hezZ6pMRbXb2Am+Bnns/k9F7fvEA/mtjSue61k=
+
+Name: images/defaulttarget_obj.svg
+SHA-256-Digest: NnS1p2Hg95LtiALf0vDuAQ2VTQcyz1Ek+1BO1yYc/HA=
+
+Name: tips/images/detachview2.png
+SHA-256-Digest: VgmNVu+ChijPI8BIQsvzlFCp8SPdnb2htV3qwyz9Mps=
+
+Name: images/highlight.svg
+SHA-256-Digest: wMIKeZKHI7c5jIjz3Ec0EidrZBWZvgKiWLzVeCbfROc=
+
+Name: tips/images/autosave-preference-page.png
+SHA-256-Digest: DCpipYaLrCgqCTagkd8vctt2iQyKPExExTB92F2BSww=
+
+Name: tasks/topenmode.htm
+SHA-256-Digest: JxDUuqwWdvI0pId7KemCxDdW1YX1yDbyJa+AKsrSIgs=
+
+Name: gettingStarted/qs-01.htm
+SHA-256-Digest: oOCtdlNs6IFC3aJm8ImF5kia6KgxZMKoeDV0Z1AXT8g=
+
+Name: contexts_SecureStorage.xml
+SHA-256-Digest: XXumXiwBBqwCs+/bQNHboHBTjEayIcXuuRZ2L9pIydQ=
+
+Name: images/drop_vert_bar.svg
+SHA-256-Digest: tOEuwRALAc5Bj7Xfz5B9yKYSDJkxQ0MbUdArRj+r7KY=
+
+Name: reference/ref-globalizationprefs.htm
+SHA-256-Digest: z0ilS9Xwk8BHQHmNfnrloZfC60xYxAMCod2GrOpobAs=
+
+Name: reference/ref-securestorage-works.htm
+SHA-256-Digest: 1HYMacD9q6MN4yywqXq3NTQV4wcG7I+TapOm0RiI0DI=
+
+Name: tasks/tasks-84b.htm
+SHA-256-Digest: 8bM2vr5KYLqb39TAr6k+puoYBp8X4igEldtlL8DtKGM=
+
+Name: gettingStarted/qs-36b.htm
+SHA-256-Digest: VBJRdXovACZ77MOTlyYTeFxoCbRJNFzozJqTzfTRMSk=
+
+Name: reference/ref-templates-view.htm
+SHA-256-Digest: 1B0ArTe9ek6HfN03UbECWpI43Ksj2TU+hgQza66pn/w=
+
+Name: images/help.svg
+SHA-256-Digest: pS0mPzznmOLZ0hg9i0mbYaIQzm1SStcnjW4zHGmb0yY=
+
+Name: images/Image82_repo_view1.png
+SHA-256-Digest: lCV5Yhtsz2lpvnF1gW67WEcgbYkymde19gIqzbI3JNs=
+
+Name: images/Image83_fred_verson2.png
+SHA-256-Digest: 0lOxo5LOvpm5QN+5QDjmsYas8dUQccwfQwu+Xgv6cTc=
+
+Name: images/next_nav.svg
+SHA-256-Digest: 2g5+4RLu86GxArwJE2jt8DMYZzxrfV1XXVdZn0Qq6mg=
+
+Name: reference/ref-2.htm
+SHA-256-Digest: fm1nzIpMG2Fix3rM31XE3lOMtPfC4II+SCG6IJgjIb4=
+
+Name: whatsNew/images/rescaling_enabled.png
+SHA-256-Digest: tDedraIML4WjEDa6BXD4bkJiRPA8Xew+VkjAO4hqQqo=
+
+Name: gettingStarted/qs-24a.xhtml
+SHA-256-Digest: MX8dWM2iim6saogGWl1Lvo9oSg3GNF1qVhYbXyYkwuk=
+
+Name: images/Image216_history_view.png
+SHA-256-Digest: lHwrYBFpTXSIfUleMHcOeRWZYtuRe2QZam08c1ZcnjY=
+
+Name: images/newfile_wiz.svg
+SHA-256-Digest: U11gANJ7vzMZnC8iKaHGz8p8pYN2lByA7QDbwCpGSB0=
+
+Name: images/cheatsheet_composite_start.png
+SHA-256-Digest: 8ScGuOTuOQaeJecUPuBa6xqHGT014vwAoW5bp4YjzXI=
+
+Name: concepts/concepts-antsupport.htm
+SHA-256-Digest: FNyKlDAdJypEhwe41J19HuWzhVaX5tQmy6fLHxcIk0Y=
+
+Name: images/ant_builder_refresh_tab.png
+SHA-256-Digest: Ne5eHXCUbADg54jdaoiy/WfSzRP9V6D5SC1TnjvMfOQ=
+
+Name: images/ant_view.svg
+SHA-256-Digest: 4ep4CVy/G8Pvc63obGhD6YkU67W3pRBDr7aqWi+wtvs=
+
+Name: tasks/tasks-1.htm
+SHA-256-Digest: j802vO+sEYI1xJnZUR78+AZ5H2huGjl9qIiapScESuE=
+
+Name: concepts/virtualfolders.htm
+SHA-256-Digest: bJKs6WSVloZaAvYlCiHhFXjzu9wOhTnb3qU5+X5Ak5M=
+
+Name: tips/images/path-vars.png
+SHA-256-Digest: Z5svTCMMQLV/+by1HUJAAaj+vMaV42ohT3ed5LK1+C0=
+
+Name: tasks/tasks-ant-addtasksandtypes.htm
+SHA-256-Digest: pNV2sz+XmF2DvhrPjC1X27QVj+jP8LG1AfIFbuFnetQ=
+
+Name: images/copycont_r_co.svg
+SHA-256-Digest: GSnQFgCSmmuxSImoEQb1QY2+vwgHAL0PKMdSpjjHGJM=
+
+Name: images/et_dropdown.png
+SHA-256-Digest: iZerRJBx7lmHfQLsnzFQYOeb+qKjXVu6Oz4umnoiWVk=
+
+Name: images/Image83_jane-sync.png
+SHA-256-Digest: Y6+xgcNrEG2nOIx0jgVS7bBakkWeIgxyrXa+yBqWOkQ=
+
+Name: gettingStarted/qs-52d.htm
+SHA-256-Digest: 3OAlgqvE+MM82IFTCtP6+GpM0YRcFC/P3JmgLqKH8SY=
+
+Name: tasks/tasks-125.htm
+SHA-256-Digest: yJgGUz9a4K7rxKK9q/NplLpQmze2JlLSatpELGz5z/Q=
+
+Name: images/fldr_obj.svg
+SHA-256-Digest: C9XRcjI25LywmzHswtz+/4xf4A9zyDpbMDJ0Dpk2aGA=
+
+Name: reference/ref-22.htm
+SHA-256-Digest: Vqx/f7VGaqjZg8zryjJQhAQzCrKno07mzwCJNUalm+A=
+
+Name: tasks/tasks-20.htm
+SHA-256-Digest: Eilam/WLCwyuqVtBLseB2WvNmgGY46FPH6/zMfZByKA=
+
+Name: tasks/tasks-57.xhtml
+SHA-256-Digest: UGHJKE66/kHvtV541KgEh3U+Scu5ouU4ruXbdrHqruY=
+
+Name: images/Image82_import4_project_fred.png
+SHA-256-Digest: UDainQDzYGDyX66Z16wglPHOKbQm9DggemmTtWpClKs=
+
+Name: reference/ref-exttoolsprefs.htm
+SHA-256-Digest: lpGn7IXlTUpE1xEoDX1ORIlVFLe73zNSFIsvZdzq08M=
+
+Name: tasks/tasks-44.htm
+SHA-256-Digest: Xhw5K3Aau1Vrfh+x8LlPnyaYvS2msgItdAUNYPyl65Y=
+
+Name: tasks/tasks-79.htm
+SHA-256-Digest: vM0E+OvtK+dTorE5YMpOiF2S66ACdoLRhdRy42gIIJ8=
+
+Name: tips/images/quickaccess.png
+SHA-256-Digest: GMle8v2sfn1yTihDBPFNeO3Wm2HdmFxSIqZQsmh6j+E=
+
+Name: images/Image245_sync_view.png
+SHA-256-Digest: xxCQLpt+ZDl4YXXsm81Dpefxrqkv87FK4I6bFdUagIc=
+
+Name: images/Image3_tabbed.png
+SHA-256-Digest: GusOkSOsUdh3mZc/wXAe6rPwg0z3k2N+YoL8z9IQz+8=
+
+Name: reference/ref-securestorage-start.htm
+SHA-256-Digest: GdX8bjN1U12vMAGbGienDko2/TwWzmnbMd9ioQoAzhA=
+
+Name: gettingStarted/qs-37-3c.htm
+SHA-256-Digest: T23fqGyEo6hZldBU4gdLPP8lMa+HhyXN8RpEMWozvoM=
+
+Name: images/removeall_co.svg
+SHA-256-Digest: 2tdW9f7f5whLluac0C1ewSSj9KBWaF6ymdRP91A4GdM=
+
+Name: tasks/tasks-130.htm
+SHA-256-Digest: dbJfP/iPTQcDyRgSokErQxNzDE3PX42PwnKZeyewOoA=
+
+Name: whatsNew/images/multiline-regex-improvement.png
+SHA-256-Digest: 4oiIpmNQD74GC477ewVoRDTacS+uV4ql9lfn4v+Njh4=
+
+Name: tasks/help_navigate.htm
+SHA-256-Digest: HGJDMR6qOWtQoICtT8z2WXY/0j27rspF4oK8kMHrpaU=
+
+Name: images/drop_invalid_source.svg
+SHA-256-Digest: cl58FI+nfq371ktRKGQRNKdribVAHohyVoCEi9efOFM=
+
+Name: reference/ref-fonts.htm
+SHA-256-Digest: qeSWnEPoPUGxRLCLl/sYJuknr3F/X9nAmCAuj1YSyEo=
+
+Name: tasks/tasks-122.htm
+SHA-256-Digest: PNgDXpiH11h/yXA7zdwoGIIbwRy0ZRcYLwBHbKD2NHI=
+
+Name: tips/images/key-bindings.png
+SHA-256-Digest: v4Cqa4jTx9uWTDpScYfNfh5IBFk4ldbFEKNy4nTLey8=
+
+Name: reference/ref-45.htm
+SHA-256-Digest: ZdZUlmT+W0qzwrlJ4DOYwABM3e4sNOLeXN2tQvP6Qe4=
+
+Name: images/quickfix_error_obj.svg
+SHA-256-Digest: bD57tqem6/Pqwr30w1ebqLUj54n3qjuhZZ5AX+9Fo7Y=
+
+Name: images/targetinternal_obj.svg
+SHA-256-Digest: 5II0Z1nugw5E6H1IJgiRgGqC9lrtyDofvzuMaajE3XE=
+
+Name: images/addbkmrk_co.svg
+SHA-256-Digest: DpK0yO9d74fgiGexq+g1wcz4Z/NuVJikcghM0mBjXUA=
+
+Name: images/Image17b_unsaved_changes.png
+SHA-256-Digest: MIriVgIlCiRdFHLZlbgK2qqjUyQt5i4zlDyzYTyKkM8=
+
+Name: tasks/tasks-52.htm
+SHA-256-Digest: tYDHXNsD3GJ+zv+8jMqqqiAto4APzr6kNfQWj3SYP3Q=
+
+Name: tips/images/keycompletions.png
+SHA-256-Digest: gbkN5kdnNEmM8lfwteDK/NQxqpHATSHkjBCfCWbyjgg=
+
+Name: images/r_outchg_ov.svg
+SHA-256-Digest: FrQETsJQx9DV8EXNppmReCi6Fn9jrmQq0uebkdpLc9w=
+
+Name: concepts/concepts-17.htm
+SHA-256-Digest: 1UFu9dmI6RaClrIXTda+ZdPtUzFO7i9LDDZds8t2es8=
+
+Name: tasks/tasks-87.htm
+SHA-256-Digest: uchEUFKPHl9g5+qky55eYxYk8PlDCmpMehwGPHr4QfE=
+
+Name: tasks/tasks-1b.htm
+SHA-256-Digest: XoRKi9vq3858r6DhH36q+wQYuIhHbiKS17vpHJm9NAg=
+
+Name: images/Image_file_folder_operation.png
+SHA-256-Digest: fUNYffgWiNXZmhb81VyU62nifNPP40tax3e4ow6YDS8=
+
+Name: images/ref-7.png
+SHA-256-Digest: 31lQn684h78I9ellHnHvGtB1QUqQcWayiK0wBHFybAM=
+
+Name: images/Image49_3_way_compare.png
+SHA-256-Digest: EbU0aMMhS1oYfTDp5KtNLGlkWiDmJNz7iqoWIZOpxmk=
+
+Name: tasks/help_context.htm
+SHA-256-Digest: I8Ly0ohh2WL8fQCnSseZwTlSIq4Q29MPeCSdX9jngoE=
+
+Name: tips/images/quick-access-hide.png
+SHA-256-Digest: syO/AKWghI9R9twtQFBg8WBN2UvfFlfOyH0rQil1bnc=
+
+Name: reference/ref-30.htm
+SHA-256-Digest: 2VPcXGnu1H9Okdyq79YlCgDJ9j/tIMjOUZKSU80ldmM=
+
+Name: images/next_diff_nav.svg
+SHA-256-Digest: 3oKob5G5Ey/qohgBG/x5/7rCz7X5yrlBhqY7/m5hK38=
+
+Name: images/gotoobj_tsk.svg
+SHA-256-Digest: SInXd0aLl96isqufMu1xL24Yjh74MT0jnZvB9lNX/ak=
+
+Name: images/compare-editor-diff-change.png
+SHA-256-Digest: R9OgcM0rDPLQjLQdZVKXyxd+mGkCZmt+DMYQXD/zmDQ=
+
+Name: reference/ref-search.htm
+SHA-256-Digest: 0ozM5qF94RTR9PALNywDUX980As2G/QBxyGGUU84G8Q=
+
+Name: tips/images/process_properties.png
+SHA-256-Digest: tnYBE/+0P4UbKqnLtJmJUvX4wxWBCms4yL2bT3vGjVs=
+
+Name: tasks/tasks-67.htm
+SHA-256-Digest: ixr2G47IuALu4WAcv93+rmY7iQAeIpjaf1bJ3xtrz14=
+
+Name: images/defaults_ps.svg
+SHA-256-Digest: BxUGyEnxMH86tZrr+8H/eJxlLTjvuQPDXZolWxYcgJE=
+
+Name: tasks/tasks-24.htm
+SHA-256-Digest: hudImFGIBd4xWXQ9OlJfG1Xx+HJflzjJGRPlAH/HAD4=
+
+Name: images/alpha_mode.svg
+SHA-256-Digest: +gFeUyMYNpKlclKgRKx8ssqoY0wEy5ppu08sBY0Bl5g=
+
+Name: images/ant_builder_targets_tab.png
+SHA-256-Digest: pwqNGDp6OtBj8SlV62fJlCx3KoF4SgwG30wezE9r1xI=
+
+Name: tasks/tasks-77b.htm
+SHA-256-Digest: GNNZ2vu7E1rX9HtNqOmO6ZoAeLXucuTrX+6WrjUoiJE=
+
+Name: toc.xml
+SHA-256-Digest: 9zVeWhuVx669D7WdrwpcHlVFWllCpv0SSnpqZQs/E8s=
+
+Name: gettingStarted/qs-43.htm
+SHA-256-Digest: QJCgVdNkDuag9eXV02LJtHr5atq7Y2fjwBE+uNhcf0w=
+
+Name: tips/images/mini-view.png
+SHA-256-Digest: EI9JhdtMx8pUjtw1AA9mf9aacUyrfB7nGU0oBjzdVnk=
+
+Name: reference/ref-5.htm
+SHA-256-Digest: 2vv0/vDcl1wzACNfwhBI2wYh64fn3flCIlCoK2KeQts=
+
+Name: tasks/tasks-1e.htm
+SHA-256-Digest: AD4/SvERLkQOKjb+d5TaeU1Z4nzbrO8u2W/IyTQYI8I=
+
+Name: reference/ref-25.htm
+SHA-256-Digest: D1ZPix7NP2hHF47oKjFR4gO2f7y9zw9xrzvNZdgsY1M=
+
+Name: tasks/tasks-53.xhtml
+SHA-256-Digest: vrgAHMOupgulRUTPwdzQE6/hBMJvU6Ywk82NAakwGNA=
+
+Name: images/Image48_move.png
+SHA-256-Digest: oTAPGCHpAggBuyhpd7DJN41M+k2GQ8q5Po3r67uZ0os=
+
+Name: images/Image1.png
+SHA-256-Digest: qpASv8v4HFSUu7GuEAFk8W/0DGeOCDE+KHYoFzO9OPs=
+
+Name: tasks/tasks-9k.htm
+SHA-256-Digest: dAew6DB33uS88SHDot8TG3FnZG8BVUpbpnFqAYM1qto=
+
+Name: reference/ref-68.htm
+SHA-256-Digest: H+aE7Fge01y86zpxkDniEw6gtU3X0lbnDVN3iUlClDQ=
+
+Name: concepts/concepts-22.htm
+SHA-256-Digest: ZT05H1kTCUONF3QcZyqhrS3N6BC/kNm299dPH8WGX/0=
+
+Name: reference/ref-17.htm
+SHA-256-Digest: DuwJIDac7o70ZcyFitMW6wiZospN0HISGQXPiFIgBu4=
+
+Name: tips/images/compare-showancestor.png
+SHA-256-Digest: L8y4k8rl1U3+U5Q61Fi1tA3tA0CBtrkh6nUT/G5ZuNU=
+
+Name: concepts/help.htm
+SHA-256-Digest: 2psXmm5DzvmmKyIDMG16Xti6zVNDf4DgLpNlDDuXdKI=
+
+Name: gettingStarted/qs-02d.xhtml
+SHA-256-Digest: z8rqW0JlZR3Px6Yx0lc8VArWdcLrxvnz1BQgYq3cgI8=
+
+Name: topics_Tips.xml
+SHA-256-Digest: BhREuZsZkYruQDssZBDOVcI8EJ/jT4AlrzEGOd2hjGk=
+
+Name: images/confchg_ov.svg
+SHA-256-Digest: bar2ECPNYa8iC9CnLJJjNqs5pEG22dCyHxEtN8Iuk0M=
+
+Name: whatsNew/images/regex-improvement-decoration.png
+SHA-256-Digest: WRQesRxmZa2bZX6mljv7Fe8zZ7DHRf2/FUo/oRllKTc=
+
+Name: gettingStarted/qs-35d.htm
+SHA-256-Digest: lUyC7FnODxfomNutdLC+4dV7don8xsiFbvPSu73v89g=
+
+Name: reference/ref-p2-siteprefs.htm
+SHA-256-Digest: BazLCqPxVQztQFK3ky1R4x0dG0tPYwpB/jMt7uox2Gw=
+
+Name: concepts/concepts-exttools.htm
+SHA-256-Digest: t+CXyK+Z4X8co87TzjQpccyxI9N29qmYv8PG/cJxzWw=
+
+Name: contexts_Workbench.xml
+SHA-256-Digest: wasO0BmlYSweB0dmvGYBBvbwyjQym7pLbXRyCW9PhqA=
+
+Name: gettingStarted/qs-31a.htm
+SHA-256-Digest: J9clRSdSbTAQ02YSTQMm2zG3rZBKPaqtdahpXqNzcZs=
+
+Name: tasks/tasks-55bg.htm
+SHA-256-Digest: gMpVQkXk1VwcLa8yEjhcdNmkjZLRCq9fJcIfgSlwqak=
+
+Name: contexts_Search.xml
+SHA-256-Digest: m3ccF7W9AB3zqRLOeWjmLT4BtGrJKj1NtYrvAaloN3I=
+
+Name: tasks/tasks-68bg.htm
+SHA-256-Digest: 493eICB8lQst4D51GMihaUxiNVtHwyo9mne0WjQrVbI=
+
+Name: images/Image230_editor_area.png
+SHA-256-Digest: c0miR6t2ws3xIUkCxjtszg7bzbGO+MH+2UVtyykAUAo=
+
+Name: concepts/welcome.htm
+SHA-256-Digest: cCM38WE7xbv9829UQMcPDYfT8gjqPNUKWh2K0bovflw=
+
+Name: gettingStarted/qs-39g.htm
+SHA-256-Digest: mS1NtTNUqu5VZR83MV/brmuW7JDZccBuA/5W/LN9VkQ=
+
+Name: concepts/concepts-29.htm
+SHA-256-Digest: mHASjLFUGRJfJdNUqM3Z8hh7j/RqfxFgAdBO7MnqXGo=
+
+Name: tasks/tasks-17.htm
+SHA-256-Digest: +TY6qR5fxJfhiPhLcdeh4ogMuV8Xv4dmLy54fxK/c9o=
+
+Name: gettingStarted/qs-10b.htm
+SHA-256-Digest: GElb/kKlcmFE5QULfEtky96kagP722+qc/ri+QQGpZQ=
+
+Name: images/newprj_wiz.svg
+SHA-256-Digest: 1kqKrjgqA9GVb1ZI/ti3BS/0TRYNZfZ6ihWMmXK6HDc=
+
+Name: images/save_edit.svg
+SHA-256-Digest: rULyBBtcMIaJ/GBPz0gSgVrDKiPsErcGwXNnZLRDGxU=
+
+Name: tips/images/annotation-code-mining-jdt.png
+SHA-256-Digest: c+91siMsYwjpDUvXBBUyy52AbH3YfBjq33I5phbtz+s=
+
+Name: images/Image616_et_dropdown.png
+SHA-256-Digest: H0yZPSn4Ch+DRIC+Aw9CODzxsvaZQof0CvwOFtXo/lc=
+
+Name: images/saveall_edit.svg
+SHA-256-Digest: oos0qntnJkpU7Cvw4w3DAVLidfCiv+cJd78aBxLTluY=
+
+Name: reference/ref-10.htm
+SHA-256-Digest: GACIKEIXSqyTlvByL3PAZTKjBiywQRC4MLgcjlxnUo0=
+
+Name: images/question_ov.svg
+SHA-256-Digest: Io75WZVvTHbOtklpxFjcPY+gbqhFtNqUp5b+1S0KvhE=
+
+Name: tips/images/link-with-editor.png
+SHA-256-Digest: KvELoV7pwx/r8QR5qKRUUf7NfyIRNvHK1qn8GHM5XPo=
+
+Name: images/Image221_pref_fe.png
+SHA-256-Digest: uk5hzdoFhnhCBrdpylqPwEkUKcRSxpgZOFtTD2Uw97A=
+
+Name: whatsNew/images/rescaling_setting-preference.png
+SHA-256-Digest: JJEDR9IeMccaCmbEzLVsaxvWNAgaDesc6MET3/DSZa0=
+
+Name: whatsNew/platform_whatsnew.html
+SHA-256-Digest: u5OGhMUyyZBWAetWDiNDe0j/uizSwifmmgWFbM+Vu7E=
+
+Name: images/info_obj.svg
+SHA-256-Digest: PUHw3+7D+WjUupCRXof01Girh+xEjubpW6EQ+0JOuRc=
+
+Name: tasks/tasks-ant-version.htm
+SHA-256-Digest: tGpSRMryMQJT5uBYr/2cBLnrBhGN8TDQk4D7y9blIeg=
+
+Name: images/paste_edit.svg
+SHA-256-Digest: 5RHdZiSkDcdjHO41/t+Ggdzj2ajz7BD3S/McRwlZIkM=
+
+Name: tips/images/separate_derived_encodings.png
+SHA-256-Digest: 6jwgF4zkIn1/oSa2m4XnvF+r6KfnxwWn9lP5+/MMhAA=
+
+Name: images/redo_edit.svg
+SHA-256-Digest: RQFkEzPIqWNDxgh+W+njm4IXoD/zoSbICxA/5CkJoao=
+
+Name: images/Image_file_operation.png
+SHA-256-Digest: MehHancnvIfc8igRMKRvFzDfvXTVMo6dmz63H6WlVn0=
+
+Name: reference/ref-cheatsheets.htm
+SHA-256-Digest: oIHjF06oR3KQ2yTXDBmQhvUerrxgmz8j8A4okX0Td8U=
+
+Name: reference/ref-error_log_view.htm
+SHA-256-Digest: RW/b4t+awSJoxAzq44ntxJ7PGWP8m4DT8oKW2Vf3VaE=
+
+Name: whatsNew/images/preference_tabs_at_top.png
+SHA-256-Digest: KioBAWY1fewgUk3ZDqkCQXTymdahhfHF8ZQAjYqGIVQ=
+
+Name: images/et_run_dropdown.png
+SHA-256-Digest: XPFh1RgXcWCvjDUqXX/P8nGIk0vL+ZJGWvqNVqgW5Tk=
+
+Name: images/home_nav.svg
+SHA-256-Digest: OiQV+de09jaYjv8VdHPSsEHBJ2/1HuvP7J+C/B/zRmE=
+
+Name: tips/images/line-delimiter.png
+SHA-256-Digest: NKBbbXONnPe4VokaNJXdUc9px23eS4UuKke2Dw3gYEI=
+
+Name: tasks/tasks-43.htm
+SHA-256-Digest: 7xiMzh9lo1pd1TrOKKDo19Qr7yvRccPigW4QC4WQUF8=
+
+Name: tasks/tasks-51.xhtml
+SHA-256-Digest: mI07wyyymGT1G0tFJf/rvZ/u+vWFgVUKm/WPEfAL8bM=
+
+Name: tasks/tasks-ant-running.htm
+SHA-256-Digest: Xcwk+bOaVNedfmifhSKhpAGXF4z2LJPLdNPqFxxqG5g=
+
+Name: gettingStarted/qs-37-3b.htm
+SHA-256-Digest: OwYRPN1M2ApjUPbCRltZp35L6GI/h4UkwkKmwiFfUw8=
+
+Name: images/searchm_obj.svg
+SHA-256-Digest: Ax9T8241u/q7Lkxz/rKVN8tZo+EMenqu3uqLCBbcXBk=
+
+Name: images/Image619_ole.png
+SHA-256-Digest: 7OcjObNC1N+Tegr60Eq22Q3LI50pYTB70CpskWZoQ+A=
+
+Name: images/drop_rect_area.svg
+SHA-256-Digest: abJ2oQH54mg0XxGm2PzO8sZUBvtq/NGuVQ+KkxAVKhs=
+
+Name: tasks/tasks-87b.htm
+SHA-256-Digest: L3yZ/OtTNi7N1M+NFh2AelShnbyxPO74BwsmKaZIGHs=
+
+Name: reference/ref-antcontentassist.htm
+SHA-256-Digest: vzEYxfc84+w3++wlbbR48FS4ZlKA8yK9T+te5Qz9zEg=
+
+Name: tasks/tasks-42b.htm
+SHA-256-Digest: mYpLdwpukfhE69HfGitbVE4c9NnBzxizNxUjg7ZZrvU=
+
+Name: images/Image82_repo_sync2.png
+SHA-256-Digest: hINNJLTJDMULE3MHs0UUurp4pygp0Hb9KW26kRNTEcI=
+
+Name: images/prop_ps.svg
+SHA-256-Digest: 8W2hJIFe1gL0L6KtHibukPpLGjxHpIsfta+dw5TKQ9E=
+
+Name: images/return_to_start.svg
+SHA-256-Digest: 2KiYHJsJXNslAhcVyyedxkrYfAkUiOpWRHArG0z+l5k=
+
+Name: images/Image208_view_sel.png
+SHA-256-Digest: /pMW+aWAofiVFHqFMyHOBvf96HhKTpRxa4GkfGzivsI=
+
+Name: reference/ref-anttemplates.htm
+SHA-256-Digest: LR1p/z24N+W16dD8Quwz/FEFQa6x1gONMO0zNzzhlDw=
+
+Name: gettingStarted/qs-95_external_tools.htm
+SHA-256-Digest: 5HfOLK5ziAIUfZ+kkckvc+AoBKJj4MvcFPVp2mIDqLs=
+
+Name: tasks/tasks-9i.htm
+SHA-256-Digest: TxyGFx8/+eoZgzY8tMbenE/2Z7zbgHUm3xrSMaQC5hg=
+
+Name: gettingStarted/qs-07d.htm
+SHA-256-Digest: Y3hFZjC/vLfPRczbnF36EnsGesfb6G7vMKcRepibx7Q=
+
+Name: images/last_edit_pos.svg
+SHA-256-Digest: kSFU7notn1mHJ5iac5Oro+fDuU0CRlpdhkqgm/j64Sg=
+
+Name: whatsNew/images/filterByCategory.png
+SHA-256-Digest: uc/0H1USjuswuwNRKRGK/8fvh0dF6FfAlxoQ54UCR18=
+
+Name: notices.html
+SHA-256-Digest: wxIF8IneRVpBgyJxMt5pUtZTZhCPv2wh0YQy7STbaxg=
+
+Name: images/synch_participants.svg
+SHA-256-Digest: a/Dg/h7/vU/g96ylu8csrcWQA3ayG4QHmpm9mxJB2pU=
+
+Name: tasks/tasks-1c.htm
+SHA-256-Digest: UYU1uDtZKRQz0wsJjjrgTfrcCQFQkKEwnA15j8lalcU=
+
+Name: images/tree_mode.svg
+SHA-256-Digest: MQZCzeK4zQdNEpUkLXkz419/VLR4j4T1Q4eBfMofF1U=
+
+Name: topics_GettingStarted.xml
+SHA-256-Digest: 3Hn/mvaJ3QouSPGMf3PTa1ENqRBIYib5sRXXUCyX4PU=
+
+Name: images/prev_diff_nav.svg
+SHA-256-Digest: zfcZKSc8+iB7P/yFtnXyYlNkOYgwYIlpNoo2k9iyqtM=
+
+Name: gettingStarted/qs-02e.htm
+SHA-256-Digest: 0XvaHte7PF//uSZ2ERO0pi7CrwBaQIFacH817mEWPPg=
+
+Name: reference/ref-31.htm
+SHA-256-Digest: gpD4kiyOMH/HnzUcaAd6viq7m9ohlFCB+y1//+nvHfQ=
+
+Name: images/refresh_nav.svg
+SHA-256-Digest: KNRLBUq7bVUGcKNQsyHjClYEBscwWrNhbDTdAdnwIeo=
+
+Name: reference/ref-anticons.htm
+SHA-256-Digest: ssvtenzc6gGUeehwvSqW/dxszNqYRuMbzwl994nObfk=
+
+Name: images/prev_nav.svg
+SHA-256-Digest: qM8+gr/XT1/qGOungeq1NPNSrkd+gd05aTYM6ksMBmU=
+
+Name: concepts/concepts-6a.htm
+SHA-256-Digest: JAkRVuPh8LFD2tH0cPIi7aJ91sBs4zmDjr3krpfGIPo=
+
+Name: gettingStarted/qs-97_standalone_ets.htm
+SHA-256-Digest: fTJI/U5VZdNQ5/ZrdDhrBZO1/mj6at1olse9OE8xYOI=
+
+Name: tasks/tasks-3.htm
+SHA-256-Digest: qneQlfZklI9LcCUqgap/5RAzYnkH4m7CDsNRXBY3WOs=
+
+Name: images/Image83_cvs_savedpasswords.png
+SHA-256-Digest: 0lPcuz/DER5KTcF/uSatAuBL2V7eN5xED+iv6yhN2wY=
+
+Name: reference/ref-content-type.htm
+SHA-256-Digest: Pwvm0ppvwfvnAVT5uJJOwIs8vU95A/EEEY6TvW7BubE=
+
+Name: images/r_indel_ov.svg
+SHA-256-Digest: laCGleZOc/6T+WYmIiD78/ZFNeaciKiu9Nw5cDDQ8Wc=
+
+Name: images/sweb_obj.svg
+SHA-256-Digest: 3ag0XZzu4ldHdQhi3RHqaNKbTPNs576eTA2cRvMwueA=
+
+Name: images/quick-text-search.png
+SHA-256-Digest: EFuYL+N5wfS9lE4piR5KmCf/nn6f6lYZRSCph7oirdg=
+
+Name: reference/ref-decorations.htm
+SHA-256-Digest: a56UqMk0dnVlpsnUBOJP/+A7yW4eiKMJdkZdzEaf1Ag=
+
+Name: images/Image206_persp_saveas.png
+SHA-256-Digest: 4j5UMIqXhe26kY4p4N1HqcHo1JEhJLy1xeDnEgk2FQ8=
+
+Name: images/confdel_ov.svg
+SHA-256-Digest: GG1a03glLJiH2Rg50OpMjaf5u+yNpo2YjpDjMfnHuvQ=
+
+Name: images/Image70_shortcut4.png
+SHA-256-Digest: Qhvu4uNOoM896mHHnDZBWqP65pZnnn2g8c+pTDYIIjM=
+
+Name: images/help_search.svg
+SHA-256-Digest: SKyH03UcDq6M0ISsiUZ7C3ryW6CofUk1Zcg575ZjsIs=
+
+Name: images/up_nav.svg
+SHA-256-Digest: +IErqvBWHHQ8CuAen50lFykWaqBzKKjOCB+2dRDexFU=
+
+Name: images/Image82_import_project_fred.png
+SHA-256-Digest: ZXf2n+Zerm3XB/jdX1mHCc2FCohrrodamnyoSUYugQg=
+
+Name: concepts/csearchview.htm
+SHA-256-Digest: DJ9nrWa+wYSKQExdFXTCLcS+Kzji713m3zM07KaQBNM=
+
+Name: images/Image82_repo_sync1.png
+SHA-256-Digest: oXcjqaZb8PVnuVCQee7qT8MnKm5QsS0BsZAPzcqaKlI=
+
+Name: tips/images/preference-import-export.png
+SHA-256-Digest: M4G7mXe18rcJYM8qrc93xAMx6S6YddWNZls0hr+8yqY=
+
+Name: images/complete_tsk.svg
+SHA-256-Digest: 8fj8XAyNSe8nvduxpAMAr9FrkDhaumNAbT8Fp1WcNjw=
+
+Name: reference/ref-67.htm
+SHA-256-Digest: zeO9U/8db4mHsjePt72ajY3QWNpKav0cuQZ2tXlIh+c=
+
+Name: tasks/ttoolbars.htm
+SHA-256-Digest: kzi0p8n3F7Rtj7Mv8MRWJFoz+RPaJAGGyFS0RUDqYHI=
+
+Name: images/local_history_mode.svg
+SHA-256-Digest: nyJujQwyI1PFfCbHAbgXkaoH0FaiLs+GAKHQMY+wDck=
+
+Name: images/Image19_close_on_tab.png
+SHA-256-Digest: LzINA6F4rZyrddAUfe97BGQJTq5wUvitkiHpMvAsdkY=
+
+Name: tasks/tasks-101.htm
+SHA-256-Digest: YS7H1XQZhWHfPg90Isr0Py6OfAz7lT5Uis3eHNq4l4k=
+
+Name: gettingStarted/qs-96_non_ant_pjs.htm
+SHA-256-Digest: S0f9+PG14JttO1fgf0g6iQcomhgZfU+037eJjJHfQ+4=
+
+Name: reference/ref-24.htm
+SHA-256-Digest: qaq/HcHtuNBzX8tApHVRUQJwHD+fejdyBTfnJa68UKo=
+
+Name: images/equinox_secure_storage_start.svg
+SHA-256-Digest: eXScEo/Z8S2Q9mV8pim9XgcEnQ3xAhSd8WEQefml/w4=
+
+Name: images/start_ccs_task.svg
+SHA-256-Digest: mf2wBUx2vii6eQ+VjmIxWB2DFgzaKJCWVoo2FoKZx9Q=
+
+Name: gettingStarted/qs-35c.htm
+SHA-256-Digest: /vumjyCMTsMKnnhTLgnzUfH9C5thEQSYMCWwLUlNHz0=
+
+Name: gettingStarted/qs-80_ant.htm
+SHA-256-Digest: 7SiaOmA6GE5yJi1kxuh+LDJxR3bNZh6RLZMkaBpN2vs=
+
+Name: images/nav_stop.svg
+SHA-256-Digest: PJJ9oO8WTpDYopX36EuGoYa/XyUzrQUpr2i/kfeAlbk=
+
+Name: images/new_wiz.svg
+SHA-256-Digest: 0W0mtLBACIL+88FmNl6j3loXvoIOdhdIXFBxXrHPaRs=
+
+Name: images/ilow_obj.svg
+SHA-256-Digest: vr/YeqyxHHYD4JrM4HEcm/wlVO7fFxD8uI5DTL1a9Xk=
+
+Name: tasks/tasks-123.htm
+SHA-256-Digest: LSJx1z6AkB145AYuifz+mhkkRMRR2HKnNmOPUsY7Y1U=
+
+Name: topics_WhatsNew.xml
+SHA-256-Digest: 04E8SZx/NbHKBeKCh5fq6RHjwcZofsutdbf8QS8+NxM=
+
+Name: tasks/tasks-3e.htm
+SHA-256-Digest: VUvXVmcBVSJjyYGzjZk5x2BptA1tEM+99EUm0Y184y0=
+
+Name: images/ant_buildfile.svg
+SHA-256-Digest: UtFL21vBO/a/NP/aUXklefO2YzE1ufR7WVTOCbRrtMw=
+
+Name: images/jar_l_obj.svg
+SHA-256-Digest: c4oraaOGwacOBfVJ3o2oo/1rYx6GcJA6fd1Ac4TH33E=
+
+Name: tips/images/help_show_topic.svg
+SHA-256-Digest: tTmh3dHj6Mr9BndCcHBoTA11OoX7TPkXsTi5XMSGOg8=
+
+Name: gettingStarted/qs-39f.htm
+SHA-256-Digest: pZOQA8XlnMjEjj9gbpYCJb0t5ln/euUVpMNUHWyDWg4=
+
+Name: reference/ref-startup.htm
+SHA-256-Digest: A0vL/yhD7F99Oj/LIoTETMXvZSXfK9l0gqgZzS8Gmdk=
+
+Name: images/ant_builder_main_tab.png
+SHA-256-Digest: h0wTq5jtXJvUEoZyXKBxDhlJzDPJv1YolIa4pFq3oes=
+
+Name: concepts/cworkset.htm
+SHA-256-Digest: ct6eHll3IP8s0xKzqQOi7zYSi/OW19O7fKWDUJkgbNA=
+
+Name: reference/ref-4.htm
+SHA-256-Digest: f0zTAw4Trv5b7Bf5Va14MkZ2WWu+Qz9W3jTlE+jhmFo=
+
+Name: gettingStarted/qs-43b.htm
+SHA-256-Digest: ii67BdAQ/Iz2YjzxOtthlKuzNBnFLlzkoBMdouMi+lY=
+
+Name: tasks/tasks-16.htm
+SHA-256-Digest: KoSl50Ljmu9+MFWvjccfS8xL2JhMpJRRV+GLJW/N+Lg=
+
+Name: gettingStarted/qs-35.htm
+SHA-256-Digest: tSEIJYN0e5mHBTFSPDhyqOGYB44Q4Ay5rtexW2OpSTA=
+
+Name: gettingStarted/qs-37-2f.htm
+SHA-256-Digest: tv/g6LtJhxFdWIQAkl7bZ4H4s3IXmQ8cSokq4MC9HP0=
+
+Name: reference/ref-securestorage-options.htm
+SHA-256-Digest: Ypm5pvlFOA92IEVq9/yxxri5cWtGgYQ/Wbjxh03uQFs=
+
+Name: whatsNew/images/keybindings_after.png
+SHA-256-Digest: Oxx0kPABKCu7Fi0vlZr+cFvWbOfSxpnuGJOiMWSZQfI=
+
+Name: tasks/tasks-59.htm
+SHA-256-Digest: FBp93S7jMHIcZwaMQzz4PoWHsC1FQX40VI6y+DsyQS0=
+
+Name: images/image57_two_editors.png
+SHA-256-Digest: RTkyrzWSIYdkhUr0zAagAJuHejj96hCbZgRKVXPQcec=
+
+Name: whatsNew/images/hidpi-setting-preference.png
+SHA-256-Digest: JJEDR9IeMccaCmbEzLVsaxvWNAgaDesc6MET3/DSZa0=
+
+Name: images/builder_property_page.png
+SHA-256-Digest: 9++eBHRRHf7buXvOMY0wWS0EGR7eAqzG4h/DeIL0jXc=
+
+Name: plugin.xml
+SHA-256-Digest: joe9OTqoYQrGV8qgsb1t0psNYyuiLPkkfXZR6k3eRlg=
+
+Name: gettingStarted/qs-94_run_pj.htm
+SHA-256-Digest: vJbQ3HQj6XXOZ6rbYUuA84n4gstKWH/s0ia/JeR2Keg=
+
+Name: tips/images/dark-theme-preference.png
+SHA-256-Digest: IrVp23zA5VKjA1GLRViAyen07l286uBdCIuSMbRztPM=
+
+Name: images/Image229_editor_popup.png
+SHA-256-Digest: yLHYXFvquANQYfCva4/DRizo3dFbo+obDrGEr0ChM0s=
+
+Name: tasks/tquickfix.htm
+SHA-256-Digest: wzt4uN3bRMHdO468//j91kcVEPClwPbRKO/ziCitTdM=
+
+Name: images/e_show_descriptions.svg
+SHA-256-Digest: 7cS6fYlTHHd+C8HHG8dHrtTDwezzjLzjo1PBqK4qHAI=
+
+Name: images/file_obj.svg
+SHA-256-Digest: FH/CZDwigvfG++OqXtH899URTeMcv9OOXip14JD9kmA=
+
+Name: reference/ref-12.htm
+SHA-256-Digest: t02B5HdfjdOS1YlYVH0OGiwinyOPMDbz4STVvUcG1/Y=
+
+Name: reference/ref-capabilitiespref.htm
+SHA-256-Digest: Q2u4wPxLauy22eZ++2CjGETDQfseaymi90yF8G5qiUY=
+
+Name: images/view_menu.svg
+SHA-256-Digest: FYLwxmMOFSsWjtqABzsV9a6gQdcLr/kC7VgYxKOEjg4=
+
+Name: topics_Reference.xml
+SHA-256-Digest: LQsg6/ByyObb0Pib/6WL716m/Lcg7SYxlWwll4bXTho=
+
+Name: concepts/help_view.htm
+SHA-256-Digest: f4q6jy6tESLtI8EFYrcl7w2xC6zg1v57F4mW7pXzjeE=
+
+Name: tasks/help.xhtml
+SHA-256-Digest: oAGg6rbAcUuvxs3q+FCoYMk367Nmnma4WImhDxp472E=
+
+Name: book.css
+SHA-256-Digest: 6n9kZhIWFOItpxfCoJouheO4RSDrWRU8xtNlUyXfANg=
+
+Name: reference/ref-20team-models.htm
+SHA-256-Digest: CWANknt1Kb3qaqNnQ4VH8NUfOIn9HJ/eRTBfIJkXT4M=
+
+Name: images/copy_edit.svg
+SHA-256-Digest: y2aikgdrBwSRiepTy160XFUAPoR1a4KgCrxpiMUmny4=
+
+Name: tasks/tasks-70.htm
+SHA-256-Digest: ZEPRhDH9bLPfIWB3gKFUUasrS3pPtuN2HR76FlUomNk=
+
+Name: tips/images/breakpoints-sort-by.png
+SHA-256-Digest: PXhitm47ZY2nDIVtXl2N5V3vyejwd8+fpZbaQHMjX5c=
+
+Name: reference/ref-20.htm
+SHA-256-Digest: bXOkXw0cZ3g9rdjVJcKyq23/yO7E6QTuuurkDHcqbOA=
+
+Name: gettingStarted/qs-37-3e.htm
+SHA-256-Digest: vmBclmKtgKQmqZl6Xw3rrX1GYPWlZO0n/BUKcMIHz2o=
+
+Name: reference/ref-27.htm
+SHA-256-Digest: D9i71o52EbXjUA5XchWLcDEGV87fwqC308UZbvT2a6o=
+
+Name: images/Image82_import2_project_fred.png
+SHA-256-Digest: z3R6KWwSxUf7BtQXXvgaYQFzA8y8xTIKqAdWKEA9fkQ=
+
+Name: gettingStarted/qs-34a.xhtml
+SHA-256-Digest: 75kINyBhv/TGhGAjnYDfQvuZ4HD1R5ctHmTfR7kV3/8=
+
+Name: images/Image82_repo_team.png
+SHA-256-Digest: qlJiOyXLKKt6LezIjpzs8rCqXdS29LsV47BhqdeGa7o=
+
+Name: reference/ref-regex-find-replace.htm
+SHA-256-Digest: 2dAKYd0wns6Zu0GT43ElKIQrQ16yAEQNMZ3VJWuXZ3g=
+
+Name: tips/images/collapse-all.png
+SHA-256-Digest: hKcqlBlCeavZlHGBYOpNOiU7WrsAhxNzaZL1iDRwNP4=
+
+Name: images/search.svg
+SHA-256-Digest: OKH1KnpUbfi5Rp6X60CnFJAADosK/sdz0hZ5MmkmmFs=
+
+Name: gettingStarted/qs-34d.htm
+SHA-256-Digest: qw6GEaF9k5ZGrC+1dANQjKmnPbY7j5wcZPAmi3ORhD8=
+
+Name: tasks/tasks-team-1.htm
+SHA-256-Digest: w/2QMw/yyoC/h1FCz+tVpwHZttx2i2zj5/2o2VQCv7w=
+
+Name: reference/ref-43.htm
+SHA-256-Digest: kpPCs/7gFU6O35XpeDLcLbpKfHOCANsl3V1jDLvzwV4=
+
+Name: tips/images/editor-tiles.png
+SHA-256-Digest: sjhnJ72KXOc5l1ZYDqdxAOWVQaBERDCsgtMAsI+HsuE=
+
+Name: tasks/tasks-120.htm
+SHA-256-Digest: vwkU36r0xCgWEX1PLx0r9u2fvl7qeykH/aMmrTSxW0I=
+
+Name: gettingStarted/qs-13.htm
+SHA-256-Digest: hl9s2fWt1b80z+WbmgstWuN1yT4eGtkYxXM88eIqIL8=
+
+Name: concepts/accessibility/accessmain.htm
+SHA-256-Digest: imIYDoZk2JZFkvzovh6qZj4mTmKJCz7Ksv93m2RurPg=
+
+Name: images/main_tab.svg
+SHA-256-Digest: 5jDgJ6p7jjB+yIn3kKKSkXjzWQfJtdIYaMZ7w+u+d50=
+
+Name: images/openseparate_co.svg
+SHA-256-Digest: XNdWAaTVIWY4JltFll+eUMJ5b2+6xphPhXSpgAGNzk0=
+
+Name: tasks/tasks-46ag.htm
+SHA-256-Digest: 8KNIyJ2XxuYS8Pl5AXLNGGEogn03BKPhG65D3modBN8=
+
+Name: images/ant_target_err.svg
+SHA-256-Digest: ZGlU2wkZE7iZwQ40woRQ42zFEGafAWACUfHqv4PAsqY=
+
+Name: gettingStarted/qs-36.htm
+SHA-256-Digest: 9CeNeUZq8XV7gz/7yfkdTH8T883hmlA0n9Kqi/aeh9A=
+
+Name: tips/images/dark_theme_square_tabs.png
+SHA-256-Digest: KvMvVHss5coLg1C+Iqnvn/1i91u/mYSIgffsT5mxKpM=
+
+Name: images/copycont_l_co.svg
+SHA-256-Digest: LKeMCWasfVviSM40IZ/IXWr0l8oA/altOm9z0Eijuuo=
+
+Name: images/Image249_repo_wiz.png
+SHA-256-Digest: u9Z6ie8w8u6TxpbsP8Ofi0orgIyEQHe2lYS/pcjubr4=
+
+Name: images/nav_print.svg
+SHA-256-Digest: IBpxb+kXdnC53INXhUtvzkF7f6+ZFKDMt1fYd6JnEII=
+
+Name: concepts/accessibility/navigation.htm
+SHA-256-Digest: avqvi8jdG3N089knC9DZRMEWuL4tFGiAH+eUQM+pYIc=
+
+Name: images/search_src.svg
+SHA-256-Digest: OKH1KnpUbfi5Rp6X60CnFJAADosK/sdz0hZ5MmkmmFs=
+
+Name: gettingStarted/intro/overview.htm
+SHA-256-Digest: 3dy28G+yvqrfyqr5zy/YI1tixZK/6Mehg5HxXMLF7bY=
+
+Name: images/Image83_jane3_conflict2.png
+SHA-256-Digest: /YiRKpdPa7DMnOI/tyFXKHQSlolpudngLsPw5kvw2MA=
+
+Name: tasks/tasks-59ag.htm
+SHA-256-Digest: GGKliEGTdCvvYa/+jCfnYxg0iijl3nKZHEUmydNbyRM=
+
+Name: images/toc_closed.svg
+SHA-256-Digest: fWfYT7X4BYSaM9YVfxxAM5Hq+V+8yUWrFwUbdQ82BtA=
+
+Name: images/Image13_project_in_nav.png
+SHA-256-Digest: LBpqtYtv1MgX5MbAO2w/DN/VPk0hrZqxaqo5AV4pMgI=
+
+Name: images/synced.svg
+SHA-256-Digest: yBHh2ySZD426d31LS6aRz+PQrH21NbAQqTvOiyzi15o=
+
+Name: reference/ref-58.htm
+SHA-256-Digest: sFtG0kYrNMMvEDSz3i5wVJqPiYgWIkmPG4Hul4dDL3g=
+
+Name: images/r_inchg_ov.svg
+SHA-256-Digest: 81qEYrdV0W24aJi+/2P2H3hKAbyNIHM5UVLB1xjtSWY=
+
+Name: gettingStarted/qs-85a_ant_view.htm
+SHA-256-Digest: BMKYm/BKYtqcIQV6e+7d0/RiTh4RhSD3CN96qIzrMBY=
+
+Name: reference/ref-securestorage-prefs.htm
+SHA-256-Digest: tFq+9oePua5XVqdUA1pJb2jYJ0geyfVz2uwDyInwwtk=
+
+Name: tasks/tasks-9m.htm
+SHA-256-Digest: 5KaSfsknsz2FS6nlT7+hapcDy+xApJw+eFxeMrhZ4Ik=
+
+Name: images/Image83_fred_verson.png
+SHA-256-Digest: JHPafib8V8MpzbF233sddV9HuP67PqEROjaago7ujY4=
+
+Name: contexts_ExternalTools.xml
+SHA-256-Digest: r/xoMJ7tJjjQx+ndCo7/KTQm18owJc/W0zY++wvPY3Q=
+
+Name: images/win_only.svg
+SHA-256-Digest: L4t8HGhUzGQECUy2kKJPEFUE4HcVrFgy/0MXVcrwwa4=
+
+Name: reference/ref-19.htm
+SHA-256-Digest: eVT1Hy41EqubDeJcZ/AwqHuGVZM5EaXY9FlRXbPG7Jk=
+
+Name: concepts/accessibility/colordialog.htm
+SHA-256-Digest: xDtVEemuTZ4dV+gSEhO4ff3gLoSLtEaHNW134wm6+bQ=
+
+Name: images/close_view.svg
+SHA-256-Digest: 99voy1V6+nt9u94qBrppTMFVz6dilyNDujg00ACNiS8=
+
+Name: reference/ref-linkhandlersprefs.htm
+SHA-256-Digest: bCx/NxpnNar4Iwf05HuefFY+KmlwCklnC1C7eePZAvM=
+
+Name: images/Image11_new_wizard.png
+SHA-256-Digest: KL8SQAa+MXden+fg6sm6v2DRetY8+4Z99GNwS3EKRiM=
+
+Name: images/backward_nav.svg
+SHA-256-Digest: OxkrjdRLiw4rH/e1lwmr7uqM9VEXEMIeMqw47T1mz4A=
+
+Name: contexts_Team.xml
+SHA-256-Digest: yFz+3pWrs9SyeFYxuja8nM37rSKGgiVr6ozZ8QnicbA=
+
+Name: concepts/concepts-antexttools.htm
+SHA-256-Digest: 4HaDmU/dIZ0708VbGt5t6b1f4NoxOIsRT+OomQZ/ZTU=
+
+Name: gettingStarted/qs-43c.htm
+SHA-256-Digest: ywo527ic0MEflraufPxgVec2mDa9x16GwFpCNQ6e0/s=
+
+Name: images/Image15_project_depend.png
+SHA-256-Digest: izRP07/U+rEaXB7nbIe9uZLYemhwoaDQX5PwtpaSRDU=
+
+Name: reference/ref-66.htm
+SHA-256-Digest: PVagP7gd5jAnelQA5dCwipGXtsG5iNn2qmxC3CCAeAY=
+
+Name: images/max.png
+SHA-256-Digest: Uoy+eTXIF697r9wwHZ5g45uZff8l8E7YSUoJok7An8w=
+
+Name: tasks/tasks-77.htm
+SHA-256-Digest: 1WoecF6rHzZAtNt0DmG+G/s4U9VtFObuUoFeZYGm3aE=
+
+Name: tips/platform_tips.html
+SHA-256-Digest: pXYGzhqIcKGZDP1cF3ecmPy48JuTevNZYl6z+ggXwiA=
+
+Name: reference/ref-36.htm
+SHA-256-Digest: /N+zo6zQ5m3ql/FCUqKyohfGqLRwPj0ZpuUU2Fh+UHs=
+
+Name: images/ant_run_dialog.png
+SHA-256-Digest: 8ldW4evtqzN5NAp9Gl/CRzPDAGLh5Tslg9ZNx74SHPs=
+
+Name: gettingStarted/qs-35b.htm
+SHA-256-Digest: Bvqs61vvVnK1ezLus8yMuCk6tmR1WQNPhWC82jPTxOk=
+
+Name: images/Image14_new_folder_wizard.png
+SHA-256-Digest: xYtr7xLuqeEMxqMckGr6lptWE61K1j1onJp/zbN9/rg=
+
+Name: images/r_inadd_ov.svg
+SHA-256-Digest: 8g92aOEErxWjYu+XMQSUTY9pqLslM4MtPSxUBRe8Mwk=
+
+Name: tips/images/res_build.png
+SHA-256-Digest: 2zc9E38TEXO91UoMhBU4/uzaZTcNuxA/FA9i1y5diK0=
+
+Name: contexts_CommonNavigator.xml
+SHA-256-Digest: 9yowvY83ksJgP9ZBo6kggwSee6HtL5V6kgNEfwpg2bE=
+
+Name: images/ref-5.png
+SHA-256-Digest: kbKWg+L+NZ3GX3B0TJdnO33fxw1gGF9Z/fGbdHY2JqM=
+
+Name: tasks/tasks-9f.htm
+SHA-256-Digest: wBYtQfokBwXAyidLx0SDlcutOtGH1WQP6nOU2xr1oYM=
+
+Name: images/ant_targets.svg
+SHA-256-Digest: XOpz6P7KGEk4TXBp2aLby+n1q0jr2WOuNi3h+hug22Q=
+
+Name: reference/ref-uiresponsiveness_preference_page.htm
+SHA-256-Digest: 0IddYBzchRp3ZnC+zwSTvpJi0Bj9znLUdxLTCmr2XlA=
+
+Name: images/Image231_marker_bar.png
+SHA-256-Digest: UB5Om+Nm/rJtzIZeGbFGlzyZHyCfvviWBAGeSlZgk/c=
+
+Name: tips/images/backward_nav.svg
+SHA-256-Digest: lVJVN8nKE4SQjlKAkBEDBRMsXb+T/Jbdm9UWoxTciqI=
+
+Name: images/complete_task.svg
+SHA-256-Digest: uSFJGJytbMvfl8ucMPo12wPb57tLZnjdggwZlaI2k+k=
+
+Name: tips/images/shown-in-system-explorer.png
+SHA-256-Digest: AYzJIXduyzO5NVSUX0wMHHHP3eh5lPttqmPwTT5T5ko=
+
+Name: images/Image80_compare_editor.png
+SHA-256-Digest: LHRiPjWYaH/Z7JbFEKXYHlHvXFjPfRWSknt0eWd2aYQ=
+
+Name: tasks/tasks-45.htm
+SHA-256-Digest: I7wiwg15b6Yjp/yqacwJdwj5Xt6iG5RqHzDMsoBebTo=
+
+Name: reference/ref-workspaceswitch.htm
+SHA-256-Digest: N3jX2GHpuA4hj45N9er+UJTqBCaPZwNg0Ptdqd8xOYo=
+
+Name: tasks/tasks-1a.htm
+SHA-256-Digest: Q5DR+myvEGfhyBLLrz9NXXR/uLy2SrMDT2I4Tdpxpa4=
+
+Name: images/toc_open.svg
+SHA-256-Digest: HhkLDTqXEdCr7se3RBrNbOvZ8Q6UOKJCWq3xc4NTljo=
+
+Name: images/Image83_jane-history.png
+SHA-256-Digest: TM/SKbvzlTeGEOVgMfmmJBh4I0qiRx0DD/zv8hfMYYk=
+
+Name: images/type.svg
+SHA-256-Digest: 3wZbdldkyScMAx9wA4ON10xZSYX57Y/mvOvvxbNujhg=
+
+Name: images/collapse_expand_all.svg
+SHA-256-Digest: dv2t4u6i8nNpxebvL2hLP2Wl9KMaCgPoporBDRdr5VU=
+
+Name: reference/ref-11.htm
+SHA-256-Digest: cI1SIhSwcM7HzeyjB4EoVIa22Pp1Rku+mv2soHxAmBQ=
+
+Name: tasks/tasks-78.htm
+SHA-256-Digest: izEcAcol/FHJPgptuhYLwsz95d7yDdVyODkULgE1vqY=
+
+Name: gettingStarted/qs-34c.xhtml
+SHA-256-Digest: 6mgQ1P/GIF5Qq1Nor3pJqHIb22ZHaRCrOVHJQ6ZeH8g=
+
+Name: tips/images/fastview-drag.png
+SHA-256-Digest: 9QQyBL1FR3aqCcyb0l98LUvQChBI3QKSQaY9TMoi4VM=
+
+Name: gettingStarted/qs-55b.htm
+SHA-256-Digest: FYRO9QWHnuU0wlgSKaqnTyTmpicn9WSsum3Y1IZSAy0=
+
+Name: tasks/tasks-68.htm
+SHA-256-Digest: Wlt/Eb7BMDf+vQQOi8Y2EVInYdmLa6exfCdUuODe8Wo=
+
+Name: concepts/cpropview.htm
+SHA-256-Digest: FBLxbIs6WlstTQzcwwYm4eFGb57PK3C9WfsNFk6Dr6c=
+
+Name: gettingStarted/qs-12.htm
+SHA-256-Digest: lIKkY2fC20lNCdJAd3OM8hSdB8uQFinFrRSNZ25Rtio=
+
+Name: images/Image5_text_editor.png
+SHA-256-Digest: uNcfDyKrdgvxO4kv9HPr4lc7iuRNyy7EKZez4xJ8vp4=
+
+Name: gettingStarted/qs-36a.htm
+SHA-256-Digest: njrppf/gq08ShUbYMHP4TWlN9nvqDvgsiyTtGfrIF40=
+
+Name: reference/ref-7.htm
+SHA-256-Digest: 1MdTp21tN1sYoeaRNbwMlrKqCfW6P6aXsBH6vzra0ak=
+
+Name: tasks/tasks-84.htm
+SHA-256-Digest: iGji5nfRyVvimCdGX4bmsaRlvC9MFT/am++kszOx8p0=
+
+Name: images/addtsk_tsk.svg
+SHA-256-Digest: 0B1sGULkbdbIe1dho+2SHsfKKhZtRqQVdq4xSBfCXlE=
+
+Name: gettingStarted/qs-93_project_builder.htm
+SHA-256-Digest: tvMYpRdijCRzPGaJ3zoxVhyNdGS9wvWpSBue1YQfo1s=
+
+Name: reference/ref-60.htm
+SHA-256-Digest: D4AJ0nmqJ3l9Rhv42C5GUsnSoINrPEP+q5qOic1sLUo=
+
+Name: reference/ref-26.htm
+SHA-256-Digest: nH8NYTMu0OWBLfB12fZY/fOi0BZNU/M/6Bdh6LHM/Ys=
+
+Name: reference/ref-31a.htm
+SHA-256-Digest: 7KBKIydCHc73H72JZkeZvy6EKjS4ePuem4n5aNLVUYg=
+
+Name: images/block_selection_mode.svg
+SHA-256-Digest: aJDqmQD875avzQO5qO5GV3PwIPv7AkmpQc+H5CpRTqI=
+
+Name: images/undo_edit.svg
+SHA-256-Digest: xqtYKVzV1UHJxeO00dryj5xe0U9nZIiPURs2f84IMmE=
+
+Name: tips/images/copy-preferences-ws-switch.png
+SHA-256-Digest: 2O1YB721vJ/Smb6Iz0hxxH1wOFcM/rU9a+55ehHTflo=
+
+Name: reference/ref-anteditor.htm
+SHA-256-Digest: 679ugJSbAFKqoyHnZ6f/saSWb93P3MKn4TAnrO4cpfg=
+
+Name: tips/images/restore-local.png
+SHA-256-Digest: veqivBBZ2lRBvWMuz0BGWkScEeavKESQ/7V+y21KFjE=
+
+Name: whatsNew/images/rescaling_disabled.png
+SHA-256-Digest: tCLOWJ2ZNOuzFtAcXb1XRklO+oTLjubq5yNyhaPmkBE=
+
+Name: gettingStarted/qs-31c.htm
+SHA-256-Digest: uFBGdDHV/o4iVnR+hZ1g4NMB9pQbJD/9vFEUJK+jLuQ=
+
+Name: gettingStarted/qs-07a.htm
+SHA-256-Digest: IWiIecq2j8tRjQRuvGYuItwGmYOUoNOBCkghKO1l9PE=
+
+Name: concepts/cbookmrk.htm
+SHA-256-Digest: yVOI/E/zBV/GLt7u1/l/RR8pX0/RrBUYkFVCHU7crLo=
+
+Name: reference/ref-startup-workspaces.htm
+SHA-256-Digest: TBjTGA39JVwM5EjLoSFrqJNoA6p33ZhRS1qpv366j/w=
+
+Name: reference/ref-texteditorprefs.htm
+SHA-256-Digest: TFwkVUnoU43zCHJW/YzbAvYp6Af9J8NHoSeMcHhLmqI=
+
+Name: tasks/tasks-31.htm
+SHA-256-Digest: W0Z2H6pp3+Mt5kl232afTMnJdx8ocE6ULIUsGGyLCj0=
+
+Name: tasks/tasks-14.htm
+SHA-256-Digest: QXi4WABKOSxNWjQfRrWtIcn/qdZzXsIG2WaEypu90MM=
+
+Name: gettingStarted/qs-31b.htm
+SHA-256-Digest: pZLoTU2VvI8un5AO1xuHcfhca2aJ3aiTVMKR9aXbP6I=
+
+Name: images/ref-4.png
+SHA-256-Digest: 5UEItFNqO+9/i4X6AOpe0oSFcZWTE6br/T0pkkgLnlE=
+
+Name: tasks/tasks-9l.htm
+SHA-256-Digest: kjo8x4Rcv1GFjua+eS4HO6uGk3bYbzD3Xx1QE6DPLsk=
+
+Name: tips/images/launch-preference-history-relaunch.png
+SHA-256-Digest: ScKhvc1LOnM4By3cP79Nup3o4imGbedxZBdZFprIcdY=
+
+Name: tips/images/props-view.png
+SHA-256-Digest: mOBvo9KMAKXxR2sUNJPAcz9lg+/7e6umVH9Lnj73lrQ=
+
+Name: concepts/concepts-2.htm
+SHA-256-Digest: Lsz8fNKmkx0i1G3piPEM01+uDQebJeY6Au+GX0c+Sqg=
+
+Name: reference/help_preferences.htm
+SHA-256-Digest: h2wXnqSZK2ZozFiWUjYT/lTYzJqBRKlRpCxe5JcYkNE=
+
+Name: reference/ref-6.htm
+SHA-256-Digest: oBYnwxIdkRSdr/GKyEuK+71YFEKffLA91Ggwa1mlvwQ=
+
+Name: images/Image207_persp_sel.png
+SHA-256-Digest: CH+fOoLYDr5jkcEtAq3BZ3I81NA1YhVwjP48bDOsKyE=
+
+Name: reference/ref-59.htm
+SHA-256-Digest: YjqdGtqr4jcmN4mQ6G/ZbWNu9QMqSlGgZ1iUBejKqqw=
+
+Name: tasks/tasks-1f.htm
+SHA-256-Digest: vCPEXLOWBCJyq9j6z5Hq/Mt+Y0VL2ijlDZXTC0x9UhU=
+
+Name: images/external_tools.svg
+SHA-256-Digest: JPenRnMDPFx9qAyJFz+M5lRQSPNv0dXUxelQHIbO/0Q=
+
+Name: gettingStarted/qs-02b.htm
+SHA-256-Digest: oIHogPBGnKOVd3cc0AhR2PpSxlFIsQGewRgxsGnhRMU=
+
+Name: images/Image84_replace2.png
+SHA-256-Digest: fVTuchlGTqscT8VfLlEZBesd33hNdSK4dkSifrumhCg=
+
+Name: reference/ref-antruntimeprefs.htm
+SHA-256-Digest: XprM6TeMtfvrR0+FYsg4iXl0v5yOFupC59nAvdyMY7U=
+
+Name: images/linkto_help.svg
+SHA-256-Digest: pS0mPzznmOLZ0hg9i0mbYaIQzm1SStcnjW4zHGmb0yY=
+
+Name: images/Image8_view.png
+SHA-256-Digest: q5B2IkMdWEt9vgLUaBkKP4jgXYQJtvIMnR7/HelyU+Q=
+
+Name: images/Image30_goto_resource.png
+SHA-256-Digest: Kssl7r4Jjlv7XSYhEEgggn1sTl5VMRU6gkshkYTkrPQ=
+
+Name: gettingStarted/qs-37-2d2.htm
+SHA-256-Digest: hOwepcnDFyVwu4wtjcA8Aa3OrcOHhPFRJKdTsnudfKg=
+
+Name: tasks/tasks-45a.htm
+SHA-256-Digest: UHlnwFfI2CyHDzSx8UhzbuGIXsUPenNquytNpy1yYyI=
+
+Name: concepts/cpathvars.htm
+SHA-256-Digest: pHSpxv0/iTkyCXfIRyFWFw2GQ/KVw9c12cJ4k3GWuPI=
+
+Name: tasks/help_settings.htm
+SHA-256-Digest: DIVqjquMKIrMD+712T3xwZ9ZIgwNerxApxV5UdTJd38=
+
+Name: images/Image244_bmark_view.png
+SHA-256-Digest: FPrBq8eqWwpeeLK8DOYmPz2oK0mAhZVzcWa/R42eXHw=
+
+Name: concepts/accessibility/keyboardshortcuts.htm
+SHA-256-Digest: LQLd4o3P7yRv39wyH4/ws2Wh25XtperkfiT+FOMdrQ0=
+
+Name: tasks/help_accessibility.htm
+SHA-256-Digest: vmfk9fuW2ZhqX6+I7wifURO4jNwCZtTNzAnrHnh8/wY=
+
+Name: tasks/tasks-46.htm
+SHA-256-Digest: Hny0N+7Oq2WLHRL/5AOIM5ER/GK8UExHhd1zLAMP7QA=
+
+Name: images/r_outdel_ov.svg
+SHA-256-Digest: 4htjGNv3jUq+17G6B0DiggElk0hAAdB4LbjVPPl3d6o=
+
+Name: reference/ref-65.htm
+SHA-256-Digest: NL0p4fAJ26AXBss2xShdVCTmF6mHujH0gAGXJhXv9zg=
+
+Name: reference/ref-14b.htm
+SHA-256-Digest: BjEO6hO3Vhqw7xajcqmspJG6nGEVs0Udpd2Pg08q/og=
+
+Name: tasks/tasks-63.htm
+SHA-256-Digest: qIpx45l7mQ0XggcYd8tx1MVYa/KHqM/p8FivWnMMd7Q=
+
+Name: contexts_JSch.xml
+SHA-256-Digest: 7CGgHwsISmO3fMccXyhx3/lTG81jKDuWoMrSGLkUDlw=
+
+Name: tips/images/keyboard-shortcut.png
+SHA-256-Digest: RxlNDRkjUCOcazsCfqcKZAkAzVqGrNxsncRS4QLcSWM=
+
+Name: tasks/tasks-28.htm
+SHA-256-Digest: 0saj6dgHw8APD6EZB0VEbrQ/hJ6wDCRwDvc3TY+vImI=
+
+Name: reference/ref-29.htm
+SHA-256-Digest: O7dF5ENchJaoc60+R3WpbL6tIN7OTgk+0u0JrmF8c6E=
+
+Name: reference/ref-dialog-open-resource.htm
+SHA-256-Digest: GTpYa++FOjjTRRRv5WUsZn6zuiKf2Wq4KJQ95aITM+E=
+
+Name: images/warning_obj.svg
+SHA-256-Digest: 8mwIaDJDPqXYM1gEpz7jcCAU4T11Op0+L8vPLRneyhY=
+
+Name: images/find_actions.svg
+SHA-256-Digest: R+g84+2136cwdGJeL/H5yAM4JyiL2VScjsfApJuTCtk=
+
+Name: tips/images/annotations-preferences.png
+SHA-256-Digest: asXGqLgJt57lXDSYfsqFKLtsIQT+2MaLVzbWqCZItfQ=
+
+Name: concepts/concepts-25.htm
+SHA-256-Digest: eOdU4Lf0G/c0vPsESD21rsDEzU579KunZ1lBa7X3jno=
+
+Name: images/synch_toc_nav.svg
+SHA-256-Digest: 4wECKORj1Zma1YAy/+c706lLmC80y7Tzb1dQwi1SJco=
+
+Name: tasks/tasks-48b.htm
+SHA-256-Digest: HlNQFTicw0jVEJtFqeLerpaVjG1vUQaPrCujbW3VUDA=
+
+Name: images/Image42_export.png
+SHA-256-Digest: 9aTz5GaQh/w/OHyI9gEEeY9BaqDAS277PN9Q6xhJgLQ=
+
+Name: images/pin_editor.svg
+SHA-256-Digest: t5tfRwI4XFpIDGWEZS/plqfgGEths9X+QapT/lekdiQ=
+
+Name: tasks/tasks-114.htm
+SHA-256-Digest: LyMmIsk0UsVLoMJquDXu0lmu3tjaHcK8+rpiER82VxQ=
+
+Name: images/print_edit.svg
+SHA-256-Digest: lGpe5yXoS79Eg+8BPpUvHmKN8rnXINv1MpXtB6OA3Xc=
+
+Name: reference/ref-37.htm
+SHA-256-Digest: owvZnngwtxmvpPHuaRaMInmco9hP4wrGbMivxfSg2Yo=
+
+Name: reference/ref-antview.htm
+SHA-256-Digest: a7sg9Var7qtkXc9j6s7+Tbce1rbKa1Qj/6GbruYncMI=
+
+Name: images/segment_edit.svg
+SHA-256-Digest: BrKOZKVDUl2tn/SKi/zR1eVbTfWutrEa9+rMPmxbLh0=
+
+Name: concepts/concepts-17a.htm
+SHA-256-Digest: c+3kGddF0BcfEr8piFiRjXd2jAAJZ0qxbNW1F1Vl8xk=
+
+Name: reference/ref-14.htm
+SHA-256-Digest: RDexQzZaFGhm3FvqS+Uibh0KycQtfbjvGsHH97d20Ms=
+
+Name: reference/ref-57.htm
+SHA-256-Digest: kGTo0qiE1ROoNREOcIioHssaubB6id8TMDCgYaMBk7I=
+
+Name: concepts/ctskview.htm
+SHA-256-Digest: LPUvoT9idcdmK5+aVNqlrS0d58kqsgLi45G3yCVyLDA=
+
+Name: tasks/tasks-9d.htm
+SHA-256-Digest: 3l3Gij9k9mWwgt9sr1W08/scjM9t2jPsEuqGAw6G33A=
+
+Name: images/Image16_new_pulldown.png
+SHA-256-Digest: UU3XtnyFMJiU7iUXBS20kTlVXcytYwusqJ3N0CWpsho=
+
+Name: gettingStarted/qs-84_run_ant.htm
+SHA-256-Digest: sL55gVhL1mlezpC88JfB8OmgrP7wwAzNjHtmEI/g0ws=
+
+Name: reference/ref-net-preferences.htm
+SHA-256-Digest: Fd2yTJF/q/qBr6OlVHaIHkZQ68V1beFjL2ez95cyRMo=
+
+Name: whatsNew/images/editor_tabs_at_top.png
+SHA-256-Digest: ShxC7rh+A3WXUrZlw8iQGJi1/KqhWJFMlTD2qV8ZUIE=
+
+Name: concepts/accessibility/fontsandcolors.htm
+SHA-256-Digest: ufADJuHTQ7mleHdsjxjaOE5F2ShGD3+Le/gWyK5eJ74=
+
+Name: images/next_change_nav.svg
+SHA-256-Digest: QOcBovyqlKKqSNCtWnRsPwMMHu74Da7s4yWI+Lp4bj4=
+
+Name: gettingStarted/qs-43e.htm
+SHA-256-Digest: /yq4l/vzM7SnbviDWfdRPFV0sy9mo70wARrFtwior8M=
+
+Name: tasks/tasks-68dg.htm
+SHA-256-Digest: oOYahUupOaFXB93WzWBO7rhG6ga7gEB9tyThjDyFJz8=
+
+Name: images/Image232_marker_context.png
+SHA-256-Digest: vjHs6CrtIZeI+FDMYzH9FTFelMss4QQuC5Fh8K0W2P8=
+
+Name: images/switch_workspace.png
+SHA-256-Digest: ekGk08WOY/+DQE3jQGafxWxvSfTWhfZPqn3TEUn/aHQ=
+
+Name: tips/images/quick-access-dialog.png
+SHA-256-Digest: 7Djeb2hCs3e6uOcblsgzJGHcdWpNPbOWdY9QvtzPJe4=
+
+Name: gettingStarted/qs-93a_project_builder_targets.htm
+SHA-256-Digest: wZv179Za3poKAg2jbJt2UexxvcAFJHuoY3mxKvAVsYY=
+
+Name: images/first_anteditor.png
+SHA-256-Digest: xY54owYpYOwmxOO90dZ3dIyo86RWKLbPlIr+ZNsHkd4=
+
+Name: reference/ref-8.htm
+SHA-256-Digest: OeYYjQh835D9x2BFjzJx7BiimWxTXoVT9A2ciTbt5Mw=
+
+Name: tasks/tasks-129.htm
+SHA-256-Digest: SIKOyHYSo6rga6s6ZpGKW9YMkQ9YKCBWTJVqIjYVfE4=
+
+Name: images/filter_ps.svg
+SHA-256-Digest: yM9GQIbM9D28MgiYh0zj4iOjSCGOL3ZFFf7eoK3fQ7o=
+
+Name: images/outline_hello.png
+SHA-256-Digest: KKWHUKxu96wgtG+jdHWOY1abSn6qH1Ybb9wsQyCwfF0=
+
+Name: reference/ref-61.htm
+SHA-256-Digest: ddCyRA0gsD/iC+2/DVbCJVTc1s+jfAzkVjqiXlp4vq4=
+
+Name: reference/welcome_preferences.htm
+SHA-256-Digest: 3niYrgCC5kAEsbumbzU05rHY9CZOmSIKS1kHFhfHL5A=
+
+Name: tasks/tasks-126.htm
+SHA-256-Digest: HzHLSapW6VBa5gclt+8orj+mz07W9Mt0SmVVhQ2GoLw=
+
+Name: reference/ref-20-fileContent.htm
+SHA-256-Digest: 9Nq7Vf9QYuV0TSfhdxMh+oFjMhxSEEXben2+cTl4kL0=
+
+Name: images/Image211_perspective.png
+SHA-256-Digest: 63QAdBc86VzdyxXChL6wWzTHyUTzmtsV/0weRj+syVI=
+
+Name: tasks/tasks-75.htm
+SHA-256-Digest: +T1xqhTQVB098HtN6xA9AEwlIeS58pMgD/ANWfCeack=
+
+Name: tips/images/show-in.png
+SHA-256-Digest: f74Mf91dT1dd23v6ZqmzULp33IctySUnzU7CDiu6EMY=
+
+Name: whatsNew/images/editor_tabs_at_bottom.png
+SHA-256-Digest: ZdD3YtoUNEWm6AE6ygcGPPDZVu5JvPQb0Rxcg51VOSU=
+
+Name: tips/images/show_pid.png
+SHA-256-Digest: 4WzST+FCGcGxFZ5vXO9vOToFMu6sz0o/HeRyyVU/t58=
+
+Name: images/Image84_replace3.png
+SHA-256-Digest: 2gM9nzMePFjrnO+tLnW7Y3EA+ao0oiUW2b3Jv0JQXvM=
+
+Name: gettingStarted/qs-37-3f.htm
+SHA-256-Digest: wqY3zCwvQxXw7c+yv+rN5Cm/+KvTb2IhYD9W/CALGT0=
+
+Name: reference/ref-composite-cheatsheets.htm
+SHA-256-Digest: Dcbw6B3nChvkG4AiYrZZkmBo2VfRbkDHgTzqqeFjGkY=
+
+Name: images/import_obj.svg
+SHA-256-Digest: z0T03RGsVEj8XFS89Y0BNDbLN48i/m+mNF7bsbHeCTk=
+
+Name: images/ancestorpane_co.svg
+SHA-256-Digest: kirNUqix81vfgRIMZr3tza8spuGKoJT9IQ3Nwm13SRI=
+
+Name: images/ref-3.png
+SHA-256-Digest: 62Imf1BSCq8fmNjQU22HivqiZYJ7UeN+lZwL6jPXDjs=
+
+Name: reference/ref-42.htm
+SHA-256-Digest: jPUdjVjfiXWfZ1vf3fYrpiZFjngiRjzu2hU50+m5HaU=
+
+Name: images/property_obj.svg
+SHA-256-Digest: Us24QhyvYPIyFmZbvRgk5/CGXl76RqHTmSEKdxSuU6A=
+
+Name: images/confadd_ov.svg
+SHA-256-Digest: jsLhBS8M+ad0za2cUG7ZrlWyIqiAyH+C+gQ+t9AycLo=
+
+Name: images/new_persp.svg
+SHA-256-Digest: BLplTZqF5XkFNpsOM1Duyb9HF/xteHmB3gzoYJ7fw3k=
+
+Name: reference/ref-p2-trust-authority.htm
+SHA-256-Digest: 49OIMz/kzAdRTy4eU+wcJ7v6nek6+WAHZgI1tQPgRZA=
+
+Name: tips/images/quickdiff-hover.png
+SHA-256-Digest: la2O3o7PKnwaBuKMs3GMq/OqAxQAkhKp5+8c6c+y88Q=
+
+Name: gettingStarted/qs-52c.htm
+SHA-256-Digest: GHqEO5P60yO2nN7G3sz4rwEPcYCVIYsuJR1v7ag2A7w=
+
+Name: images/Image43_export_tree.png
+SHA-256-Digest: 2lQY/wr1sxzEApiv0c7/+VgLGoJ/glifjgGIBDsyLic=
+
+Name: tips/images/pb-context-menu.png
+SHA-256-Digest: 539HzvYXJquLAWbCGbMiWyCg+zgV4NBggNEuHnV+AzE=
+
+Name: reference/ref-6a.htm
+SHA-256-Digest: Fk7xj846nVsbyWcYvTu+EQk6wXClKbcof/XaiEgjyQA=
+
+Name: images/tasks_tsk.svg
+SHA-256-Digest: rXZvdamx3yPmLvrw/+FghLbpSz0jz368iOq9gja1DtU=
+
+Name: tasks/tasks-47.htm
+SHA-256-Digest: h61ly+EphLIJRADh2MxDxDQcrNy3Q0aX0b6S3IknH/M=
+
+Name: images/Image215_toolbar_view.png
+SHA-256-Digest: VunNbOPDAPSe/w914REs4AyRznI/1wpNZ8ejqCuqwBw=
+
+Name: images/Image210_filefilter.png
+SHA-256-Digest: OhdY41ssYbNR3qZTJTOv+XbQmSJ+xsa2cP26NSuQbbw=
+
+Name: images/compare-editor.png
+SHA-256-Digest: M7VEUIG0ot+08TcSGMJcjY9IJLRDUO6fFyNjZp2QizI=
+
+Name: images/r_outadd_ov.svg
+SHA-256-Digest: fRGAmZNmhFn3B6pAzDsaEE+jK6v0L23cdWGbqDw44aU=
+
+Name: reference/ref-70.htm
+SHA-256-Digest: XtSoDuO1f72Euev5Lp4DdUmJM5q+1w9Imcmb9oKEFpg=
+
+Name: concepts/concepts-keys.htm
+SHA-256-Digest: llZID22Bf6RjIttc+971VEpNarINuG9YhJ5hdzlXvH0=
+
+Name: gettingStarted/qs-02a.htm
+SHA-256-Digest: xLjC4G8F6qD5VLq5rLIRhH6ueyjZ8ao47DFE4MkIA14=
+
+Name: tasks/tasks-68c.htm
+SHA-256-Digest: v/6/ruc+y54Z8cTGFtHhH5GYFJgEQvL4fylB+4IYKWU=
+
+Name: reference/ref-ssh2-preferences.htm
+SHA-256-Digest: /+xhHPx6xZ0Tons2up5zsA9DCXwVZ9FxRBahnP+cOg4=
+
+Name: images/Image70_select_pers.png
+SHA-256-Digest: OUVAJJdIVQEzo7DrNIXSg+Kpn87af3tzwnTVfo9hgBA=
+
+Name: tasks/antRunner.htm
+SHA-256-Digest: R7e205QwrnzpUAZ8pNlAvODTjdxsFhXBIF6gfU1giEA=
+
+Name: images/delete_edit.svg
+SHA-256-Digest: GGxrRAUSkPEWCk8lM4/JiLKCodmCsEjOFoRuyEZ3Wvs=
+
+Name: concepts/resourcefilters.htm
+SHA-256-Digest: b0jMiWp2ZO/rQdOn7TxB1MjHpm3P7/LIgoLqiFeC4M8=
+
+Name: tips/images/dark-themed-ide.png
+SHA-256-Digest: 2X6Cy0HnWTuxVcXhALBxBknmNHC5rLRtajb9ekov3rc=
+
+Name: contexts_Net.xml
+SHA-256-Digest: 7e/HbMqsTtf7j4LNW3vSgx5TXvnATWpLC5HHaQ0lW20=
+
+Name: images/e_show_categories.svg
+SHA-256-Digest: qJaO0udHd/e4QKbwpfzHzClYbsGDRKWGPQbFWeuB6/I=
+
+Name: images/copy_l_co.svg
+SHA-256-Digest: gRdn+dQA644gs1Gn80dwB5dHxaScEaY6Jb9iRgJevDY=
+
+Name: images/export_wiz.svg
+SHA-256-Digest: iNCkqyKjcR/69VaUpnmf0+NTU7mAZi96RK2w2aRfSqE=
+
+Name: tasks/running_eclipse.htm
+SHA-256-Digest: 5iVBrjBrSqyH6/UcxDl4Fpvqfb9MigoMS3JwCrdJVw4=
+
+Name: tips/images/compare-merge-button.png
+SHA-256-Digest: B5VoqqVjM6UHSPh4SlbH9cxHL/ax+3uyEwg2Ftm9AAk=
+
+Name: images/cut_edit.svg
+SHA-256-Digest: Ic4Ndnu54edZC6mVLKLYDjHfjPzBZlI0v/iMefLjsLM=
+
+Name: reference/ref-9.htm
+SHA-256-Digest: cQ/XEXomXfRuQ/I2LlqqafkHnFze56UoDHEypCOJ114=
+
+Name: tasks/help_search.htm
+SHA-256-Digest: 1gz7DGgU8HJoxbK62hZe1hwDHXBpuR7Sri8ZjHdf048=
+
+Name: tips/images/launch-groups.png
+SHA-256-Digest: KsxCYXII6lZwCwkLgBYV/sF9oXc8aGxBCduqMvAVTbo=
+
+Name: tasks/tasks-63cg.htm
+SHA-256-Digest: /fitMAaiaipJgqZQCHIpX2ME+efuXZ/3k5RTkKgA3is=
+
+Name: images/add_co.svg
+SHA-256-Digest: +D9+AQ9NOcSU3bNoAcqdVOQ6aRW9JNiqs6082PSFPo4=
+
+Name: images/run_exc.svg
+SHA-256-Digest: WNdMPv1Efzu8meGlfb+yBY8ujrRC4D4YOf/BquYwPEw=
+
+Name: images/Image229_view_popup.png
+SHA-256-Digest: 1Emp9hdFvhcZ/SySAXP3mI8m4wJ6yVEO+SRLD9lX2uE=
+
+Name: images/Image3_single.png
+SHA-256-Digest: z1A2y+c+IFR/PpuNEJ3HeyIxSHN75stSvf0NLK/VN+Y=
+
+Name: reference/ref-28.htm
+SHA-256-Digest: m4fAufAN2dWsnHPO/EyrOzqxAZI779bl0yym7DhG2uo=
+
+Name: plugin.properties
+SHA-256-Digest: dvp3/hczT4eMdv2QAR3yRy1508A5qR82/aKuFqvgkLg=
+
+Name: images/et_builder_main_tab.png
+SHA-256-Digest: U2TZBpX7SW5amQzvkYl8wcQVexl+XSGG3cTs7KlIwfo=
+
+Name: images/Image82_nav.png
+SHA-256-Digest: QBudlD4PJd8KJE6r4Z2GR2XkyiBRq4RHvyZ+KM3dr28=
+
+Name: gettingStarted/qs-39.htm
+SHA-256-Digest: l35gsJib0femNxJbussWVclpOdD/0SSEf+/hkWsPp6g=
+
+Name: tasks/tasks-128.htm
+SHA-256-Digest: QqFqOpdGs8jawdJx6mikM/sGvLUkOK7tZpSF9N8bm6k=
+
+Name: images/Image48_rename_done.png
+SHA-256-Digest: XIWe5AfJbgAP04YDyzj1K8RpN8THRQT+ouNyDY4y1zs=
+
+Name: images/restore.svg
+SHA-256-Digest: EfZ7xM2jHhn6FWYCQLxYmpGFCmRhQzsPbMt8HU0nloE=
+
+Name: gettingStarted/qs-37-2b.htm
+SHA-256-Digest: HobYz9MDNSf2KaQoVZMgoybawnpB5JhOf0CZGSbUmN0=
+
+Name: tips/images/help_bookmarks_1.svg
+SHA-256-Digest: FB76aTZSxseGMAsWLKc9NY5izSzwU+CA66DWfxRwYkk=
+
+Name: concepts/concepts-11.htm
+SHA-256-Digest: eUyduEZUxO+Ik6ugeN/+GB4vbuvnsQ7Atr4vVgELWuQ=
+
+Name: images/Image7_view_pulldown.png
+SHA-256-Digest: MxQ1fttghP0VGTiSXfMPvLV+5yEVpfTRQtg1k3nl+MY=
+
+Name: tasks/tasks-55.htm
+SHA-256-Digest: oE4qNhWLHnFofBvF4mNH+I6JZjjaBXLrQekU92Zi50o=
+
+Name: images/Image_pref_inup.png
+SHA-256-Digest: JQMHll7NI64wtsr5StUnQ8DptTI4Pt7G8uQixuVB0fc=
+
+Name: images/edited_ov.svg
+SHA-256-Digest: TNZZOjUP0XHFoCS5umdVDb3sdWflo1xRk6BpgoC+rIw=
+
+Name: concepts/concepts-4.htm
+SHA-256-Digest: INLeQnwR39tdSHJMtJIObt6cEKm0BUh7NpvqKGgV8XE=
+
+Name: images/twowaycompare_co.svg
+SHA-256-Digest: c8MsifdV2br+olzXpvuf/vuTb/34XAuCrEVLAw0cQxA=
+
+Name: images/Image12_new_project_wizard.png
+SHA-256-Digest: NebTduuFGRRCXstleMDHjDFKtUS3BQ/Kjlm+geKLfh4=
+
+Name: images/quickfix_warning_obj.svg
+SHA-256-Digest: FrCODX0PZ4wv1vWYDqWiNHCdVimisATiQNwyIXdPgYA=
+
+Name: tasks/tasks-133.htm
+SHA-256-Digest: HKe4YnfiC7ScdX0toz2O1QeLJaydWapl4M5xTE58QGc=
+
+Name: images/ref-1.png
+SHA-256-Digest: BrKy6MvYK/Q8rZ15QgswFS0+5T4v1ufcVz+ved8sFHA=
+
+Name: reference/ref-13.htm
+SHA-256-Digest: 4FNP6FPuz06edIAzZ7W14IHvrZQ7PGupv8Vec8NUbD0=
+
+Name: reference/ref-56.htm
+SHA-256-Digest: xAXC0L5ClzWsUIR/5zeGM/xrKClO9WvJ0X1MkmJ4NuM=
+
+Name: tips/images/preference-transfer-compiler.png
+SHA-256-Digest: NiF4hb+IZmLuoorMEh+fdvwcDtVyOErmcVeyK7FzAlc=
+
+Name: images/Image83_jane3_conflict.png
+SHA-256-Digest: 0/NFBiIp7snl9bzSR7RRxB1rsAQjYgiCwESsNRaAY/0=
+
+Name: images/forward_nav.svg
+SHA-256-Digest: AT3IUITtDCZyNrbj1vceR7Yco3myLgqdbVr8SL8qF6U=
+
+Name: tips/images/cap-pref.png
+SHA-256-Digest: VWkCSylSlEVQDNNwECCUoavxfM5a1WeimaRg2eg6Cgw=
+
+Name: whatsNew/images/preference_tabs_at_bottom.png
+SHA-256-Digest: r6XL4Mi5qgwiExQhiyWP/qf8/Epr4rdkY81bP4OEVT4=
+
+Name: reference/ref-antprefs.htm
+SHA-256-Digest: sr4W4S4lOCZPLz+IYFfApXjr0XFHBwYGMheXyvuuI0Q=
+
+Name: tips/images/pin-editor.png
+SHA-256-Digest: LIVJ9+nxe+lBsV91TA1oR0ynjoFAecnjMc/trFOtztM=
+
+Name: tasks/tasks-134.htm
+SHA-256-Digest: mAbZkzL3paSS2DIy1u58Uy5TNF/YSOYGnTmXWu22IPE=
+
+Name: tips/images/key-assist.png
+SHA-256-Digest: QrxsFO7SIS3i5oATPO9HYQSewFJTpSqLUKNqMG7CnWU=
+
+Name: images/error_log.png
+SHA-256-Digest: bHZWJ9cHWq8YYo4prdojwlhE01bXitGR8FQhp27Ff2w=
+
+Name: images/bookmark_obj.svg
+SHA-256-Digest: oVIcSk9NUQbNBoanUSNO97vmeVbN+pEJ9RbitL9nZ0Y=
+
+Name: images/complete_status.svg
+SHA-256-Digest: uJM20+0Q9q0SyUAEmJ+SmPwX3J71hJwzepxVNB7FaGM=
+
+Name: tasks/tasks-82.htm
+SHA-256-Digest: PFn6X9d9C6O0yHA22HgaKFNzCBUuLEC9GsDYDahfcvk=
+
+Name: tasks/tasks-68b.htm
+SHA-256-Digest: VyH3sNKVp3ajyFQYk/2cMUBO/Ze+AveN2Z2I+slN0BQ=
+
+Name: images/Image38_import.png
+SHA-256-Digest: Mdq3MiNO+RoEIKFZ0wkAogdN1/wRu0WNQyZeGGY+fuk=
+
+Name: tips/images/right-click-export-launch-config.png
+SHA-256-Digest: fuGvbi9XAmxoJTH+YFuWSAffpuL47IayzysHaPQbaOQ=
+
+Name: images/brkp_obj.svg
+SHA-256-Digest: SMGqjPtD2kHyMUSFND8LWBL1v/kSqnGOI6gQ2P0s39A=
+
+Name: reference/ref-anteditorprefs.htm
+SHA-256-Digest: vJ11DGFY00DQpmqRGnmCZApHjukV6/18DcaTC3T+PB8=
+
+Name: tasks/tasks-127.htm
+SHA-256-Digest: eIL/Rs4SLCbb9Vyk9JyLwJQ7wgI/rwpiV7mcvwx15vs=
+
+Name: images/macrodef_obj.svg
+SHA-256-Digest: qg8w5tTHyoLQ7BHiRPNoTPq5oBQe+0H170XpCreA5jA=
+
+Name: images/no_remotedir_ov.svg
+SHA-256-Digest: pNzYjJdEjwxwAI+0y5Bh8XYcypnMQ4O7GGoimByP5Rg=
+
+Name: tasks/help_scope.htm
+SHA-256-Digest: OOiBNqu8tQOC4g8NR42PYdVlWbDnfbZpRPbu4n0bJBo=
+
+Name: images/cheatsheet_composite_running.png
+SHA-256-Digest: LlVsElGZc+jBGCMPayOuX7flpROEkjAGDTsdLk5bijg=
+
+Name: topics_Tasks.xml
+SHA-256-Digest: QO/Q7yFdmx1n3tw5imSI11q4XU5MX/q0JLrCwMqYCKU=
+
+Name: images/show_whitespace_chars.svg
+SHA-256-Digest: RS9gnWS5+k+ai5TttaKLgsnDN+YsQBCeojlf97gYZAk=
+
+Name: images/drop_stack.svg
+SHA-256-Digest: x3im77ehyZhHAmV4s5GvGeEffsOBRjctLoZrKKwsoqQ=
+
+Name: reference/ref-keybindings.htm
+SHA-256-Digest: LDL2Dew/Cy3uU8Q6uSXbzHFj5gFoEMqhHLgbsoZoIRw=
+
+Name: about.html
+SHA-256-Digest: 7mbS+ztMDS7S5/aYvJ7U49bPd/pcr0CtAylhJdsaxfA=
+
+Name: tasks/tasks-100d1b.htm
+SHA-256-Digest: XmJ/A6z0hI7EPRhgC9yxMWegJlbFXjOUY7w7gkWTKO0=
+
+Name: tasks/tasks-9n.htm
+SHA-256-Digest: kHi2X8FNDmK4suqLXpC12Lgom22Hdz1LJIiGjlT/K8Y=
+
+Name: tasks/tasks-ant-classpath.htm
+SHA-256-Digest: jgFivqsPjyHVYjG77QXHj4wHXqpRitfTBpWyN85D6oM=
+
+Name: tasks/welcome.htm
+SHA-256-Digest: bSl2VNpTf2jmYwNCB/e5ZrfV9BY31fHaa4sgRwRB300=
+
+Name: tasks/tasks-1h.htm
+SHA-256-Digest: WDGLfQvsGRdJxv61ZsIsjAvilqr2BQpVX9G5eCHReY0=
+
+Name: images/cprj_obj.svg
+SHA-256-Digest: h0zxwzN6D8dY6EG3mwydsRcCdmq5sFysRcjFcRwpVb8=
+
+Name: tips/images/last_edit_pos.svg
+SHA-256-Digest: xUlANK68uv4zbOsGskPAZT6vo0CG9q5PP/bdi9WL11A=
+
+Name: gettingStarted/qs-82_create.htm
+SHA-256-Digest: RnMcNC4Rhei9sDyJhqLKPDBxoiKsTVf2d7TVJ8fwLJw=
+
+Name: gettingStarted/qs-85_ant_configs.htm
+SHA-256-Digest: f+u4LOoienAcMhBxe9S9g1OrilUk3B3qiaG/9VHzRg4=
+
+Name: gettingStarted/qs-81_basics.htm
+SHA-256-Digest: tTdylyYBseHBPTp4n5yyxtrW/0FUZP7qJ1gv9MlyX7s=
+
+Name: images/merged_ov.svg
+SHA-256-Digest: xUmMo7FKbRQk11J8OEahdHauXHpK30mjVosJhgI3zG4=
+
+Name: gettingStarted/qs-52.htm
+SHA-256-Digest: TanWZZdbP/Slaz1eluj/ZDnpyxoQLvGOivaLQkzlx2s=
+
+Name: reference/ref-large-file-associations.htm
+SHA-256-Digest: gMwy0A6E5B84hK4kaY6k7yj+vU7KUB+5KmJiZYz4oHM=
+
+Name: images/Image82_import3_project_fred.png
+SHA-256-Digest: 8WZylunUF6EqG2EtJCrFgZTu2/G6A1lLc3+Lg3NDYng=
+
+Name: images/task_obj.svg
+SHA-256-Digest: x3AT7AGXGOCt7jfWoUr3mUXRJQdJfBgCh4LxHnIeG3c=
+
+Name: reference/ref-35.htm
+SHA-256-Digest: 248tkPkdhPeROzqKgd1OcKe1WF6q758vFAm4ZKRxAs8=
+

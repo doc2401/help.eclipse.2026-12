@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="generator" content="Asciidoctor 2.0.23">
+<title>Property Pane Toolbar &amp; Context Menu</title>
+<style>
+P.Code {
+	display: block;
+	text-align: left;
+	text-indent: 0.00pt;
+	margin-top: 0.000000pt;
+	margin-bottom: 0.000000pt;
+	margin-right: 0.000000pt;
+	margin-left: 15pt;
+	font-size: 10.000000pt;
+	font-weight: normal;
+	font-style: normal;
+	color: #4444CC;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+	font-family: "Courier New", Courier, monospace;
+}
+H6.CaptionFigColumn {
+	display: block;
+	text-align: left;
+	text-indent: 0.000000pt;
+	margin-top: 3.000000pt;
+	margin-bottom: 11.000000pt;
+	margin-right: 0.000000pt;
+	margin-left: 0.000000pt;
+	font-size: 9.000000pt;
+	font-weight: normal;
+	font-style: Italic;
+	color: #000000;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+P.Note {
+	display: block;
+	text-align: left;
+	text-indent: 0pt;
+	margin-top: 19.500000pt;
+	margin-bottom: 19.500000pt;
+	margin-right: 0.000000pt;
+	margin-left: 30pt;
+	font-size: 11.000000pt;
+	font-weight: normal;
+	font-style: Italic;
+	color: #000000;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+EM.UILabel {
+	font-weight: Bold;
+	font-style: normal;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+}
+EM.CodeName {
+	font-weight: Bold;
+	font-style: normal;
+	text-decoration: none;
+	vertical-align: baseline;
+	text-transform: none;
+	font-family: "Courier New", Courier, monospace;
+}
+
+img { vertical-align: top; }
+
+body, html { border: 0px }
+
+
+/* following font face declarations need to be removed for DBCS */
+
+body, h1, h2, h3, h4, h5, h6, p, table, td, caption, th, ul, ol, dl, li, dd, dt {font-family: Arial, Helvetica, sans-serif; color: #000000}
+pre				{ font-family: "Courier New", Courier, monospace;}
+
+/* end font face declarations */
+
+/* following font size declarations should be OK for DBCS */
+
+body, h1, h2, h3, h4, h5, h6, p, table, td, caption, th, ul, ol, dl, li, dd, dt {font-size: 10pt; }
+pre				{ font-size: 10pt}
+
+/* end font size declarations */
+
+body	     { background: #FFFFFF; margin-bottom: 1em }
+h1           { font-size: 18pt; margin-top: 5; margin-bottom: 1 }	
+h2           { font-size: 14pt; margin-top: 25; margin-bottom: 3 }
+h3           { font-size: 11pt; margin-top: 20; margin-bottom: 3 }
+h4           { font-size: 10pt; margin-top: 20; margin-bottom: 3; font-style: italic }
+p            { margin-top: 10px; margin-bottom: 10px }
+pre          { margin-left: 6; font-size: 9pt; } // color: #4444CC 
+/*a:link	     { color: #0000FF }*/
+/*a:hover	     { color: #000080 }*/
+/*a:visited    { text-decoration: underline }*/
+ul	     { margin-top: 10px; margin-bottom: 10px; }
+li	     { margin-top: 5px; margin-bottom: 5px; } 
+li p	     { margin-top: 5px; margin-bottom: 5px; }
+ol	     { margin-top: 10px; margin-bottom: 10px; }
+dl	     { margin-top: 10px; margin-bottom: 10px; }
+dt	     { margin-top: 5px; margin-bottom: 5px; font-weight: bold; }
+dd	     { margin-top: 5px; margin-bottom: 5px; }
+strong	     { font-weight: bold}
+em	     { font-style: italic}
+var	     { font-style: italic}
+div.revision { border-left-style: solid; border-left-width: thin; 
+				   border-left-color: #7B68EE; padding-left:5 }
+th	     { font-weight: bold }
+
+a.command-link {
+}
+a.command-link img {
+	border-width: 0px;
+	border-style: none;
+	vertical-align: middle;
+}
+
+pre code {
+	display: block;
+	border: 1px solid gray;
+	margin: 1em;
+	padding: 1em;
+	background-color: #F3F3F3;
+}
+
+</style>
+</head>
+<body class="book">
+<div id="header">
+</div>
+<div id="content">
+<div class="sect1">
+<h2 id="_property_pane_toolbar_context_menu">Property Pane Toolbar &amp; Context Menu</h2>
+<div class="sectionbody">
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 10%;">
+<col style="width: 20%;">
+<col style="width: 70%;">
+</colgroup>
+<tbody>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Icon</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Command Name</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Description</strong></p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/events.png" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Show events</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Show the <a href="../features/event_handling.html">events</a> defined for the
+component. Expand a event category to see the individual events.
+Double-click on an event to generate a default event handler and switch
+to the <strong>Source</strong> view..</p>
+<p class="tableblock"><span class="image"><img src="images/property_pane_events.png" alt="image"></span></p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/goto_definition.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Goto Definition</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Switch to the <strong>Source</strong> view and place the cursor on the line where the
+selected control is instantiated.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/local_to_field.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Convert local to field</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Convert the currently selected components from local variables to fields.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/field_to_local.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Convert field to local</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Convert the currently selected components from fields to local variables.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/filter_advanced_properties.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Show advanced properties</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Show advanced properties in <em>italics</em>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/properties_default.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Restore default value</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Revert the selected property to its default value.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><span class="image"><img src="images/exposeProperty.gif" alt="image"></span></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Expose property&#8230;&#8203;</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Add a public or protected accessor for the selected property. Components
+exposed in <a href="../features/visual_inheritance.html">superclasses</a> or in
+<a href="../features/custom_composites.html">embedded panels</a> can be selected
+and edited by the user.</p>
+<p class="tableblock"><span class="image"><img src="images/expose_property.png" alt="image"></span></p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Use default category</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Restore the selected property to its default category.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Mark as preferred</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mark the selected property as preferred so that it shows up in <strong>bold</strong>.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Mark as normal</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mark the selected property as normal.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-left valign-top"></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Mark as advanced</strong></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock">Mark the selected property as advanced so that it shows up in <em>italics</em>.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</body>
+</html>

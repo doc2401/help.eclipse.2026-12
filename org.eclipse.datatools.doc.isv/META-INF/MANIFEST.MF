@@ -1,0 +1,156 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Build-Jdk-Spec: 21
+Bundle-ManifestVersion: 2
+Bundle-Name: DTP Documentation Plug-in
+Bundle-SymbolicName: org.eclipse.datatools.doc.isv; singleton:=true
+Bundle-Version: 1.16.0.202605081322
+Bundle-RequiredExecutionEnvironment: JavaSE-1.8
+Bundle-Vendor: Eclipse Data Tools Platform
+Require-Bundle: org.eclipse.help
+Automatic-Module-Name: org.eclipse.datatools.doc.isv
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-datatools/d
+ atatools.git;path="plugins/docs/org.eclipse.datatools.doc.isv";commitId
+ =46532a2d4c20aad73af16d03b5fbeee3e1d20e11
+
+Name: projects/dtp/dtp/en/source/c_context_provider_delegate.html
+SHA-256-Digest: l3SA7bswRirTRIKHPYxImy5tme+YxNAWnwJYqyOs6yA=
+
+Name: projects/dtp/dtp/en/images/Thumbs.db
+SHA-256-Digest: 3DKpT8uz7SZ1lwl79AXshAAtRom+pDhuyxYcIr/LEE8=
+
+Name: plugin.xml
+SHA-256-Digest: d+wY792ytFsST8ZsAltvaZleXkuPr9FD4R31hGrq4c0=
+
+Name: projects/dtp/dtp/en/source/c_documentation_team_responsibilities.h
+ tml
+SHA-256-Digest: peG4iavgmZigWBCYEJAOULX9My1qS+DnkfH7tKD1g+Q=
+
+Name: projects/dtp/dtp/en/source/c_eclipse_context_xml_files_extension.h
+ tml
+SHA-256-Digest: ZLXlr2kz0bAdn6JN5wRAT8v1M6mESwEZoQMd0M+OGcM=
+
+Name: projects/dtp/dtp/en/source/c_introduction_to_csh.html
+SHA-256-Digest: nCKo8pZr2F1crkPEOufpPl8yv8v59PgGdqsFOv3XIw0=
+
+Name: projects/dtp/dtp/en/source/c_related_topics_associated_with_help_c
+ ontexts.html
+SHA-256-Digest: wtykl9u9IYgitHTra2UEDt3lO6NiwuXkdWkXOEnOyVQ=
+
+Name: projects/dtp/dtp/en/source/c_overview_of_dtp_help_helper_plugin.ht
+ ml
+SHA-256-Digest: r0Y/5Tda3+7NYGEW7BXHKmeM3K2QqiYtsWs2IJavHBA=
+
+Name: projects/dtp/dtp/en/source/c_plugin_spy.html
+SHA-256-Digest: zDLcC0HYAmbL7VfAZnqRa/j2BYEM1O+r05bP+FEp/Xg=
+
+Name: projects/dtp/dtp/en/images/dtp_cs_content.jpg
+SHA-256-Digest: lWUsjhazU6YWE93DPUHQho1nQSpi+wXjgkyt9J14z2g=
+
+Name: projects/dtp/dtp/en/source/c_dynamic_csh.html
+SHA-256-Digest: AzF9RkPgOYwNJ2dCFM2Yt8NrlYUzJ9Yy4GH+LOHkcwQ=
+
+Name: projects/dtp/dtp/en/source/c_help_search_expressions.html
+SHA-256-Digest: osrE0tmMfVeLSMZn8aIXzgnAtWlo6TAI9lReYKoQ6p8=
+
+Name: projects/dtp/dtp/en/images/dtp_csh_runtime_interaction.jpg
+SHA-256-Digest: vuPZHi9MymnYqrm0ce1Jt8p4NNydFooBoOoehfDbNuY=
+
+Name: projects/dtp/dtp/en/source/c_test_procedures.html
+SHA-256-Digest: n/kK06W0Y3aiY1gc8PPR9CAX9pkVrKt3NzadDpjCQA4=
+
+Name: projects/dtp/dtp/en/source/c_helpkey_properties_file_names.html
+SHA-256-Digest: jcwGn9oXs+LLeAVRgfJBIhYiBfNNtCUgqEF2IoJkTc8=
+
+Name: projects/dtp/dtp/en/source/c_dialog_implementation_example.html
+SHA-256-Digest: f43ZgY13+yqrI79kz0YjU3mnrguGgjVq28q26HHrOhM=
+
+Name: projects/dtp/dtp/en/source/c_test_dynamic_context-sensitive_help.h
+ tml
+SHA-256-Digest: q5rKrGWqFlEaV43RVmGbxZoG5qMczIMmSK95ldaQ6tY=
+
+Name: about.html
+SHA-256-Digest: Dv5NbrV590iFepPFp4HDAA9w8zkHSynRW5FCE+FLHVM=
+
+Name: projects/dtp/dtp/en/source/c_csh_ua_plugins.html
+SHA-256-Digest: mE8EFk8YhHrgFjwcQK00968PRg/HLBHqVcBIuv2bACs=
+
+Name: projects/dtp/dtp/en/source/c_development_team_responsibilities.htm
+ l
+SHA-256-Digest: Fx8gtw+qMRbHLxR4pjsakunT3svJTWpjXFt0lk+14aY=
+
+Name: projects/dtp/dtp/en/source/c_dtp_help_helper.html
+SHA-256-Digest: QVcOISlMq4eoB4FsKk67hcvqYrwDLw3qmm9O2/SCaW0=
+
+Name: projects/dtp/dtp/en/source/c_helpkey_properties_files_extension.ht
+ ml
+SHA-256-Digest: wwYUD4sxXyL110e0oq7GSE00WyX3cjFW+03xeB1RQjU=
+
+Name: projects/dtp/dtp/en/source/c_csh_plugins_with_dita.html
+SHA-256-Digest: ppqindafg7LhucH3qpbYs4xJFij+/ZD0iM4+aMIXxQE=
+
+Name: projects/dtp/dtp/en/source/c_debug_mode.html
+SHA-256-Digest: 2eSKQLPQbaCA1teQCHNXJqO1fUNmc/19d1/LbskmLhA=
+
+Name: META-INF/maven/org.eclipse.datatools.plugins/org.eclipse.datatools
+ .doc.isv/pom.xml
+SHA-256-Digest: LfF6RpIHibfWPBYDVIUMPC6Ct1gJuwNSYoD/CJ4X3dg=
+
+Name: projects/dtp/dtp/en/source/c_help_context_ids.html
+SHA-256-Digest: LJ8K4QBefx1B2v2yCOnBY5/rd4A6HLDTSM9GPDx/yfE=
+
+Name: projects/dtp/dtp/en/source/c_helpkey_constants_interface_class.htm
+ l
+SHA-256-Digest: wEW9i6P3PmxzCZAcmqk5SUK5cQD6trBawn3gcB475lg=
+
+Name: META-INF/maven/org.eclipse.datatools.plugins/org.eclipse.datatools
+ .doc.isv/pom.properties
+SHA-256-Digest: g7vvvH0m0x1/BgLkCCACQmYdv+YCWzaVJ+lWKNAzCcg=
+
+Name: projects/dtp/dtp/en/source/c_team_responsibilities_and_collaborati
+ on.html
+SHA-256-Digest: IZONuz5yeQN/8WLEsGR8FkZZLt7fmXA+GCLoaN7A0RI=
+
+Name: projects/dtp/dtp/en/source/c_csh_plugin_ids.html
+SHA-256-Digest: ksMG8MpZRL6QhtgmQTCeyh6Wx2Iztr2LFMLP3pLtewE=
+
+Name: projects/dtp/dtp/en/source/c_context_specific_help_content.html
+SHA-256-Digest: o//koVHTYPr3lx8wlXInW4hJ062WF0IZC3r42VyTq84=
+
+Name: projects/dtp/dtp/en/source/c_static_vs_dynamic_help_contexts.html
+SHA-256-Digest: Uco8uOUc4hL827DwNKV+C7alQ+8RmAg6JmgsMAhE0Hc=
+
+Name: projects/dtp/dtp/en/source/c_view_implementation_example.html
+SHA-256-Digest: KQt5/p4qyQqmPyEbat/9f9Mo3LQa2H87cOHCEDurip0=
+
+Name: toc.xml
+SHA-256-Digest: ATvh36R8YNkCw4nImeF1OUjMaGtyU36fC9lffN/b/wM=
+
+Name: projects/dtp/dtp/en/source/c_help_keys.html
+SHA-256-Digest: GGHIJt0kV/RtfYA3uuIOtfsF/xGGNi9QC7HXe41ZLA4=
+
+Name: projects/dtp/dtp/en/source/c_helpkey_properties_files.html
+SHA-256-Digest: 5LXBwvM3NNAeiRpy9icTf9YQQl0EZVQFcGC5bxDhBFA=
+
+Name: projects/dtp/dtp/en/source/c_documentation_team_workflow.html
+SHA-256-Digest: zov87bv0uAb0LBdmILdXsrIw/s7QDVTj6/u7TEQEdsE=
+
+Name: projects/dtp/dtp/en/source/c_test_objectives.html
+SHA-256-Digest: QC2JUVjywO2LGvEIT0MIviXF8lLwCfJ+j0PTDwNgfys=
+
+Name: projects/dtp/dtp/en/source/c_ui_plugins_associated_with_help_conte
+ xts.html
+SHA-256-Digest: 44/G8R2puHK7WkofIixjHG8M0vSLmgycCHTapEFKDJM=
+
+Name: projects/dtp/dtp/en/source/c_csh_ui_implementation.html
+SHA-256-Digest: 5EztT0kehSMEDeSY8vsAFTncAp/4gPOdqD71ZUnY1ZI=
+
+Name: projects/dtp/dtp/en/source/c_help_context_abstraction.html
+SHA-256-Digest: PP1j9F8PIxIQfPeTN2zsRugewgYz6RrDphL+wNT0G7U=
+
+Name: projects/dtp/dtp/en/images/dtp_csh_abstraction_layer.jpg
+SHA-256-Digest: w/T7UwlCd2Dtj3ZJ754pxWT+uBQ0E+rMNhY4Yjk+9r8=
+
+Name: dtp_help_helper_doc.xml
+SHA-256-Digest: 1o/osP8ULtEP559DHtOQZBTA9nU58xBH8G0Khx3+bUw=
+

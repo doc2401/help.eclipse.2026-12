@@ -1,0 +1,2616 @@
+Manifest-Version: 1.0
+Created-By: Maven Archiver 3.6.6
+Build-Jdk-Spec: 25
+Bundle-ManifestVersion: 2
+Bundle-Name: %Plugin.name
+Bundle-SymbolicName: org.eclipse.gef.doc.isv; singleton:=true
+Bundle-Version: 3.13.1500.202609012013
+Bundle-Vendor: %Plugin.providerName
+Bundle-Localization: plugin
+Require-Bundle: org.eclipse.core.runtime;bundle-version="[3.2.0,4.0.0)";
+ resolution:=optional,org.eclipse.jface;bundle-version="[3.2.0,4.0.0)";r
+ esolution:=optional,org.eclipse.ui.views;bundle-version="[3.2.0,4.0.0)"
+ ;resolution:=optional,org.eclipse.ui.workbench;bundle-version="[3.2.0,4
+ .0.0)";resolution:=optional,org.eclipse.draw2d;bundle-version="[3.16.0,
+ 4.0.0)";resolution:=optional,org.eclipse.platform.doc.isv;bundle-versio
+ n="[3.2.0,5.0.0)";resolution:=optional
+Bundle-ActivationPolicy: lazy
+Eclipse-SourceReferences: scm:git:https://github.com/eclipse-gef/gef-cla
+ ssic.git;path="org.eclipse.gef.doc.isv";commitId=a3e0737368723a497ce8b6
+ a7d00cb54503f0da8d
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSansMono-Bold.woff
+SHA-256-Digest: yDxZb63GyU4sF7Vu5fiteQ3ZMiaFPoz3osPSUuAfMkU=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/SelectionSynchron
+ izer.html
+SHA-256-Digest: 5sthGBxI6Jcy09Q+AF7BNIafpsxpBMMul+AKJJlqn1U=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/MatchHeightActi
+ on.html
+SHA-256-Digest: kNoAv+FYyaY5o8F+xv80T/IYWGy/zSb+6d6BzjNDjjI=
+
+Name: reference/api/org/eclipse/gef/EditPartFactory.html
+SHA-256-Digest: /+sjb880X0CknJ6wHvNT3XtcXSSYG2V67kzX2cvdV+g=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/TreeViewer.html
+SHA-256-Digest: taxJaE67jTA2kFwCc446grXanSQYc/KTcJpVixPkN6s=
+
+Name: reference/api/org/eclipse/gef/ui/actions/PrintAction.html
+SHA-256-Digest: uv8FD20aZbjja+E50UZCXFCf/f9ETOQiUjTBgHVZo78=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/FreeformGraphica
+ lRootEditPart.html
+SHA-256-Digest: kO4D+PY2yeJQinXnhvHh3QVSz2PuEhj17lyM4look6A=
+
+Name: reference/api/org/eclipse/gef/ui/parts/GraphicalEditorWithFlyoutPa
+ lette.html
+SHA-256-Digest: BDqoZeNf8TT2UjwI+cCuGEbPYflLIpPjSW4V2QbflWU=
+
+Name: reference/api/org/eclipse/gef/requests/AlignmentRequest.html
+SHA-256-Digest: QDFWGYBCcrv7UhdlMmllWBY/dm9Wenkr93mqe0QD2UM=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/PaletteSeparato
+ rFactory.html
+SHA-256-Digest: CnYYs8d/T6+YCqoiYp9WwSdnTcI+f4tviha9qW4p0Lk=
+
+Name: reference/api/org/eclipse/gef/ui/parts/ScrollingGraphicalViewer.ht
+ ml
+SHA-256-Digest: wSxKGq6vbmgIk+V8ZOeVqW8wQyXoQCoEwBqcy/g9wv0=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/FlyoutPaletteCo
+ mposite.html
+SHA-256-Digest: p9hhSEHyIq+Es7zjpiNJj6l9HRn/FWfPYDA2J6YZp1Q=
+
+Name: reference/api/org/eclipse/gef/ui/views/palette/PaletteViewerPage.h
+ tml
+SHA-256-Digest: k6nupRKn6SvcuXjsSkFLDDC7B2iPRrzcXMG5fpiEZ+I=
+
+Name: reference/api/org/eclipse/gef/dnd/TemplateTransferDropTargetListen
+ er.html
+SHA-256-Digest: +Nw89IJ6HZ2JpoQKH3AA+xH5/sxUuWTD2MH7OibYeHY=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/PaletteSeparator.h
+ tml
+SHA-256-Digest: k8LS4qbmRogVruJlOcCnvvLTmfpez6/Sz+K0sUI0IXc=
+
+Name: reference/api/org/eclipse/gef/EditPartListener.Stub.html
+SHA-256-Digest: D2gbSEBl5EBX7hZYbqGndUGRhZfKMAtUVfB1WTpOUR8=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/CreateRequest.htm
+ l
+SHA-256-Digest: 59bqxqHufqvxe9pXN3UBx7V0kqbghPfmOhaisRygfFE=
+
+Name: reference/api/org/eclipse/gef/tools/package-tree.html
+SHA-256-Digest: C521nn16UFpuRKMTTbK+XkzQI/X5MDqaGkIMn9VVClY=
+
+Name: reference/api/org/eclipse/gef/ui/properties/UndoablePropertySheetP
+ age.html
+SHA-256-Digest: LrZaM5HBRXmiksYeX+qTcsrTx4vcdxMDM90THitIgj8=
+
+Name: reference/api/org/eclipse/gef/editpolicies/ResizableEditPolicy.htm
+ l
+SHA-256-Digest: e4u3v+oIhf5jmwbASPXfmwZIZ6nmplRCM7eNxyosAjI=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSans-Oblique.woff2
+SHA-256-Digest: rT7vXMALybhnPlb7PtqBZtJ9hSMqOnw5ytvJoSAYAt4=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/UpdateAction.ht
+ ml
+SHA-256-Digest: 3pkXFRdoAzWy9nJAOq9qoHDN6FVA57+cWFLRPfKxRUY=
+
+Name: reference/api/index-files/index-12.html
+SHA-256-Digest: DQ8NWG1UYlSzB6BA67XDXpfvuQXWAwpFtEKD4EiB9EE=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/BendpointCreationH
+ andle.html
+SHA-256-Digest: f5h3kr0QYahy3bxdHC49yeZuzEt2BGaCb53084M90Kw=
+
+Name: guide/images/important.gif
+SHA-256-Digest: f6a8WQX43qUvF5xT5WQhumkjeyERN0rsn5J7E6OHXZ8=
+
+Name: reference/api/org/eclipse/gef/DefaultEditDomain.html
+SHA-256-Digest: zUrbzY+CMr7g0CcjyjgwUhKnSEETpJPPpdj+DaLmF14=
+
+Name: guide/images/interactbend.gif
+SHA-256-Digest: Au48osKiyplf8vR1YO1larpl0w2713FbEoBYW2DjkkE=
+
+Name: reference/api/org/eclipse/gef/commands/class-use/CommandStackEvent
+ .html
+SHA-256-Digest: D82qqYcQlLJM+larVixM9y+GrMF6btnW2sGfXbemyLo=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/PaletteSettings
+ Dialog.html
+SHA-256-Digest: iNBaROH7FN9qZRLCoXU5ZAZRBEM9+yJrwUrXlgM+GrY=
+
+Name: reference/api/org/eclipse/gef/tools/AbstractTool.html
+SHA-256-Digest: Gyf2DbIOvEOpWn3YJjMFYhCPvUvOH46u7SgTU+zPt64=
+
+Name: reference/api/org/eclipse/gef/AutoexposeHelper.Search.html
+SHA-256-Digest: cHLQ9PBBCddc73BoDLxAKGhRNCaIl+ee8qLsNOMcw/I=
+
+Name: reference/api/org/eclipse/gef/class-use/DragTracker.html
+SHA-256-Digest: hZe5ZQeRiAhgxSbZyPwSLnwan52puiVFC7lWrXLvDHw=
+
+Name: reference/api/org/eclipse/gef/editparts/ViewportMouseWheelHelper.h
+ tml
+SHA-256-Digest: tsNjK0oRZVeF0bFd3vntTPEH3dwaexTOZxObwxcnxMw=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/CustomizeAction
+ .html
+SHA-256-Digest: HI7kn9oK5+SnYjBI/13ACLRdoTGPpDDKXubJMs5s9oU=
+
+Name: reference/api/org/eclipse/gef/RootEditPart.html
+SHA-256-Digest: gtevuNqBmpsRCIWYk0//zxxsPqjHhmd8fwUJI+6ma5U=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/AlignmentRequest.
+ html
+SHA-256-Digest: aHyX9VVDcZEGR2GDwRGG40EJNUZsJEGFGzyKRqJgvUw=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/ViewportExposeHe
+ lper.html
+SHA-256-Digest: qGA+DR/wLC5FT+eugb63Z/AQHyI7rd9t27RODbLPvsQ=
+
+Name: reference/api/org/eclipse/gef/palette/PaletteStack.html
+SHA-256-Digest: 7P9NKyTHLQoU/loRFq3+vsHeFZd2Ri8qqyq17jeK/nM=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/PaletteMessages
+ .html
+SHA-256-Digest: pLggLeAhJPqf09b4RK0/i7h3k/1I9NF9z1+3AgMgek4=
+
+Name: reference/api/org/eclipse/gef/handles/ConnectionEndpointHandle.htm
+ l
+SHA-256-Digest: gD4+ycvmMFfa2XLClxmYSd7mMc8CWKgRChak5gt3kUM=
+
+Name: reference/api/org/eclipse/gef/ui/parts/GraphicalEditorWithFlyoutPa
+ lette.CustomPalettePage.html
+SHA-256-Digest: pctnYlZsAGK/wlWERW/O04GexiE2294imWgt6lcoXfk=
+
+Name: reference/api/index-files/index-24.html
+SHA-256-Digest: 4VITAHbne+rrm3ETAFe6PHIVZFEnd3/k2u9LUDn/WPs=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSans-Bold.woff
+SHA-256-Digest: EBeD4cUtQyzzgyOxIWklfq/ahdxdjkIf73EVyuHWC/U=
+
+Name: reference/api/org/eclipse/gef/editparts/LayerManager.html
+SHA-256-Digest: SsiAj/W1MPIc3nZjG6mfV7PCqyV1dmzTojO4ZSS7ap8=
+
+Name: reference/api/org/eclipse/gef/class-use/SharedImages.html
+SHA-256-Digest: Xz+Qajv9KHeMEFeX2K2+FT5v6H2k5rBo58OW5ErPRDU=
+
+Name: reference/api/org/eclipse/gef/class-use/GEFPlugin.html
+SHA-256-Digest: sFCOYdJquM2rFfijRqTHSkhyBML0ptEMWPMZouaJ3I4=
+
+Name: reference/api/org/eclipse/gef/ui/rulers/package-tree.html
+SHA-256-Digest: XKDH8oqNHEti0ZCgNGoSbMYdIJZ9g3wGJfouiENAWwg=
+
+Name: reference/api/org/eclipse/gef/class-use/RequestConstants.html
+SHA-256-Digest: gE+rT9d503zYowyvZf2q3VDwgbvNZ+4c6j1Apmv87GA=
+
+Name: reference/api/org/eclipse/gef/ui/actions/DeleteAction.html
+SHA-256-Digest: McJYBVcisQsUUwGKF5/W6kY036dyCm/F3sW4rj3Ejok=
+
+Name: reference/api/org/eclipse/gef/commands/CommandStackEventListener.h
+ tml
+SHA-256-Digest: s97oV8gvhl/ra1tuI9g07UMztLnsnLtI2WV8NZebtus=
+
+Name: reference/api/org/eclipse/gef/dnd/DelegatingDropAdapter.html
+SHA-256-Digest: Wo2d9vwByKGwGWuA51XhwwI0+Z9klbHrKeeQldiW/pg=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/ZoomOutAction.h
+ tml
+SHA-256-Digest: PTOme7MeLlzvOO98h1ai1vu2FAUVRyY2fep2MYo4IoM=
+
+Name: reference/api/index-files/index-3.html
+SHA-256-Digest: 16WulNRZGuTjpdKnUtMiiFGwq6rlF99E4mXHHOHj5Kg=
+
+Name: reference/api/org/eclipse/gef/requests/package-tree.html
+SHA-256-Digest: KYTDLFOFwOYC96VicRdXJbdu8fT2/NM1e6tcMYfM0BM=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSans-BoldOblique.woff
+SHA-256-Digest: dBPxTPn+tLxSd+VXXwkKLnqoFld2KhoTMB1UE+MPU3s=
+
+Name: guide/images/interactbendindex.gif
+SHA-256-Digest: pLPgWOCRKGe9pYEdBaPRoLZrpJCmVw8uj/iMVWjKX1E=
+
+Name: reference/api/org/eclipse/gef/ui/actions/RedoRetargetAction.html
+SHA-256-Digest: xBkPlgL9vCoKiSoW2jqhLzAKA7dCYUeZjKJLm3SZ3dA=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/ContainerEdit
+ Policy.html
+SHA-256-Digest: tiHGMR+qhSJJN1tjQ3BWBSZ5w1IKGbhFmdCMHX7Numo=
+
+Name: reference/api/org/eclipse/gef/ui/palette/FlyoutPaletteComposite.Fl
+ youtPreferences.html
+SHA-256-Digest: rrBmYSwPxK+LMCawSXn7DfW5qara+Fxef6MC434TNPo=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/BendpointMoveHandl
+ e.html
+SHA-256-Digest: t1TGUju6Xiwcdqi6hi18I3D959hIzqXcMw2404BBd1I=
+
+Name: reference/api/org/eclipse/gef/palette/SelectionToolEntry.html
+SHA-256-Digest: 394cy/2onENcWQP9ZmX+dClkz4GXjgMY9tknLYc0QA0=
+
+Name: reference/api/org/eclipse/gef/palette/package-tree.html
+SHA-256-Digest: iJCiFBvdEn6axb+839Om+cHy0TLwHgNMxYq8LDv0DWg=
+
+Name: reference/api/org/eclipse/gef/doc-files/mvc-generic.gif
+SHA-256-Digest: VP4KURota6S0kXzT/W0B/VKDDZzfKv1PgGuXCN2znfQ=
+
+Name: reference/api/org/eclipse/gef/print/package-tree.html
+SHA-256-Digest: z/zhRcQu4pcpSKDxBO/CtX1rcBrY5Q8QkhGe6zhAUbQ=
+
+Name: reference/api/org/eclipse/gef/requests/SimpleFactory.html
+SHA-256-Digest: OaffYWOKTg2kTD/X7YfpooljaaSzALzgEf5/d/QOpqc=
+
+Name: reference/api/org/eclipse/gef/dnd/class-use/TemplateTransfer.html
+SHA-256-Digest: wsPBmn7XNb0Qk7FXXhqhfErmspzXAr6RdRdeECyIelo=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/DeselectAllTracker.h
+ tml
+SHA-256-Digest: BBpyBdsDXd0u97OtEbO76Jglku0xsgoUnrX6I/VVpNg=
+
+Name: reference/api/org/eclipse/gef/dnd/class-use/SimpleObjectTransfer.h
+ tml
+SHA-256-Digest: SHfY/H4UH00F33BFVC7Vjc3lNfESYn2CtRtbumHqxYU=
+
+Name: reference/api/org/eclipse/gef/ui/palette/PaletteContextMenuProvide
+ r.html
+SHA-256-Digest: yE4S1BXuxAjVjL9LUJ/QtGkSgQDyN6BQYWgzyg6AKbM=
+
+Name: reference/api/org/eclipse/gef/ui/actions/MatchWidthRetargetAction.
+ html
+SHA-256-Digest: qvFt5oWZTUgKO+/qMNgh845C+yn13AB4bxnjmpxSKEg=
+
+Name: reference/api/org/eclipse/gef/class-use/RootEditPart.html
+SHA-256-Digest: IeThGe8m4aE0zfzyqJd0u2VdEFLW7SHZRn9kgg/A9qE=
+
+Name: reference/api/org/eclipse/gef/ui/palette/PaletteViewer.html
+SHA-256-Digest: j0YyEKul/btdBL4pp3ZqtI9LE47yJSkBU43IJK1oxKM=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/AbstractConnectionCr
+ eationTool.html
+SHA-256-Digest: 5UFm0qbPDXW21VZ17qpKpZ3hSzVr+8y47TE9UrK4i1g=
+
+Name: reference/api/org/eclipse/gef/class-use/SharedCursors.html
+SHA-256-Digest: JTXYMpWQhPctao2oEVPouEvpF97kJjGB7ZJzHoMsIN8=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/DeleteAction.ht
+ ml
+SHA-256-Digest: KEzkGS0NNJzt1NtPz3MeWUPk/DAFnIeoFdcVqTZ5PxU=
+
+Name: reference/api/org/eclipse/gef/dnd/class-use/AbstractTransferDropTa
+ rgetListener.html
+SHA-256-Digest: qdQvrF7f2wtr2uMBUZrpayAQhhf1KPOJZac4U7gVYp4=
+
+Name: reference/api/resource-files/fonts/dejavu.css
+SHA-256-Digest: zn4K/WXRLSxUnKoeLyRnZjeaTNo+s+wbOnPxlXtJ+WI=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/NonResizableHandle
+ .html
+SHA-256-Digest: vh0jnc/D+h7PRAO2M1sxn6ss6zZY4tlKaHloX9M5nRU=
+
+Name: reference/api/org/eclipse/gef/commands/class-use/CommandStack.html
+SHA-256-Digest: WvXzHgKZmFuDWjxeCdvf0zO+VJF0LWMSVw7p+IO6+9o=
+
+Name: reference/api/org/eclipse/gef/dnd/TransferDropTargetListener.html
+SHA-256-Digest: SgVHqxuo9XWH7DrZOacxXg5fJkX6iVIydgiR7JjJjhc=
+
+Name: reference/api/org/eclipse/gef/ui/actions/GEFActionConstants.html
+SHA-256-Digest: NPXIFanJE5gtrMRa5f7vBXltmO/B/zZHUu0DYyZJQXc=
+
+Name: reference/api/org/eclipse/gef/commands/class-use/ForwardUndoCompou
+ ndCommand.html
+SHA-256-Digest: OmhLwXdETLb1TSzfi3G7DYJM70CP2Ka7l1r6fm0SLDs=
+
+Name: reference/api/org/eclipse/gef/ContextMenuProvider.html
+SHA-256-Digest: KaFYXbIQDuJTFh/OnpZLRFnCYiVpnAToPsr46Tj1sS4=
+
+Name: reference/api/index-files/index-21.html
+SHA-256-Digest: 8WZ1a0RmlOptOIg/wQVscfmSj4cEmGXx3m951St2B4A=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/DirectEditPol
+ icy.html
+SHA-256-Digest: gFPMc1brYSTRUfu8DJEcE2FPZ8QbirTSUXYTr09ZL9E=
+
+Name: reference/api/org/eclipse/gef/SelectionManager.html
+SHA-256-Digest: fCo7pmhXYpHrLGy00UWOmbq3L+AQnOTUxqFdXw6YngY=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSansMono.woff
+SHA-256-Digest: S2iv8Boa1vdUcJXWmz26irX7R/8fDjSO4y/6RfooNlw=
+
+Name: reference/api/resource-files/jquery-ui.min.css
+SHA-256-Digest: qwHx5dlR+c+l/thNNwBLowck0L783h1rb87fcEGTYkQ=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/GraphicalViewerKe
+ yHandler.html
+SHA-256-Digest: IOh6ivP1BPVJc9qqsRuYknHOYqNdIolMYfqcDaVdHTI=
+
+Name: reference/api/index-files/index-20.html
+SHA-256-Digest: KxoZJZj/Ni4bvS+cKlbaGMOukaU/yIJffB6pAZPeCfc=
+
+Name: reference/api/org/eclipse/gef/ui/properties/class-use/SetPropertyV
+ alueCommand.html
+SHA-256-Digest: cFl18N1o7E4CxJKJllYiHiw8mcVzAJ1h08CpHmYd3ls=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/FeedbackHelpe
+ r.html
+SHA-256-Digest: ew99R/aqaMFrP3ilWGu+3qApSWW8WZmyH8Ape8286qQ=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/ScalableRootEdit
+ Part.html
+SHA-256-Digest: 658nw56MRwIaHgX9h4ucRfqlU2/u0DIHwc/NKv42Jew=
+
+Name: reference/api/org/eclipse/gef/ui/views/palette/PaletteView.html
+SHA-256-Digest: 3ANOJX50tMiN630VyCv1oAtV6UqbpTTkaw4jQ6mAQUg=
+
+Name: reference/api/org/eclipse/gef/class-use/EditDomain.html
+SHA-256-Digest: rsrwScZUxO7U/LQBezIgLSOCAF9VEqDqnmsvcUIExsY=
+
+Name: reference/api/org/eclipse/gef/class-use/EditPart.html
+SHA-256-Digest: NfxjoVlcWSvrXQLcQjQWFXEL9aAWPfGPu8x3LNLPuaY=
+
+Name: reference/api/org/eclipse/gef/class-use/MouseWheelHandler.html
+SHA-256-Digest: IFpZ/slhRpRvjaeiaXM/zufjEJvFNEsyAQ1c9OPbrSA=
+
+Name: reference/api/org/eclipse/gef/class-use/SharedMessages.html
+SHA-256-Digest: Uc+uQTWDV3lOZ6QIPjUH4WaxNnm+/gfWkv69FxL5wbk=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/FlyoutPaletteCo
+ mposite.FlyoutPreferences.html
+SHA-256-Digest: RgqdgPt6hgNGGtA1CwN1pGk0hpenysm7WS9LYDl00kM=
+
+Name: reference/api/org/eclipse/gef/ui/palette/CustomizeAction.html
+SHA-256-Digest: kADJKAKWTGyBL8Wh9nX0BhuW7PIcKCPu2N7R7ntGXpQ=
+
+Name: reference/api/org/eclipse/gef/commands/class-use/UnexecutableComma
+ nd.html
+SHA-256-Digest: XFLhX8zg2ZmmSE/T05p8Juy5bCneOZOjj8prcmOzbLI=
+
+Name: reference/api/org/eclipse/gef/tools/TargetingTool.html
+SHA-256-Digest: fo5xDShGVVH5uPXIt93LJlY1b0yW46uwQ9PpL4ECzs4=
+
+Name: reference/api/org/eclipse/gef/doc-files/dblack.gif
+SHA-256-Digest: KplQ3w3Ax7mIpNeTL9EWg7SPOqu+qtROeZjTcnX/x2s=
+
+Name: reference/api/legal/jquery.md
+SHA-256-Digest: to9FTCvViVnIYtlL8PFsP3ii1Tc4jKBg01Q0TbgO5pU=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/PaletteViewerPr
+ eferences.html
+SHA-256-Digest: 3DjYFDRKk4QlJ3LHqwMgjw0DzWdXS4i5/kzpToq0ByM=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/ConstrainedLa
+ youtEditPolicy.html
+SHA-256-Digest: N/CRBiK3K3UmpIefyCpknJ3ovj+ZTg+aIhIb7AC/tHo=
+
+Name: reference/api/org/eclipse/gef/dnd/class-use/TemplateTransferDropTa
+ rgetListener.html
+SHA-256-Digest: grCrz/+J3pieGEqvXQCF7LU5u4yOXhiLbynDxUo394s=
+
+Name: reference/api/org/eclipse/gef/tools/ConnectionDragCreationTool.htm
+ l
+SHA-256-Digest: rDPc6Xz5Be6vEKCCs/37CwQW/cNiZlBo9Hf3UYKmSz0=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/MoveHandle.html
+SHA-256-Digest: Gom4AfG26VA9KAqh2y6sNS58ju4yoyq9gqHX2knvAu0=
+
+Name: reference/api/org/eclipse/gef/EditPart.html
+SHA-256-Digest: 0xdR5FUadCYJtfNGBRxPoRjYUtCN0abedgPNfTYiAOM=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/StackAction.htm
+ l
+SHA-256-Digest: 7SLI02pwLLwgF95kYtpkuDrtlIxpDLJF33CqxbV/YsQ=
+
+Name: reference/api/resource-files/copy.svg
+SHA-256-Digest: dmII0vi9oV/vXH3odaIYkkQcbarsfcUJjgnazPGX+to=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/SelectionAction
+ .html
+SHA-256-Digest: XMYxofBFdbMeLl7+uT6RYBcvrIUEm7RSIHSLkgHUPEo=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/AbstractTreeC
+ ontainerEditPolicy.html
+SHA-256-Digest: vL5PR1GfBv2R5nGS5Ljh9OM4xRKDa4tjg9ShT9cSEFc=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/RedoAction.html
+SHA-256-Digest: bHNwFxjIpR5cDish4MtimgNkz5vgcL6U9xvBfMzzi9U=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/PaletteEntryFac
+ tory.html
+SHA-256-Digest: brdIwgWI7Ql/Ovt4iUquhF042U0oKdkdEy2VJYruEKE=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/AbstractHandle.htm
+ l
+SHA-256-Digest: s17+xqv+xmMCRfq25BId95b2dDr9U1wjpdm572tTbgQ=
+
+Name: reference/api/resource-files/left.svg
+SHA-256-Digest: tVhaoqEXcWi6/kc4Gtww7x4jce8fCl9HuWaoXsp8KbA=
+
+Name: reference/api/org/eclipse/gef/doc-files/complexcommand.gif
+SHA-256-Digest: HMoe50EtUUbUNUDMOvMjrvdFhxc16Ahmkf6eLIHCX2o=
+
+Name: guide/images/selectionhandles.gif
+SHA-256-Digest: Zb7dpJcPyrcABNs19NlptRpvfL9r5j2+zKA51ES8RX0=
+
+Name: reference/api/org/eclipse/gef/class-use/LayerConstants.html
+SHA-256-Digest: 0+Az0NgUyWV/9N0Y0+cxW9+duRhmOClrXMm8Rhmfa4g=
+
+Name: reference/api/org/eclipse/gef/doc-files/mvc.html
+SHA-256-Digest: k2n5m1SfR4WvkTFO6M404DSFh8nmKv1RFfhKcmD4NHE=
+
+Name: reference/api/org/eclipse/gef/ui/actions/DirectEditAction.html
+SHA-256-Digest: FjWxrebQQY/ugAfoAsy+qfEmVybg3h+o8tBm2XtfChE=
+
+Name: reference/api/org/eclipse/gef/doc-files/complexview.gif
+SHA-256-Digest: TqPdq2B6hGnhgTtGq0VM4epXXdjqi4g/yKCHNQhwAYo=
+
+Name: reference/api/org/eclipse/gef/class-use/SnapToGeometry.html
+SHA-256-Digest: kK4Rgo85KIwJ6T2hgsWmL1lss7cfduFIRaQKFcSuGhk=
+
+Name: reference/api/org/eclipse/gef/RequestConstants.html
+SHA-256-Digest: /ql+Wm6RiK54Bdkc1OhFjcjWHSXhirFrDVCtUnu+rKQ=
+
+Name: reference/api/org/eclipse/gef/ui/palette/ChangeIconSizeAction.html
+SHA-256-Digest: 6TGHj3+QZMmBJKvX1obz4u9XJoFHYRbzcR9uMco+2EM=
+
+Name: reference/api/org/eclipse/gef/editpolicies/ConstrainedLayoutEditPo
+ licy.html
+SHA-256-Digest: 4+nCuXP05YbZPpT65/Zg1j8DwRIuBFTp54dTYI/01+k=
+
+Name: reference/api/org/eclipse/gef/tools/package-use.html
+SHA-256-Digest: Z6f8YhxQ+y7HSfFR44EE5m4Pa+r6t3vCxta2RvfKlFM=
+
+Name: reference/api/org/eclipse/gef/class-use/TreeEditPart.html
+SHA-256-Digest: b6gQKXjg/pOjjzTiV7g21UwundPoHnrdqD7HAqsR5L4=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/CopyRetargetAct
+ ion.html
+SHA-256-Digest: i9SyGeP+o8H29dO0NG1/S3+LrMxdic/PStyKozK3ayI=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/PaletteToolbar.htm
+ l
+SHA-256-Digest: seue7vtW3zSdSKXZMzZqQs7sc6Vbg75k4J2snVMETsw=
+
+Name: reference/api/org/eclipse/gef/ui/properties/UndoablePropertySheetE
+ ntry.html
+SHA-256-Digest: g7Z/hnCz83B+50F2NN7R7cYzdCCzaqSbgKoq0ljqEic=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/HierarchicalGrid
+ Layer.html
+SHA-256-Digest: tnabjczNN3jErBusmrW85JyVK6uTvStssRsRbeHIyyA=
+
+Name: reference/api/org/eclipse/gef/class-use/EditPartFactory.html
+SHA-256-Digest: Uxr5a18hfJDUjX6/He+gkbC4fAYdEkMn6cdqJhNpfXM=
+
+Name: reference/api/org/eclipse/gef/SnapToHelper.html
+SHA-256-Digest: Q70V3Ymav/OV/CFxNef32Rfrxh6UudAgZkLYRSDhPBs=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/LayerManager.Hel
+ per.html
+SHA-256-Digest: 1ZDkf2OiByxKnboelPHfddEi6zDv6bsE+da99sw4/JI=
+
+Name: reference/api/org/eclipse/gef/ui/parts/GraphicalViewerImpl.html
+SHA-256-Digest: dhp33Io6WBWH3mXa6rlL6QWtrQbHflBRqUqSl5hrKO0=
+
+Name: reference/api/org/eclipse/gef/ui/actions/UpdateAction.html
+SHA-256-Digest: 2ezYDJUaXhyWGmtKjE09XCAacxWSQ5XWS6EoBfCcmc8=
+
+Name: reference/api/org/eclipse/gef/requests/GroupRequest.html
+SHA-256-Digest: RpHdMDxOsyZikyNgNnXI7mibrtBZqlZ7JyzrMmOu8Fs=
+
+Name: reference/api/org/eclipse/gef/dnd/SimpleObjectTransfer.html
+SHA-256-Digest: aROt0ekAhw7/d2pcrOFNcoxG5mFVJ2/k1fIKOp23UmM=
+
+Name: reference/api/org/eclipse/gef/tools/SelectEditPartTracker.html
+SHA-256-Digest: 3X/fDk/7cyMbG63AKbX24f3Mhrdp4ykZTJyLF/HsrYY=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/GroupRequest.html
+SHA-256-Digest: bEwQFnNuH+TeIS0n+oaFr8DZbjkjT6sOegrggPo/D2U=
+
+Name: reference/api/org/eclipse/gef/editparts/AbstractEditPart.EditPolic
+ yIterator.html
+SHA-256-Digest: OwNn32fCf++AcoJ0Zy59RyQo83DlMUrBwaJYURqiLqQ=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/EditorPartActio
+ n.html
+SHA-256-Digest: /OEn1jvg4YxNIS6Xva3jW252hz8SfD1WuowkTztpyks=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/ReconnectRequest.
+ html
+SHA-256-Digest: xZ84kF3huqSC2k0rqycH/WLdR7CyDa/x479lLebaM9I=
+
+Name: reference/api/legal/jqueryUI.md
+SHA-256-Digest: eFTS1WiZKuJf9lhnvZAh1lX3BnAULweWspo7BiHxlTA=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/CombinedTemplateCr
+ eationEntry.html
+SHA-256-Digest: QDCYGKlC7hEft8W3OuoLvfV6QutoAzzC15xa/QA9IOw=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/PrintAction.htm
+ l
+SHA-256-Digest: io3xHzB6xFoAGm2/6jPQh8abdNCl7e80+1NwS2iNI+g=
+
+Name: reference/api/org/eclipse/gef/ui/palette/package-summary.html
+SHA-256-Digest: ck9nfM+n4iZX1GS13JzKVjHmSJudw4Y1Swj4CkgJis0=
+
+Name: reference/api/index-files/index-16.html
+SHA-256-Digest: vwHQAf1kDSEOg7cKxv5J9HDtbE43vtvh2F27JvqUVMw=
+
+Name: reference/api/org/eclipse/gef/editparts/SimpleRootEditPart.html
+SHA-256-Digest: nGVnitgmkCKBHG5SJ2FRHU90BGJGvmk0GB36+eft7J0=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/PaletteCustomiz
+ ationAction.html
+SHA-256-Digest: XGach63MyCC0QArFWErNT4Y68qyqfaloafk/Da4nMxc=
+
+Name: reference/api/org/eclipse/gef/editpolicies/LayoutEditPolicy.html
+SHA-256-Digest: qmHdQCDpAaN6yuMWXVGdCmdhxgUeivcg6REM2P+tltY=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/SimpleFactory.htm
+ l
+SHA-256-Digest: JVLXdoNNzbbepD8RgMfDoQdPPWiJlaAtRuofn52TtoE=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/GraphicalNode
+ EditPolicy.html
+SHA-256-Digest: PEzf0mnYWPLCGWOfbNagCqqOYD7HWqB4MEhoLRccdCE=
+
+Name: reference/api/org/eclipse/gef/GEFPlugin.html
+SHA-256-Digest: jRk7D2PFgMqzcCqQelQIoFx9kqMcb9/Lb5ImATfJUTM=
+
+Name: reference/api/org/eclipse/gef/handles/package-summary.html
+SHA-256-Digest: B3b479kKgUVNVd1dfRRys/g+tNrMGsZRACzzVtWilIw=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/SaveAction.html
+SHA-256-Digest: oyWxa6tO7MUP3RIBBt8CaqFUfPemVazRcv7MCAinxvU=
+
+Name: reference/api/index-files/index-7.html
+SHA-256-Digest: rY/cuqdhWT66sv7TI/vr0OKbxQTb0C85Sh7QuxJwEh4=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/PaletteTemplateEnt
+ ry.html
+SHA-256-Digest: J3MbFokuE9h4q+6iFSKhjfrTd9RzSQjijvSlmq7ubw8=
+
+Name: reference/api/org/eclipse/gef/class-use/NodeListener.html
+SHA-256-Digest: K50h7GyU/wRvXEbGaMl62DR1rIoODCUfijfZoibow+s=
+
+Name: topics_Guide.xml
+SHA-256-Digest: KaFdFw9pyYieiBBfII+qf5R7rZnwQWF/ElGz0uZqoYA=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/ScrollableSel
+ ectionFeedbackEditPolicy.html
+SHA-256-Digest: uwiOrup+jeKwZo1HQaosBEL7PodcZ8lRCIGeQIYFTqY=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/AbstractConnecti
+ onEditPart.html
+SHA-256-Digest: WH0zBeU1e9q3zviOa05sVDW15bMnpkpf8tElPuo+KKw=
+
+Name: reference/api/org/eclipse/gef/editparts/ScalableRootEditPart.html
+SHA-256-Digest: nPvG9EX4E9T5gvQu9ZWw4L90qU295urymPSAPYyrHXE=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/UndoAction.html
+SHA-256-Digest: fJAnXjIXZ/W3zKbPUYOhi1enB57tBJbYLHZ6WwbpWBg=
+
+Name: reference/api/org/eclipse/gef/package-summary.html
+SHA-256-Digest: DDu7aDIhWwfuZR9syrAnjqAJ/mDS57K8Zo8nFEjmHv8=
+
+Name: guide/images/interactconnect.gif
+SHA-256-Digest: rDe0pWYID07ZVUQtbNUE1DS9Q0XN2KjBKusMfk7Mi6A=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/ViewportMouseWhe
+ elHelper.html
+SHA-256-Digest: 1OVn4GK6zhU2O3xviA5QM/GAbMwrgSqSFGRpj6Uojjw=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/GraphicalEditorWi
+ thFlyoutPalette.html
+SHA-256-Digest: 8K/+aIXVHxGSJRM7R57Bh3Ul0Qg+jGroz3RAz79zyKU=
+
+Name: reference/api/org/eclipse/gef/ui/parts/GraphicalEditor.html
+SHA-256-Digest: KKF2gBXlBQtotNTJiFW45Ofu9MWcnxP+Cf0G4WH/NZw=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSerif-Bold.woff2
+SHA-256-Digest: L1XpmzoTzZs09B6BcF3qqhy4U8j5sckYrQ5V9mp0A04=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/DragEditPartsTracker
+ .html
+SHA-256-Digest: oVGqM/NIbgYP9kuxAWbaoWxIf4Ds4kJryIhThXDTOTc=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/ResizableHandleKit
+ .html
+SHA-256-Digest: b7mXH8i8Chw11B3uap8n1/fEGmOTjsTX1CmO8+7s5yw=
+
+Name: reference/api/org/eclipse/gef/editpolicies/package-tree.html
+SHA-256-Digest: 8cHYG5sxt6Z45sCSIdEboSNSVxkvM3mO9lzokaCW1HA=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/ResizeTracker.html
+SHA-256-Digest: A2NiNCMRTQh+F1LBhgUnVOvx7T/MkXVrb52qAHZv4eE=
+
+Name: reference/api/org/eclipse/gef/GraphicalViewer.html
+SHA-256-Digest: sAKRdbGUTGzcBjp3gKXTwBNVryFvPDu/NL1u1oy2ecY=
+
+Name: reference/api/org/eclipse/gef/doc-files/gefoverview.gif
+SHA-256-Digest: hMTfYNyorEtsRsMUP/a19j4KYApXOpYTAmwLj3WXCjQ=
+
+Name: reference/api/org/eclipse/gef/class-use/MouseWheelHelper.html
+SHA-256-Digest: 0IYA1pshexbFz3G00SykSQ5BlbRwyHLRigDIg/5i14s=
+
+Name: reference/api/org/eclipse/gef/ThemeConstants.html
+SHA-256-Digest: 1HQlSt6FktqV/IFrqyKCFqUJUhwaInnXpLbWMmqIpg8=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/ZoomInRetargetA
+ ction.html
+SHA-256-Digest: PauE4FTL6Tn/P4yo4RQslNIFFOEISVt1015eVoRcqno=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Palet
+ teSeparatorFactory.html
+SHA-256-Digest: nl9Bx3qJmfeKE6nsCDRbCC3AE/mjyQ0N0RANy0zWmHk=
+
+Name: reference/api/org/eclipse/gef/Handle.html
+SHA-256-Digest: QEY5bBQaJC7IXlKaI1ragjiaRPWR7X0JtvfEBYJP7bs=
+
+Name: reference/api/org/eclipse/gef/KeyStroke.html
+SHA-256-Digest: 8Tk0Kc4U67PykSmRCcgc5NmfRG/qmqya6PwBxNTdvoM=
+
+Name: reference/api/org/eclipse/gef/Tool.html
+SHA-256-Digest: /mEq+Ggg6JcqJbvWTZWKY8xJYnFDddBbOjg8j0/aC3I=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/AbstractTool.Input.h
+ tml
+SHA-256-Digest: 8e8W5FQt9I2oKtUSPh5Lt+XmcOJ/83WlMJq5tbfypPM=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/ScalableFreeform
+ RootEditPart.html
+SHA-256-Digest: iQ1c4I6VVdyzqws132qa1BSxtn4W6y3rGVo7DHnBpt8=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Palet
+ teCustomizerDialog.html
+SHA-256-Digest: MmmKT8YtqDet2ztVLD/8e0MXxoJdbcMJrTBfqF6sxuc=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSans.woff2
+SHA-256-Digest: zYJeQb7Ge4JV1q9EtIGUSaStIPe1rwtSQTaqOleRLTo=
+
+Name: reference/api/org/eclipse/gef/handles/HandleBounds.html
+SHA-256-Digest: iw/TYV8CdAGt5O4fW8UQHD+PA9wU/w9IgIrNQXk9MKg=
+
+Name: reference/api/org/eclipse/gef/dnd/AbstractTransferDropTargetListen
+ er.html
+SHA-256-Digest: ebsPOnJwMGa1VFZANvjL7Knio6IoBhMUulu8HQFYxnA=
+
+Name: reference/api/org/eclipse/gef/Request.html
+SHA-256-Digest: DuPx/23kx6sB20Rxw9Dx2wAKDy6EEHgj2f/A9VoYzbM=
+
+Name: reference/api/org/eclipse/gef/dnd/TemplateTransfer.html
+SHA-256-Digest: lawyiHfNEsH4OfdT3X1UerVdp4DMqyIyk6tI+AKpZEM=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/ZoomComboContri
+ butionItem.html
+SHA-256-Digest: TK1SyH0j5DNi+maTyBBHkjlwQAwA7R6BN7yyApEQRoU=
+
+Name: reference/api/org/eclipse/gef/rulers/class-use/RulerChangeListener
+ .Stub.html
+SHA-256-Digest: /j84SN7uKADs28mcCmsZuRz3GGrs7L1nmI/9g/bMhrA=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/ZoomManager.html
+SHA-256-Digest: ESi+Egc7U/OUuM2xx4Sx/DAx/9F7noXsiXMP5+1l+dY=
+
+Name: reference/api/resource-files/glass.svg
+SHA-256-Digest: hp2caehVtBjgExmYaWbRjW0EwGvAyHBVD56POn2R09o=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/RootComponent
+ EditPolicy.html
+SHA-256-Digest: UM4R7Bd/kbQNaRSt+BrvHdg6jEStKGuO14fgho0VpnY=
+
+Name: reference/api/org/eclipse/gef/palette/ConnectionCreationToolEntry.
+ html
+SHA-256-Digest: SrgZ3txmpuxh0o1e2bJNm+9aCM1pkrzExkZnZ6zL24c=
+
+Name: reference/api/org/eclipse/gef/commands/class-use/CommandStackEvent
+ Listener.html
+SHA-256-Digest: 6BpVEMSYIQAHqm/8EmLRQ7aWpUb7+QncIkD2qlDaqVc=
+
+Name: reference/api/org/eclipse/gef/print/package-summary.html
+SHA-256-Digest: T0JqpMMYkd4I7u7nMeQwIJG7QBEB3YtOS3C6ygCezbg=
+
+Name: reference/api/org/eclipse/gef/editparts/GraphicalRootEditPart.html
+SHA-256-Digest: lRybER5Gr4WyXn4b58rAUUgnWFO36aBw8Kstf3zsWEs=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/ConnectionStartHan
+ dle.html
+SHA-256-Digest: /Vg6HyTNib2kz8E490bCS26CMt6P1T9SKbv1oFEK8EY=
+
+Name: reference/api/org/eclipse/gef/editparts/IScrollableEditPart.html
+SHA-256-Digest: xigmr7fau2RI5aGL2DS+fGJ3ullTmxnNIvy244IBSHY=
+
+Name: reference/api/type-search-index.js
+SHA-256-Digest: f7aFO6soUgGVFCP4SJ9NjYroepaaUHMuAZoOFUyEcEg=
+
+Name: reference/api/org/eclipse/gef/class-use/MouseWheelZoomHandler.html
+SHA-256-Digest: fR/UGSR4sahGV90hpWmNBWAxm2CISfuoEog2c22eNWg=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/PaletteListener.ht
+ ml
+SHA-256-Digest: weV8+oBovEZnjA0ghPNlGGaTkcSUHHMiVDHFgKcY3EI=
+
+Name: reference/api/org/eclipse/gef/commands/UnexecutableCommand.html
+SHA-256-Digest: gjHjPUhVPk4hd8pq5W0IbJ/sj3T7NcJadeTrzh+4wLU=
+
+Name: reference/api/org/eclipse/gef/tools/ConnectionCreationTool.html
+SHA-256-Digest: j/uVtY7wMl1ooq1/gYUIVbmZYOC1n3Xsc5e9rqXFja0=
+
+Name: reference/api/index-files/index-6.html
+SHA-256-Digest: 9BtPxAYThpuy5uTsYOaIV8YTQb94oPaG2pv8xAi5Cxo=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/FlowLayoutEdi
+ tPolicy.html
+SHA-256-Digest: CUxoEzKL63eSlYA/ynIy2h4kGtiT61v3e5PU1dw0Z3A=
+
+Name: guide/images/interactcreate.gif
+SHA-256-Digest: TQcQB9B3Ux22fUaJVUupQlbvFLPv2vnQnEQYVNvJWSA=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSans-BoldOblique.woff2
+SHA-256-Digest: FT9VNBUhIaRl47xtKFYB4di9w4Ife0Lwzc8z5ft5jxc=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/ConnectionDragCreati
+ onTool.html
+SHA-256-Digest: GCJoLzkzWawS23T1BYIQuxz3PbQEDXz69/5d5A1QKj8=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/BendpointEdit
+ Policy.html
+SHA-256-Digest: kX5If5X00clxahr/bKSdwrGs9b6L3I1oecqSh+J2CYQ=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/CreateConnectionR
+ equest.html
+SHA-256-Digest: ZUeWpEmWgUzOp80bMFs5rcjO1IMSMzYwv8xED4WibKk=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/AbstractTool.html
+SHA-256-Digest: fSuMM2WthZZBYHexQHb1GXuxr2skkTkQgOTyyaLdo5I=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/Clipboard.html
+SHA-256-Digest: 0NJ/oSIf5wp1JOHXtGecX3ptfWaJ3T0D6Gvr6+1ilMg=
+
+Name: reference/api/org/eclipse/gef/editpolicies/SelectionEditPolicy.htm
+ l
+SHA-256-Digest: lNlKcfDBRYLQO6LA3YKOqla8WJtzbh4AFuVaEeLZejY=
+
+Name: reference/api/org/eclipse/gef/SnapToGeometry.Entry.html
+SHA-256-Digest: zJzYu0ANQNUTtK5KLF+QrIs5Bb/q3VojPpHugN+Ml2A=
+
+Name: reference/api/org/eclipse/gef/print/class-use/ImagePrintGraphicalV
+ iewerOperation.html
+SHA-256-Digest: 2B5+YhYNN4/gpg9j35PsT/cwNCxKbPMMcHxZGG62g70=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Palet
+ teContainerFactory.html
+SHA-256-Digest: wUsLyv5LUjzWaRwXLqhu4G5l1eXzClTiGpjzYfBoT4s=
+
+Name: reference/api/module-search-index.js
+SHA-256-Digest: gUoFmD4yZ9WRx+YrMU646wUE7uhEyKcNSU9u26oPTxg=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Entry
+ Page.html
+SHA-256-Digest: bbQlWK4BHt/krIUFzYAVmjBOwOyEMgR65iFj08rZazw=
+
+Name: reference/api/org/eclipse/gef/ui/rulers/RulerComposite.html
+SHA-256-Digest: /W/yfGNj5lXSzrCr2wB2kbUQgIyVXPxI8Rmx3KsCBSY=
+
+Name: reference/api/org/eclipse/gef/commands/CommandStackListener.html
+SHA-256-Digest: 81pmYE5kO9rcgmgzlBsW5p2uy1pk8IEE0bHTOytuzBU=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/GuideLayer.html
+SHA-256-Digest: GHMPgI8r76me/Thlewirkbz3q9dvcEQpTnxegRtXHRE=
+
+Name: reference/api/org/eclipse/gef/ui/actions/RedoAction.html
+SHA-256-Digest: 4oj3vsquWYuhojTwfx2ehX7JDEQNsRiHr2MwQv4ifu4=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/ZoomInAction.ht
+ ml
+SHA-256-Digest: RtdqxnfZ0mCodBDxwTh75tGsN+Cf0UvnA9etaov5+Hg=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/RedoRetargetAct
+ ion.html
+SHA-256-Digest: Bj6j4SS3ejr7u6qj1oRZAx2x1SZM43zDA+JZ5kAl030=
+
+Name: reference/api/legal/ADDITIONAL_LICENSE_INFO
+SHA-256-Digest: ppvOJ1uno1cK9lecsPVWgs11/t/NSeDo6QIicMRHyRY=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/DefaultEntryPag
+ e.html
+SHA-256-Digest: VcyHOVaVG4/HH9pwhjoAjXE6I4lZSYWpdAV/m2qmu2M=
+
+Name: toc.xml
+SHA-256-Digest: GBGhVbcCbhAXcQ92YR95gA8VfUBPdUzQDhDUQhz43uY=
+
+Name: reference/api/org/eclipse/gef/class-use/Tool.html
+SHA-256-Digest: NR/5D/FwJSp7Vyon2OjTWHs/G2Htpir6+Fz8/szeayc=
+
+Name: reference/api/org/eclipse/gef/dnd/package-use.html
+SHA-256-Digest: UszPyJKO1MqfKzBoztGCxXJLtLFiuEc3947zUq46eNk=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/StrokePointLi
+ st.html
+SHA-256-Digest: OmlyOmt0Ovvzr5s40pqg0iZsxao+K4VbJzac3IeQoGs=
+
+Name: reference/api/legal/LICENSE
+SHA-256-Digest: S5q+vEM4BIp8LcGE6fgA3rNJNmvfKOsjwmd6d7TIdyY=
+
+Name: reference/api/org/eclipse/gef/palette/ToolEntry.html
+SHA-256-Digest: jOM/736Z0Qug4vaLswm9DV69w9dVCskeh2EXuc27b6w=
+
+Name: reference/api/org/eclipse/gef/ui/parts/TreeViewer.html
+SHA-256-Digest: KHx4qPsfI/Lhkmtn+qJDPHA5A4ecsl6Ilu25oA+rB8o=
+
+Name: reference/api/org/eclipse/gef/doc-files/mvc-gef.gif
+SHA-256-Digest: mCUUgiPv1VYe6n9Z5EQ/qUS1tgjFYcVof8ORDaUh1sI=
+
+Name: reference/api/org/eclipse/gef/class-use/DefaultEditDomain.html
+SHA-256-Digest: 8T5dBoHyo6SgnmqQFeA02zSv24PUm5gmD4ueN/OZsIs=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/SelectionRequest.
+ html
+SHA-256-Digest: pEqWN+6T9vVvWtabcIo4DtpIKiwt17BSUgresHoi078=
+
+Name: reference/api/org/eclipse/gef/handles/BendpointCreationHandle.html
+SHA-256-Digest: 6HkRMJWj01LwzuTtisppITAGr+EIuf/WwaG8y0lbYvA=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/DomainEventDispat
+ cher.html
+SHA-256-Digest: m+mpSNMrsQh+sXFbAIDOITepUEIRrzeeiDMGN8R8BRU=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/ConnectionCreation
+ ToolEntry.html
+SHA-256-Digest: 0FrF6eDD+IdzQ+ehxw3jsWlgsmfvyugFtxuNqGIZJXA=
+
+Name: reference/api/org/eclipse/gef/EditPolicy.html
+SHA-256-Digest: qF/yRQMqrHp2XfEdWKHMHygaQOFthqIADu5qR6N+e4g=
+
+Name: reference/api/org/eclipse/gef/commands/CompoundCommand.html
+SHA-256-Digest: uWqwNLsJzz3NXgF7CW27dA5tmO39d48FOIeN043tFAE=
+
+Name: reference/api/index-files/index-2.html
+SHA-256-Digest: nGWU2qiRoX8+WswVXBd7KfylsGCHsJiOt0R23AEj6qs=
+
+Name: reference/api/org/eclipse/gef/handles/package-tree.html
+SHA-256-Digest: ShrXpisLMrlvPtraTI5Kg1k1a103cMwInJkJ+P0RPuQ=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/DragTreeItemsTracker
+ .html
+SHA-256-Digest: N86BcbVBnvoDvukP4uek/RyDOagL8KOjH323AJFxSM0=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/SquareHandle.html
+SHA-256-Digest: 824+BMmUw3jRjyDrgtyYRRETuHY+UZkF3Lo5u9xz3VE=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/package-summary
+ .html
+SHA-256-Digest: R+Lm+0ftboEmX8YbSM70K+SjCvNpHtJrclJa6inoFgU=
+
+Name: reference/api/org/eclipse/gef/class-use/AccessibleHandleProvider.h
+ tml
+SHA-256-Digest: jszf+75nrRRJAVmX8/n0eNzryCswXx06CxkoXd25uF8=
+
+Name: reference/api/deprecated-list.html
+SHA-256-Digest: eITezHU9HKJrdER5qTDdNGHjLVHChwlQJxjrjR0fGvQ=
+
+Name: reference/api/org/eclipse/gef/class-use/EditPartListener.html
+SHA-256-Digest: N7dR6Slx6sDGnxpwNXnyd5xZxgFeBxo/1hm2JewrtXY=
+
+Name: reference/api/org/eclipse/gef/ConnectionEditPart.html
+SHA-256-Digest: y5+5BOpGVW46Tsz8zakZeIaFEV46vgSVLMXkl2rIPu4=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSerif-BoldItalic.woff
+SHA-256-Digest: GyEm55UgOlsQMww82uiPLfR+TzxGWLmb+9jUChEegrI=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/AbstractTreeEdit
+ Part.html
+SHA-256-Digest: Nee8vPjgfb+QjTvVYXiwtOJv9hmJ/Dndn5/JaXl9KX8=
+
+Name: reference/api/org/eclipse/gef/requests/ReconnectRequest.html
+SHA-256-Digest: O5dHad3TseLKVDAJr6Md+bFkoWSf/VpH5dB/d10mbmI=
+
+Name: reference/api/org/eclipse/gef/print/PrintGraphicalViewerOperation.
+ html
+SHA-256-Digest: nMaMZ0TlGz6GFZU33ZAd+5lvH+cCOlm1+iQKYe5w0KM=
+
+Name: reference/api/org/eclipse/gef/editparts/AbstractConnectionEditPart
+ .html
+SHA-256-Digest: uulQr0VDCM3E2vySzgdZKeqjPYO0kBIm9YDBoVkDRa8=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/WorkbenchPartAc
+ tion.html
+SHA-256-Digest: bFnYKlIbmd3YrTu2+ukWOobBUSkiUbV76Ts3y7RtL+c=
+
+Name: reference/api/org/eclipse/gef/requests/CreateRequest.html
+SHA-256-Digest: U/RzJ87kV0T5wAsP1ASmDF/FOw2EGAWOIVKoXuCAk3A=
+
+Name: reference/api/org/eclipse/gef/ui/palette/package-use.html
+SHA-256-Digest: g1J8p16a8lYrJrEyApdB1+Ewro/tSZ6TYIcFHNkVwvc=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/AbstractGraphica
+ lEditPart.DefaultAccessibleAnchorProvider.html
+SHA-256-Digest: 5t8elcqgPEs+qNjr8To8ywjUB7htD4htgMDt7OpbHag=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/ResizeHandle.html
+SHA-256-Digest: eLHpjY0iPZTkU9gSAhJ/TCgSs0uI1b2fhc9OVwqV6qM=
+
+Name: reference/api/org/eclipse/gef/ui/actions/MatchWidthAction.html
+SHA-256-Digest: +cRLzIZmQFOmW2/qEkDBHk9P/VBi2VBYgKSCdcQst8I=
+
+Name: reference/api/org/eclipse/gef/palette/MarqueeToolEntry.html
+SHA-256-Digest: IxjhyOv9KH3Y17PsLkjbRNhOq957qYMgsGUR4dLVDUU=
+
+Name: reference/api/org/eclipse/gef/class-use/EditPolicy.html
+SHA-256-Digest: vGDdMJWd8U6UKeNjXXV4mEj4MFT8MJLKeAxKFZB4Cco=
+
+Name: reference/api/org/eclipse/gef/SharedImages.html
+SHA-256-Digest: BS+ZMrRvQA/hgQEcq3DyrooXaD5rbOv1y3mLZ3xEIZs=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/MatchWidthRetar
+ getAction.html
+SHA-256-Digest: eK1eiCglpRpwNMjbf+uXxGQpDHRNrFj4xvEz72Jjq+Q=
+
+Name: reference/api/org/eclipse/gef/ui/actions/PasteRetargetAction.html
+SHA-256-Digest: C4RfH1L3AxtqRaaXiCfD9pviAB+0EKTSGiE814Ug7v8=
+
+Name: reference/api/org/eclipse/gef/util/package-use.html
+SHA-256-Digest: 4/9/Dv6NWSD18c5J3TcxNVjWzHvGBbYoYqcHETgVE0U=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/PaletteGroup.html
+SHA-256-Digest: Ma4rGIbNhk6S5Ks7PN2CT8P9Zjp0erfCNWfRSonWn3s=
+
+Name: reference/api/org/eclipse/gef/AccessibleEditPart.html
+SHA-256-Digest: p0ZPF68uOHmpHQVbtEJeRxxFupLKq1+V/0pUNRltDh0=
+
+Name: reference/api/org/eclipse/gef/tools/ToolUtilities.html
+SHA-256-Digest: uVpmiNmXOzskdQckHZDSa7oPoiCZgCsonKjvStGFpQ8=
+
+Name: reference/api/org/eclipse/gef/SnapToGeometry.html
+SHA-256-Digest: jIQoTXGHXZIcOo4nFPkFF6H45Aexs+RHbGFZtVKE3qI=
+
+Name: reference/api/org/eclipse/gef/editpolicies/package-use.html
+SHA-256-Digest: T0aaoz1300E0+BwYmNPAf5SGdmozoIy/xyCKAGydfVE=
+
+Name: reference/api/org/eclipse/gef/requests/CreateConnectionRequest.htm
+ l
+SHA-256-Digest: S05u+PeUFeE+l2yFiIXgJrOAWCyr4eNRNwSi0VLv4c8=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/PaletteDrawer.html
+SHA-256-Digest: lkCGyKOmB05PYbWvQ/vjudov4DrOG+CYHAtsFeRQgtU=
+
+Name: reference/api/org/eclipse/gef/AccessibleAnchorProvider.html
+SHA-256-Digest: FVwqpZAi4BNl3zMZrl0UHX4BKL6zho8dQWBjnGNzOjE=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Defau
+ ltEntryPage.html
+SHA-256-Digest: GRZqKfO3jSEnLkUPKzgmeIfnMDCxRO0AMIVqKzVNTyo=
+
+Name: reference/api/org/eclipse/gef/ui/actions/package-summary.html
+SHA-256-Digest: fN4vXAncqbKKcaMJ25zUgwxIXYi4+0+iJ4J+J1R/jJI=
+
+Name: reference/api/org/eclipse/gef/rulers/RulerChangeListener.html
+SHA-256-Digest: mBtd6hYZ0BVNISgBlQI+EzwHWXh1cL9WhFnflnLilJk=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSansMono-Oblique.woff
+SHA-256-Digest: j1tn5Ei16PPpIsROI71+1PP0my5bAnMQMe7D4A/XOcU=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSerif-Italic.woff
+SHA-256-Digest: xwONlVEw04WnWSmkkYFv9vnQ1P4ix+aNpWfFP4RH7FY=
+
+Name: reference/api/org/eclipse/gef/ui/palette/PaletteMessages.html
+SHA-256-Digest: eErgjgZxQ1P5lyRVOpDbAWpEyVFOdcA90v8YAJdwYcQ=
+
+Name: reference/api/org/eclipse/gef/ui/views/palette/package-use.html
+SHA-256-Digest: 9lIoLMUz/3NxLVuOazk/ZoGWUv7PxG8h2FD1aLnrubo=
+
+Name: reference/api/org/eclipse/gef/MouseWheelHandler.KeyGenerator.html
+SHA-256-Digest: P0U56wpcKMaqE4Q5pRRpepuwfihYSuKDs+DrA6sA+R8=
+
+Name: reference/api/org/eclipse/gef/ui/views/palette/package-summary.htm
+ l
+SHA-256-Digest: 9BIBAm6SHdg+X965JZex0pjooW6Hgm5GvH+/thmucAU=
+
+Name: reference/api/org/eclipse/gef/palette/PaletteRoot.html
+SHA-256-Digest: VmWS8d6dRi7jN2P3U/cLZlHSPFwWC6kXdjRAeeYTYYk=
+
+Name: reference/api/org/eclipse/gef/class-use/SnapToGuides.html
+SHA-256-Digest: Q/fdYDV8kc1uBaeOYM2LkJp8DKSKyfWGcC6Frtb6Npg=
+
+Name: reference/api/script-files/search.js
+SHA-256-Digest: PfkRGuPs4uPsz4ZRNn3xGjWyHmlW47bQp2o8G8/zd50=
+
+Name: reference/api/org/eclipse/gef/class-use/Disposable.html
+SHA-256-Digest: CpGHXTYVCGxUbdmYMXXXcHPmzd7IeHCqynK6haMUNUE=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Entry
+ PageContainer.html
+SHA-256-Digest: J1vl8m9SbVvdfKhd0053KW0MAS076wH6R55JuiAje/Y=
+
+Name: reference/api/org/eclipse/gef/editparts/FreeformGraphicalRootEditP
+ art.html
+SHA-256-Digest: FBOWhMDqri6AvIBTOH9XFfJsSlXyTAioED1ac2AvNGs=
+
+Name: guide/images/selectsequence.gif
+SHA-256-Digest: 2QSb5jgP7QCYjJokr/16EJi6u5hB00Tol8OYmOwXXpo=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/GridLayer.html
+SHA-256-Digest: fM1H7BJeqxqTKHasH+FVG6Qlg5jW/a1Drx8SBkZBqYU=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/AbstractEditP
+ olicy.html
+SHA-256-Digest: FN71IqkGzKB6BqAB3GS7REQzemgf6s/wHjYlBeswhqw=
+
+Name: guide/images/editing2.gif
+SHA-256-Digest: BcvgAlL22+poCxXmdc+FxqxLoR0g2ClGyJ4yEhhofno=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/ForwardedRequest.
+ html
+SHA-256-Digest: yIsCD89LND7BG9pg4+ewBI05ARRBOaEnxp6IoDIiwG4=
+
+Name: reference/api/org/eclipse/gef/commands/ForwardUndoCompoundCommand.
+ html
+SHA-256-Digest: ZJQ12fNr548F09vowHX/3Ti8sJQksyXUN8X3pBBva7s=
+
+Name: reference/api/org/eclipse/gef/tools/AbstractConnectionCreationTool
+ .html
+SHA-256-Digest: 7EGBe1xk72K8Ukn8xy+Qi4ZwJnQOs1KoVZ6hTkI0Co0=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/EntryPage.html
+SHA-256-Digest: 4Fd1spHMz6XTbsatAp7eXdMYuq2Ky09thxEAR5zkDNc=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSans-Bold.woff2
+SHA-256-Digest: JUwwI5tGS1fr/rZ1fG6nHJBDnX6TKQlVbDXcigiEfME=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/AbstractEditPart
+ .EditPolicyIterator.html
+SHA-256-Digest: qPZ/2L+xtoSXHeAib28xy+rQm9Dk0RmL4GaKWxaVvoo=
+
+Name: reference/api/org/eclipse/gef/tools/MarqueeDragTracker.html
+SHA-256-Digest: W/Dx/rAx7z7ZtozekLga7QaDKatvYj+Y6DwlKOZEmYA=
+
+Name: reference/api/index-files/index-19.html
+SHA-256-Digest: p4DuD2+k19/HnMA0CcwpCRTl+CeH46Fz8DIWJr2Hh+c=
+
+Name: reference/api/org/eclipse/gef/EditPartViewer.Conditional.html
+SHA-256-Digest: 7v9JiLgUhh0x1lRVCnI89U+5V6gfsZ8c4XmQQJzt/1Q=
+
+Name: reference/api/org/eclipse/gef/ui/actions/DeleteRetargetAction.html
+SHA-256-Digest: z1SbRiKW/q5Oh7ANL7DAAMtO4Wm80QHw6Veqz43MghQ=
+
+Name: reference/api/org/eclipse/gef/ui/parts/package-summary.html
+SHA-256-Digest: Gy96DeYGWrjsOXS+G04JFrQatoPeodzNVqDOuV+H7pE=
+
+Name: reference/api/help-doc.html
+SHA-256-Digest: X8ep7xAq7i+7VH3pleOYW24XXMvTjmTtszjc6EfK/5w=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSansMono-BoldOblique.w
+ off2
+SHA-256-Digest: 7UoLgDF0ry95AlbyYK1kjqo68/uCCyFWRpf81gTdkTU=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/NonResizableHandle
+ Kit.html
+SHA-256-Digest: k/1bpDPnDYkWpnaIsuD687L0IzXG/pKvnwQkWK+rtNQ=
+
+Name: reference/api/script-files/jquery-ui.min.js
+SHA-256-Digest: TAsrZRNFKt8YhALaMvrqRGsybgozYu2m+oYD5zWUpWc=
+
+Name: reference/api/org/eclipse/gef/ui/actions/package-tree.html
+SHA-256-Digest: r4sVocOWpHmnEZEspqixe24m81tQwHuZhqtik68c7Hg=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/package-use.htm
+ l
+SHA-256-Digest: ATqzlA1BJu73ImrscX+1G/i7fRXGtcDbAzsunQsJASU=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/LocationRequest.h
+ tml
+SHA-256-Digest: bhqfI7VA5JesS+1KLJ1nJD7fEbC3nw/CgvSyWb8lPKM=
+
+Name: reference/api/index-files/index-22.html
+SHA-256-Digest: wk6wRIQm7mhI4KIfy/rBpnmO4vgqxRCDIz4zP6dqn38=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Palet
+ teGroupFactory.html
+SHA-256-Digest: UnIaA4a3jWEdzL/kNe6Pwk42f3WJ1xQVHpd9aPh2oGY=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/AlignmentAction
+ .html
+SHA-256-Digest: ZhuMyZQVNiMrBQMibMlNdIGmT+sWG8QMCu7ASXSJq38=
+
+Name: notices.html
+SHA-256-Digest: URtJywsJaqqi2d6PX3kicJ8SRjC/4HPdHj4mYTLNWmk=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/MatchSizeAction
+ .html
+SHA-256-Digest: yIGu2+7L5+t8meKvFXhZu7/6UIxoLk5vkxyVFqkuZK4=
+
+Name: reference/api/org/eclipse/gef/class-use/GEFColorProvider.html
+SHA-256-Digest: lWEA2vXSdoK5E6XBAg0FiQEz3qRI0m05S4AN7mEDnsQ=
+
+Name: reference/api/org/eclipse/gef/ui/views/palette/PalettePage.html
+SHA-256-Digest: RuS59Qy0SVz77KmFRUmFbU8ZJujCGWgfgEHkITRk8+s=
+
+Name: reference/api/org/eclipse/gef/class-use/ThemeConstants.html
+SHA-256-Digest: 3C0TFwOYaDsWQAl+wXYf0/RSP0eyX2zp9IuN2ITdJMo=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/TargetingTool.html
+SHA-256-Digest: BimR36fgAg4Op5jqQsjYtDlPiFlx7EmrBYU7SWBVdC0=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/NonResizableE
+ ditPolicy.html
+SHA-256-Digest: 9mlXq5Z1rhm5ZWl4HKt9Q12KTo+K2ZIlg0QJbEtjd/U=
+
+Name: reference/api/org/eclipse/gef/editpolicies/GraphicalNodeEditPolicy
+ .html
+SHA-256-Digest: tj3oY7LGHglSxOm8FaZ+5q9xWZYAL/PuxHLrYJPAfoo=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/AlignmentRetarg
+ etAction.html
+SHA-256-Digest: zi6pX9I/0DZ6TwwW46vE6jnPSww49HL5foDkiKremCo=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/TreeContainer
+ EditPolicy.html
+SHA-256-Digest: Qu8R6dfpwM0UdbsdH07VMhv5SeYLxGtVcoHMaxT7DBo=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSansMono.woff2
+SHA-256-Digest: dHpMix8uEJoucQq+iBuoln50db1MQ50AElNrxmmwOHY=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/PaletteEntry.html
+SHA-256-Digest: A0KbrJnF7ROmPXcdhIc/0TlHqTonaksA39PrZX81h9g=
+
+Name: reference/api/org/eclipse/gef/rulers/class-use/RulerChangeListener
+ .html
+SHA-256-Digest: PIsuiwPPQmmfVIgYCJgu2BZTz2DxdiVfoUvzNtjoA0c=
+
+Name: reference/api/org/eclipse/gef/ui/parts/package-use.html
+SHA-256-Digest: ceDbl8yyrMaQRQ6gMoJQb6nukvNnX2op5j7uSyEBV0I=
+
+Name: reference/api/org/eclipse/gef/rulers/package-tree.html
+SHA-256-Digest: z4BE309dhdVq6QtdMCsXOZCXaV1Kr8CfOe8h+UcIisk=
+
+Name: reference/api/legal/dejavufonts.md
+SHA-256-Digest: vOxVkTyJgiqCkq9Ol6Wtegeqkg28SVJEOf98cGON0eg=
+
+Name: reference/api/org/eclipse/gef/editpolicies/ComponentEditPolicy.htm
+ l
+SHA-256-Digest: 73u7/LrMmMPDD3y3kJ8ALSu8pss8ENJ5U0gO4KXJtFk=
+
+Name: reference/api/overview-summary.html
+SHA-256-Digest: bNTjz8az1x336y2zQmQ2mABWb5zEUsNYL+6tlwWydVI=
+
+Name: reference/api/resource-files/x.svg
+SHA-256-Digest: 3LK4ftoK6mbZHoo2rlsj66WM+IdpQppJ6s9BqsklBA0=
+
+Name: reference/api/org/eclipse/gef/tools/CreationTool.html
+SHA-256-Digest: MAar8JZLZxpxbopilRnPxn7DLTUZK/TGsw+wmdRE/D8=
+
+Name: reference/api/org/eclipse/gef/dnd/class-use/TransferDropTargetList
+ ener.html
+SHA-256-Digest: 6yerZybmvLYdkcA0XI2v6cAs7Lc3x+LLsXzGJBB0SxA=
+
+Name: reference/api/org/eclipse/gef/NodeListener.html
+SHA-256-Digest: BxJ9ASam15rr4anJ3MiZFCkpE9mvkkQ0BwNa8uHmWDM=
+
+Name: reference/api/org/eclipse/gef/editparts/ViewportExposeHelper.html
+SHA-256-Digest: ZLN5TCpCqKDYmc1pGie0pdIpWBLhHLCylZeIhvr0SLY=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/SimpleRootEditPa
+ rt.html
+SHA-256-Digest: AbDLAJJaPKe9q2VZGg1k+3VfdcyAUxmPLYb2yfw2lao=
+
+Name: reference/api/org/eclipse/gef/ui/actions/MatchSizeAction.html
+SHA-256-Digest: gES/oO/KWnolGlPYJX2h+wZaUzeGlU+x7mhUIuOfix4=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/EntryPageContai
+ ner.html
+SHA-256-Digest: PT8AruUiPCEvZYkEnD4rMk3G3TuemwSLYLQVLDDwyZ4=
+
+Name: guide/images/interactdelete.gif
+SHA-256-Digest: UInRIfLp7iSkshxi2GSqok97VGDRKhXCg3bgOKiqafU=
+
+Name: reference/api/org/eclipse/gef/rulers/package-summary.html
+SHA-256-Digest: oWy0pd4HYbO/lEN13iIX55WL1E8uKA2Z7mMjsZdRLYE=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/PaletteStackFac
+ tory.html
+SHA-256-Digest: AUp7GVxCxLF/0feQ7pZBGOXTB9mRJi48J0jSMy4tglI=
+
+Name: reference/api/org/eclipse/gef/tools/MarqueeSelectionTool.html
+SHA-256-Digest: IEfArNPONdSevGvV0rkqlszpXr5MDB6YD61D0iZ9lGQ=
+
+Name: reference/api/org/eclipse/gef/commands/package-tree.html
+SHA-256-Digest: 8zzt2aZcXQ1qQK91Yx7fjQvA4Tv5mYGtuGlnI7EQVkw=
+
+Name: reference/api/org/eclipse/gef/class-use/SelectionManager.html
+SHA-256-Digest: OScqOTa42ByHp03Zq72yBwljPGctPXYiicasSwlTARY=
+
+Name: reference/api/org/eclipse/gef/editpolicies/FlowLayoutEditPolicy.ht
+ ml
+SHA-256-Digest: bbbx1tLybDgACoQRZ1kLHuR+ICzIM3OoqN5gPW/7T8Y=
+
+Name: reference/api/org/eclipse/gef/palette/PaletteContainer.html
+SHA-256-Digest: iu92tTUP01wlWxUnIuy5XCQ05wR0AVwtXdG2349OLAM=
+
+Name: reference/api/org/eclipse/gef/SnapToGrid.html
+SHA-256-Digest: OMwErQB1QTSk6sySkWnZFHCjaHtu86LQHmdzNzbu15c=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/PinDrawerAction
+ .html
+SHA-256-Digest: fPAg76jSNUSu33oWggojjDQgh7TLcoOV2VdUujq5eLU=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/ToolEntry.html
+SHA-256-Digest: YqXnWtIPQDhiD7WFaj+1KphYxPt99lOiKohEd+Aog5M=
+
+Name: reference/api/org/eclipse/gef/print/class-use/PrintGraphicalViewer
+ Operation.html
+SHA-256-Digest: yMPK3C4fHP1H367hh20WlwFk8VEYMdbSg2IQMKqrcIs=
+
+Name: reference/api/org/eclipse/gef/editparts/package-tree.html
+SHA-256-Digest: EhPvmh8WZ1Mq73JMbQuwxFXSapSbPmUBBoY3LcZyC0w=
+
+Name: guide/images/mvctree.gif
+SHA-256-Digest: CD0LpxUAvxsSOMBUoRP/D3OAA51LXwhVfMgTD9LcHoU=
+
+Name: guide/images/highdpi.svg
+SHA-256-Digest: 5vus/9wdrPvNnHGjVglCmTVOkCLcA9NWvf7fXSWtGeM=
+
+Name: reference/api/org/eclipse/gef/ui/actions/package-use.html
+SHA-256-Digest: wh/20/PhdXAkZrtLOJL1nfnhDt7McsveGWh1n7lkTVU=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/IScrollableEditP
+ art.html
+SHA-256-Digest: 5bsB9CsdsOFQUYDh41GTCvogmaa0Bd7ksP8932gtfKs=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/DirectEditActio
+ n.html
+SHA-256-Digest: 2dC0T96SPQskO4Ap5UsCfxNZxMAXEwQIeih+n6LWeck=
+
+Name: reference/api/index-files/index-4.html
+SHA-256-Digest: 1qcyQTlgM6oX6Y/5RAnck8u1ouHKXgKTZ64MdProyk8=
+
+Name: reference/api/org/eclipse/gef/ui/palette/PaletteViewerPreferences.
+ html
+SHA-256-Digest: sNCOGseH2Cbbwd53/ttaiTGtjBoqz0pYZz4ZMHH4ACo=
+
+Name: reference/api/org/eclipse/gef/ui/properties/SetPropertyValueComman
+ d.html
+SHA-256-Digest: FsQnde3R1B/FVSfzrfwzDt7xGmACKylTYpb7xQmBNi4=
+
+Name: guide/images/editing1.gif
+SHA-256-Digest: mzVKsvoZewyE9qignROzPcLphxev30ubDBAz+M5Ix4g=
+
+Name: reference/api/org/eclipse/gef/handles/BendpointMoveHandle.html
+SHA-256-Digest: db9cRKhVS1sxOXhg0GTXmxnF9wWXKt0NNEI9BycQXZM=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/SetActivePalett
+ eToolAction.html
+SHA-256-Digest: ecMcD0L0AxFXygoTCmd/7sjiVnb3cUHrQsZHhNeN83o=
+
+Name: reference/api/org/eclipse/gef/ui/actions/StackAction.html
+SHA-256-Digest: qaR1r7r1edH8gqRjqGQyk6sS7fbzHKoR6Sh1eF54rlE=
+
+Name: reference/api/script-files/jquery-3.7.1.min.js
+SHA-256-Digest: /JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Palet
+ teDrawerFactory.html
+SHA-256-Digest: p2NnM7i08utN1yHaXUHNhCx9ndAobM63bPY7i5xnXtY=
+
+Name: reference/api/org/eclipse/gef/ui/actions/UndoAction.html
+SHA-256-Digest: tTaEnDuO7RdtWlmZORR0MCVwaP5dU1G5IrCeOUgiLn8=
+
+Name: reference/api/org/eclipse/gef/class-use/KeyStroke.html
+SHA-256-Digest: L1X2ptKh+GIT0m0lusU1iXN4RZ8Q57axTOpenWoLOfg=
+
+Name: reference/api/org/eclipse/gef/doc-files/EventFlow.gif
+SHA-256-Digest: CkQsiZc0c9Bm7bYSn+Eq0zeV0xj8TMWcH6IIsVM/QkM=
+
+Name: reference/api/resource-files/right.svg
+SHA-256-Digest: jo63J6euoLzcms2cGcBDrhdidZvF1b+RpF0vWeSNuso=
+
+Name: reference/api/org/eclipse/gef/requests/LocationRequest.html
+SHA-256-Digest: XZeNt+8BwJVJXIzIgle/KtOQ5uov0QkP0r9347edhmY=
+
+Name: reference/api/org/eclipse/gef/DragTracker.html
+SHA-256-Digest: LUcuxXwogA/x9ANm6X47VCLN7uqBHVzhdxw/xYO4mTk=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/GraphicalRootEdi
+ tPart.html
+SHA-256-Digest: QjgSR+VZDKkaHDrzZtnslRO6iH5IxkN4UZqS8QA0szc=
+
+Name: reference/api/org/eclipse/gef/editparts/AbstractGraphicalEditPart.
+ DefaultAccessibleAnchorProvider.html
+SHA-256-Digest: 8TzJ5JrquBLMGFjvzAIuU3B+/7/NhsSW7V6emeqa+Dc=
+
+Name: reference/api/allpackages-index.html
+SHA-256-Digest: LSi+WouoRH3ehfJ78dGHzYvaGnbKt3utU0cdq3S0BuQ=
+
+Name: reference/api/org/eclipse/gef/ui/parts/PaletteViewerKeyHandler.htm
+ l
+SHA-256-Digest: TrneTOpYsGLf60x0l3xxTRgi6j77PvhEFIFTrZjhDW8=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/package-tree.ht
+ ml
+SHA-256-Digest: PPZwXqCSEEplT6N+6eJKLj5TNg28vq7c7s1K2d09r8U=
+
+Name: reference/api/org/eclipse/gef/LayerConstants.html
+SHA-256-Digest: M/bn5Up3yz5cpKVskesl05b5xUlTLOv4Zg3xsGE763I=
+
+Name: plugin.xml
+SHA-256-Digest: E5ZHp76ynvgZ+4JZifNDzj5GHbxmDYfXCmu50cqeAWQ=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/PaletteContainer.h
+ tml
+SHA-256-Digest: Qq8KiRb4qgrRG9WMQeajlORKp2iOaMLjedwQoU9Bh9Y=
+
+Name: reference/api/org/eclipse/gef/commands/package-use.html
+SHA-256-Digest: AlWF5dfJySlshwEOx2+xftRg4ZLkY1iHy2IXHEwK6Ns=
+
+Name: reference/api/org/eclipse/gef/dnd/class-use/AbstractTransferDragSo
+ urceListener.html
+SHA-256-Digest: 2g9t6Ais9eBW67SB2K5C2xiu6qUhbsqRmBcDep1XfqA=
+
+Name: reference/api/org/eclipse/gef/doc-files/EditPartViewer.gif
+SHA-256-Digest: /T5zRiHv9XAm2n5BCF1ERYlfZBTEy94VYcXaH7TFykA=
+
+Name: reference/api/package-search-index.js
+SHA-256-Digest: jsVSIdVrQD+RibbboN8WK+dDer70OMLgVyhcO6IH+DQ=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/MatchHeightReta
+ rgetAction.html
+SHA-256-Digest: E2onIvpzwJ1yUMiHAFWjXt4JkDk/wyoHifFBcVPoOt0=
+
+Name: reference/api/org/eclipse/gef/dnd/package-summary.html
+SHA-256-Digest: AAk2zljOhqhi0MFiXU7P3XVQRd/ENIPeQQ+O2ZD6bv8=
+
+Name: reference/api/org/eclipse/gef/commands/class-use/Command.html
+SHA-256-Digest: UpupOUsFKY3vvTmjLBWcnxHQthUIrSGKKl1TtD8bnoI=
+
+Name: reference/api/org/eclipse/gef/ui/actions/AlignmentAction.html
+SHA-256-Digest: PCsNXQfz69FT0qpBGwT4zcZGDUH3csNrd+YhAKB4PdI=
+
+Name: reference/api/org/eclipse/gef/dnd/TransferDragSourceListener.html
+SHA-256-Digest: eaMUJgMLGSPT+ONdKPVZGLuepUS2HphMBzCjmIkJl5k=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/ScrollingGraphica
+ lViewer.html
+SHA-256-Digest: 9ROCOyHtX+F7hKABkYCb+CFeFrM0Qtk1jp3gFzIFFu0=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/RelativeHandleLoca
+ tor.html
+SHA-256-Digest: b8XN2uxZfU3yEpBEgwUQD/pQ2qvXsoPuRFT0/neu3u8=
+
+Name: reference/api/org/eclipse/gef/tools/SelectionTool.html
+SHA-256-Digest: 1At0SfZMcPVea6BxP7T2dyWyqHa+0pxGV82qMLNCHv8=
+
+Name: reference/api/org/eclipse/gef/util/class-use/EditPartUtilities.htm
+ l
+SHA-256-Digest: X8M2XYD3CEsYhjgt9IzTCrWzwfT3UoicE7u8ROV5W9c=
+
+Name: reference/api/org/eclipse/gef/class-use/AccessibleEditPart.html
+SHA-256-Digest: mqQFnaQgzDGTKE5qaj4AcnYARmpkQ4KqS0C056vmb1c=
+
+Name: topics_Reference.xml
+SHA-256-Digest: 7AH12nvOBo9TIeBDTJsNLkgvYVHgnZn7J/2kNTCSHZk=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/ViewportAutoexpo
+ seHelper.html
+SHA-256-Digest: TpcrDHLS0fHnKtQWMJsS3OsBUwNKODRwOhOKRgf4eQ0=
+
+Name: reference/api/org/eclipse/gef/dnd/class-use/TransferDragSourceList
+ ener.html
+SHA-256-Digest: CzlWYoITUcAO5z1vWfIeyXBxO4LUJK96r3q+DqWq8w0=
+
+Name: reference/api/org/eclipse/gef/GEFColorProvider.html
+SHA-256-Digest: H+tKaaUrXI52H/QTF/eDuUYEGbQrL11qD0mS2UDjeYE=
+
+Name: book.css
+SHA-256-Digest: uiEQqZi7aULzgi/7z4h8IFnzPkcFU+DOSjtwKqib+Nk=
+
+Name: reference/api/org/eclipse/gef/rulers/class-use/RulerProvider.html
+SHA-256-Digest: ouqBYymPeV/dI5zU0dhMcbvkDsUkq0lqQsZtA270SDo=
+
+Name: reference/api/org/eclipse/gef/editparts/AbstractEditPart.html
+SHA-256-Digest: S6uhVk97BtzUMp7+j2SE7wvOOjdhiGq2KMbPhTTHjoE=
+
+Name: reference/api/org/eclipse/gef/class-use/SnapToGeometry.Entry.html
+SHA-256-Digest: qdndhmphkSeVOORUTUjQynpuEaCqXVMc3/yUPbV2IpY=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/ComponentEdit
+ Policy.html
+SHA-256-Digest: lDQvpD+80++DWU/aPcgTBxLKr7WNJirfd4e880eQ/Io=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/PaletteCustomiz
+ erDialog.html
+SHA-256-Digest: 9cSdoIuENQ8y240tAPWNJHJBmCwWyOQvWa1WD3xNwjo=
+
+Name: reference/api/org/eclipse/gef/editparts/RootTreeEditPart.html
+SHA-256-Digest: ZyGqD+VSehRcImR+Oj8iIX+uIQj+TKIdZLEfMw3Nj5M=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/MatchWidthActio
+ n.html
+SHA-256-Digest: ghl1BA9OnJPRqJ7dOAnwx697bnRbIht+DxFg71rAUGg=
+
+Name: reference/api/org/eclipse/gef/SharedMessages.html
+SHA-256-Digest: v5xAFgGSty/Zp4U8zols5eYOMZEIIHuWYOyPUgc8YqU=
+
+Name: reference/api/org/eclipse/gef/class-use/AutoexposeHelper.Search.ht
+ ml
+SHA-256-Digest: P474tow7R2OCTwD3vM42XWSpsL+rIcYo6OTW9iLelQU=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/GraphicalViewerIm
+ pl.html
+SHA-256-Digest: jFmCQQdwy+DNUW2pBnqgMvKZlydAZwuBmEDxDdcmpW0=
+
+Name: reference/api/org/eclipse/gef/requests/DropRequest.html
+SHA-256-Digest: /jNBWnTTBC97eDzW1LyBhUIBKWKGtKd2OCz6aRjJpDA=
+
+Name: reference/api/org/eclipse/gef/editpolicies/StrokePointList.html
+SHA-256-Digest: FqFI2UaSDMrdygb68y6XfDv/dGl9Y4KE8++jajVcbDk=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/ResizableEdit
+ Policy.html
+SHA-256-Digest: iagDaFo6n/Vt+co7f32VpQBWCh3WsjYQhD4WbUFnxsY=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSans.woff
+SHA-256-Digest: bJmQvqEjJu+XX0NNQ0eWBdgK/vVRkQJqKqXHpv/4OQk=
+
+Name: reference/api/org/eclipse/gef/requests/TargetRequest.html
+SHA-256-Digest: z2RNAJO2IM90N8VgVy9JwJkAueV+FwnZg/3YVCup6y4=
+
+Name: reference/api/org/eclipse/gef/class-use/MouseWheelHandler.KeyGener
+ ator.html
+SHA-256-Digest: cFgPZP7wDoxwZ1Mn48L2d6KX8oO1Kkv2EsA0kWF2Zm0=
+
+Name: reference/api/org/eclipse/gef/ui/actions/CopyTemplateAction.html
+SHA-256-Digest: vUvGTak0sME64pPoU3Sb8z6pcBZCX+SrKnM3zR/dBCo=
+
+Name: guide/guide.html
+SHA-256-Digest: MeiU4dXoy0UcrhZSDo7Oaksk1gDDwUwuDg28vr+O3FI=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Drawe
+ rEntryPage.html
+SHA-256-Digest: EGv0x0A3vhEoj55byBsbwC/1Klyax3ES4KcvvT5sWsA=
+
+Name: reference/api/org/eclipse/gef/ui/rulers/package-summary.html
+SHA-256-Digest: +IeCBD+NNguljmdOH8NnEbbSnBaPkaS9+bMXO8I+oTQ=
+
+Name: guide/images/logiceditor.gif
+SHA-256-Digest: pWGSuLNqCerLH/FSHRA65nTg912tUK89318JvO67Nv8=
+
+Name: reference/api/org/eclipse/gef/ui/rulers/class-use/RulerComposite.h
+ tml
+SHA-256-Digest: +d3/wWUCCydPcDdGVtXSN7hbgtNgipyFTnc4g+L+K44=
+
+Name: reference/api/org/eclipse/gef/editpolicies/AbstractEditPolicy.html
+SHA-256-Digest: +WvF9APQzToMKu153gdANJQCILEDCDH+J31nK3/S8I0=
+
+Name: reference/api/index-files/index-5.html
+SHA-256-Digest: pQyGpaKvxOHBzmtNMWkzgpWm9+dSaHPU2YHpPewQVh8=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/CreationTool.html
+SHA-256-Digest: SZK+gmG8J5R6izkO/Kjrl73TKGgk4s2MTlV4R7Gs6Q0=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/PaletteDrawerFa
+ ctory.html
+SHA-256-Digest: 8WqP4U6WCoJO6N8iShgPZ3EzOlXxAWQrAqNyW3GpmDM=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/ConnectionHandle.h
+ tml
+SHA-256-Digest: qE0jVGmbsjd7kVByMjTL8171eGh51Hzcy/QQK2NIJfQ=
+
+Name: reference/api/index-files/index-14.html
+SHA-256-Digest: 2xYTdieo7lb6yrJ2M3FQ+k/n7sjzbmtuGdbxDxK9Q20=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/GraphicalEditorWi
+ thPalette.html
+SHA-256-Digest: Vbct9QrVUyIsM2FLTX4mUtBnBhjoGcKIeSE/Dnt6F90=
+
+Name: reference/api/org/eclipse/gef/class-use/NodeEditPart.html
+SHA-256-Digest: J4Zf9R2QWNh+GmAajzfaMbpd2BVPPuQVtSo9ibyiKEo=
+
+Name: reference/api/org/eclipse/gef/palette/PaletteSeparator.html
+SHA-256-Digest: lERWixL7GJbDyP8zNE1gleKP8wHCtgOmZojKqEe41ZM=
+
+Name: reference/api/org/eclipse/gef/util/package-tree.html
+SHA-256-Digest: wjC3BoPnnMPxnwgtC1xaHm1OfUXjh08vzAJ2RVwFyHU=
+
+Name: reference/api/org/eclipse/gef/ui/views/palette/class-use/PaletteVi
+ ew.html
+SHA-256-Digest: ttgYtNhT8Y8yhHwUlNjFSlQjXTMMhgUeg6XHDwVgcRk=
+
+Name: reference/api/org/eclipse/gef/NodeEditPart.html
+SHA-256-Digest: IhIbfS8hFGxtOw3QkVt8HuWfcO6Do3YDfzcTaocG//8=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/MarqueeSelectionTool
+ .html
+SHA-256-Digest: chbq5m4s+48sqla1SsMMEyiaw49Ol7tWM9gn2hqOFq8=
+
+Name: reference/api/org/eclipse/gef/dnd/class-use/DelegatingDropAdapter.
+ html
+SHA-256-Digest: bDjz9XgPhn+1Sy3YhSj9L06xSI3BORVOPJnnIs+ZQzU=
+
+Name: reference/api/org/eclipse/gef/tools/SimpleDragTracker.html
+SHA-256-Digest: 73DUDsZgWwIVImCKzCesxlfcg/lYEAbgF5yi7PSs4+o=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/AbstractGraphica
+ lEditPart.AccessibleGraphicalEditPart.html
+SHA-256-Digest: A2tUPOosjwRLhLNqVrw3AJvC1RtHoJYc7s10lcddDNs=
+
+Name: guide/images/connectionhandles.gif
+SHA-256-Digest: QOb9FcNiigTDDwQyJFyqhMijc0M8bSpDcTUKVq4L5Qo=
+
+Name: reference/api/index-files/index-9.html
+SHA-256-Digest: WbhRte+PgY+9rQc6KS0SUNz9I52pg6Ta8uJk2BtNhks=
+
+Name: reference/api/org/eclipse/gef/tools/DragTreeItemsTracker.html
+SHA-256-Digest: 8t6eEjTC2gUczEqt05lVOWv7hjXkvbpNkD0AcivWWj4=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/PaletteContaine
+ rFactory.html
+SHA-256-Digest: CRYmLtP79DcuMSRuzJPkAdf4yrCBYfaiAZlyuZdewR8=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/ToggleSnapToGeo
+ metryAction.html
+SHA-256-Digest: BFhaE7KG91/dcj9nNYXLXnaUpHa+WrWmG244KDZ2Sa0=
+
+Name: reference/api/org/eclipse/gef/editpolicies/SelectionHandlesEditPol
+ icy.html
+SHA-256-Digest: GK2QCBO7pGwkN+/ELNn6Wt1rwZUSFniMfb63pnQ8uNY=
+
+Name: reference/api/allclasses-index.html
+SHA-256-Digest: /RpD5STbSakbo5UIZRxUe7yCVP++7zs5sN5JVN8oHmg=
+
+Name: reference/api/org/eclipse/gef/EditDomain.html
+SHA-256-Digest: 8wE98RMWh6IYSWSDKpnl/aZi50jet0s0iU4xRaWK0oE=
+
+Name: reference/api/org/eclipse/gef/EditPartListener.html
+SHA-256-Digest: LTy2cUquhHytYkhwUL0VZyb5rsJHJGZN+j54W1gda60=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/RootTreeEditPart
+ .html
+SHA-256-Digest: 2G9wNTwm9Qhbe42pdEPAz2nK3/a7lLCNJg6WZcAWHaQ=
+
+Name: reference/api/org/eclipse/gef/doc-files/black.gif
+SHA-256-Digest: 8jUYUOh0TWn07OcK/hpuHchCXSZz351ZDqHoPMNUOAo=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/DefaultPaletteV
+ iewerPreferences.html
+SHA-256-Digest: 62tj2PU/aHpwOncRdtGjDSGWUQH7sPpGYfnyMEfbpWE=
+
+Name: reference/api/org/eclipse/gef/commands/class-use/CommandStackListe
+ ner.html
+SHA-256-Digest: lVgBrR4zOpV573GiutxbhSqEmdJpD9JezIlihfKECOU=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/HandleBounds.html
+SHA-256-Digest: hELyj/QKiFpxYdBQ2w50ZC7j4WbeJEq1c8K+kK60GNI=
+
+Name: reference/api/org/eclipse/gef/editpolicies/NonResizableEditPolicy.
+ html
+SHA-256-Digest: V2r2ofig3JCMgWW67PQg5+rKw9ChyTGS73bjwd5KCbo=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/SelectionToolEntry
+ .html
+SHA-256-Digest: tuE1tS9Lxg881v7RhSQsk9g+CV7J0O6XokIVgihiXzY=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/PaletteRoot.html
+SHA-256-Digest: c664CoVe5ba9Cc0ZQY87M2Ex3My8+dgOT1Y1wHpNDcA=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Palet
+ teEntryFactory.html
+SHA-256-Digest: glg9cj9lhylybOE8em0cxkzoGvPOgGBYVI4N2aAKEug=
+
+Name: reference/api/org/eclipse/gef/ui/properties/class-use/UndoableProp
+ ertySheetPage.html
+SHA-256-Digest: Nr5VqRcPJP3+UtTCYjht/u1j7UqVFP74yUgHTdc4lNY=
+
+Name: reference/api/org/eclipse/gef/palette/package-use.html
+SHA-256-Digest: POeIqpaNJrbJG7minVvOLGGzaDbzO0c93j7CmsjGGmQ=
+
+Name: reference/api/org/eclipse/gef/palette/CreationToolEntry.html
+SHA-256-Digest: N3H3Z8FpNorJlGJA//x3shXL4hwlXRrA2JcRf31774Q=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/LayerManager.htm
+ l
+SHA-256-Digest: Yms5XfalTYz/6tLhOOLmwhVhNhjRsN1KJvcR4nKBjeM=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/PaletteGroupFac
+ tory.html
+SHA-256-Digest: NDgFzAvFUGSWzfw8CyOlgV3rdI73Hly5AXO6LayP6cQ=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/DrawerEntryPage
+ .html
+SHA-256-Digest: qwslqweb+YO5XPgqcOIIW5gRk+vFFt6nhxehl3ai75A=
+
+Name: guide.html
+SHA-256-Digest: 2hzwvKoYs9nRoxFpj3JIPVjTU+9vcxzN/4ZYlcA1wDA=
+
+Name: reference/api/org/eclipse/gef/requests/BendpointRequest.html
+SHA-256-Digest: U62YCH8vLTxHj7iMZF9IjtOLSjMKd92vsm4SUCdZVhk=
+
+Name: reference/api/org/eclipse/gef/ui/views/palette/class-use/PalettePa
+ ge.html
+SHA-256-Digest: rPGzOi8IWLM8xred2fj/ru0G8ohHNuwZ0iQgS5sOSxg=
+
+Name: reference/api/org/eclipse/gef/editparts/AbstractTreeEditPart.html
+SHA-256-Digest: AEohYDDu3sqtSaB+guaMat6T+gDbVNNwZV5HQ7LWLGU=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/DomainEventDispat
+ cher.EditPartAccessibilityDispatcher.html
+SHA-256-Digest: IZylZcAnT4WpoUFwTBOhZ8ZHTj3pOUZ3laitR2f2Ki4=
+
+Name: reference/api/org/eclipse/gef/ui/properties/package-summary.html
+SHA-256-Digest: AHP0zIYKOrpYlOW8N0MMrCYoNvJDIuMkYbr/p1DczjI=
+
+Name: reference/api/org/eclipse/gef/SnapToGuides.html
+SHA-256-Digest: H6pnfJcvKbjgmbRjbB86af9TPL7A4cqnPRX0lZxbQ4g=
+
+Name: reference/api/org/eclipse/gef/tools/ConnectionEndpointTracker.html
+SHA-256-Digest: WXDCzjHC/8resXQxz0SayYMy7OhhYOI9Y1mgH9ohxHc=
+
+Name: reference/api/org/eclipse/gef/ui/parts/package-tree.html
+SHA-256-Digest: rnGadYoeGmWx9RF0l8Rq+peGGghg8QCmgJ4saE6D3Es=
+
+Name: reference/api/org/eclipse/gef/editparts/ScalableFreeformRootEditPa
+ rt.html
+SHA-256-Digest: KwFFGMJ+JswCVbraBHFgY8EvLz2otiTvV2BelRuVsxs=
+
+Name: reference/api/org/eclipse/gef/palette/package-summary.html
+SHA-256-Digest: D46JSsb54RRNDX/J/D9fdqhbvbA4k0dxK3a51DFTTqk=
+
+Name: guide/images/interactresize.gif
+SHA-256-Digest: Tbc+fQT/VxQ8VsQVQTWhN7flA3LLdSOOUnSiIlJdqc0=
+
+Name: reference/api/org/eclipse/gef/util/package-summary.html
+SHA-256-Digest: dXy6rM4G6Rw6fM7DXlQQqHptVCAtK5PRIgEAqIlR5tc=
+
+Name: reference/api/org/eclipse/gef/rulers/package-use.html
+SHA-256-Digest: DZNgsAe5EWGk/e6iCpmxD/Q3PGBdeAoInEIkwqWLwiM=
+
+Name: reference/api/org/eclipse/gef/tools/DeselectAllTracker.html
+SHA-256-Digest: Qr0POutRXBjQkCqBB5ERAM87rkOSRI+e6+GivpflrZs=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/DirectEditManager.Di
+ rectEditBorder.html
+SHA-256-Digest: TpCvBsBbDfwugIaVaUhCOPOzlYrnyMA+X5Y1YFctGzw=
+
+Name: reference/api/org/eclipse/gef/handles/NonResizableHandleKit.html
+SHA-256-Digest: QHFcc+p0N9MCJkxoWtQYgBmndeV3UuCvuLJ/bmU4nq4=
+
+Name: reference/api/org/eclipse/gef/editparts/ZoomManager.html
+SHA-256-Digest: B+xhKH7rlXn2JH3PCdT49zKRzQHZsWe6g8+0LksnEZE=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/PaletteCustomiz
+ er.html
+SHA-256-Digest: F6Xr2Sfu39QYQsXc1bsKaM4qghjSCVFXCAhlmyBTEEM=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/PasteTemplateAc
+ tion.html
+SHA-256-Digest: zI4mjeuKISmEyfMVA2n/etsW4+GbAQCOtFYgRL6frGs=
+
+Name: reference/api/org/eclipse/gef/editpolicies/ScrollableSelectionFeed
+ backEditPolicy.html
+SHA-256-Digest: VKyHr8D1uHQpZhTq9AtpqoanY0T8uP4dguZuohoOlZk=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/SimpleDragTracker.ht
+ ml
+SHA-256-Digest: 19g4emRcJyAUaR949PeUnjOAx8xGoCP2wXxi6Of50G8=
+
+Name: reference/api/org/eclipse/gef/handles/MoveHandle.html
+SHA-256-Digest: ivyDTlSsx9oziHBsNNb51CSBIFPPebVrXmqAqK7QfQQ=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/CopyTemplateAct
+ ion.html
+SHA-256-Digest: Ez3Ab1NLqyOUZjuhXoSYajS0uaQDOOZ/dKCRaO2ldPw=
+
+Name: reference/api/org/eclipse/gef/dnd/AbstractTransferDragSourceListen
+ er.html
+SHA-256-Digest: +GPNOCYyQKDVvB7sA6edGTbjOsfCgrZC79o8pxraa/U=
+
+Name: reference/api/org/eclipse/gef/doc-files/terminology.html
+SHA-256-Digest: tdrt0WJ9e19OZLtvQ8rX9cAOJnm8Nh5AUiVa543NH7Q=
+
+Name: reference/api/org/eclipse/gef/class-use/SnapToGrid.html
+SHA-256-Digest: 884/NkWQvmrnOn4QKSjBMnQxVCddiA9lynFpvp2crHU=
+
+Name: reference/api/org/eclipse/gef/palette/PaletteTemplateEntry.html
+SHA-256-Digest: dH/n+NTVMBmMUCiFCiZ7F8O+CducxGLKkdCbVArUgrs=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/SettingsAction.
+ html
+SHA-256-Digest: ifbYaKPqrLLHwuAvcJGrpev/qajSHTs/7nSkKwDAzLs=
+
+Name: reference/api/org/eclipse/gef/ui/views/palette/package-tree.html
+SHA-256-Digest: y64dy2BRBTk75TPINWJru7RQyDu/0UHQJb3zmWlfdvs=
+
+Name: reference/api/member-search-index.js
+SHA-256-Digest: d8NlZjsZphXMIQZIcSUNtMZyQjzCGwKlxz0fnjnVJF8=
+
+Name: reference/api/org/eclipse/gef/ui/actions/Clipboard.html
+SHA-256-Digest: tczB3HvFRMMvM8n3hsERZwdk1+A8OXyGu+rlbLZdVnM=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSerif.woff2
+SHA-256-Digest: T8ra8VwNAl4tRqAJXDN6sT+X+PMLNnRAEZ2pKs9RGzA=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSerif-BoldItalic.woff2
+SHA-256-Digest: qiT8SK75rbkKRfcrkF57Clt1jyJjy8w2rDViwKJ3rV4=
+
+Name: reference/api/resource-files/stylesheet.css
+SHA-256-Digest: 3QjdkkWEmIubEYzqHSnXnMf115RqYvSKIiRJCS3MR4k=
+
+Name: reference/api/element-list
+SHA-256-Digest: 6sakTgkRcs3U1daOEUITXC0bgtgVQ0l0P8VND70PYnU=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/SelectionHand
+ lesEditPolicy.html
+SHA-256-Digest: PAwVya0ay4nk4Kv++TtPz2pkA4BVbJTa5elv9CjMzcU=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/TargetRequest.htm
+ l
+SHA-256-Digest: TjufS1G09fZdnD/yI8kCzFLq61AGUwjCDUXaXjoKQv0=
+
+Name: reference/api/org/eclipse/gef/class-use/Request.html
+SHA-256-Digest: DWvC1S1AfDaZKXzz9xMgwB4rcn90dKGgnrbQzd4t6Rw=
+
+Name: reference/api/serialized-form.html
+SHA-256-Digest: kahPYVK8JDjnxKkr72LIjm3Uw1PY8PTIuJ9nOrpQ7ng=
+
+Name: guide/images/interactmove.gif
+SHA-256-Digest: QsaqFP6gPo0x6Ukk6OlV2M1GFLoM5EavJPOJ/fhvRpk=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/ZoomOutRetarget
+ Action.html
+SHA-256-Digest: lcypbXz7xZ7W5hJ+V4fo4/u4gLC5bV15OD2NvyGlkhU=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/ContentOutlinePag
+ e.html
+SHA-256-Digest: d1DGiNV8/ZQzP4UPyVo1ZUkw7nvtE7qQIv3EJcrvTRo=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Palet
+ teCustomizationAction.html
+SHA-256-Digest: cq8SzlMtIHc28GuwZOrnEW1e4Qpka6PPptRsvepu938=
+
+Name: reference/api/org/eclipse/gef/commands/class-use/CompoundCommand.h
+ tml
+SHA-256-Digest: XZ5gwbQ72/IFnzTHOaMuqPyTilVUVHi0/3owbyfMPAY=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/MarqueeDragTracker.h
+ tml
+SHA-256-Digest: wNku2zDoEJWMH9IhtBGP/bZwPERcGrFXcqKXGAWxPz4=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/DirectEditManager.ht
+ ml
+SHA-256-Digest: k6PpJEDF2gdJt2Mq7Rgg4bXeBQmIKQMtUJlKjKL2YXQ=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/DeleteRetargetA
+ ction.html
+SHA-256-Digest: 2lcO3vBw00WACysW96SYMzMOn0H+yTvio13MQoMXvyo=
+
+Name: reference/api/org/eclipse/gef/requests/package-use.html
+SHA-256-Digest: tAvKg0pXxVXazEd2oVgF4LuVhU53co8/kn9jmW6xAw0=
+
+Name: reference/api/org/eclipse/gef/ui/actions/ActionBarContributor.html
+SHA-256-Digest: r57AzUxkXFeFTZoctrkZuSksj6gphaR8Zm6AaUQB4Oc=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSerif-Bold.woff
+SHA-256-Digest: IGFUOexfNi80EMpt3xjfJz1YtLUqhxTjbtKm8afpGFc=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/CornerTriangleBord
+ er.html
+SHA-256-Digest: F9XQJiQpRtg2udLDdF7o1r73S8+78XEujOOd92AM9Xk=
+
+Name: reference/api/org/eclipse/gef/handles/NonResizableHandle.html
+SHA-256-Digest: CBg+m5d8rF+5vbKEKC2hltdvnXZ2jiUBp8kQSPWMjjg=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/PanningSelectionTool
+ .html
+SHA-256-Digest: fYafzQEjicr+hsjaTGPwwzZLw4O5FblNI9zA28GkGPs=
+
+Name: reference/api/org/eclipse/gef/palette/PanningSelectionToolEntry.ht
+ ml
+SHA-256-Digest: KiuBclwZM9bPv7E/bPCWfsvHN6kN8m2HOwo5tN6KtwE=
+
+Name: reference/api/org/eclipse/gef/class-use/EditPartListener.Stub.html
+SHA-256-Digest: BWrMFI42fNXAkpEBOrM8CfYXHlf6ShUQ2CsV/SkBCMw=
+
+Name: reference/api/org/eclipse/gef/tools/package-summary.html
+SHA-256-Digest: 39Ff++7yR6dDeh90I3Yl2mfFaXNPjey/fLskG3Vt9Xk=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/SelectEditPartTracke
+ r.html
+SHA-256-Digest: dZPIMuj7eG6fTjzUTWHFV5VMfaY7xj4BqAmz+A8L2QA=
+
+Name: reference/api/org/eclipse/gef/class-use/KeyHandler.html
+SHA-256-Digest: tmS5IHwpO2ZLLVwmNQL7LcZSJG0eNJCsL22Ft8bY5JE=
+
+Name: reference/api/tag-search-index.js
+SHA-256-Digest: jW/4zuWiHgs59wYMsJIB1jnlITG0d3A1WGDqZOYQb4I=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/CreationToolEntry.
+ html
+SHA-256-Digest: LkocqG8qMe9x6lq033sIxGOQJWo5BRdJ6EDxXUvX420=
+
+Name: reference/api/org/eclipse/gef/ui/properties/class-use/UndoableProp
+ ertySheetEntry.html
+SHA-256-Digest: zQVSDmV83Gn1r5D9gHgS8pOMDhKvhxQXowDkikbUfEw=
+
+Name: reference/api/org/eclipse/gef/class-use/Handle.html
+SHA-256-Digest: eG1mAOs5N9MBlT0k6BfuWz9AnaSXXTcCGuL7GzslzDs=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSans-Oblique.woff
+SHA-256-Digest: rLg1sXnJTJBgozCRIEK23qHKU5y6LaENRxAB5ipg/qA=
+
+Name: reference/api/org/eclipse/gef/handles/MoveHandleLocator.html
+SHA-256-Digest: xs5nHnwYFQdT8uGPFsvVfdRV/Di6AoKIYDMnqMXqtWY=
+
+Name: reference/api/org/eclipse/gef/dnd/TemplateTransferDragSourceListen
+ er.html
+SHA-256-Digest: umQhVqBBxdlenjZvGNQoh2elVd5XnDE6nwm7IuqhtAA=
+
+Name: reference/api/index-files/index-17.html
+SHA-256-Digest: B1eGW5XBBtfFhx9AwJ781m82Auc9yP0QnqnN8Y4E9J4=
+
+Name: reference/api/org/eclipse/gef/ui/actions/MatchSizeRetargetAction.h
+ tml
+SHA-256-Digest: wc8EWsNQuzbEKOcktaDliquQjTCZEnSwtJNKqr+MkNI=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/PaletteContextM
+ enuProvider.html
+SHA-256-Digest: YhBrMXChgDDGEljVVmfNaWfxcd9QRJlMJ+d1IAl1cJc=
+
+Name: reference/api/org/eclipse/gef/Disposable.html
+SHA-256-Digest: aBmdiDc4QpdU0CWeM4jAlz8flIaz/D3sND+qmkxJZw8=
+
+Name: reference/api/org/eclipse/gef/editpolicies/XYLayoutEditPolicy.html
+SHA-256-Digest: OJc8akTuw2ewqYKzw4pHDeHPPS+B3IscW7Jrk5G4OZI=
+
+Name: reference/api/org/eclipse/gef/ui/palette/PinDrawerAction.html
+SHA-256-Digest: jvMkt4Sjpx9uo7jAY7c4T0bJYiCu/7kLZCsuTeG22lw=
+
+Name: reference/api/org/eclipse/gef/util/EditPartUtilities.html
+SHA-256-Digest: JF+lbztZEOyNaNJLzzvenn6nwdabnuJ2S7vTbggqRRs=
+
+Name: reference/api/org/eclipse/gef/commands/package-summary.html
+SHA-256-Digest: 2J0pSDhzPCBWDrZZmcqFnrq41LhPWoi36YHIrd1GncM=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/DropRequest.html
+SHA-256-Digest: LU+R7rbIeV9Nl6Pn6bh8n7zez1HS7kJnVSKk91JcWNo=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/GraphicalEditorWi
+ thFlyoutPalette.CustomPalettePage.html
+SHA-256-Digest: f2gPF8Dlq3lFCI6cCtMDExasrDzgfNScRrW1X3Tdhws=
+
+Name: reference/api/org/eclipse/gef/ui/actions/PasteTemplateAction.html
+SHA-256-Digest: nfnJnI290QkVPP8p6N/hsGf7G8QgT6h6vkuL4QWWbKI=
+
+Name: reference/api/org/eclipse/gef/ui/properties/package-use.html
+SHA-256-Digest: 0/M2upT7X1pjfLBRfxc13sy8hv1Lpx/iqQO4h+NLzCo=
+
+Name: reference/api/org/eclipse/gef/util/class-use/FlagSupport.html
+SHA-256-Digest: hPXclVnLACgbQNjN+4dENXSeqHIgxUQD91CdNv8Z8hY=
+
+Name: reference/api/org/eclipse/gef/SharedCursors.html
+SHA-256-Digest: YxjB8dt8R6KOF0TSVZ/38xebOzEnRkiE9ILB9lyix+8=
+
+Name: reference/api/org/eclipse/gef/handles/ConnectionHandle.html
+SHA-256-Digest: pCBVPKMFdY7YSfdwtVR0f5bQzKiM+FbuYZHP5EBL1mM=
+
+Name: reference/api/org/eclipse/gef/editparts/LayerManager.Helper.html
+SHA-256-Digest: L+odDi9VM59hy5+dSBffuuE1Sni/Ww0nCscJ2qrardA=
+
+Name: guide/images/interactreconnect.gif
+SHA-256-Digest: AXQuvZByBspU81xMRuE7ybkQdW+7bfuqyORSMzIxQoQ=
+
+Name: reference/api/org/eclipse/gef/tools/ConnectionBendpointTracker.htm
+ l
+SHA-256-Digest: H2fJIJAu/YYQUuBMEnIaWNegw/MqwXmQhJtQyA75rdQ=
+
+Name: reference/api/org/eclipse/gef/ui/actions/CreateGuideAction.html
+SHA-256-Digest: 1KUwJRFX8DYGVossm7xB2Bsxe8PM57brAShJF4mM9dU=
+
+Name: reference/api/org/eclipse/gef/editpolicies/OrderedLayoutEditPolicy
+ .html
+SHA-256-Digest: b9nuQ1li4fFU64/Ih8pupHt09aZ/bCbkXyqV9J4YrYo=
+
+Name: reference/api/org/eclipse/gef/rulers/RulerProvider.html
+SHA-256-Digest: FtymG1sxYkz5W40ZMczceGJBvvjH/186XjmkYz4RUP8=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/UndoRetargetAct
+ ion.html
+SHA-256-Digest: Y0lgYedjV3KcT7cydi7n3SlOGYfm/EwauTKTIAfl7no=
+
+Name: reference/api/org/eclipse/gef/editparts/GridLayer.html
+SHA-256-Digest: +p+4XEO/pi76W9Yi7+4GDECW4il6joyZPMq0xiTzJHE=
+
+Name: reference/api/index-files/index-1.html
+SHA-256-Digest: hSTDIkkENFYfzF+C7QGIKchUD2qXVM/DhYbJqI4+yyE=
+
+Name: reference/api/org/eclipse/gef/tools/DirectEditManager.html
+SHA-256-Digest: AmchnX8kJIXzrYIBGINwZcHqF9fq5dKiQzYDSSpUydI=
+
+Name: reference/api/org/eclipse/gef/editparts/ViewportAutoexposeHelper.h
+ tml
+SHA-256-Digest: b7DOW7KxwZ+8fsUwzYUExO0n9vH+eYg2/hbr9Xd8P8Q=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/ConnectionEndHandl
+ e.html
+SHA-256-Digest: 5JtmJZG04Y9YqpnnXOvlTLtsvvCMYaKYa6sQLfckmD4=
+
+Name: reference/api/org/eclipse/gef/ui/actions/ZoomOutRetargetAction.htm
+ l
+SHA-256-Digest: UWLYxHxn6N/7sG6rKh0KPM4dfYxwcC3WY4acYtOuuF4=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/ConnectionEnd
+ pointEditPolicy.html
+SHA-256-Digest: EVOazZgV3IpBkszWt882UO24YA3mtL26l+XP/MWxUcM=
+
+Name: reference/api/org/eclipse/gef/ui/parts/AbstractEditPartViewer.html
+SHA-256-Digest: ZUaGn9Hrmz/2rxyrxoT0E8JknBZFLvU+QukqKODemkE=
+
+Name: reference/api/org/eclipse/gef/ui/actions/MatchHeightAction.html
+SHA-256-Digest: nf7M0Y3ZlbUk6rDGrw2AgL1hLEaOIam5yWukjdB3Dwc=
+
+Name: reference/api/org/eclipse/gef/ui/views/palette/class-use/PaletteVi
+ ewerPage.html
+SHA-256-Digest: mG5ZVe6o3n4DbqIHWrkiBqDVw5PX77EP3ostXxeswvE=
+
+Name: reference/api/org/eclipse/gef/util/class-use/IToolTipHelperFactory
+ .html
+SHA-256-Digest: ReobeDJedi1RlBrUDmNbzs1QaKuwJShxYEnMCL0lWt8=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/PaletteViewerPr
+ ovider.html
+SHA-256-Digest: 6EqDUA4e5jgXIsViCEfGcMQCC9VziA4hUcWtjnpmRg0=
+
+Name: reference/api/org/eclipse/gef/util/IToolTipHelperFactory.html
+SHA-256-Digest: zg7tNwTVC78r53UAJIjO0jVxMg/m5rhLJN6F4JEWG6s=
+
+Name: reference/api/org/eclipse/gef/handles/RelativeHandleLocator.html
+SHA-256-Digest: dArvvpn9dZagS7+3ig8xP1Hk1FxV7K4GJrJi7F51yXw=
+
+Name: reference/api/org/eclipse/gef/editpolicies/BendpointEditPolicy.htm
+ l
+SHA-256-Digest: 5dc9fH42Jjq/RVvaBqpPRmQdwmOqItVKqpNkSbpHuZQ=
+
+Name: reference/api/index-files/index-10.html
+SHA-256-Digest: 4K9jqCCEwc3hyN9HaW6MgPkKRyWMSAU4BQpaVDlVStE=
+
+Name: reference/api/script-files/search-page.js
+SHA-256-Digest: YGlI2ZtVZeO9h5SiYxwtTWxWx84NQpHIdJuQTbUASTs=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/PaletteViewerKeyH
+ andler.html
+SHA-256-Digest: RBc6NXIP1T+nk8IZpByHSeqQJJ3VRHmHh0gdOtTcNyE=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/GraphicalEditor.h
+ tml
+SHA-256-Digest: JxH3H6gQhFk460D5RuR/bhPOLPlwuxDbZqOKhE1j0Pk=
+
+Name: reference/api/org/eclipse/gef/ui/actions/ToggleGridAction.html
+SHA-256-Digest: FUFtQskrH4JKMTbzkcwK3L8oz/tWICuBo+7Y0wUqsy0=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/BendpointRequest.
+ html
+SHA-256-Digest: MhrE5NT+efXcZSJj2wVrEOtvzSG8JlQKPHHNQXybTig=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/LayoutEditPol
+ icy.html
+SHA-256-Digest: fNTumzgM6PpCGAmgbwO1tonFf+bWv0CxJdW0JdiC/Kc=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/SelectionTool.html
+SHA-256-Digest: qY/HYB/f4d1a2xrbkFWe02F/iQlb9Wh43ndIq0oe1QM=
+
+Name: reference/api/org/eclipse/gef/ui/palette/package-tree.html
+SHA-256-Digest: QogfEVdwCqDQTCp1MtUhH+F1/3tA8dyQ0yHFeHPDAyE=
+
+Name: reference/api/overview-tree.html
+SHA-256-Digest: lV+Wz/IY+UzXJEn4CuGHTSGPIbBWLRNpd7r6VVKIgOE=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/ChangeIconSizeA
+ ction.html
+SHA-256-Digest: 2kqIRteZo/8Kx0yN7LCOdwmaA1B8cIwewCviXr9NG0g=
+
+Name: reference/api/org/eclipse/gef/MouseWheelHelper.html
+SHA-256-Digest: HZI0EzMS/5SLfZH9VrHT8bYx614BLf2GlS7btAyqElc=
+
+Name: reference/api/org/eclipse/gef/doc-files/green.gif
+SHA-256-Digest: q5VsCPSFT5qqR9+fmEWUet/jQR/L4ZzVyzXRiV0icQA=
+
+Name: reference/api/org/eclipse/gef/ui/palette/LayoutAction.html
+SHA-256-Digest: EuGcSxs2DdebdicdQMXgKh7A9xCLrOwA3L+SsC7+jac=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Palet
+ teStackFactory.html
+SHA-256-Digest: V0GBZWHEpwETc/2dt65rGhhf9C/YcIjyyaLxeQtTzjc=
+
+Name: reference/api/org/eclipse/gef/editparts/AbstractGraphicalEditPart.
+ html
+SHA-256-Digest: HNt/Z7FA6qJHg2Ez8ygYzjpptPk8wVC3tza6uwZLGKw=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/GraphicalEdit
+ Policy.html
+SHA-256-Digest: IpFtdWWW2KoaBn/uPcGQSNpTfSHGaFDju26cYRWQNj0=
+
+Name: reference/api/org/eclipse/gef/requests/SelectionRequest.html
+SHA-256-Digest: kvRMV1kgh9ecxKO6dth0wyVn4JSfnfvEDZXQpmQCyiE=
+
+Name: reference/api/index-files/index-13.html
+SHA-256-Digest: 9fMmkLEP2I79XdAILa03pPd8MQv2qRWZ3iibayzeBNk=
+
+Name: reference/api/org/eclipse/gef/editparts/AbstractConnectionEditPart
+ .DefaultAccessibleAnchorProvider.html
+SHA-256-Digest: ybih0p1R/T0c14NJQQUGdW8XmT0ZbnpXqXDjuaKsnyA=
+
+Name: reference/api/org/eclipse/gef/tools/PanningSelectionTool.html
+SHA-256-Digest: ZjmyP2nWW9XVNhcJsC14cnK8P8uS9m3DjYtmoFYivVY=
+
+Name: reference/api/org/eclipse/gef/requests/package-summary.html
+SHA-256-Digest: z4m2XFJYNjIOoEMDCArgIK7vmjj4PAOg0WeE9O0gX44=
+
+Name: reference/api/org/eclipse/gef/ui/actions/CopyRetargetAction.html
+SHA-256-Digest: lZWJf16sQGLqRKulchvOi1YvmCBb2FPfPzcDC7496jo=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/PaletteColorPro
+ vider.html
+SHA-256-Digest: xJoC2/BgN3c6Jv2nVndDRSevHpMTE/4M7qYmXOJDLHM=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/DirectEditRequest
+ .html
+SHA-256-Digest: r1ht4QqErVF+8rkz5IM6olwJJ2U0xYCewNKsx6rrFts=
+
+Name: reference/api/org/eclipse/gef/ui/parts/ContentOutlinePage.html
+SHA-256-Digest: 6Qgi7b48e9oW3Gs7ql+xGJGMD7uOHG3LaNGNCPnjEZ8=
+
+Name: reference/api/org/eclipse/gef/palette/PaletteDrawer.html
+SHA-256-Digest: W2yLpNIM/+6qQoShtFoZzNEGXp9WRxxANsdz2SOH1pE=
+
+Name: reference/api/org/eclipse/gef/ui/parts/class-use/AbstractEditPartV
+ iewer.html
+SHA-256-Digest: PnqAePXjptA9iBRW1gjANLRhMcbmsnLTYhOZPQSO9mk=
+
+Name: reference/api/org/eclipse/gef/editparts/AbstractGraphicalEditPart.
+ AccessibleGraphicalEditPart.html
+SHA-256-Digest: 6FDpstFqfQOt4vvaGSj9Y8OkW7nPBLxzx8yMBAA5ZmE=
+
+Name: reference/api/index-files/index-11.html
+SHA-256-Digest: pocXEfI6IZOGR8540MtEBzzmWQURr2Ke1W1gL+d34MM=
+
+Name: reference/api/org/eclipse/gef/doc-files/important.gif
+SHA-256-Digest: f6a8WQX43qUvF5xT5WQhumkjeyERN0rsn5J7E6OHXZ8=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/XYLayoutEditP
+ olicy.html
+SHA-256-Digest: +OnkiqllYv/ZxtqdoWpvDv01h9HqvZvhRI1x1jqFo30=
+
+Name: reference/api/org/eclipse/gef/ui/properties/package-tree.html
+SHA-256-Digest: FFYk4ZXmnuRxDhb4uK9J62lycuSsmE21cs3LpBG2v3c=
+
+Name: reference/api/org/eclipse/gef/palette/PaletteGroup.html
+SHA-256-Digest: QJAYLtpV/XssjDtrEE7s834e0ENihRZCZ2oK21soK+o=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSansMono-BoldOblique.w
+ off
+SHA-256-Digest: mZYuJmvZnZefZBKS2HLM5zPI49z+zTw65IXWb6d7Tko=
+
+Name: reference/api/org/eclipse/gef/handles/ResizableHandleKit.html
+SHA-256-Digest: h0hnnx34Vsh7U//0c3eEZXJBuurWvUvKk/0hP1FcOhM=
+
+Name: reference/api/org/eclipse/gef/class-use/GraphicalViewer.html
+SHA-256-Digest: NlasUu2UmZ8QrqC9F7a8J7Op4zgXdLZOYkd3DOgWtjs=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/ConnectionCreationTo
+ ol.html
+SHA-256-Digest: 57uiyVrIgBWaLHWc3/K0V7KkWCIa0xqs8vMv1HpGGBg=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/SnapFeedbackP
+ olicy.html
+SHA-256-Digest: NunN2RI5Q5yFkUw9juPqgC6TaEJ8GVxMOS+w1kAyzXE=
+
+Name: reference/api/org/eclipse/gef/handles/CornerTriangleBorder.html
+SHA-256-Digest: mAKLmss+LIY+kFD9SCcUdqLHE1IRAPhM2R4LhAeYny4=
+
+Name: reference/api/index-files/index-8.html
+SHA-256-Digest: 22+4f778GnNXv+laszJB7avKqYF7MiVpubD0wmd9Asw=
+
+Name: reference/api/org/eclipse/gef/tools/DragEditPartsTracker.html
+SHA-256-Digest: SIZ66yI3bsPibZi1eoDaP8MGeOF2mOpL1MoODOkHmy8=
+
+Name: reference/api/org/eclipse/gef/requests/DirectEditRequest.html
+SHA-256-Digest: rZ1accXF3errqTuaDgV0I6yoQDbdspf0buKB4+Ij+6U=
+
+Name: reference/api/org/eclipse/gef/ExposeHelper.html
+SHA-256-Digest: V+8EhplWRB1uQvVeeul5Q+RGa45ANvAYogOYwwqwJxQ=
+
+Name: guide/index.html
+SHA-256-Digest: R7frMgKzK1si3DPcvwjnwvwj/7bXU9htvD3r9FAhrxA=
+
+Name: reference/api/org/eclipse/gef/AutoexposeHelper.html
+SHA-256-Digest: RgZD2vMd87KZWWDDwma46pTfSW+s8JrZKpHe1PrgR2s=
+
+Name: reference/api/org/eclipse/gef/tools/AbstractTool.Input.html
+SHA-256-Digest: 8iNZUVGlxKPZapkxm69GGJfqYYV8uByybPQQw5H5Ufs=
+
+Name: reference/api/org/eclipse/gef/ui/actions/ToggleRulerVisibilityActi
+ on.html
+SHA-256-Digest: jh/P8lUqetzMrdMyCznXtEtGkPogkpkoh3YZqe5pXDg=
+
+Name: reference/api/org/eclipse/gef/GraphicalEditPart.html
+SHA-256-Digest: bUAG8wMo3ug8NqfhPNNyhxFn8veBYr1FvSsJSnL0fas=
+
+Name: reference/api/constant-values.html
+SHA-256-Digest: AceKujtDAPOeGj+4x471/xfx75qMo2w1UgGo5DdtHYY=
+
+Name: reference/api/org/eclipse/gef/dnd/package-tree.html
+SHA-256-Digest: zvNxS5WgvkOa65PsimJhMyCVzjSrF4GOy4xz6BeoDRc=
+
+Name: reference/api/org/eclipse/gef/class-use/GEF.html
+SHA-256-Digest: GM6hrtbqqVe/m7hj6MquLiBlep4Jc2wZz7bgxeQippk=
+
+Name: reference/api/index-files/index-15.html
+SHA-256-Digest: bVLHr0KourI8rWJyDW301rWXn7is+G2PQ2vkKgb558Q=
+
+Name: reference/api/search.html
+SHA-256-Digest: pGtyfJMR9S6MnrZof2s2ESr1JgqoTrrXSs5SJ7FFZIU=
+
+Name: reference/api/org/eclipse/gef/handles/AbstractHandle.html
+SHA-256-Digest: M0Cb5AgPqpuPkihVBUFvszgdRAZS5qBc7xrymEVqD+4=
+
+Name: reference/api/org/eclipse/gef/ui/actions/AlignmentRetargetAction.h
+ tml
+SHA-256-Digest: dJJsgKbglG8HQ3TwI3IPjGQGkuCu2BOfwlLoToAll7M=
+
+Name: reference/api/org/eclipse/gef/ui/rulers/package-use.html
+SHA-256-Digest: dPU2xmbIFt/lLQS4G4FgQO/+jJ/AyUydWADZthsdaDE=
+
+Name: reference/api/org/eclipse/gef/dnd/DelegatingDragAdapter.html
+SHA-256-Digest: vyD/SreVqT2HyH0WC03tx8aC0qOuWv8r9oCN0tUBO2A=
+
+Name: reference/api/org/eclipse/gef/editpolicies/GraphicalEditPolicy.htm
+ l
+SHA-256-Digest: bv3O5ccpazb5aCiF4XICxyg0H72cul0sEBDR0rp3pyY=
+
+Name: reference/api/org/eclipse/gef/AccessibleHandleProvider.html
+SHA-256-Digest: mHIDHQEgO8VJXqz5KsTcVDAdGnXVsVIBmMQEMwDLqRc=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/ActionRegistry.
+ html
+SHA-256-Digest: QyQveSurQTKYepq9t67peC5J27pRj9rnm4wtDZ+a8yQ=
+
+Name: reference/api/org/eclipse/gef/dnd/class-use/DelegatingDragAdapter.
+ html
+SHA-256-Digest: fzeyY89JeW4kOSjItvf7Ci9aWrnnZJ80tHosq5finmI=
+
+Name: reference/api/org/eclipse/gef/editpolicies/TreeContainerEditPolicy
+ .html
+SHA-256-Digest: 8Nig+xVvzSVsV3y92RF91RiRgqyqmATfzPD1zrtxGLQ=
+
+Name: reference/api/org/eclipse/gef/package-use.html
+SHA-256-Digest: r12dt9tVK/K8Oylvv9bKrJgGUsN3YNynPWVURedTjoQ=
+
+Name: reference/api/org/eclipse/gef/editpolicies/ConnectionEndpointEditP
+ olicy.html
+SHA-256-Digest: /fzUvl6U1IthgqQkwDnpHHh9hhZKRXd96TuHs6kyy6c=
+
+Name: reference/api/org/eclipse/gef/EditPartViewer.html
+SHA-256-Digest: 0DvnZ63WYb54bfoPSpZpb+Gku/d0XSYM9s3S0zKdAfA=
+
+Name: reference/api/org/eclipse/gef/class-use/EditPartViewer.html
+SHA-256-Digest: I4eaYAKD93pTctdJCWY3glRVM7/NDvL/jLInW72ITKs=
+
+Name: reference/api/script-files/script.js
+SHA-256-Digest: 84i7OVF4NYpNIf+Frzax0PjmsUtl0uYYg2gg/qaoarE=
+
+Name: reference/api/org/eclipse/gef/print/package-use.html
+SHA-256-Digest: /r44EGzLFKJa0+USybEgiRH2u0RhPH07RLsJvIJFGDM=
+
+Name: reference/api/org/eclipse/gef/dnd/class-use/TemplateTransferDragSo
+ urceListener.html
+SHA-256-Digest: Haiz8X8RWphj1qyIBuG+lyvKjbpJKrnR4djTN7JogUU=
+
+Name: reference/api/org/eclipse/gef/ui/actions/SelectionAction.html
+SHA-256-Digest: SdlvJBLZotnQrFK822+ent0pjJNRwbsaSSaiuTSniyk=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/MarqueeToolEntry.h
+ tml
+SHA-256-Digest: OjxG7IIPkSIQ5SAnNqij4hvidgv9CIPLaELAJ5yve+0=
+
+Name: reference/api/org/eclipse/gef/commands/Command.html
+SHA-256-Digest: 4Usg78NAmNaazh9cjkfvJt/t/AejbtSea9KsEj4Bo0c=
+
+Name: reference/api/org/eclipse/gef/ui/parts/GraphicalEditorWithPalette.
+ html
+SHA-256-Digest: OvwUGFxGTAGoan79JCGfGq3ajA7T9Gn9i4a6dbL38Hs=
+
+Name: reference/api/org/eclipse/gef/commands/CommandStackEvent.html
+SHA-256-Digest: yG7BfwZB5TyaMqAYBg/YEVyNWJLxmze7wlD4E8osi3M=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSerif-Italic.woff2
+SHA-256-Digest: 5OUPMLfZ2ab05aMzFS/urrnbHfc5y2MSxcumuaFRF3g=
+
+Name: reference/api/legal/ASSEMBLY_EXCEPTION
+SHA-256-Digest: dSkvA78j09t8mFrswZECm5OIMgByHtI+00ouYBRj3zM=
+
+Name: reference/api/org/eclipse/gef/ui/parts/SelectionSynchronizer.html
+SHA-256-Digest: LX0k6foGeFyhcDhdKzb9xqBOevj3JEmBGXlRqe+oY4E=
+
+Name: reference/api/org/eclipse/gef/handles/ConnectionStartHandle.html
+SHA-256-Digest: ucdAxf5z9nKf7BYHhF9f8AddlBSNIqnxWmsYfVMM0Z4=
+
+Name: reference/api/org/eclipse/gef/ui/palette/DefaultPaletteViewerPrefe
+ rences.html
+SHA-256-Digest: EOF+Fq8E2U8B98KxXj2SbdzaV3P/C493c4EoOVwgCPI=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/SelectionEdit
+ Policy.html
+SHA-256-Digest: eKlRbmXZu267AKr+enAwKC58T8Jzu1LnhqFJVjAT0m8=
+
+Name: reference/api/org/eclipse/gef/ui/actions/SetActivePaletteToolActio
+ n.html
+SHA-256-Digest: lR0r/Pt0ocxdZp4gyGnsk3odiB+ZM4zNWF/U0NWG54Y=
+
+Name: reference/api/org/eclipse/gef/editpolicies/DirectEditPolicy.html
+SHA-256-Digest: RYgWH4cssyqMXD/qb74hjem1SCdlU4uF0AUu5w93sSM=
+
+Name: reference/api/org/eclipse/gef/palette/PaletteEntry.html
+SHA-256-Digest: mqvR3Uw3ZdoaoK7SCJg2orWj01gKR/0u4zlSiDkFnVw=
+
+Name: reference/api/resource-files/link.svg
+SHA-256-Digest: 8r5srV/4V/sj9OJ6kQuBEdyeKZEIxgT6vX9wMANmQgw=
+
+Name: reference/api/org/eclipse/gef/tools/ResizeTracker.html
+SHA-256-Digest: JQp/jP6EefgB3OoepbKP3FMFi39ggsuL2p/e+1tmbBI=
+
+Name: reference/api/org/eclipse/gef/ui/palette/SettingsAction.html
+SHA-256-Digest: 9Y5p6qgOLFzncQ22Iub4MHVbZ+daAG36api8Or+QGVI=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/ConnectionEndpoint
+ Handle.html
+SHA-256-Digest: 2IjgeF7vgw+rNUCwd4FhZBaTl6y87K+DLHEccJhiPmw=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/PaletteEditPart
+ Factory.html
+SHA-256-Digest: qhTY2fcDJaZV8jMN4vCiXD8ViNhkBMfcPsVGELK9A18=
+
+Name: reference/api/org/eclipse/gef/ui/actions/ActionRegistry.html
+SHA-256-Digest: fyhXavLA9L5HtgQlQ9HY8F8sdrd+PP9VDrjJjbSJ5rQ=
+
+Name: reference/api/org/eclipse/gef/tools/DirectEditManager.DirectEditBo
+ rder.html
+SHA-256-Digest: gdSBsUh/X9KiQF/r+0NxXwJCr047qOYutmkynnUolAA=
+
+Name: reference/api/index-files/index-18.html
+SHA-256-Digest: KkTo97wUDzSDMw+LB3/pLFzkqgVEXkWJE8QevPMrxtQ=
+
+Name: reference/api/org/eclipse/gef/ui/actions/ZoomInAction.html
+SHA-256-Digest: n2hkU4S+0udhVmo+vB0BFFmvaicDwSFMM63N9nRH3q4=
+
+Name: reference/api/org/eclipse/gef/editpolicies/ContainerEditPolicy.htm
+ l
+SHA-256-Digest: 2k/staieo4TRqcV47tUCB9liMpurlW2ZVi01JGq43fE=
+
+Name: reference/api/org/eclipse/gef/class-use/ContextMenuProvider.html
+SHA-256-Digest: 1wMSWukMLLf/wVYjYfRTyDj3n/jbT9cDM7usfzBeg8g=
+
+Name: reference/api/org/eclipse/gef/handles/package-use.html
+SHA-256-Digest: EtyHK7KcyXF1V52eQq+2sRkacA3JOzHOfNXNf57zt1w=
+
+Name: reference/api/org/eclipse/gef/palette/CombinedTemplateCreationEntr
+ y.html
+SHA-256-Digest: sJ5UU47DDkuqinGNB/KnziePRRh4aK8VLEyN4Y6TBsc=
+
+Name: reference/api/org/eclipse/gef/ui/actions/SaveAction.html
+SHA-256-Digest: WJ/Jnueibqeqf8qDgZcIpTma34K3IaWESkg7VdxkbW4=
+
+Name: reference/api/org/eclipse/gef/CompoundSnapToHelper.html
+SHA-256-Digest: pLP8g2fwIPP/M+SWRXCqhbo+Yfp6TzIvqq5RaRIo+ok=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/PaletteViewer.h
+ tml
+SHA-256-Digest: XFTvqFpnQQXebI4pROncoJwIlaeZajbhUapFB1vSQfg=
+
+Name: reference/api/org/eclipse/gef/ui/palette/FlyoutPaletteComposite.ht
+ ml
+SHA-256-Digest: 7+o6amLcBQV8CdkiiaZsaCiXOTRt3AAoCX0y0g6/+E4=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSansMono-Bold.woff2
+SHA-256-Digest: v2OXUkh1DIRr1REvENlFkrmlnd8guf/Cv0/sLVYzpJw=
+
+Name: reference/api/org/eclipse/gef/class-use/GraphicalEditPart.html
+SHA-256-Digest: XqsKc1gpCZ94LUuUTZflcqaIODvDTsZFkgs0dyU6QN0=
+
+Name: reference/api/org/eclipse/gef/package-tree.html
+SHA-256-Digest: DeQ9vati24vlqmN/fon2lZzFq6q3nvlPk+2+1Yqv30k=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/ConnectionBendpointT
+ racker.html
+SHA-256-Digest: Im4kayGlwoJ4KhG3xaelVDBUrdo63cZAZiM2FHlnMSI=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/ChangeBoundsReque
+ st.html
+SHA-256-Digest: 5EjOhpD2iO/BfHSGPeMS2V5gIbclLbsoKXWfa5+J2is=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSansMono-Oblique.woff2
+SHA-256-Digest: 1evXdW/GdgJyPfbz7KAkghBrxZGYoECn5iSdJU+yI9Y=
+
+Name: reference/api/org/eclipse/gef/ui/parts/GraphicalViewerKeyHandler.h
+ tml
+SHA-256-Digest: dD78+lfnHx4MPsBRftC0CWqumJ1UAQF1cM7D9k1vnCI=
+
+Name: reference/api/org/eclipse/gef/ui/parts/DomainEventDispatcher.html
+SHA-256-Digest: l3qC0+3aiRbC/0vTHBfb1qFWKjzQ8WTMxXjywM+xGgM=
+
+Name: plugin.properties
+SHA-256-Digest: GpJfYjVrXvoOzqRqUgPZrD0/ix5qjhgvG2mZYaau1XA=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/PasteRetargetAc
+ tion.html
+SHA-256-Digest: KY7Iriu1afbhGU+OJ4Xiye4JogaVx3vvmIs1/bJFnqE=
+
+Name: reference/api/org/eclipse/gef/ui/palette/PaletteViewerProvider.htm
+ l
+SHA-256-Digest: lXTb5Z8Lbb8aQKFmtFdt06Z/cIxDW7uNOOJvyBz9SVU=
+
+Name: reference/api/org/eclipse/gef/ui/actions/SelectAllAction.html
+SHA-256-Digest: XAg2FDQQWvgzOGYkNuoXJHouI1w2aBmPZO05mUNFkbo=
+
+Name: reference/api/org/eclipse/gef/editpolicies/SnapFeedbackPolicy.html
+SHA-256-Digest: PA3iCa2Hz+zDoyycGwZi/+NrTkQ7drq1QjdO2KS7wAY=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/OrderedLayout
+ EditPolicy.html
+SHA-256-Digest: xPkd3KVrgMfeXR8H9YHAl8yM6M8F9za4uWpHOS0wn4E=
+
+Name: reference/api/org/eclipse/gef/ui/palette/customize/class-use/Palet
+ teSettingsDialog.html
+SHA-256-Digest: fxARwAT35ENcF6CIcvB+WbOOB3lA4Quthg6gWofcP/c=
+
+Name: reference/api/org/eclipse/gef/requests/ForwardedRequest.html
+SHA-256-Digest: ZQqy6VZgn06XkyKzt6OSu8DMD13VJ8AGG4vjSeZUcd4=
+
+Name: reference/api/org/eclipse/gef/editparts/package-use.html
+SHA-256-Digest: oIKAUYQ56hU4n3frpsKEQogNTRmHBtv/O65tD7TJs/Y=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/MoveHandleLocator.
+ html
+SHA-256-Digest: +xASImCY6lZCX2cMHTxrPxDq2gVBXtbRgsvdYp2Hlyw=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/ActionBarContri
+ butor.html
+SHA-256-Digest: 6UwhHH9QyRBdcgt/XOEienavSXENJbK+IA51HNe/xlY=
+
+Name: reference/api/org/eclipse/gef/rulers/RulerChangeListener.Stub.html
+SHA-256-Digest: FWhKCEUFq0rJg/khdex2xLiB5/p93VqMs75Q6AA0rWw=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/ConnectionEndpointTr
+ acker.html
+SHA-256-Digest: hpYkI37ITDAeN52FcMqW1wyKGoje44gBGKn0WHMCfFw=
+
+Name: reference/api/org/eclipse/gef/commands/CommandStack.html
+SHA-256-Digest: yyi06QOaJfmvMG4j+vUTjLpcBHggFTXNEZr6BKGwFgI=
+
+Name: reference/api/org/eclipse/gef/doc-files/EditPart.gif
+SHA-256-Digest: igrAOl/EdhxRUNJtcLpZszYWd+vvsd4t7w7ZKY7zJp4=
+
+Name: reference/api/org/eclipse/gef/ui/actions/MatchHeightRetargetAction
+ .html
+SHA-256-Digest: /E8EW8hsk/8gRedvowYBxDnTWpybb/BTC/n9Kn3WnZg=
+
+Name: reference/api/org/eclipse/gef/ui/palette/PaletteEditPartFactory.ht
+ ml
+SHA-256-Digest: 40eS9JQ0RubVnT8reT51MWaVqtSRhAV6K7pxjmyuFsA=
+
+Name: reference/api/org/eclipse/gef/GEF.html
+SHA-256-Digest: CFyB2bCFfi4nvqMh1PPklqSQTNLyagWcaKPk+/Q/+7E=
+
+Name: reference/api/org/eclipse/gef/class-use/AutoexposeHelper.html
+SHA-256-Digest: iya3/SiISeNokGatl2aWEiAtzC6nbIEGSnCbAykcE2w=
+
+Name: reference/api/org/eclipse/gef/KeyHandler.html
+SHA-256-Digest: UNwQSsVSXmEpXgY+O9mDbv6SUztXJpKjT0yVLf/Gxvc=
+
+Name: reference/api/org/eclipse/gef/handles/ConnectionEndHandle.html
+SHA-256-Digest: 9QHyRWpUzTFRJN0jhBda/m5La/8hU6U3eoUbLfD20As=
+
+Name: reference/api/org/eclipse/gef/doc-files/blue.gif
+SHA-256-Digest: nZu7pFL6pbDPDxJPvVwUbI/QgVCoxRkB8LVVl/9LtkM=
+
+Name: reference/api/org/eclipse/gef/requests/CreationFactory.html
+SHA-256-Digest: VAOCno8EMr3era+uumXVBBAEVJGv1MHSHFdE6cFqtLg=
+
+Name: reference/api/org/eclipse/gef/util/FlagSupport.html
+SHA-256-Digest: usmEW/vDyXf54TOt2TrTXNK7DcjK5LTnrK0AEWp2+8Y=
+
+Name: reference/api/org/eclipse/gef/class-use/CompoundSnapToHelper.html
+SHA-256-Digest: JP4PXWgQQUEZyIIseFXMaSdCOJumUCgf840gmhvVshI=
+
+Name: reference/api/org/eclipse/gef/editpolicies/FeedbackHelper.html
+SHA-256-Digest: /YHI4YmRW3zTinRiYG9wvx48fdXvUxfXzF5g4RrKJeY=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/PanningSelectionTo
+ olEntry.html
+SHA-256-Digest: XfJxHlT5DGqdn4DIlG88c4vAMbiANpEVo8fMo7t1Hk4=
+
+Name: reference/api/org/eclipse/gef/class-use/AccessibleAnchorProvider.h
+ tml
+SHA-256-Digest: SDylXszvFskBaidwuyJIhNAuKWk47Gwa3EOM5SYqr2A=
+
+Name: reference/api/org/eclipse/gef/ui/actions/WorkbenchPartAction.html
+SHA-256-Digest: ljUlflgujbECM7ZSGD+vlhbzXayF3/yvl4gsbSbkjJI=
+
+Name: reference/api/org/eclipse/gef/ui/actions/UndoRetargetAction.html
+SHA-256-Digest: 3zVGGM7ZS5FQqpuiBVFg4CrgenWQAWGgn15laAYXN3A=
+
+Name: reference/api/resource-files/fonts/DejaVuLGCSerif.woff
+SHA-256-Digest: JmTSkGrnB61XmEfgsUGAv30mVAcmfc5/r2jvjlzPILc=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/AbstractGraphica
+ lEditPart.html
+SHA-256-Digest: DYzcqE/C14u6NrxVWAtGl7xR/waIHAVoQ2xKRHeF6ws=
+
+Name: reference/api/org/eclipse/gef/tools/CellEditorLocator.html
+SHA-256-Digest: S/HX6juzpsp9BDUqhK6kX7DrWhDgaAxILUw7sZJYSXI=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/CreateGuideActi
+ on.html
+SHA-256-Digest: TODDLNUdS2YK8EwzGB+TcfgzmRgBmd26RMltZrQ5txs=
+
+Name: reference/api/org/eclipse/gef/editparts/package-summary.html
+SHA-256-Digest: sCYSe2haeEVyaxcCnj+/ZNmTwNSY9lEQ3lV8hohujAI=
+
+Name: reference/api/org/eclipse/gef/MouseWheelHandler.html
+SHA-256-Digest: WusXB5eJ3XYhDdO0Gmtbs2efTpTObEh+5LkrS7wWOFg=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/ToggleGridActio
+ n.html
+SHA-256-Digest: vV9afJF0XayKveLnnhdVZop0lY4N6XBoeT4w8QChIjs=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/AbstractEditPart
+ .html
+SHA-256-Digest: hxZxjGwdRAl/zRuqRpScHNcrrWw6L3Lj1AY8C4expAg=
+
+Name: reference/api/org/eclipse/gef/ui/actions/ToggleSnapToGeometryActio
+ n.html
+SHA-256-Digest: KB/s5EMbGhK6JB8wsDTK1ydsBJIucmKVB0oznYmcqk8=
+
+Name: reference/api/index.html
+SHA-256-Digest: SLuGat5Ul4DyCn5TyNQGIVTLpoKLTghsatfrz7f7NVA=
+
+Name: reference/api/org/eclipse/gef/requests/class-use/CreationFactory.h
+ tml
+SHA-256-Digest: 6vb/bFwhxWecMkfuz+rDstTq48MhZW+tsFPVkC/Qla0=
+
+Name: reference/api/org/eclipse/gef/ui/palette/class-use/LayoutAction.ht
+ ml
+SHA-256-Digest: EZdhJ4N6PaTr5mDuK08R5n5tUsfW5O7WGQc/Z6bRw2g=
+
+Name: reference/api/org/eclipse/gef/class-use/SnapToHelper.html
+SHA-256-Digest: zJsm0MLOYQV3xxxqiWda9b9Prb6gNwUbnOdLcYgms3U=
+
+Name: reference/api/org/eclipse/gef/requests/ChangeBoundsRequest.html
+SHA-256-Digest: bh8Yu/pguRQkrJ/AzqQ/onYAX6UjLCZzu+035YUZ0Ao=
+
+Name: reference/api/org/eclipse/gef/editpolicies/AbstractTreeContainerEd
+ itPolicy.html
+SHA-256-Digest: 9TlUPsRRrihGJnXKiEvpT20Q1pj45sCvTzEdudSrszI=
+
+Name: reference/api/org/eclipse/gef/print/ImagePrintGraphicalViewerOpera
+ tion.html
+SHA-256-Digest: NK2PacEjr4tXiPzdjKZbxiWk9eMAUm68CIqbNpZKsqg=
+
+Name: reference/api/org/eclipse/gef/class-use/EditPartViewer.Conditional
+ .html
+SHA-256-Digest: 5LuRtLDlDLLxLD8mNcy8kh25aeIqntAr1Y5UD8aGks8=
+
+Name: reference/api/org/eclipse/gef/MouseWheelZoomHandler.html
+SHA-256-Digest: 3cMCYuaMDltr/xL92u5jjjvzQQRnZWKsVf8OtMwTvFo=
+
+Name: reference/api/org/eclipse/gef/class-use/ConnectionEditPart.html
+SHA-256-Digest: 5H5hMcVV2UhOe2+h5yaEFrYmiNrU8W4ZFWBYPTk/gp8=
+
+Name: reference/api/org/eclipse/gef/editpolicies/class-use/ConnectionEdi
+ tPolicy.html
+SHA-256-Digest: TCaMdbQx5e5+ul9YVdQMQ/sEP+2gWo4Ev3yjWx0+6WE=
+
+Name: guide/images/gefmvc.gif
+SHA-256-Digest: 3iIGNrfuSPH062nbV7XlXfZSar+Cvc9/jetRtYH5xBE=
+
+Name: reference/api/index-files/index-23.html
+SHA-256-Digest: c24HlktNkw23MjsfJBqh+VXmgOTBetYhPIdCWDlLJBQ=
+
+Name: reference/api/org/eclipse/gef/editparts/GuideLayer.html
+SHA-256-Digest: mJEfNnHKIcae+4A1f/gCjilnzyG49ffYdWN3lNA0jUE=
+
+Name: reference/api/org/eclipse/gef/ui/palette/PaletteColorProvider.html
+SHA-256-Digest: UWSoViFf/gFlYDG+w4rg9st0gM3wdPcPaQpau4F1dds=
+
+Name: reference/api/org/eclipse/gef/palette/PaletteListener.html
+SHA-256-Digest: 9AQdktRsmYVF5zAWnoqg0wOtToqVrEzqNtPL8OXZDBY=
+
+Name: reference/api/org/eclipse/gef/ui/palette/PaletteCustomizer.html
+SHA-256-Digest: drDsDeX+zVgKPM0catmg86ETFRxvpoWUryUl+dvRZ3g=
+
+Name: reference/api/org/eclipse/gef/editparts/HierarchicalGridLayer.html
+SHA-256-Digest: pRR4efF+bpqBvVQCaigBwdAPiVAVnWu8OhOCFUv6cI0=
+
+Name: reference/api/org/eclipse/gef/handles/ResizeHandle.html
+SHA-256-Digest: 0g43JuhZnWrUnlt0tKW1PJrY7auRQzNRiiNyJTwvLPo=
+
+Name: about.html
+SHA-256-Digest: 6R/mZwAY0V1qgeNYh0a66/oz86wRHRAAd63DI5Yks6o=
+
+Name: reference/api/org/eclipse/gef/ui/parts/DomainEventDispatcher.EditP
+ artAccessibilityDispatcher.html
+SHA-256-Digest: lYsXzYlfbLTcNH5z9wq4uR3XK/eWOw8l/SahqOcJ9ZQ=
+
+Name: reference/api/org/eclipse/gef/editpolicies/RootComponentEditPolicy
+ .html
+SHA-256-Digest: j8hRpBP34ngU3B8r72UyuOLn308RMqgVUqMqlN9W02I=
+
+Name: reference/api/org/eclipse/gef/palette/PaletteToolbar.html
+SHA-256-Digest: B4hRTZNP88YMIq6EBMjETS5P1UeMEvXGWc+X7fjK2Xo=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/SelectAllAction
+ .html
+SHA-256-Digest: txDBf/cIN2KVBbUsxow7CK04zCw71sMr7W8BMh/GWmo=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/MatchSizeRetarg
+ etAction.html
+SHA-256-Digest: 035NnX3P+8DK4fEhVjaPbAsEXqF8EjFTwxC4PXWAu8E=
+
+Name: reference/api/org/eclipse/gef/TreeEditPart.html
+SHA-256-Digest: 8kzz5MXy8QoTIXpZ89d+xp7yWRtQMQDuN7H28CM+unU=
+
+Name: reference/api/org/eclipse/gef/handles/BendpointHandle.html
+SHA-256-Digest: kKahIV+DEl/Nz83oElXd9kq30BrAmOj1xxuFfCxFr0w=
+
+Name: reference/api/org/eclipse/gef/ui/actions/EditorPartAction.html
+SHA-256-Digest: Xc9tUIfAQj4J5XqS97T4ZmlNTAlISSBJDmlYIUSwTgY=
+
+Name: reference/api/org/eclipse/gef/editpolicies/ConnectionEditPolicy.ht
+ ml
+SHA-256-Digest: rNTLlAOkRd9APm13kkwuq0cuuZIduVNLNqRVrGI/ZA4=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/CellEditorLocator.ht
+ ml
+SHA-256-Digest: FtPPC7w88kKShiXJTTNDnn5259x5o3WSYzfonPqxJYw=
+
+Name: reference/api/org/eclipse/gef/tools/class-use/ToolUtilities.html
+SHA-256-Digest: GvDVRnqkp3s6JSjv0gsdEuE8xRIiAmDInwuGqodijlU=
+
+Name: reference/api/org/eclipse/gef/ui/actions/ZoomInRetargetAction.html
+SHA-256-Digest: WP0ABunvefMn/FrSp4SE6cf8eR0Es44feQBp9GXegi0=
+
+Name: reference/api/org/eclipse/gef/handles/SquareHandle.html
+SHA-256-Digest: ZFVtBuN4sdEZJT4YilOXwpHhokYkjBZvBc+A8+DBlyA=
+
+Name: reference/api/org/eclipse/gef/editparts/class-use/AbstractConnecti
+ onEditPart.DefaultAccessibleAnchorProvider.html
+SHA-256-Digest: DMvZ+ioW3kt8u1OjxjF+kwnx0QCZlKaiuXNUsHXUVMk=
+
+Name: reference/api/org/eclipse/gef/handles/class-use/BendpointHandle.ht
+ ml
+SHA-256-Digest: B0lahitTBlfzh3fM/cTyUUGWKvb60iQSv2wp/G8Wjs8=
+
+Name: guide/images/factory.gif
+SHA-256-Digest: NHObRWE3/wSVl+kC5I+9DC/M4LweJRPhelmzBIWS2o0=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/GEFActionConsta
+ nts.html
+SHA-256-Digest: INomuaolp0Twb7zcH8lnot41UNzKwc2fjESUcUtM0lc=
+
+Name: reference/api/org/eclipse/gef/ui/actions/class-use/ToggleRulerVisi
+ bilityAction.html
+SHA-256-Digest: 5ytNG6wbeOP13VP54R6bZ+iOyjh9nz59NDrGVj+MJlY=
+
+Name: reference/api/org/eclipse/gef/editpolicies/package-summary.html
+SHA-256-Digest: KXyZkwB2E1sh7nkFNnRfcotm1t9Jt5qvJ4zFfxsmuyg=
+
+Name: reference/api/org/eclipse/gef/ui/actions/ZoomOutAction.html
+SHA-256-Digest: T/rqTR+DJAKmOet9oi342LBu6qu3QQUGUKoTl/saTHU=
+
+Name: reference/api/org/eclipse/gef/class-use/ExposeHelper.html
+SHA-256-Digest: QrTrbVUp5Fyxnr0JBIxJ7T4QHqDSQTuA4a+kPuYL+MQ=
+
+Name: reference/api/org/eclipse/gef/ui/actions/ZoomComboContributionItem
+ .html
+SHA-256-Digest: mc12FPkG2Gd0AjIl4+qHPd10muaEtUwGZs9wnLc08Mg=
+
+Name: reference/api/org/eclipse/gef/palette/class-use/PaletteStack.html
+SHA-256-Digest: 3NooyKn9doAU5SkiysCk4CUkdK3fWVSVu6zUg7Yx+2k=
+

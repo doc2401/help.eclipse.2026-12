@@ -1,0 +1,52 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+  <meta name="copyright" content=
+  "Copyright (c) IBM Corporation and others 2000, 2019. This page is made available under license. For full details see the LEGAL in the documentation book that contains this page.">
+  <link rel="STYLESHEET" href="../../book.css" type="text/css">
+  <meta charset="utf-8">
+  <title>Keys</title>
+  <script src="PLUGINS_ROOT/org.eclipse.help/livehelp.js"></script>
+</head>
+<body>
+  <h1>Keys</h1>
+  <p>The function of the keyboard can be extensively customized in Eclipse using the <a class="command-link" href=
+  'javascript:executeCommand("org.eclipse.ui.window.preferences(preferencePageId=org.eclipse.ui.preferencePages.Keys)")'>
+  <img src="PLUGINS_ROOT/org.eclipse.help/command_link.svg" alt="command link"> <strong>General &gt; Keys</strong></a>
+  preference page. Within Eclipse, key strokes and key sequences are assigned to invoke particular commands.</p>
+  <h2>Customizing Key Bindings</h2>
+  <p>All key customization is done on the <a class="command-link" href=
+  'javascript:executeCommand("org.eclipse.ui.window.preferences(preferencePageId=org.eclipse.ui.preferencePages.Keys)")'>
+  <img src="PLUGINS_ROOT/org.eclipse.help/command_link.svg" alt="command link"> <b>General &gt; Keys</b></a> preference
+  page.</p>
+  <p>For example we want to bind <code>CTRL+5</code> to the <em>About</em> command. By default the keys preference page will show
+  you all possible keybindings. You can see the <em>About</em> command listed in the <em>Help</em> category. You can bind the command by
+  putting focus in the Binding text box and pressing <code>CTRL</code> and <code>5</code> like you would if you were executing the command.</p>
+  <p>When you type <code>CTRL+5</code> you have created a binding for the <em>About</em> command. The right-most column will indicate that this is a user
+  binding by displaying a <em>U</em>. If there was a conflict with another key, this column would also display a
+  <em>C</em>. The binding will be in the default context <em>In Windows</em>. You can now use the <em>When</em> combo box to change the
+  key binding context.</p>
+  <p>You can use the <em>Copy Command</em> button to create a second command entry for you to bind another key to. To remove a binding use 
+  the <em>Unbind Command</em> button, or simply give focus to the <em>Binding</em> text box and hit <code>Backspace</code>.</p>
+  <h2>Export Key Bindings</h2>
+  <p>The bindings can be exported to a CSV file. For this purpose, press the button <strong>Export CSV ...</strong>.
+  This will launch a file dialog, where you can specify the location of the export file. Note: The export file is for
+  reporting purposes only and <strong>can not be used to import</strong> the binding files into Eclipse.</p>
+  <h2>Show Key Bindings When Command Is Invoked</h2>
+  <p>For learning purposes, presentations or screen casts it is very helpful to show the corresponding key binding when
+  a command is invoked. Whenever the command is invoked (via the keyboard or via menu clicks), the key binding, the
+  command's name and description are shown on the screen.</p>
+  <p>This can be activated via the check boxes in the <em>Show key binding when command is invoked</em> group on the
+  <a class="command-link" href=
+  'javascript:executeCommand("org.eclipse.ui.window.preferences(preferencePageId=org.eclipse.ui.preferencePages.Keys)")'>
+  <img src="PLUGINS_ROOT/org.eclipse.help/command_link.svg" alt="command link"> <strong>General &gt; Keys</strong></a>
+  preference page. To toggle this setting quickly, the command 'Toggle Show Key Bindings' can be used (e.g. via the
+  Find Actions dialog).</p>
+  <h3 class="related">Related Concepts</h3>
+  <a href="../concepts-keys.htm">Keys</a><br>
+  <a href="accessmain.htm">Accessibility features in Eclipse</a><br>
+  <a href="../../tasks/tkeybindings.htm">Changing the key bindings</a><br>
+  <a href="../help.htm">Help</a>
+  <h3 class="related">Related Reference</h3><a href="fontsandcolors.htm">Font and color settings in Eclipse</a>
+</body>
+</html>
